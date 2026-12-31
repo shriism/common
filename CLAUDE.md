@@ -1,0 +1,18 @@
+# Common
+
+An iOS app that helps U.S. adults learn and keep general knowledge, built on Wikipedia's Vital Articles (levels 1–5, 49,760 topics). "Common" is a working name.
+
+- `App/`: SwiftUI app. `Packages/CommonCore/`: scheduling, answer checking, sessions, storage.
+- `content/`: topic list and question batches. `docs/LEARNING.md`: the learning method and its evidence.
+
+## Working here
+
+- Make small commits and push straight to `main`. No pull requests.
+- The repository is public. Never commit keys, signing details or personal information.
+- `xcode-select` may point at the Command Line Tools: `export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer`.
+- Core tests: `cd Packages/CommonCore && swift test`.
+- App: `tools/build_content.py && xcodegen`, then open `Common.xcodeproj`. The project file and `content.sqlite` are generated, so don't commit them.
+
+## "Continue the questions"
+
+Follow `content/GUIDE.md`. Write them yourself in the session, at full care, without calling the paid API.
