@@ -82,6 +82,7 @@ public final class ProgressStore: Sendable {
         public var met = 0
         /// Expected to be remembered for at least three weeks.
         public var solid = 0
+        public init(met: Int = 0, solid: Int = 0) { self.met = met; self.solid = solid }
     }
 
     public func progressBySubject() throws -> [String: SubjectProgress] {

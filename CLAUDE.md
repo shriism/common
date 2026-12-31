@@ -11,6 +11,7 @@ An iOS app that helps U.S. adults learn and keep general knowledge, built on Wik
 - The repository is public. Never commit keys, signing details or personal information.
 - `xcode-select` may point at the Command Line Tools: `export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer`.
 - Core tests: `cd Packages/CommonCore && swift test`.
+- UI tests, with screenshots: `tools/ui_test.sh <new folder>`.
 - App: `tools/build_content.py && xcodegen`, then open `Common.xcodeproj`. The project file and `content.sqlite` are generated, so don't commit them.
 
 ## "Continue the questions"
