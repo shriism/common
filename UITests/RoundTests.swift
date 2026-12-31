@@ -32,21 +32,23 @@ final class RoundTests: XCTestCase {
             else { continue }
             XCTAssertTrue(advance.waitForExistence(timeout: 5))
             if answered == 0 { snap("feedback") }
-            // "I guessed" is offered only for a right choice on the first try.
-            if app.buttons["alternative"].exists, app.staticTexts["verdict"].label == "That's right" { rightFirstTime += 1 }
+            // "Guessed" is offered only for a right choice on the first try.
+            if app.buttons["alternative"].exists, app.staticTexts["verdict"].label == "Correct" { rightFirstTime += 1 }
             advance.tap()
             answered += 1
             _ = advance.waitForNonExistence(timeout: 3)
         }
         XCTAssertGreaterThanOrEqual(answered, 4)
         XCTAssertTrue(finish.waitForExistence(timeout: 5))
-        XCTAssertTrue(app.staticTexts["You got \(rightFirstTime) of 4 on the first try."].exists, "expected \(rightFirstTime)")
+        XCTAssertTrue(app.staticTexts["score"].label == "\(rightFirstTime) of 4 correct", "expected \(rightFirstTime)")
         snap("summary")
         finish.tap()
-        XCTAssertTrue(app.staticTexts["1-day streak"].waitForExistence(timeout: 5))
+        let streak = app.descendants(matching: .any)["streak"].firstMatch
+        XCTAssertTrue(streak.waitForExistence(timeout: 5))
+        XCTAssertEqual(streak.label, "1 day")
         snap("today-after")
         app.tabBars.buttons["Progress"].tap()
-        XCTAssertTrue(app.staticTexts["By subject"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.navigationBars["Progress"].waitForExistence(timeout: 5))
         snap("progress")
         app.tabBars.buttons["Explore"].tap()
         snap("explore")
@@ -68,14 +70,13 @@ final class RoundTests: XCTestCase {
             }
             XCTAssertTrue(app.buttons["advance"].waitForExistence(timeout: 5), name)
             let verdict = app.staticTexts["verdict"].label
-            XCTAssertEqual(verdict, name == "choice" ? "That's right" : name == "type" || name == "recall" ? "Not quite" : "Here's the answer")
+            XCTAssertEqual(verdict, name == "choice" ? "Correct" : name == "type" || name == "recall" ? "Incorrect" : "Answer")
             snap("answer-\(name)")
             app.buttons["advance"].tap()
             _ = app.buttons["advance"].waitForNonExistence(timeout: 3)
         }
         XCTAssertTrue(app.buttons["finishRound"].waitForExistence(timeout: 5))
         // Only the choice question was answered correctly.
-        let score = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'You got 1 of'")).firstMatch
-        XCTAssertTrue(score.exists)
+        XCTAssertTrue(app.staticTexts["score"].label.hasPrefix("1 of"))
     }
 }

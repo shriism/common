@@ -8,28 +8,28 @@ struct TodayView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(spacing: 16) {
+                VStack(spacing: 12) {
                     round
                     StreakPanel(streak: model.streak, activeDays: model.activeDays)
                     if model.gapCount > 0 {
                         Button(action: model.playGaps) {
                             HStack {
-                                VStack(alignment: .leading, spacing: 4) {
-                                    Text("Fix your gaps").font(.headline)
-                                    Text("Practice what you missed last time: \(model.gapCount)").font(.subheadline).foregroundStyle(.secondary)
-                                }
+                                Text("Gaps").font(.headline)
                                 Spacer()
-                                Image(systemName: "chevron.right").foregroundStyle(.secondary)
+                                Text(model.gapCount, format: .number).foregroundStyle(.secondary)
+                                Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary)
                             }
                             .panel()
                         }
                         .buttonStyle(.plain)
+                        .accessibilityHint("Practice facts you missed")
                     }
                 }
-                .padding(16)
+                .padding(.horizontal, 16)
+                .padding(.top, 8)
             }
             .background(Color(.systemGroupedBackground))
-            .navigationTitle("Today")
+            .screenTitle("Today")
             .toolbar {
                 Button("Settings", systemImage: "gearshape") { showsSettings = true }
             }
@@ -40,43 +40,31 @@ struct TodayView: View {
     private var hasCards: Bool { model.dueCount + model.newCount > 0 }
 
     private var round: some View {
-        VStack(alignment: .leading, spacing: 18) {
-            HStack(spacing: 5) {
-                ForEach(model.subjects.filter { $0.facts > 0 }) { subject in
-                    let style = SubjectStyle.of(subject.name)
-                    Image(systemName: style.symbol).font(.caption).frame(maxWidth: .infinity, minHeight: 28)
-                        .background(style.color, in: .rect(cornerRadius: 8))
-                }
-            }
-            .accessibilityHidden(true)
-            VStack(alignment: .leading, spacing: 6) {
-                Text(title).font(.largeTitle.bold())
-                Text(subtitle).font(.body).opacity(0.9)
+        VStack(spacing: 20) {
+            HStack(spacing: 0) {
+                stat(model.dueCount, "Due")
+                Divider().frame(height: 36)
+                stat(model.newCount, "New")
             }
             if hasCards {
-                Button(model.streak.playedToday ? "Play another round" : "Start", action: model.playDaily)
-                    .buttonStyle(TileButtonStyle(tint: .brand))
+                Button(model.streak.playedToday ? "Play again" : "Start", action: model.playDaily)
+                    .buttonStyle(ActionStyle(.filled(.brand)))
                     .accessibilityIdentifier("play")
+            } else {
+                Label("All done", systemImage: "checkmark.circle.fill").font(.headline).foregroundStyle(.green)
             }
         }
-        .foregroundStyle(.white)
-        .padding(20)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color.brand, in: .rect(cornerRadius: 28))
+        .padding(.top, 4)
+        .panel()
     }
 
-    private var title: String {
-        if !hasCards { return "All caught up" }
-        return model.streak.playedToday ? "Done for today" : "Your daily round"
-    }
-
-    private var subtitle: String {
-        if !hasCards { return "You've met every fact in the library. Reviews will appear here when they're due." }
-        switch (model.dueCount, model.newCount) {
-        case (0, let new): return "\(new) new facts to discover"
-        case (let due, 0): return "\(due) ready to review"
-        case (let due, let new): return "\(due) ready to review, \(new) new to discover"
+    private func stat(_ value: Int, _ label: String) -> some View {
+        VStack(spacing: 2) {
+            Text(value, format: .number).font(.system(.largeTitle, design: .rounded, weight: .bold)).monospacedDigit()
+            Text(label).font(.subheadline).foregroundStyle(.secondary)
         }
+        .frame(maxWidth: .infinity)
+        .accessibilityElement(children: .combine)
     }
 }
 
@@ -87,30 +75,33 @@ struct StreakPanel: View {
     var body: some View {
         let today = Day(.now)
         VStack(alignment: .leading, spacing: 16) {
-            HStack(alignment: .firstTextBaseline) {
-                Text(streak.days == 0 ? "Start a streak today" : "\(streak.days)-day streak").font(.title2.bold())
+            HStack {
+                Text("Streak").font(.headline)
                 Spacer()
                 if streak.restDays > 0 {
-                    Label("\(streak.restDays) rest", systemImage: "moon.zzz.fill").font(.subheadline).foregroundStyle(.secondary)
+                    Label("\(streak.restDays)", systemImage: "moon.zzz.fill").foregroundStyle(.secondary)
                         .accessibilityLabel("\(streak.restDays) rest days saved")
                 }
+                Label("\(streak.days)", systemImage: "flame.fill")
+                    .foregroundStyle(streak.days > 0 ? Color.orange : .secondary)
+                    .accessibilityLabel(streak.days == 1 ? "1 day" : "\(streak.days) days")
+                    .accessibilityIdentifier("streak")
             }
+            .font(.headline.monospacedDigit())
             HStack {
                 ForEach((0..<7).reversed(), id: \.self) { back in
                     let day = today.adding(-back), played = activeDays.contains(day)
                     let date = Calendar.current.date(byAdding: .day, value: -back, to: .now)!
-                    VStack(spacing: 8) {
-                        Image(systemName: played ? "checkmark.circle.fill" : "circle")
-                            .font(.title2).foregroundStyle(played ? Color.accentColor : Color(.tertiaryLabel))
+                    VStack(spacing: 6) {
                         Text(date.formatted(.dateTime.weekday(.narrow))).font(.caption).foregroundStyle(.secondary)
+                        Image(systemName: played ? "checkmark.circle.fill" : "circle")
+                            .font(.title3).foregroundStyle(played ? Color.orange : Color(.tertiaryLabel))
                     }
                     .frame(maxWidth: .infinity)
                     .accessibilityElement()
                     .accessibilityLabel("\(date.formatted(.dateTime.weekday(.wide))), \(played ? "played" : "not played")")
                 }
             }
-            Text("Seven days played earns a rest day, used automatically if you miss one.")
-                .font(.footnote).foregroundStyle(.secondary)
         }
         .panel()
     }

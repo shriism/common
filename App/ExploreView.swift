@@ -22,25 +22,24 @@ struct ExploreView: View {
                     TopicList(subject: nil, search: search)
                 }
             }
-            .navigationTitle("Explore")
+            .screenTitle("Explore")
             .navigationDestination(for: ContentStore.SubjectSummary.self) { SubjectView(subject: $0) }
             .navigationDestination(for: ContentStore.TopicSummary.self) { TopicView(topic: $0) }
-            .searchable(text: $search, prompt: "Search all topics")
+            .searchable(text: $search, prompt: "Search")
         }
     }
 
     private func tile(_ subject: ContentStore.SubjectSummary) -> some View {
         let style = SubjectStyle.of(subject.name)
-        return VStack(alignment: .leading, spacing: 4) {
-            Image(systemName: style.symbol).font(.title2).accessibilityHidden(true)
-            Spacer(minLength: 20)
+        return VStack(alignment: .leading, spacing: 2) {
+            Image(systemName: style.symbol).font(.title2).foregroundStyle(style.accent)
+                .frame(height: 28).accessibilityHidden(true)
+            Spacer(minLength: 16)
             Text(style.short).font(.headline)
-            Text(subject.topicsReady == 0 ? "Coming soon" : "\(subject.facts) facts").font(.subheadline).opacity(0.9)
+            Text(subject.topicsReady == 0 ? "Soon" : subject.facts.formatted()).font(.subheadline).foregroundStyle(.secondary)
         }
-        .foregroundStyle(.white)
-        .padding(16)
-        .frame(maxWidth: .infinity, minHeight: 130, alignment: .leading)
-        .background(style.color, in: .rect(cornerRadius: 22))
+        .frame(minHeight: 88)
+        .panel()
         .accessibilityElement(children: .combine)
     }
 }
@@ -54,13 +53,11 @@ struct SubjectView: View {
         let style = SubjectStyle.of(subject.name)
         TopicList(subject: subject.name, search: search)
             .navigationTitle(style.short)
-            .searchable(text: $search, prompt: "Search \(style.short)")
+            .searchable(text: $search, prompt: "Search")
             .safeAreaInset(edge: .bottom) {
                 if subject.facts > (model.mastery[subject.name]?.met ?? 0) {
-                    Button { model.play(subject: subject.name) } label: {
-                        Text("Learn something new").font(.headline).frame(maxWidth: .infinity, minHeight: 40)
-                    }
-                    .buttonStyle(.borderedProminent).tint(style.color).padding(16)
+                    Button("Learn") { model.play(subject: subject.name) }
+                .buttonStyle(ActionStyle(.filled(style.fill))).padding(16)
                 }
             }
     }
@@ -76,24 +73,21 @@ struct TopicList: View {
         List {
             let ready = topics.filter { $0.facts > 0 }, planned = topics.filter { $0.facts == 0 }
             if !ready.isEmpty {
-                Section("Ready to learn") {
+                Section {
                     ForEach(ready) { topic in
                         NavigationLink(value: topic) {
                             Label {
-                                VStack(alignment: .leading) {
-                                    Text(topic.title)
-                                    Text("\(topic.facts) facts").font(.subheadline).foregroundStyle(.secondary)
-                                }
+                                LabeledContent(topic.title, value: topic.facts, format: .number)
                             } icon: {
                                 let style = SubjectStyle.of(topic.subject)
-                                Image(systemName: style.symbol).foregroundStyle(style.color)
+                                Image(systemName: style.symbol).foregroundStyle(style.accent)
                             }
                         }
                     }
                 }
             }
             if !planned.isEmpty {
-                Section("Coming later") {
+                Section("Soon") {
                     ForEach(planned) { Text($0.title).foregroundStyle(.secondary) }
                 }
             }
@@ -118,23 +112,21 @@ struct TopicView: View {
                         // Unmet facts stay hidden so that the first question is a real test.
                         if let memory = item.memory {
                             Text(item.fact.statement)
-                            Text("Next review \(memory.due.formatted(.relative(presentation: .named)))")
+                            Label(memory.due.formatted(.relative(presentation: .named)), systemImage: "clock")
                                 .font(.subheadline).foregroundStyle(.secondary)
                         } else {
-                            Label("Not met yet", systemImage: "questionmark.circle").foregroundStyle(.secondary)
+                            Label("New", systemImage: "questionmark.circle").foregroundStyle(.secondary)
                         }
                     }
                 }
             } footer: {
-                if let source = facts.first?.fact.source { Link("Source: Wikipedia", destination: source) }
+                if let source = facts.first?.fact.source { Link("Wikipedia", destination: source) }
             }
         }
         .navigationTitle(topic.title)
         .safeAreaInset(edge: .bottom) {
-            Button { model.play(topic: topic.title) } label: {
-                Text("Practice this topic").font(.headline).frame(maxWidth: .infinity, minHeight: 40)
-            }
-            .buttonStyle(.borderedProminent).tint(SubjectStyle.of(topic.subject).color).padding(16)
+            Button("Practice") { model.play(topic: topic.title) }
+                .buttonStyle(ActionStyle(.filled(SubjectStyle.of(topic.subject).fill))).padding(16)
         }
         .onAppear(perform: load)
         .onChange(of: model.session == nil) { load() }

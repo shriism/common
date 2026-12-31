@@ -10,11 +10,11 @@ struct CommonApp: App {
             case .success(let model): RootView().environment(model)
             case .failure(let error):
                 ContentUnavailableView {
-                    Label("Common couldn't open its library", systemImage: "books.vertical")
+                    Label("Couldn't load", systemImage: "books.vertical")
                 } description: {
                     Text(error.localizedDescription)
                 } actions: {
-                    Button("Try again") { launch = Result { try AppModel.live() } }
+                    Button("Retry") { launch = Result { try AppModel.live() } }
                 }
             }
         }
@@ -28,7 +28,7 @@ struct RootView: View {
     var body: some View {
         @Bindable var model = model
         TabView {
-            Tab("Today", systemImage: "sun.max") { TodayView() }
+            Tab("Today", systemImage: "checkmark.circle") { TodayView() }
             Tab("Explore", systemImage: "square.grid.2x2") { ExploreView() }
             Tab("Progress", systemImage: "chart.bar") { ProgressTab() }
         }

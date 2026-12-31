@@ -23,11 +23,14 @@ struct ChoiceAnswer: View {
                 } label: {
                     HStack {
                         Text(option).frame(maxWidth: .infinity, alignment: .leading).multilineTextAlignment(.leading)
-                        if session.verdict != nil, option == answer { Image(systemName: "checkmark") }
-                        else if picked == option { Image(systemName: "xmark") }
+                        if session.verdict != nil, option == answer {
+                            Image(systemName: "checkmark.circle.fill").foregroundStyle(.green)
+                        } else if picked == option {
+                            Image(systemName: "xmark.circle.fill").foregroundStyle(.red)
+                        }
                     }
                 }
-                .buttonStyle(TileButtonStyle(tint: tint))
+                .buttonStyle(ActionStyle(.row))
                 .opacity(session.verdict == nil || option == answer || option == picked ? 1 : 0.45)
                 .accessibilityIdentifier("option")
             }
@@ -40,13 +43,13 @@ struct ChoiceAnswer: View {
 }
 
 struct SkipButton: View {
-    var title = "I don't know"
+    var title = "Don't know"
     let tint: Color
     let session: Session
 
     var body: some View {
         Button(title) { session.skip() }
-            .buttonStyle(TileButtonStyle(tint: tint, prominent: false))
+            .buttonStyle(ActionStyle(.plain))
             .accessibilityIdentifier("skip")
     }
 }
@@ -59,13 +62,12 @@ private struct AnswerField: View {
     @FocusState private var focused: Bool
 
     var body: some View {
-        TextField("", text: $text, prompt: Text(placeholder).foregroundStyle(.white.opacity(0.7)))
+        TextField("", text: $text, prompt: Text(placeholder).foregroundStyle(.secondary))
             .font(.title3.weight(.semibold))
-            .foregroundStyle(.white)
-            .tint(.white)
+            .foregroundStyle(.primary)
             .padding(.horizontal, 16)
             .frame(minHeight: 56)
-            .background(Color.black.opacity(0.22), in: .rect(cornerRadius: 16))
+            .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 14))
             .keyboardType(keyboard)
             .autocorrectionDisabled()
             .textInputAutocapitalization(.words)
@@ -89,12 +91,12 @@ struct TypedAnswer: View {
     var body: some View {
         if session.verdict == nil {
             VStack(spacing: 12) {
-                AnswerField(placeholder: "Your answer", text: $text, submit: check)
-                Button("Check", action: check).buttonStyle(TileButtonStyle(tint: tint)).disabled(isBlank(text))
+                AnswerField(placeholder: "Answer", text: $text, submit: check)
+                Button("Check", action: check).buttonStyle(ActionStyle(.filled(tint))).disabled(isBlank(text))
                 SkipButton(tint: tint, session: session)
             }
         } else {
-            Text(accepted[0]).font(.title2.bold()).foregroundStyle(.white)
+            Text(accepted[0]).font(.title2.bold()).foregroundStyle(.primary)
         }
     }
 
@@ -117,15 +119,15 @@ struct NumberAnswer: View {
     var body: some View {
         if session.verdict == nil {
             VStack(alignment: .leading, spacing: 12) {
-                AnswerField(placeholder: unit.isEmpty ? "Your answer" : "Your answer, in \(unit)", text: $text, keyboard: .decimalPad, submit: check)
+                AnswerField(placeholder: unit.isEmpty ? "Answer" : "Answer in \(unit)", text: $text, keyboard: .decimalPad, submit: check)
                 if tolerance >= 1 {
-                    Text("Within \(show(tolerance)) counts as right.").font(.subheadline).foregroundStyle(.white.opacity(0.9))
+                    Text("± \(show(tolerance))").font(.subheadline).foregroundStyle(.secondary)
                 }
-                Button("Check", action: check).buttonStyle(TileButtonStyle(tint: tint)).disabled(AnswerChecker.parseNumber(text) == nil)
+                Button("Check", action: check).buttonStyle(ActionStyle(.filled(tint))).disabled(AnswerChecker.parseNumber(text) == nil)
                 SkipButton(tint: tint, session: session)
             }
         } else {
-            Text(show(value)).font(.title2.bold()).foregroundStyle(.white)
+            Text(show(value)).font(.title2.bold()).foregroundStyle(.primary)
         }
     }
 
@@ -148,11 +150,11 @@ struct ListAnswer: View {
             if session.verdict == nil {
                 AnswerField(placeholder: "Name one", text: $text, submit: add)
                 HStack {
-                    Text("\(found.count) of \(items.count)").font(.headline.monospacedDigit())
+                    Text("\(found.count)/\(items.count)").font(.headline.monospacedDigit())
                     Spacer()
                     if let note { Text(note).font(.subheadline) }
                 }
-                .foregroundStyle(.white)
+                .foregroundStyle(.primary)
             }
             FlowLayout {
                 ForEach(items.indices, id: \.self) { i in
@@ -160,16 +162,16 @@ struct ListAnswer: View {
                         Label(items[i][0], systemImage: found.contains(i) ? "checkmark" : "xmark")
                             .font(.subheadline.weight(.semibold))
                             .padding(.horizontal, 14).padding(.vertical, 10)
-                            .foregroundStyle(found.contains(i) ? tint : .white)
-                            .background(found.contains(i) ? Color.white : Color.white.opacity(0.16), in: .capsule)
+                            .foregroundStyle(found.contains(i) ? Color.green : .secondary)
+                            .background(Color(.secondarySystemGroupedBackground), in: .capsule)
                             .accessibilityLabel(items[i][0] + (found.contains(i) ? ", found" : ", missed"))
                     }
                 }
             }
             if session.verdict == nil {
-                Button("Add", action: add).buttonStyle(TileButtonStyle(tint: tint)).disabled(isBlank(text))
-                Button(found.isEmpty ? "I don't know" : "That's all I know") { finish() }
-                    .buttonStyle(TileButtonStyle(tint: tint, prominent: false))
+                Button("Add", action: add).buttonStyle(ActionStyle(.filled(tint))).disabled(isBlank(text))
+                Button(found.isEmpty ? "Don't know" : "Finish") { finish() }
+                    .buttonStyle(ActionStyle(.plain))
                     .accessibilityIdentifier("skip")
             }
         }
@@ -183,7 +185,7 @@ struct ListAnswer: View {
             note = nil
         } else {
             let known = AnswerChecker.matchIndex(text, in: items, excluding: []) != nil
-            note = known ? "Already got that one" : "\(text) isn't on the list"
+            note = known ? "Already added" : "Not on the list"
         }
         text = ""
         if found.count == items.count { finish() }
@@ -211,25 +213,25 @@ struct OrderAnswer: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             if session.verdict == nil {
-                Text("Tap them in order. Tap again to undo.").font(.subheadline).foregroundStyle(.white.opacity(0.9))
+                Text("Tap in order").font(.subheadline).foregroundStyle(.secondary)
                 ForEach(shuffled, id: \.self) { item in
                     let place = chosen.firstIndex(of: item)
                     Button { toggle(item) } label: {
                         HStack(spacing: 14) {
-                            Text(place.map { "\($0 + 1)" } ?? "").font(.headline.monospacedDigit()).frame(width: 24)
+                            Image(systemName: place.map { "\($0 + 1).circle.fill" } ?? "circle")
+                                .font(.title3).foregroundStyle(place == nil ? Color(.tertiaryLabel) : tint)
                             Text(item).frame(maxWidth: .infinity, alignment: .leading).multilineTextAlignment(.leading)
                         }
                     }
-                    .buttonStyle(TileButtonStyle(tint: tint, prominent: place != nil))
+                    .buttonStyle(ActionStyle(.row))
                     .accessibilityValue(place.map { "Position \($0 + 1)" } ?? "Not placed")
                     .accessibilityIdentifier("item")
                 }
                 Button("Check") {
                     session.answer(Grader.order(chosen, correct: items))
                 }
-                .buttonStyle(TileButtonStyle(tint: tint))
+                .buttonStyle(ActionStyle(.filled(tint)))
                 .disabled(chosen.count < items.count)
-                .opacity(chosen.count < items.count ? 0.4 : 1)
                 SkipButton(tint: tint, session: session)
             } else {
                 ForEach(Array(items.enumerated()), id: \.offset) { i, item in
@@ -237,9 +239,12 @@ struct OrderAnswer: View {
                         Text("\(i + 1)").font(.headline.monospacedDigit()).frame(width: 24)
                         Text(item).font(.headline)
                         Spacer()
-                        if chosen.count == items.count { Image(systemName: chosen[i] == item ? "checkmark" : "xmark") }
+                        if chosen.count == items.count {
+                            Image(systemName: chosen[i] == item ? "checkmark.circle.fill" : "xmark.circle.fill")
+                                .foregroundStyle(chosen[i] == item ? .green : .red)
+                        }
                     }
-                    .foregroundStyle(.white)
+                    .foregroundStyle(.primary)
                 }
             }
         }
@@ -269,15 +274,15 @@ struct SortAnswer: View {
             if session.verdict == nil, let current {
                 VStack(spacing: 6) {
                     Text(current).font(.title2.bold()).multilineTextAlignment(.center)
-                    Text("\(placed.count + 1) of \(queue.count)").font(.subheadline.monospacedDigit()).opacity(0.9)
+                    Text("\(placed.count + 1)/\(queue.count)").font(.subheadline.monospacedDigit()).foregroundStyle(.secondary)
                 }
-                .foregroundStyle(.white)
+                .foregroundStyle(.primary)
                 .frame(maxWidth: .infinity, minHeight: 120)
                 .id(current)
                 .transition(.push(from: .trailing))
                 ForEach(groups, id: \.name) { group in
                     Button(group.name) { place(current, in: group.name) }
-                        .buttonStyle(TileButtonStyle(tint: tint))
+                        .buttonStyle(ActionStyle(.row))
                         .accessibilityIdentifier("group")
                 }
                 SkipButton(tint: tint, session: session)
@@ -286,10 +291,19 @@ struct SortAnswer: View {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(group.name).font(.headline)
                         ForEach(group.items, id: \.self) { item in
-                            Label(item, systemImage: placed[item] == group.name ? "checkmark" : "xmark")
+                            Label {
+                                Text(item)
+                            } icon: {
+                                if let answer = placed[item] {
+                                    let right = answer == group.name
+                                    Image(systemName: right ? "checkmark.circle.fill" : "xmark.circle.fill").foregroundStyle(right ? .green : .red)
+                                } else {
+                                    Image(systemName: "circle").foregroundStyle(.tertiary)
+                                }
+                            }
                         }
                     }
-                    .foregroundStyle(.white)
+                    .foregroundStyle(.primary)
                 }
             }
         }
@@ -314,19 +328,18 @@ struct RecallAnswer: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             if revealed || session.verdict != nil {
-                Text(answer).font(.title3).foregroundStyle(.white)
+                Text(answer).font(.title3).foregroundStyle(.primary)
                     .fixedSize(horizontal: false, vertical: true).padding(.bottom, 8)
             }
             if session.verdict == nil {
                 if revealed {
-                    Text("How close were you?").font(.headline).foregroundStyle(.white)
-                    Button("Got it") { session.answer(.knew) }.buttonStyle(TileButtonStyle(tint: tint))
-                    Button("Partly") { session.answer(.shaky) }.buttonStyle(TileButtonStyle(tint: tint, prominent: false))
-                    Button("Missed it") { session.answer(.missed) }.buttonStyle(TileButtonStyle(tint: tint, prominent: false))
+                    Button("Got it") { session.answer(.knew) }.buttonStyle(ActionStyle(.filled(tint)))
+                    Button("Partly") { session.answer(.shaky) }.buttonStyle(ActionStyle(.row))
+                    Button("Missed") { session.answer(.missed) }.buttonStyle(ActionStyle(.row))
                         .accessibilityIdentifier("skip")
                 } else {
-                    Text("Say it aloud or in your head first.").font(.subheadline).foregroundStyle(.white.opacity(0.9))
-                    Button("Show the answer") { revealed = true }.buttonStyle(TileButtonStyle(tint: tint))
+                    Text("Answer in your head").font(.subheadline).foregroundStyle(.secondary)
+                    Button("Reveal") { revealed = true }.buttonStyle(ActionStyle(.filled(tint)))
                         .accessibilityIdentifier("reveal")
                 }
             }
@@ -352,7 +365,7 @@ struct MapAnswer: View {
             MapReader { proxy in
                 // Satellite imagery carries no place names, so it can't give the answer away.
                 Map(position: $camera, interactionModes: [.pan, .zoom]) {
-                    if let pin { Marker("Your answer", systemImage: "hand.point.up.left.fill", coordinate: pin).tint(.orange) }
+                    if let pin { Marker("You", systemImage: "hand.point.up.left.fill", coordinate: pin).tint(.orange) }
                     if session.verdict != nil {
                         MapCircle(center: target, radius: radiusKm * 1000).foregroundStyle(.green.opacity(0.35)).stroke(.white, lineWidth: 2)
                         Marker("Here", systemImage: "checkmark", coordinate: target).tint(.green)
@@ -366,7 +379,7 @@ struct MapAnswer: View {
             }
             if session.verdict == nil {
                 HStack {
-                    Button("I don't know") { reveal(nil) }.accessibilityIdentifier("skip")
+                    Button("Don't know") { reveal(nil) }.buttonStyle(ActionStyle(.plain)).accessibilityIdentifier("skip")
                     Button("Check") {
                         guard let pin else { return }
                         let km = AnswerChecker.distanceKm(pin.latitude, pin.longitude, latitude, longitude)
@@ -374,7 +387,7 @@ struct MapAnswer: View {
                     }
                     .disabled(pin == nil)
                 }
-                .buttonStyle(TileButtonStyle(tint: tint))
+                .buttonStyle(ActionStyle(.filled(tint)))
                 .padding(16)
             }
         }

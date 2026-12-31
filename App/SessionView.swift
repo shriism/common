@@ -6,7 +6,7 @@ struct SessionView: View {
 
     var body: some View {
         ZStack {
-            background.ignoresSafeArea()
+            Color(.systemGroupedBackground).ignoresSafeArea()
             if let card = session.card {
                 VStack(spacing: 0) {
                     header(card)
@@ -23,30 +23,26 @@ struct SessionView: View {
         }
     }
 
-    private var background: Color {
-        session.card.map { SubjectStyle.of($0.fact.subject).color } ?? Color(.systemGroupedBackground)
-    }
-
     private func header(_ card: QuizCard) -> some View {
         let style = SubjectStyle.of(card.fact.subject)
         return VStack(alignment: .leading, spacing: 14) {
             HStack(spacing: 14) {
                 Button { session.close() } label: {
-                    Image(systemName: "xmark").font(.headline).frame(width: 44, height: 44).contentShape(.rect)
+                    Image(systemName: "xmark").font(.headline).foregroundStyle(.secondary)
+                        .frame(width: 44, height: 44, alignment: .leading).contentShape(.rect)
                 }
+                .buttonStyle(.plain)
                 .accessibilityLabel("End round")
-                ProgressView(value: session.fraction).tint(.white)
+                ProgressView(value: session.fraction).tint(style.accent)
                     .accessibilityLabel("Round progress")
             }
             HStack {
-                Label(style.short, systemImage: style.symbol)
+                Label(style.short, systemImage: style.symbol).foregroundStyle(style.accent)
                 Spacer()
-                if session.isRetry { Text("Try again") } else if card.isNew { Text("New") }
+                Text(session.isRetry ? "Retry" : card.isNew ? "New" : "").foregroundStyle(.secondary)
             }
             .font(.subheadline.weight(.semibold))
-            .opacity(0.9)
         }
-        .foregroundStyle(.white)
         .padding(.horizontal, 20)
     }
 }
@@ -55,7 +51,7 @@ struct QuestionView: View {
     let card: QuizCard
     let session: Session
 
-    private var tint: Color { SubjectStyle.of(card.fact.subject).color }
+    private var tint: Color { SubjectStyle.of(card.fact.subject).fill }
 
     var body: some View {
         Group {
@@ -89,8 +85,7 @@ struct QuestionView: View {
 
     private var prompt: some View {
         Text(card.question.prompt)
-            .font(.title.bold())
-            .foregroundStyle(.white)
+            .font(.title2.bold())
             .fixedSize(horizontal: false, vertical: true)
             .accessibilityAddTraits(.isHeader)
             .accessibilityIdentifier("prompt")
@@ -121,60 +116,54 @@ struct FeedbackPanel: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Label(verdict.skipped ? "Here's the answer" : heading, systemImage: verdict.skipped ? "lightbulb.fill" : symbol)
+            Label(verdict.skipped ? "Answer" : heading, systemImage: verdict.skipped ? "lightbulb.fill" : symbol)
                 .font(.headline)
                 .foregroundStyle(verdict.skipped ? Color.primary : verdict.outcome == .missed ? .red : verdict.outcome == .shaky ? .orange : .green)
                 .accessibilityIdentifier("verdict")
             if verdict.outcome == .missed, let given = verdict.given {
-                Text("You said: \(given)").font(.subheadline).foregroundStyle(.secondary)
+                Text("You: \(given)").font(.subheadline).foregroundStyle(.secondary)
             }
-            Text(card.fact.statement).font(.body.weight(.semibold)).fixedSize(horizontal: false, vertical: true)
+            Text(card.fact.statement).font(.body.weight(.medium)).fixedSize(horizontal: false, vertical: true)
             Text(card.fact.detail).font(.subheadline).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
             if let source = card.fact.source {
-                Link(destination: source) { Label("Read more on Wikipedia", systemImage: "arrow.up.right") }
+                Link(destination: source) { Label("Wikipedia", systemImage: "arrow.up.right") }
                     .font(.subheadline)
             }
             buttons.padding(.top, 4)
         }
         .padding(20)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color(.systemBackground), in: .rect(topLeadingRadius: 28, topTrailingRadius: 28))
-        .background(alignment: .bottom) { Color(.systemBackground).frame(height: 60).offset(y: 50) }
+        .background(Color(.secondarySystemGroupedBackground), in: .rect(topLeadingRadius: 28, topTrailingRadius: 28))
+        .background(alignment: .bottom) { Color(.secondarySystemGroupedBackground).frame(height: 60).offset(y: 50) }
     }
 
     @ViewBuilder private var buttons: some View {
         if isChoice, verdict.outcome.isCorrect, !session.isRetry {
             HStack {
-                button("I guessed", .shaky, prominent: false)
-                button("I knew it", card.isNew ? .instant : .knew)
+                button("Guessed", .shaky, prominent: false)
+                button("Knew it", card.isNew ? .instant : .knew)
             }
         } else if isTyped, verdict.outcome == .missed, verdict.given != nil {
             HStack {
                 button("I was right", .knew, prominent: false)
-                button("Continue", nil)
+                button("Next", nil)
             }
         } else {
-            button("Continue", nil)
+            button("Next", nil)
         }
     }
 
     @ViewBuilder private func button(_ title: String, _ outcome: Outcome?, prominent: Bool = true) -> some View {
-        let action = Button { session.advance(as: outcome) } label: {
-            Text(title).font(.headline).frame(maxWidth: .infinity, minHeight: 36)
-        }
-        .accessibilityIdentifier(prominent ? "advance" : "alternative")
-        if prominent {
-            action.buttonStyle(.borderedProminent).tint(SubjectStyle.of(card.fact.subject).color)
-        } else {
-            action.buttonStyle(.bordered).tint(.primary)
-        }
+        Button(title) { session.advance(as: outcome) }
+            .buttonStyle(ActionStyle(prominent ? .filled(SubjectStyle.of(card.fact.subject).fill) : .plain))
+            .accessibilityIdentifier(prominent ? "advance" : "alternative")
     }
 
     private var heading: String {
         switch verdict.outcome {
-        case .missed: "Not quite"
-        case .shaky: "Nearly there"
-        default: "That's right"
+        case .missed: "Incorrect"
+        case .shaky: "Almost"
+        default: "Correct"
         }
     }
 
@@ -195,23 +184,24 @@ struct SummaryView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
-                VStack(alignment: .leading, spacing: 6) {
-                    Text("Round done").font(.largeTitle.bold())
-                    Text("You got \(remembered) of \(session.results.count) on the first try.")
-                        .font(.title3).foregroundStyle(.secondary)
+                VStack(spacing: 4) {
+                    Text("\(remembered)/\(session.results.count)")
+                        .font(.system(size: 64, weight: .bold, design: .rounded).monospacedDigit())
+                        .accessibilityLabel("\(remembered) of \(session.results.count) correct")
+                        .accessibilityIdentifier("score")
+                    Text("Correct").foregroundStyle(.secondary)
                 }
-                section("Coming back soon", session.results.filter { !$0.outcome.isCorrect })
-                section("New to you", session.results.filter { $0.wasNew && $0.outcome == .shaky })
-                section("You know these", session.results.filter { $0.outcome == .knew || $0.outcome == .instant })
-                section("Still settling in", session.results.filter { !$0.wasNew && $0.outcome == .shaky })
+                .frame(maxWidth: .infinity)
+                section("Missed", session.results.filter { !$0.outcome.isCorrect })
+                section("Shaky", session.results.filter { $0.outcome == .shaky })
+                section("Known", session.results.filter { $0.outcome == .knew || $0.outcome == .instant })
             }
             .padding(20)
             .padding(.top, 24)
         }
         .safeAreaInset(edge: .bottom) {
-            Button { session.close() } label: { Text("Done").font(.headline).frame(maxWidth: .infinity, minHeight: 40) }
-                .buttonStyle(.borderedProminent)
-                .tint(.brand)
+            Button("Done") { session.close() }
+                .buttonStyle(ActionStyle(.filled(.brand)))
                 .padding(20)
                 .accessibilityIdentifier("finishRound")
         }
@@ -225,7 +215,7 @@ struct SummaryView: View {
                 ForEach(items, id: \.fact.id) { item in
                     let style = SubjectStyle.of(item.fact.subject)
                     HStack(alignment: .firstTextBaseline, spacing: 12) {
-                        Image(systemName: style.symbol).foregroundStyle(style.color).frame(width: 24)
+                        Image(systemName: style.symbol).foregroundStyle(style.accent).frame(width: 24)
                             .accessibilityHidden(true)
                         Text(item.fact.statement).font(.subheadline)
                     }

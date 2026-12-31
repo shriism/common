@@ -1,26 +1,35 @@
 import SwiftUI
 
-/// Each subject owns a colour and symbol everywhere in the app. Colours are dark
-/// enough for white text in both appearances.
+/// Each subject owns a colour and symbol everywhere in the app.
 struct SubjectStyle {
-    let color: Color
+    /// Text, icons and bars. Lighter in dark mode so it stays readable.
+    let accent: Color
+    /// Filled buttons. Dark enough for white text in both appearances.
+    let fill: Color
     let symbol: String
     let short: String
 
+    private init(_ value: UInt32, symbol: String, short: String) {
+        fill = .hex(value)
+        accent = .adaptive(value)
+        self.symbol = symbol
+        self.short = short
+    }
+
     static func of(_ subject: String) -> SubjectStyle {
         switch subject {
-        case "Arts": .init(color: .hex(0xB3246B), symbol: "paintpalette.fill", short: "Arts")
-        case "Biology and health sciences": .init(color: .hex(0x1C7A45), symbol: "leaf.fill", short: "Life & health")
-        case "Everyday life": .init(color: .hex(0xB4470F), symbol: "house.fill", short: "Everyday life")
-        case "Geography": .init(color: .hex(0x0B6E8A), symbol: "globe.americas.fill", short: "Geography")
-        case "History": .init(color: .hex(0x8A4B1F), symbol: "building.columns.fill", short: "History")
-        case "Mathematics": .init(color: .hex(0x3D4FC4), symbol: "function", short: "Math")
-        case "People": .init(color: .hex(0xB52D3A), symbol: "person.2.fill", short: "People")
-        case "Philosophy and religion": .init(color: .hex(0x6A3FB0), symbol: "sparkles", short: "Beliefs & ideas")
-        case "Physical sciences": .init(color: .hex(0x27449B), symbol: "atom", short: "Physical science")
-        case "Society and social sciences": .init(color: .hex(0x7A5B00), symbol: "person.3.fill", short: "Society")
-        case "Technology": .init(color: .hex(0x44566B), symbol: "cpu.fill", short: "Technology")
-        default: .init(color: .hex(0x44566B), symbol: "book.fill", short: subject)
+        case "Arts": .init(0xB3246B, symbol: "paintpalette.fill", short: "Arts")
+        case "Biology and health sciences": .init(0x1C7A45, symbol: "leaf.fill", short: "Biology")
+        case "Everyday life": .init(0xB4470F, symbol: "house.fill", short: "Everyday")
+        case "Geography": .init(0x0B6E8A, symbol: "globe.americas.fill", short: "Geography")
+        case "History": .init(0x8A4B1F, symbol: "building.columns.fill", short: "History")
+        case "Mathematics": .init(0x3D4FC4, symbol: "function", short: "Math")
+        case "People": .init(0xB52D3A, symbol: "person.2.fill", short: "People")
+        case "Philosophy and religion": .init(0x6A3FB0, symbol: "sparkles", short: "Beliefs")
+        case "Physical sciences": .init(0x27449B, symbol: "atom", short: "Science")
+        case "Society and social sciences": .init(0x7A5B00, symbol: "person.3.fill", short: "Society")
+        case "Technology": .init(0x44566B, symbol: "cpu.fill", short: "Technology")
+        default: .init(0x44566B, symbol: "book.fill", short: subject)
         }
     }
 }
@@ -29,34 +38,78 @@ extension Color {
     /// Dark enough for white text in both appearances.
     static let brand = Color.hex(0x1A4FC0)
 
+    /// Mixes in white in dark mode.
+    static func adaptive(_ value: UInt32) -> Color {
+        Color(UIColor { traits in
+            let mix: CGFloat = traits.userInterfaceStyle == .dark ? 0.45 : 0
+            func channel(_ shift: UInt32) -> CGFloat {
+                let base = CGFloat(value >> shift & 255) / 255
+                return base + (1 - base) * mix
+            }
+            return UIColor(red: channel(16), green: channel(8), blue: channel(0), alpha: 1)
+        })
+    }
+
     static func hex(_ value: UInt32) -> Color {
         Color(.sRGB, red: Double(value >> 16 & 255) / 255, green: Double(value >> 8 & 255) / 255, blue: Double(value & 255) / 255)
     }
 }
 
-/// A wide button that sits on a subject's colour.
-struct TileButtonStyle: ButtonStyle {
-    var tint: Color
-    var prominent = true
+struct ActionStyle: ButtonStyle {
+    enum Kind {
+        /// The main action.
+        case filled(Color)
+        /// An answer or secondary choice on a neutral surface.
+        case row
+        /// A quiet way out.
+        case plain
+    }
+
+    let kind: Kind
+    @Environment(\.isEnabled) private var isEnabled
+
+    init(_ kind: Kind) { self.kind = kind }
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(.headline)
-            .multilineTextAlignment(.center)
-            .foregroundStyle(prominent ? tint : .white)
-            .frame(maxWidth: .infinity, minHeight: 56)
+            .font(.body.weight(isRow ? .medium : .semibold))
+            .foregroundStyle(foreground)
+            .frame(maxWidth: .infinity, minHeight: isRow ? 54 : 50)
             .padding(.horizontal, 16)
-            .background(prominent ? Color.white : Color.white.opacity(0.16), in: .rect(cornerRadius: 16))
+            .background(background, in: .rect(cornerRadius: 14))
             .contentShape(.rect)
-            .scaleEffect(configuration.isPressed ? 0.97 : 1)
+            .scaleEffect(configuration.isPressed ? 0.98 : 1)
             .animation(.snappy(duration: 0.15), value: configuration.isPressed)
+    }
+
+    private var isRow: Bool { if case .row = kind { true } else { false } }
+
+    private var foreground: Color {
+        switch kind {
+        case .filled: isEnabled ? .white : .secondary
+        case .row: .primary
+        case .plain: .secondary
+        }
+    }
+
+    private var background: Color {
+        switch kind {
+        case .filled(let color): isEnabled ? color : Color(.tertiarySystemFill)
+        case .row: Color(.secondarySystemGroupedBackground)
+        case .plain: .clear
+        }
     }
 }
 
 extension View {
     func panel() -> some View {
-        padding(18).frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 22))
+        padding(16).frame(maxWidth: .infinity, alignment: .leading)
+            .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20))
+    }
+
+    /// Puts the large title on the same line as the toolbar buttons.
+    func screenTitle(_ title: String) -> some View {
+        navigationTitle(title).toolbarTitleDisplayMode(.inlineLarge)
     }
 }
 

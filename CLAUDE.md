@@ -14,6 +14,11 @@ An iOS app that helps U.S. adults learn and keep general knowledge, built on Wik
 - UI tests, with screenshots: `tools/ui_test.sh <new folder>`.
 - App: `tools/build_content.py && xcodegen`, then open `Common.xcodeproj`. The project file and `content.sqlite` are generated, so don't commit them.
 
+## Interface
+
+- Native Apple look: neutral surfaces, system type, subject colour only as an accent. Use `screenTitle`, `panel()` and `ActionStyle`.
+- Keep interface text as short as possible: one or two words, no explanations. Questions and facts are exempt.
+
 ## "Continue the questions"
 
 Follow `content/GUIDE.md`. Write them yourself in the session, at full care, without calling the paid API.
