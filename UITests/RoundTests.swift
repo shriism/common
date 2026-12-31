@@ -22,7 +22,7 @@ final class RoundTests: XCTestCase {
         app.buttons["play"].tap()
         let finish = app.buttons["finishRound"], advance = app.buttons["advance"]
         let option = app.buttons.matching(identifier: "option").firstMatch
-        var answered = 0
+        var answered = 0, rightFirstTime = 0
         while !finish.exists, answered < 70 {
             // Pick an option when there is one, otherwise skip. Answers are shuffled,
             // so some are missed and come back in other formats.
@@ -32,12 +32,15 @@ final class RoundTests: XCTestCase {
             else { continue }
             XCTAssertTrue(advance.waitForExistence(timeout: 5))
             if answered == 0 { snap("feedback") }
+            // "I guessed" is offered only for a right choice on the first try.
+            if app.buttons["alternative"].exists, app.staticTexts["verdict"].label == "That's right" { rightFirstTime += 1 }
             advance.tap()
             answered += 1
             _ = advance.waitForNonExistence(timeout: 3)
         }
         XCTAssertGreaterThanOrEqual(answered, 4)
         XCTAssertTrue(finish.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["You got \(rightFirstTime) of 4 on the first try."].exists, "expected \(rightFirstTime)")
         snap("summary")
         finish.tap()
         XCTAssertTrue(app.staticTexts["1-day streak"].waitForExistence(timeout: 5))
@@ -71,5 +74,8 @@ final class RoundTests: XCTestCase {
             _ = app.buttons["advance"].waitForNonExistence(timeout: 3)
         }
         XCTAssertTrue(app.buttons["finishRound"].waitForExistence(timeout: 5))
+        // Only the choice question was answered correctly.
+        let score = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'You got 1 of'")).firstMatch
+        XCTAssertTrue(score.exists)
     }
 }
