@@ -114,3 +114,45 @@ private func fact(_ id: String, _ subject: String = "Geography", level: Int = 3)
         for sample in samples { _ = try JSONDecoder().decode(Question.Format.self, from: Data(sample.utf8)) }
     }
 }
+
+@Suite struct GraderTests {
+    @Test func partialCreditIsShaky() {
+        #expect(Grader.list(found: 4, of: 4) == .knew && Grader.list(found: 3, of: 4) == .shaky && Grader.list(found: 1, of: 4) == .missed)
+        #expect(Grader.order(["a", "c", "b", "d"], correct: ["a", "b", "c", "d"]) == .shaky)
+        #expect(Grader.order(["d", "b", "c", "a"], correct: ["a", "b", "c", "d"]) == .missed)
+        #expect(Grader.sort(wrong: 1, of: 6) == .shaky && Grader.sort(wrong: 1, of: 3) == .missed)
+        #expect(Grader.number(3.14, value: 3.14, tolerance: 0) == .knew)
+        #expect(Grader.map(distanceKm: 700, radiusKm: 600) == .shaky)
+    }
+}
+
+/// Runs against the compiled library when it has been built (tools/build_content.py).
+@Suite struct LibraryTests {
+    static let path = URL(filePath: #filePath).deletingLastPathComponent()
+        .appending(path: "../../../../App/Resources/content.sqlite").standardized.path
+    static var isBuilt: Bool { FileManager.default.fileExists(atPath: path) }
+
+    @Test(.enabled(if: isBuilt)) func buildsAMixedDailyRoundAndMakesRoomForNewFacts() throws {
+        let content = try ContentStore(path: Self.path), progress = try ProgressStore(path: nil), scheduler = Scheduler(fuzz: false)
+        let builder = SessionBuilder(content: content, progress: progress)
+        let first = try builder.daily(now: t0)
+        #expect(first.count == 12 && first.allSatisfy { $0.isNew && $0.question.format.demand == 0 })
+        #expect(Set(first.map(\.fact.subject)).count >= 8)
+        for card in first {
+            let state = try scheduler.review(nil, outcome: .knew, level: card.fact.level, now: t0)
+            try progress.record(fact: card.fact, questionID: card.question.id, outcome: .knew, memory: state, now: t0)
+        }
+        let second = try builder.daily(now: t0.addingTimeInterval(86_400 * 60))
+        #expect(second.filter(\.isNew).count == 4 && second.count == 12)
+        #expect(Set(second.map(\.fact.id)).count == 12)
+    }
+
+    @Test(.enabled(if: isBuilt)) func mapQuestionsCanBeLeftOut() throws {
+        let content = try ContentStore(path: Self.path)
+        let nigeria = try #require(try content.facts(ids: ["africa/nigeria"]).first)
+        let all = try content.questions(factID: nigeria.id)
+        #expect(all.contains { $0.format.name == "map" })
+        let builder = SessionBuilder(content: content, progress: try ProgressStore(path: nil), includeMaps: false)
+        #expect(try !builder.questions(for: nigeria.id).contains { $0.format.name == "map" })
+    }
+}

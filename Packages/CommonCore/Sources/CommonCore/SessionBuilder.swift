@@ -3,9 +3,15 @@ import Foundation
 public struct SessionBuilder: Sendable {
     let content: ContentStore
     let progress: ProgressStore
+    /// Map questions need a connection to load imagery.
+    let includeMaps: Bool
 
-    public init(content: ContentStore, progress: ProgressStore) {
-        self.content = content; self.progress = progress
+    public init(content: ContentStore, progress: ProgressStore, includeMaps: Bool = true) {
+        self.content = content; self.progress = progress; self.includeMaps = includeMaps
+    }
+
+    func questions(for factID: String) throws -> [Question] {
+        try content.questions(factID: factID).filter { includeMaps || $0.format.name != "map" }
     }
 
     /// A daily round: reviews first, always leaving room for something new, with
@@ -76,13 +82,13 @@ public struct SessionBuilder: Sendable {
 
     /// Another go at a fact that was just missed, using a different question if there is one.
     public func retry(_ card: QuizCard) throws -> QuizCard {
-        let others = try content.questions(factID: card.fact.id).filter { $0.id != card.question.id }
+        let others = try questions(for: card.fact.id).filter { $0.id != card.question.id }
         let next = others.min { $0.format.demand < $1.format.demand } ?? card.question
         return QuizCard(fact: card.fact, question: next, isNew: false)
     }
 
     func card(for fact: Fact, isNew: Bool) throws -> QuizCard? {
-        let questions = try content.questions(factID: fact.id)
+        let questions = try questions(for: fact.id)
         let state = try progress.memory(factID: fact.id)
         let recent = try progress.recentQuestionIDs(factID: fact.id)
         return Self.pick(questions, stability: state?.stability, recent: recent)
