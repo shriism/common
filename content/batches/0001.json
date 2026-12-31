@@ -7,7 +7,7 @@
     "kind": "set",
     "importance": 1,
     "statement": "The contiguous United States has four time zones: Eastern, Central, Mountain and Pacific.",
-    "detail": "That is their order from east to west. Each zone is one hour behind the one to its east.",
+    "detail": "That is their order from east to west. In standard time, each zone is one hour behind the one to its east.",
     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
     "questions": [
      {
@@ -1108,7 +1108,7 @@
     "kind": "place",
     "importance": 2,
     "statement": "Nigeria, in West Africa, is Africa's most populous country.",
-    "detail": "It lies on the Gulf of Guinea, just north of the equator.",
+    "detail": "It lies on the Gulf of Guinea, north of the equator.",
     "source": "https://en.wikipedia.org/wiki/Africa",
     "questions": [
      {
@@ -1629,9 +1629,9 @@
      },
      {
       "format": "number",
-      "prompt": "In what decade was ARPANET first connected? Enter its first year.",
-      "value": 1960,
-      "tolerance": 0,
+      "prompt": "In what year was ARPANET, the forerunner of the internet, first connected?",
+      "value": 1969,
+      "tolerance": 3,
       "unit": ""
      }
     ]
