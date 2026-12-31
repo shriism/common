@@ -1,0 +1,13 @@
+.DS_Store
+.build/
+build/
+DerivedData/
+*.xcodeproj/
+xcuserdata/
+.swiftpm/
+__pycache__/
+# Compiled from content/ by tools/build_content.py
+App/Resources/content.sqlite
+# Local signing and secrets
+Config/Local.xcconfig
+.env*
