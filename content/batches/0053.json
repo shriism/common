@@ -1,0 +1,818 @@
+[
+ {
+  "topic": "Cold War",
+  "facts": [
+   {
+    "id": "cold-war/iron-curtain",
+    "title": "Iron Curtain",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Iron Curtain was the political divide between Soviet-dominated Eastern Europe and the West after World War II.",
+    "detail": "Winston Churchill made the phrase famous in a 1946 speech calling for closer ties between Britain and the United States.",
+    "source": "https://en.wikipedia.org/wiki/Cold_War",
+    "cards": [
+     {
+      "front": "What name was given to the political divide between Soviet-dominated Eastern Europe and the West?",
+      "back": "The Iron Curtain"
+     }
+    ]
+   },
+   {
+    "id": "cold-war/truman-doctrine",
+    "title": "Truman Doctrine",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1947, President Harry Truman announced the Truman Doctrine as part of a U.S. policy of containing the spread of communism.",
+    "detail": "Truman asked Congress to support Greece after Britain said it could no longer finance the Greek government in its civil war.",
+    "source": "https://en.wikipedia.org/wiki/Cold_War",
+    "cards": [
+     {
+      "front": "Which U.S. doctrine announced in 1947 made containing communism a goal?",
+      "back": "The Truman Doctrine"
+     }
+    ]
+   },
+   {
+    "id": "cold-war/marshall-plan",
+    "title": "Marshall Plan",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Under the Marshall Plan, the United States sent economic aid to help Western Europe recover from World War II.",
+    "detail": "The Soviet Union barred Eastern Bloc countries from accepting the aid.",
+    "source": "https://en.wikipedia.org/wiki/Cold_War",
+    "cards": [
+     {
+      "front": "What U.S. aid program helped rebuild Western Europe after World War II?",
+      "back": "The Marshall Plan"
+     }
+    ]
+   },
+   {
+    "id": "cold-war/cuban-missile-crisis",
+    "title": "Cuban Missile Crisis",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the 1962 Cuban Missile Crisis, President John F. Kennedy responded to Soviet nuclear missiles in Cuba with a naval blockade.",
+    "detail": "Soviet leader Nikita Khrushchev withdrew the missiles after the U.S. publicly pledged to refrain from invading Cuba and privately agreed to remove U.S. missiles from Turkey.",
+    "source": "https://en.wikipedia.org/wiki/Cold_War",
+    "cards": [
+     {
+      "front": "Which president ordered a naval blockade during the Cuban Missile Crisis?",
+      "back": "John F. Kennedy"
+     },
+     {
+      "front": "What did the Soviet Union install in Cuba that prompted Kennedy's naval blockade?",
+      "back": "Nuclear missiles"
+     }
+    ]
+   },
+   {
+    "id": "cold-war/vietnam-war",
+    "title": "Vietnam War",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the Vietnam War, the United States backed South Vietnam, but North Vietnam won in 1975.",
+    "detail": "The Soviet Union supplied military aid to North Vietnam, making the war a major Cold War proxy conflict.",
+    "source": "https://en.wikipedia.org/wiki/Cold_War",
+    "cards": [
+     {
+      "front": "Which side did the U.S. back in the Vietnam War?",
+      "back": "South Vietnam"
+     },
+     {
+      "front": "Who won the Vietnam War in 1975?",
+      "back": "North Vietnam"
+     }
+    ]
+   },
+   {
+    "id": "cold-war/gorbachev-reforms",
+    "title": "Gorbachev’s reforms",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Soviet leader Mikhail Gorbachev pursued greater political openness through glasnost and economic restructuring through perestroika.",
+    "detail": "Glasnost loosened controls on the press, and perestroika allowed some small businesses to operate as cooperatives.",
+    "source": "https://en.wikipedia.org/wiki/Cold_War",
+    "cards": [
+     {
+      "front": "Which Soviet leader introduced glasnost and perestroika?",
+      "back": "Mikhail Gorbachev"
+     },
+     {
+      "front": "Which Gorbachev policy focused on economic restructuring?",
+      "back": "Perestroika"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Decolonization",
+  "facts": [
+   {
+    "id": "decolonization/haitian-revolution",
+    "title": "Haitian Revolution",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "An uprising of enslaved people in the French colony of Saint-Domingue helped bring about Haiti’s independence in 1804.",
+    "detail": "After independence, Haiti was initially an empire before becoming a republic.",
+    "source": "https://en.wikipedia.org/wiki/Decolonization",
+    "cards": [
+     {
+      "front": "Which country gained independence in 1804 after an uprising in Saint-Domingue?",
+      "back": "Haiti"
+     },
+     {
+      "front": "Which colonial power did Haiti win independence from?",
+      "back": "France"
+     }
+    ]
+   },
+   {
+    "id": "decolonization/geneva-accords",
+    "title": "Geneva Accords",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The 1954 Geneva Accords divided Vietnam into North and South as French colonial rule ended.",
+    "detail": "The Viet Minh had declared independence in 1945, years before France and the Viet Minh ended their war.",
+    "source": "https://en.wikipedia.org/wiki/Decolonization",
+    "cards": [
+     {
+      "front": "Which agreement divided Vietnam into North and South in 1954?",
+      "back": "The Geneva Accords"
+     },
+     {
+      "front": "Which colonial power was leaving Vietnam when it was divided in 1954?",
+      "back": "France"
+     }
+    ]
+   },
+   {
+    "id": "decolonization/ghana",
+    "title": "Nkrumah and Ghana",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Kwame Nkrumah led the British Gold Coast to independence as Ghana in 1957.",
+    "detail": "Nkrumah drew inspiration from Marcus Garvey, whose newspapers called for an end to European colonial rule.",
+    "source": "https://en.wikipedia.org/wiki/Decolonization",
+    "cards": [
+     {
+      "front": "Who led the Gold Coast to independence as Ghana?",
+      "back": "Kwame Nkrumah"
+     },
+     {
+      "front": "What name did Britain’s Gold Coast take when it became independent?",
+      "back": "Ghana"
+     }
+    ]
+   },
+   {
+    "id": "decolonization/un-declaration",
+    "title": "UN independence declaration",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1960, the UN General Assembly adopted a declaration calling for an end to colonial rule and affirming the right to self-determination.",
+    "detail": "The UN treats self-determination as the central principle of decolonization. It can be exercised without forming a new independent country.",
+    "source": "https://en.wikipedia.org/wiki/Decolonization",
+    "cards": [
+     {
+      "front": "Which UN body adopted the Declaration on the Granting of Independence to Colonial Countries and Peoples in 1960?",
+      "back": "The General Assembly"
+     },
+     {
+      "front": "What right did the UN affirm for colonized peoples in its 1960 independence declaration?",
+      "back": "Self-determination"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "European colonization of the Americas",
+  "facts": [
+   {
+    "id": "european-colonization-of-the-americas/smallpox",
+    "title": "Smallpox epidemics",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Smallpox brought from across the Atlantic caused repeated, deadly epidemics among Indigenous people in the Americas starting in 1518.",
+    "detail": "Forced labor and displacement also contributed to the sharp decline in Indigenous populations.",
+    "source": "https://en.wikipedia.org/wiki/European_colonization_of_the_Americas",
+    "cards": [
+     {
+      "front": "Which disease caused devastating epidemics in the Americas in 1518 and again in 1521 and 1525?",
+      "back": "Smallpox"
+     }
+    ]
+   },
+   {
+    "id": "european-colonization-of-the-americas/encomienda",
+    "title": "Encomienda",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Under Spain’s encomienda system, colonists could demand labor or tribute from Indigenous communities.",
+    "detail": "The Spanish Crown passed the New Laws in 1542 to curb abuses and phase out the system.",
+    "source": "https://en.wikipedia.org/wiki/European_colonization_of_the_Americas",
+    "cards": [
+     {
+      "front": "What was the Spanish colonial system that granted colonists claims to Indigenous labor and tribute?",
+      "back": "Encomienda"
+     },
+     {
+      "front": "Who owed labor or tribute under Spain’s encomienda system in the Americas?",
+      "back": "Indigenous communities"
+     }
+    ]
+   },
+   {
+    "id": "european-colonization-of-the-americas/jamestown",
+    "title": "Jamestown",
+    "kind": "place",
+    "importance": 1,
+    "statement": "England established its first permanent settlement in North America at Jamestown, Virginia, in 1607.",
+    "detail": "The Virginia Company backed the settlement, and tobacco soon became the colony’s most important export crop.",
+    "source": "https://en.wikipedia.org/wiki/European_colonization_of_the_Americas",
+    "cards": [
+     {
+      "front": "What was England’s first permanent settlement in North America?",
+      "back": "Jamestown"
+     },
+     {
+      "front": "In which present-day state was Jamestown founded in 1607?",
+      "back": "Virginia"
+     }
+    ]
+   },
+   {
+    "id": "european-colonization-of-the-americas/new-france",
+    "title": "New France’s fur trade",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In New France, the French traded for furs with Indigenous peoples, and many French settlers farmed along the St. Lawrence River.",
+    "detail": "Samuel de Champlain was among the French explorers who helped establish New France.",
+    "source": "https://en.wikipedia.org/wiki/European_colonization_of_the_Americas",
+    "cards": [
+     {
+      "front": "What goods were central to trade between the French and Indigenous peoples in colonial Canada?",
+      "back": "Furs"
+     },
+     {
+      "front": "Along which river did many French settlers in colonial Canada farm?",
+      "back": "The St. Lawrence River"
+     }
+    ]
+   },
+   {
+    "id": "european-colonization-of-the-americas/new-amsterdam",
+    "title": "New Amsterdam",
+    "kind": "place",
+    "importance": 1,
+    "statement": "The Dutch settlement of New Amsterdam stood at the southern end of Manhattan until the English took it in 1664.",
+    "detail": "It was part of New Netherland, where Dutch fur traders built a network along the Hudson River.",
+    "source": "https://en.wikipedia.org/wiki/European_colonization_of_the_Americas",
+    "cards": [
+     {
+      "front": "What was the Dutch settlement at the southern tip of Manhattan called?",
+      "back": "New Amsterdam"
+     },
+     {
+      "front": "Who took New Amsterdam from the Dutch in 1664?",
+      "back": "The English"
+     }
+    ]
+   },
+   {
+    "id": "european-colonization-of-the-americas/plantation-slavery",
+    "title": "Sugar and slavery",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Most Africans forced across the Atlantic in the slave trade were taken to Brazil and the Caribbean, where sugar plantations relied on enslaved labor.",
+    "detail": "The trade took roughly 12 million people from Africa to the Americas.",
+    "source": "https://en.wikipedia.org/wiki/European_colonization_of_the_Americas",
+    "cards": [
+     {
+      "front": "Where were most enslaved Africans taken in the Atlantic slave trade?",
+      "back": "Brazil and the Caribbean"
+     },
+     {
+      "front": "Which crop drove demand for enslaved labor in many Caribbean colonies?",
+      "back": "Sugarcane"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "French Revolution",
+  "facts": [
+   {
+    "id": "french-revolution/third-estate",
+    "title": "Third Estate",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "At the Estates-General of 1789, representatives of France’s commoners, known as the Third Estate, declared themselves the National Assembly.",
+    "detail": "Under the old rule of one vote per estate, the clergy and nobility could outvote representatives of most of the population.",
+    "source": "https://en.wikipedia.org/wiki/French_Revolution",
+    "cards": [
+     {
+      "front": "Whom did the Third Estate represent in pre-revolutionary France?",
+      "back": "Commoners"
+     },
+     {
+      "front": "What body did the Third Estate declare itself in June 1789?",
+      "back": "The National Assembly"
+     }
+    ]
+   },
+   {
+    "id": "french-revolution/tennis-court-oath",
+    "title": "Tennis Court Oath",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In the Tennis Court Oath of 1789, French deputies pledged to stay together until France had a constitution.",
+    "detail": "They made the pledge after finding their usual meeting hall closed.",
+    "source": "https://en.wikipedia.org/wiki/French_Revolution",
+    "cards": [
+     {
+      "front": "What was the name of the 1789 pledge by French deputies to stay together until France had a constitution?",
+      "back": "The Tennis Court Oath"
+     },
+     {
+      "front": "What did the deputies in the Tennis Court Oath insist on securing before they dispersed?",
+      "back": "A constitution"
+     }
+    ]
+   },
+   {
+    "id": "french-revolution/rights-declaration",
+    "title": "Declaration of rights",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "France’s National Assembly adopted the Declaration of the Rights of Man and of the Citizen in 1789 while yielding to colonial landowners who sought to keep its principles from applying in the colonies.",
+    "detail": "The assembly drew on about 20 drafts for the declaration, which it developed while preparing a constitution.",
+    "source": "https://en.wikipedia.org/wiki/French_Revolution",
+    "cards": [
+     {
+      "front": "What declaration of rights did the French National Assembly adopt in 1789?",
+      "back": "Declaration of the Rights of Man and of the Citizen"
+     },
+     {
+      "front": "Where did landowners persuade the French assembly to block the 1789 declaration of rights from applying?",
+      "back": "In the French colonies"
+     }
+    ]
+   },
+   {
+    "id": "french-revolution/louis-xvi",
+    "title": "Execution of Louis XVI",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Revolutionary France put Louis XVI to death in January 1793 after the National Convention convicted him of conspiracy.",
+    "detail": "He was executed in the Paris square now known as the Place de la Concorde.",
+    "source": "https://en.wikipedia.org/wiki/French_Revolution",
+    "cards": [
+     {
+      "front": "Which French king was executed in January 1793 during the French Revolution?",
+      "back": "Louis XVI"
+     },
+     {
+      "front": "Which revolutionary body tried and sentenced Louis XVI?",
+      "back": "The National Convention"
+     }
+    ]
+   },
+   {
+    "id": "french-revolution/reign-of-terror",
+    "title": "Reign of Terror",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "During the Reign of Terror, the Committee of Public Safety held political power and Maximilien Robespierre was one of its leading figures.",
+    "detail": "Thousands were executed, and the Terror ended in July 1794 with Robespierre’s downfall.",
+    "source": "https://en.wikipedia.org/wiki/French_Revolution",
+    "cards": [
+     {
+      "front": "Which radical Jacobin became a leading figure on the Committee of Public Safety during the Terror?",
+      "back": "Maximilien Robespierre"
+     },
+     {
+      "front": "Which committee held political power in France during the Reign of Terror?",
+      "back": "The Committee of Public Safety"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Globalization",
+  "facts": [
+   {
+    "id": "globalization/container-shipping",
+    "title": "Shipping containers",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Standard shipping containers cut transportation costs and helped international trade grow after World War II.",
+    "detail": "The modern shipping container dates to 1956.",
+    "source": "https://en.wikipedia.org/wiki/Globalization",
+    "cards": [
+     {
+      "front": "What standardized cargo units helped drive the postwar boom in international trade?",
+      "back": "Shipping containers"
+     }
+    ]
+   },
+   {
+    "id": "globalization/manufacturing-shift",
+    "title": "Manufacturing shifts abroad",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "From 1990 to 2010, a shift in manufacturing to emerging economies, especially China, helped speed up globalization.",
+    "detail": "Lower trade barriers and falling communication costs helped countries become more closely connected during this period.",
+    "source": "https://en.wikipedia.org/wiki/Globalization",
+    "cards": [
+     {
+      "front": "Which country was the main example of the shift in manufacturing to emerging economies from 1990 to 2010?",
+      "back": "China"
+     }
+    ]
+   },
+   {
+    "id": "globalization/cross-border-work",
+    "title": "Cross-border work",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Cheaper international communications in the 1990s made it easier to do computer-based work such as accounting and software development from other countries.",
+    "detail": "Online transactions later helped firms coordinate the delivery of physical goods across borders.",
+    "source": "https://en.wikipedia.org/wiki/Globalization",
+    "cards": [
+     {
+      "front": "What fell in the 1990s, making it easier to do jobs like accounting and software development from abroad?",
+      "back": "International communication costs"
+     }
+    ]
+   },
+   {
+    "id": "globalization/seattle-protests",
+    "title": "Seattle trade protests",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1999, protests against economic globalization targeted a World Trade Organization meeting in Seattle.",
+    "detail": "Similar protests have targeted meetings of the International Monetary Fund and the World Bank.",
+    "source": "https://en.wikipedia.org/wiki/Globalization",
+    "cards": [
+     {
+      "front": "Which organization’s meeting drew major anti-globalization protests in Seattle in 1999?",
+      "back": "The World Trade Organization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Saudi Arabia",
+  "facts": [
+   {
+    "id": "saudi-arabia/location",
+    "title": "Arabian Peninsula",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Saudi Arabia covers most of the Arabian Peninsula, between the Red Sea to the west and the Persian Gulf to the east.",
+    "detail": "It shares a southern land border with Yemen.",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Saudi Arabia",
+      "map": {
+       "latitude": 24,
+       "longitude": 45,
+       "radiusKm": 830
+      }
+     },
+     {
+      "front": "Which sea lies along Saudi Arabia’s west coast?",
+      "back": "The Red Sea"
+     }
+    ]
+   },
+   {
+    "id": "saudi-arabia/capital",
+    "title": "Capital and largest city",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Riyadh is Saudi Arabia’s capital and largest city.",
+    "detail": "In 1902, the future King Abdulaziz retook Riyadh, bringing the House of Saud back to power in Najd.",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+    "cards": [
+     {
+      "front": "What is the capital of Saudi Arabia?",
+      "back": "Riyadh"
+     }
+    ]
+   },
+   {
+    "id": "saudi-arabia/arabic",
+    "title": "Official language",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Arabic is Saudi Arabia’s official language, and Najdi and Hejazi are among the varieties spoken there.",
+    "detail": "Saudi Arabia’s large expatriate communities also bring languages such as Bengali.",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+    "cards": [
+     {
+      "front": "What is Saudi Arabia’s official language?",
+      "back": "Arabic"
+     }
+    ]
+   },
+   {
+    "id": "saudi-arabia/founding",
+    "title": "Founding of the kingdom",
+    "kind": "date",
+    "importance": 1,
+    "statement": "King Abdulaziz, also known as Ibn Saud, united Hejaz, Najd, and other territories to found Saudi Arabia in 1932.",
+    "detail": "The House of Saud has ruled the kingdom as an absolute monarchy since its founding.",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+    "cards": [
+     {
+      "front": "Who founded modern Saudi Arabia?",
+      "back": "King Abdulaziz (Ibn Saud)"
+     },
+     {
+      "front": "In what year did Ibn Saud found the Kingdom of Saudi Arabia?",
+      "back": "1932"
+     }
+    ]
+   },
+   {
+    "id": "saudi-arabia/holy-cities",
+    "title": "Mecca and Medina",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Saudi Arabia is home to Mecca and Medina, the two holiest cities in Islam.",
+    "detail": "Both cities are in the Hejaz region near the Red Sea.",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+    "cards": [
+     {
+      "front": "Which two cities in Saudi Arabia are the holiest in Islam?",
+      "back": "Mecca and Medina"
+     }
+    ]
+   },
+   {
+    "id": "saudi-arabia/oil-discovery",
+    "title": "Discovery of oil",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The discovery of oil in 1938 set Saudi Arabia on its way to becoming a major petroleum exporter.",
+    "detail": "The finds were near the Persian Gulf, and Aramco began developing the oil fields on a large scale in the 1940s.",
+    "source": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+    "cards": [
+     {
+      "front": "What resource discovered in 1938 reshaped Saudi Arabia’s economy?",
+      "back": "Oil"
+     },
+     {
+      "front": "When was oil discovered in Saudi Arabia?",
+      "back": "1938"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "South Africa",
+  "facts": [
+   {
+    "id": "south-africa/location",
+    "title": "Southern tip of Africa",
+    "kind": "place",
+    "importance": 1,
+    "statement": "South Africa occupies the southern tip of Africa and completely surrounds Lesotho.",
+    "detail": "Its coast stretches along the South Atlantic and Indian oceans.",
+    "source": "https://en.wikipedia.org/wiki/South_Africa",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "South Africa",
+      "map": {
+       "latitude": -29,
+       "longitude": 25,
+       "radiusKm": 620
+      }
+     },
+     {
+      "front": "Which country lies entirely inside South Africa’s borders?",
+      "back": "Lesotho"
+     }
+    ]
+   },
+   {
+    "id": "south-africa/capitals",
+    "title": "Seats of government",
+    "kind": "place",
+    "importance": 1,
+    "statement": "South Africa’s government is divided among Pretoria, the administrative capital, Cape Town, the legislative capital, and Bloemfontein, traditionally called the judicial capital.",
+    "detail": "Bloemfontein hosts the Supreme Court of Appeal, while the Constitutional Court sits in Johannesburg.",
+    "source": "https://en.wikipedia.org/wiki/South_Africa",
+    "cards": [
+     {
+      "front": "Which city is South Africa’s administrative capital and the seat of its president?",
+      "back": "Pretoria"
+     },
+     {
+      "front": "Which city is South Africa’s legislative capital and the seat of its Parliament?",
+      "back": "Cape Town"
+     },
+     {
+      "front": "Which city is traditionally called South Africa’s judicial capital?",
+      "back": "Bloemfontein"
+     }
+    ]
+   },
+   {
+    "id": "south-africa/languages",
+    "title": "Zulu and English",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Zulu is South Africa’s most widely spoken first language, while English is widely used across language communities.",
+    "detail": "South Africa has 12 official languages, including South African Sign Language.",
+    "source": "https://en.wikipedia.org/wiki/South_Africa",
+    "cards": [
+     {
+      "front": "What is the most widely spoken first language in South Africa?",
+      "back": "Zulu (isiZulu)"
+     },
+     {
+      "front": "What language serves as South Africa’s lingua franca and is widely used in business and science?",
+      "back": "English"
+     }
+    ]
+   },
+   {
+    "id": "south-africa/cape-colony",
+    "title": "Dutch Cape settlement",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Dutch established the first European settlement in what is now South Africa at Table Bay in 1652.",
+    "detail": "Britain occupied the Cape in 1795 and again in 1806.",
+    "source": "https://en.wikipedia.org/wiki/South_Africa",
+    "cards": [
+     {
+      "front": "Who founded the first European settlement in what is now South Africa?",
+      "back": "The Dutch"
+     },
+     {
+      "front": "At which bay did the Dutch establish their first settlement in what is now South Africa?",
+      "back": "Table Bay"
+     }
+    ]
+   },
+   {
+    "id": "south-africa/apartheid",
+    "title": "Apartheid laws",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "South Africa’s National Party formalized racial segregation as apartheid after coming to power in 1948.",
+    "detail": "The government assigned people to racial categories and gave them different rights based on those categories.",
+    "source": "https://en.wikipedia.org/wiki/South_Africa",
+    "cards": [
+     {
+      "front": "What was South Africa’s system of legally enforced racial segregation called?",
+      "back": "Apartheid"
+     },
+     {
+      "front": "Which party came to power in 1948 and turned existing segregation into apartheid?",
+      "back": "The National Party"
+     }
+    ]
+   },
+   {
+    "id": "south-africa/kruger",
+    "title": "Kruger National Park",
+    "kind": "place",
+    "importance": 2,
+    "statement": "Kruger National Park in northeastern South Africa is a major safari destination.",
+    "detail": "The park is part of the Bushveld, where animals include lions, cheetahs, and white rhinos.",
+    "source": "https://en.wikipedia.org/wiki/South_Africa",
+    "cards": [
+     {
+      "front": "What major South African safari park lies in the northeast, in Limpopo and Mpumalanga?",
+      "back": "Kruger National Park"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "South Korea",
+  "facts": [
+   {
+    "id": "south-korea/location",
+    "title": "Yellow Sea coast",
+    "kind": "place",
+    "importance": 1,
+    "statement": "South Korea occupies the southern part of the Korean Peninsula, with the Yellow Sea off its west coast.",
+    "detail": "The Korean Demilitarized Zone runs along the border with North Korea.",
+    "source": "https://en.wikipedia.org/wiki/South_Korea",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "South Korea",
+      "map": {
+       "latitude": 36.2,
+       "longitude": 127.9,
+       "radiusKm": 185
+      }
+     },
+     {
+      "front": "Which sea lies west of South Korea?",
+      "back": "The Yellow Sea"
+     }
+    ]
+   },
+   {
+    "id": "south-korea/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Seoul is South Korea’s capital, and its metropolitan area is home to about half the country’s population.",
+    "detail": "Seoul hosted the 1988 Summer Olympics.",
+    "source": "https://en.wikipedia.org/wiki/South_Korea",
+    "cards": [
+     {
+      "front": "What is the capital of South Korea?",
+      "back": "Seoul"
+     }
+    ]
+   },
+   {
+    "id": "south-korea/korean",
+    "title": "Official language",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Korean is the official language of South Korea and uses the Hangul writing system.",
+    "detail": "The Seoul dialect is the standard variety in South Korea.",
+    "source": "https://en.wikipedia.org/wiki/South_Korea",
+    "cards": [
+     {
+      "front": "What is South Korea’s official language?",
+      "back": "Korean"
+     }
+    ]
+   },
+   {
+    "id": "south-korea/korean-war-armistice",
+    "title": "Korean War armistice",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Korean War’s fighting ended with an armistice in 1953 that left the peninsula divided along a demilitarized zone.",
+    "detail": "South Korea did not sign the armistice, and a peace treaty was never signed.",
+    "source": "https://en.wikipedia.org/wiki/South_Korea",
+    "cards": [
+     {
+      "front": "What kind of agreement halted fighting in the Korean War in 1953?",
+      "back": "An armistice"
+     },
+     {
+      "front": "What did the 1953 armistice establish between North and South Korea?",
+      "back": "A demilitarized zone (DMZ)"
+     }
+    ]
+   },
+   {
+    "id": "south-korea/miracle-on-the-han",
+    "title": "Miracle on the Han",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Miracle on the Han River is the name for South Korea’s rapid economic growth after the Korean War.",
+    "detail": "Large businesses such as Samsung and LG helped drive industrialization starting in the 1960s.",
+    "source": "https://en.wikipedia.org/wiki/South_Korea",
+    "cards": [
+     {
+      "front": "What name is given to South Korea’s rapid economic growth after the Korean War?",
+      "back": "The Miracle on the Han River"
+     }
+    ]
+   },
+   {
+    "id": "south-korea/korean-wave",
+    "title": "Korean Wave",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Korean Wave, or Hallyu, is the spread of South Korean pop music, TV dramas, and films to audiences around the world.",
+    "detail": "Bong Joon-ho’s Parasite became the first non-English-language film to win the Oscar for Best Picture.",
+    "source": "https://en.wikipedia.org/wiki/South_Korea",
+    "cards": [
+     {
+      "front": "What is the international spread of South Korean pop culture called?",
+      "back": "The Korean Wave (Hallyu)"
+     },
+     {
+      "front": "Besides music, which two screen formats helped carry the Korean Wave abroad?",
+      "back": "TV dramas and films"
+     }
+    ]
+   }
+  ]
+ }
+]
