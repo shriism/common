@@ -1,0 +1,627 @@
+[
+ {
+  "topic": "Wheat",
+  "facts": [
+   {
+    "id": "wheat/fertile-crescent",
+    "title": "Origin of wheat",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Wheat was first cultivated in the Fertile Crescent of the Middle East, around 9600 BCE.",
+    "detail": "Today it is grown on more land than any other food crop.",
+    "source": "https://en.wikipedia.org/wiki/Wheat",
+    "cards": [
+     {
+      "front": "In which region was wheat first cultivated?",
+      "back": "The Fertile Crescent"
+     },
+     {
+      "front": "Which food crop is grown on more land than any other?",
+      "back": "Wheat"
+     }
+    ]
+   },
+   {
+    "id": "wheat/durum-semolina",
+    "title": "Durum and semolina",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Wheat semolina is milled from hard durum wheat.",
+    "detail": "Whole kernels are also called wheat berries.",
+    "source": "https://en.wikipedia.org/wiki/Wheat",
+    "cards": [
+     {
+      "front": "Which kind of wheat is milled to make wheat semolina?",
+      "back": "Durum wheat"
+     }
+    ]
+   },
+   {
+    "id": "wheat/gluten-in-dough",
+    "title": "Stretchy dough",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Gluten gives wheat dough its ability to stretch and spring back.",
+    "detail": "Gluten makes up most of the protein in wheat.",
+    "source": "https://en.wikipedia.org/wiki/Wheat",
+    "cards": [
+     {
+      "front": "What group of proteins makes wheat dough stretchy?",
+      "back": "Gluten"
+     }
+    ]
+   },
+   {
+    "id": "wheat/winter-wheat",
+    "title": "Overwintering",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Farmers plant winter wheat in the fall, and it goes dormant through winter freezes before resuming growth as temperatures rise.",
+    "detail": "It can be harvested in early summer. Spring wheat is planted after winter and skips the dormant period.",
+    "source": "https://en.wikipedia.org/wiki/Wheat",
+    "cards": [
+     {
+      "front": "When do farmers typically sow winter wheat?",
+      "back": "In the fall"
+     },
+     {
+      "front": "What happens to winter wheat growth during a winter freeze?",
+      "back": "The plants go dormant"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Old age",
+  "facts": [
+   {
+    "id": "old-age/functional-age",
+    "title": "Functional age",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Functional age describes how well a person functions in daily life and can vary considerably among people of the same chronological age.",
+    "detail": "For example, some people remain fit and independent well into their seventies. Age-related changes can affect people at different rates.",
+    "source": "https://en.wikipedia.org/wiki/Old_age",
+    "cards": [
+     {
+      "front": "What kind of age describes how well someone functions in daily life?",
+      "back": "Functional age"
+     }
+    ]
+   },
+   {
+    "id": "old-age/presbyopia",
+    "title": "Reading small print",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Presbyopia is an age-related change in vision that makes it harder to see clearly up close.",
+    "detail": "Small print can be especially hard to read in dim light.",
+    "source": "https://en.wikipedia.org/wiki/Old_age",
+    "cards": [
+     {
+      "front": "What age-related vision change can make reading small print harder?",
+      "back": "Presbyopia"
+     }
+    ]
+   },
+   {
+    "id": "old-age/geriatrics",
+    "title": "Geriatric medicine",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Geriatrics deals with the health and medical care of older adults, while gerontology studies aging.",
+    "detail": "The biological process of aging is also called senescence.",
+    "source": "https://en.wikipedia.org/wiki/Old_age",
+    "cards": [
+     {
+      "front": "What medical specialty focuses on health problems in older adults?",
+      "back": "Geriatrics"
+     },
+     {
+      "front": "What is the field that studies aging itself called?",
+      "back": "Gerontology"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mathematical proof",
+  "facts": [
+   {
+    "id": "mathematical-proof/contradiction",
+    "title": "Proof by contradiction",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A proof by contradiction rules out an assumption by showing that it leads to a logical inconsistency.",
+    "detail": "A classic example uses this method to show that the square root of two is irrational.",
+    "source": "https://en.wikipedia.org/wiki/Mathematical_proof",
+    "cards": [
+     {
+      "front": "What proof method shows that an assumption must be false by deriving incompatible conclusions from it?",
+      "back": "Proof by contradiction"
+     },
+     {
+      "front": "To prove a claim by contradiction, what do you assume about the claim at the start?",
+      "back": "That the claim is false"
+     }
+    ]
+   },
+   {
+    "id": "mathematical-proof/induction",
+    "title": "Mathematical induction",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Mathematical induction proves a starting case and shows that every case implies the next.",
+    "detail": "This can establish a result for all positive integers without testing them individually.",
+    "source": "https://en.wikipedia.org/wiki/Mathematical_proof",
+    "cards": [
+     {
+      "front": "What proof method establishes a first case and then shows that each case implies the next?",
+      "back": "Mathematical induction"
+     },
+     {
+      "front": "What must a proof by induction show after it establishes the starting case?",
+      "back": "If a case holds, the next holds."
+     }
+    ]
+   },
+   {
+    "id": "mathematical-proof/conjecture",
+    "title": "Unproved claims",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A conjecture is a mathematical statement believed to be true that has yet to be proved.",
+    "detail": "The work on the Collatz conjecture illustrates the gap between evidence for a claim and proof that it holds in every case.",
+    "source": "https://en.wikipedia.org/wiki/Mathematical_proof",
+    "cards": [
+     {
+      "front": "What do mathematicians call a plausible claim that has yet to be proved?",
+      "back": "A conjecture"
+     },
+     {
+      "front": "When can a conjecture be accepted as a theorem?",
+      "back": "When it has been proved"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Meditation",
+  "facts": [
+   {
+    "id": "meditation/attention-techniques",
+    "title": "Focus and awareness",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Focused meditation directs attention to one thing, while open monitoring notices experiences as they arise.",
+    "detail": "A session can combine both approaches.",
+    "source": "https://en.wikipedia.org/wiki/Meditation",
+    "cards": [
+     {
+      "front": "In which kind of meditation might someone keep their attention on their breathing?",
+      "back": "Focused meditation"
+     },
+     {
+      "front": "What kind of meditation notices thoughts and sensations as they arise?",
+      "back": "Open monitoring"
+     }
+    ]
+   },
+   {
+    "id": "meditation/zazen",
+    "title": "Zen sitting practice",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Zazen is the sitting meditation at the center of Zen Buddhist practice.",
+    "detail": "Zen also incorporated practices that bring attention to the breath.",
+    "source": "https://en.wikipedia.org/wiki/Meditation",
+    "cards": [
+     {
+      "front": "What is the name of Zen Buddhism’s sitting meditation?",
+      "back": "Zazen"
+     }
+    ]
+   },
+   {
+    "id": "meditation/upanishads",
+    "title": "Early Indian texts",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "The Upanishads of India contain some of the earliest written references to meditation.",
+    "detail": "One passage in the Brihadaranyaka Upanishad links becoming calm and focused with perceiving the self.",
+    "source": "https://en.wikipedia.org/wiki/Meditation",
+    "cards": [
+     {
+      "front": "Which ancient Indian collection contains some of the earliest written references to meditation?",
+      "back": "The Upanishads"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Substance (chemistry)",
+  "facts": [
+   {
+    "id": "substance-chemistry/phase-and-composition",
+    "title": "Changes of state",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A substance can change from one state of matter to another and keep the same chemical composition.",
+    "detail": "A change in temperature or pressure can cause a change of state.",
+    "source": "https://en.wikipedia.org/wiki/Substance_(chemistry)",
+    "cards": [
+     {
+      "front": "What kind of change occurs when pure water turns into steam?",
+      "back": "A physical change"
+     },
+     {
+      "front": "What happens to the chemical composition of pure water when it freezes?",
+      "back": "It stays the same."
+     }
+    ]
+   },
+   {
+    "id": "substance-chemistry/isomers",
+    "title": "Same formula",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Isomers are distinct compounds with the same molecular formula but different arrangements of atoms.",
+    "detail": "Glucose and fructose are isomers. Their different structures give them different chemical properties.",
+    "source": "https://en.wikipedia.org/wiki/Substance_(chemistry)",
+    "cards": [
+     {
+      "front": "Glucose and fructose have the same molecular formula but different structures. What are they in relation to each other?",
+      "back": "Isomers"
+     },
+     {
+      "front": "What do two isomers share at the level of chemical formula?",
+      "back": "The same molecular formula"
+     }
+    ]
+   },
+   {
+    "id": "substance-chemistry/distillation",
+    "title": "Separation by boiling",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Distillation separates substances in a mixture by taking advantage of their different boiling points.",
+    "detail": "Other purification methods can use different properties. Crystallization, for example, relies on differences in solubility.",
+    "source": "https://en.wikipedia.org/wiki/Substance_(chemistry)",
+    "cards": [
+     {
+      "front": "What separation method relies on differences in boiling points?",
+      "back": "Distillation"
+     },
+     {
+      "front": "In simple distillation, which component evaporates more readily?",
+      "back": "The one with the lower boiling point"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Abortion",
+  "facts": [
+   {
+    "id": "abortion/roe-and-dobbs",
+    "title": "Roe and Dobbs",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Roe v. Wade (1973), the U.S. Supreme Court recognized a constitutional right to abortion. It overturned that ruling in Dobbs v. Jackson Women’s Health Organization (2022).",
+    "detail": "Since Dobbs, abortion laws have varied widely from state to state.",
+    "source": "https://en.wikipedia.org/wiki/Roe_v._Wade",
+    "cards": [
+     {
+      "front": "Which 1973 Supreme Court ruling recognized a constitutional right to abortion?",
+      "back": "Roe v. Wade"
+     },
+     {
+      "front": "Which 2022 Supreme Court decision overturned Roe v. Wade?",
+      "back": "Dobbs v. Jackson Women’s Health Organization"
+     }
+    ]
+   },
+   {
+    "id": "abortion/soviet-russia-legalization",
+    "title": "Soviet Russia in 1920",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Soviet Russia legalized abortion in 1920, an early example of national legalization.",
+    "detail": "Iceland, Sweden, and Japan legalized abortion in some circumstances later in the first half of the twentieth century.",
+    "source": "https://en.wikipedia.org/wiki/Abortion",
+    "cards": [
+     {
+      "front": "Which country legalized abortion in 1920?",
+      "back": "Soviet Russia"
+     }
+    ]
+   },
+   {
+    "id": "abortion/gestational-limits",
+    "title": "Timing limits",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Many jurisdictions set limits on when abortion is permitted based on how far a pregnancy has progressed.",
+    "detail": "The law in some places allows exceptions in certain circumstances, such as danger to the pregnant person’s life or health.",
+    "source": "https://en.wikipedia.org/wiki/Abortion",
+    "cards": [
+     {
+      "front": "What does an abortion law measure when it sets different rules for each trimester?",
+      "back": "How far along the pregnancy is"
+     }
+    ]
+   },
+   {
+    "id": "abortion/unsafe-abortion",
+    "title": "Unsafe procedures",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The World Health Organization classifies an abortion as unsafe when the person performing it lacks the necessary skills or information, or when the setting falls below minimum medical standards.",
+    "detail": "Unsafe abortion contributes to maternal injury and death worldwide.",
+    "source": "https://en.wikipedia.org/wiki/Abortion",
+    "cards": [
+     {
+      "front": "Besides the provider’s skills and information, what does the WHO consider when classifying an abortion as unsafe?",
+      "back": "Whether the setting meets minimum medical standards"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Set (mathematics)",
+  "facts": [
+   {
+    "id": "set-mathematics/membership",
+    "title": "Membership and equality",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Two sets are equal if they contain exactly the same members, regardless of listing order or repeated entries.",
+    "detail": "A set written as a list usually encloses its members in curly braces.",
+    "source": "https://en.wikipedia.org/wiki/Set_(mathematics)",
+    "cards": [
+     {
+      "front": "What determines whether two sets are equal?",
+      "back": "Whether they have exactly the same members"
+     },
+     {
+      "front": "If a roster lists a set member twice, how does that change the set?",
+      "back": "The set stays the same."
+     }
+    ]
+   },
+   {
+    "id": "set-mathematics/intersection",
+    "title": "Shared members",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The intersection of two sets contains only the members they have in common.",
+    "detail": "The symbol ∩ is used for intersection.",
+    "source": "https://en.wikipedia.org/wiki/Set_(mathematics)",
+    "cards": [
+     {
+      "front": "What set operation does the overlapping region in a two-circle Venn diagram represent?",
+      "back": "Intersection"
+     },
+     {
+      "front": "What does the intersection of two sets contain?",
+      "back": "Only the members shared by both sets"
+     }
+    ]
+   },
+   {
+    "id": "set-mathematics/union",
+    "title": "Combined membership",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The union of two sets contains everything that belongs to either set, including members shared by both.",
+    "detail": "The symbol ∪ is used for union.",
+    "source": "https://en.wikipedia.org/wiki/Set_(mathematics)",
+    "cards": [
+     {
+      "front": "What set operation represents the full area covered by either of two circles in a Venn diagram?",
+      "back": "Union"
+     },
+     {
+      "front": "What does A ∪ B mean in terms of set membership?",
+      "back": "Every member of A, B, or both"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Prayer",
+  "facts": [
+   {
+    "id": "prayer/lords-prayer",
+    "title": "The Lord’s Prayer",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the Gospel of Matthew, Jesus teaches his followers the prayer Christians call the Lord’s Prayer.",
+    "detail": "Christians use it as a model for prayers that include praise, confession, and requests.",
+    "source": "https://en.wikipedia.org/wiki/Prayer",
+    "cards": [
+     {
+      "front": "What prayer does Jesus teach his followers in Matthew 6?",
+      "back": "The Lord’s Prayer"
+     },
+     {
+      "front": "Who teaches the Lord’s Prayer in the Gospel of Matthew?",
+      "back": "Jesus"
+     }
+    ]
+   },
+   {
+    "id": "prayer/siddur",
+    "title": "Jewish prayer book",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The siddur is a Jewish prayer book that gives the order of daily prayers.",
+    "detail": "Observant Jews traditionally pray at three times of day, with additional prayers on occasions such as Shabbat.",
+    "source": "https://en.wikipedia.org/wiki/Prayer",
+    "cards": [
+     {
+      "front": "What is the Jewish book of daily prayers called?",
+      "back": "The siddur"
+     }
+    ]
+   },
+   {
+    "id": "prayer/intercession-of-saints",
+    "title": "Asking saints to pray",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In Catholic and Eastern Orthodox traditions, believers may ask saints to pray on their behalf, a practice known as the intercession of saints.",
+    "detail": "The Catholic and Eastern Orthodox traditions also include prayers for the dead.",
+    "source": "https://en.wikipedia.org/wiki/Prayer",
+    "cards": [
+     {
+      "front": "What do Catholics mean by asking for a saint’s intercession?",
+      "back": "Asking the saint to pray on their behalf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Climate change",
+  "facts": [
+   {
+    "id": "climate-change/fossil-fuels",
+    "title": "Main cause",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Burning coal, oil and natural gas is the main source of the carbon dioxide emissions warming the planet.",
+    "detail": "Deforestation and some industrial processes, such as making cement, add more.",
+    "source": "https://en.wikipedia.org/wiki/Climate_change",
+    "cards": [
+     {
+      "front": "What human activity is the main source of the carbon dioxide warming the planet?",
+      "back": "Burning fossil fuels"
+     }
+    ]
+   },
+   {
+    "id": "climate-change/thermal-expansion",
+    "title": "Warming seawater",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Warming seawater expands and raises global sea level.",
+    "detail": "Melting glaciers and ice sheets also contribute to rising seas.",
+    "source": "https://en.wikipedia.org/wiki/Climate_change",
+    "cards": [
+     {
+      "front": "How can a warmer ocean raise sea level even without adding water?",
+      "back": "The water expands as it warms."
+     },
+     {
+      "front": "What is the name for the increase in seawater volume as it warms?",
+      "back": "Thermal expansion"
+     }
+    ]
+   },
+   {
+    "id": "climate-change/arctic-ice-feedback",
+    "title": "Arctic reflectivity",
+    "kind": "process",
+    "importance": 2,
+    "statement": "As Arctic snow and sea ice shrink, the darker surfaces they expose absorb more sunlight and speed up warming.",
+    "detail": "This feedback helps explain why the Arctic has warmed faster than much of the rest of the world.",
+    "source": "https://en.wikipedia.org/wiki/Climate_change",
+    "cards": [
+     {
+      "front": "Why does the loss of Arctic sea ice speed up warming?",
+      "back": "Exposed ocean absorbs more sunlight."
+     }
+    ]
+   },
+   {
+    "id": "climate-change/paris-temperature-goals",
+    "title": "Paris temperature goals",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The 2015 Paris Agreement aims to keep warming well below 2°C above preindustrial levels while pursuing a 1.5°C limit.",
+    "detail": "Countries are expected to revisit their climate goals every five years.",
+    "source": "https://en.wikipedia.org/wiki/Climate_change",
+    "cards": [
+     {
+      "front": "Which 2015 agreement set a goal of keeping global warming well below 2°C?",
+      "back": "The Paris Agreement"
+     },
+     {
+      "front": "What lower warming limit does the Paris Agreement call for pursuing?",
+      "back": "1.5°C above preindustrial levels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Addiction",
+  "facts": [
+   {
+    "id": "addiction/cue-driven-craving",
+    "title": "Cues and cravings",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Repeated drug use can change brain reward circuits so that dopamine signaling gives drug-associated cues a stronger pull and helps trigger cravings.",
+    "detail": "Addiction can also weaken the brain systems that help people control the urge to use a drug.",
+    "source": "https://en.wikipedia.org/wiki/Addiction",
+    "cards": [
+     {
+      "front": "Why can a reminder of a drug someone has repeatedly used bring on a craving?",
+      "back": "Reward circuits have learned to respond to the cue."
+     },
+     {
+      "front": "Which brain chemical helps give drug-associated cues their motivational pull?",
+      "back": "Dopamine"
+     }
+    ]
+   },
+   {
+    "id": "addiction/opioid-medications",
+    "title": "Opioid use treatment",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Methadone and buprenorphine are medications used for ongoing treatment of opioid use disorder.",
+    "detail": "Studies associate time in this type of treatment with a lower risk of overdose death.",
+    "source": "https://en.wikipedia.org/wiki/Addiction",
+    "cards": [
+     {
+      "front": "Which two medications are commonly used for ongoing treatment of opioid use disorder?",
+      "back": "Methadone and buprenorphine"
+     },
+     {
+      "front": "Which condition can be treated with ongoing methadone or buprenorphine care?",
+      "back": "Opioid use disorder"
+     }
+    ]
+   },
+   {
+    "id": "addiction/naloxone-distribution",
+    "title": "Overdose reversal",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Public health programs distribute naloxone because it can reverse an opioid overdose.",
+    "detail": "An opioid overdose can suppress breathing.",
+    "source": "https://en.wikipedia.org/wiki/Addiction",
+    "cards": [
+     {
+      "front": "What medication do public health programs distribute to reverse opioid overdoses?",
+      "back": "Naloxone"
+     },
+     {
+      "front": "What type of drug overdose can naloxone reverse?",
+      "back": "An opioid overdose"
+     }
+    ]
+   }
+  ]
+ }
+]
