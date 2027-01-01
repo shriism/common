@@ -1,0 +1,754 @@
+[
+ {
+  "topic": "Great Depression",
+  "facts": [
+   {
+    "id": "great-depression/wall-street-crash",
+    "title": "Wall Street crash",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The Great Depression began in the United States in 1929, the year of the October stock market crash.",
+    "detail": "The downturn spread worldwide, with steep declines in industrial production and international trade.",
+    "source": "https://en.wikipedia.org/wiki/Great_Depression",
+    "cards": [
+     {
+      "front": "In what year did the Great Depression begin?",
+      "back": "1929"
+     },
+     {
+      "front": "What happened on Wall Street in October 1929?",
+      "back": "The stock market crashed"
+     }
+    ]
+   },
+   {
+    "id": "great-depression/peak-unemployment",
+    "title": "Peak unemployment",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "U.S. unemployment peaked at about 25% in 1933 during the Great Depression.",
+    "detail": "Shantytowns that housed people who had lost their homes were nicknamed Hoovervilles.",
+    "source": "https://en.wikipedia.org/wiki/Great_Depression",
+    "cards": [
+     {
+      "front": "Roughly what percentage of the U.S. labor force was unemployed at the Depression’s peak?",
+      "back": "About 25%"
+     },
+     {
+      "front": "In what year did U.S. unemployment peak during the Great Depression?",
+      "back": "1933"
+     }
+    ]
+   },
+   {
+    "id": "great-depression/smoot-hawley",
+    "title": "Smoot–Hawley tariffs",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The 1930 Smoot–Hawley Act raised U.S. import tariffs, and trading partners retaliated with tariffs on American goods.",
+    "detail": "The law aimed to protect American producers, but the tariff increases helped shrink world trade during the Depression.",
+    "source": "https://en.wikipedia.org/wiki/Great_Depression",
+    "cards": [
+     {
+      "front": "Which 1930 U.S. law raised tariffs on thousands of imports?",
+      "back": "The Smoot–Hawley Tariff Act"
+     },
+     {
+      "front": "How did U.S. trading partners retaliate against the Smoot–Hawley tariffs?",
+      "back": "They raised tariffs on American goods"
+     }
+    ]
+   },
+   {
+    "id": "great-depression/new-deal",
+    "title": "The New Deal",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Franklin D. Roosevelt launched the New Deal in 1933 to provide relief, aid economic recovery, and reform the financial system.",
+    "detail": "The second wave of the New Deal brought the creation of Social Security.",
+    "source": "https://en.wikipedia.org/wiki/Great_Depression",
+    "cards": [
+     {
+      "front": "What was Franklin D. Roosevelt’s program of relief, recovery, and reform called?",
+      "back": "The New Deal"
+     },
+     {
+      "front": "Which president launched the New Deal?",
+      "back": "Franklin D. Roosevelt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Industrial Revolution",
+  "facts": [
+   {
+    "id": "industrial-revolution/watt-condenser",
+    "title": "Watt’s steam engine",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "James Watt made the steam engine more fuel-efficient by condensing steam in a separate chamber.",
+    "detail": "Earlier designs wasted heat by cooling the main cylinder. Boulton and Watt’s improved engines used about a quarter as much coal for the same work as Newcomen’s engines.",
+    "source": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+    "cards": [
+     {
+      "front": "Who made steam engines more efficient by adding a separate condenser?",
+      "back": "James Watt"
+     }
+    ]
+   },
+   {
+    "id": "industrial-revolution/industrial-cities",
+    "title": "Growth of industrial cities",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Industrial growth drew people from the countryside into cities such as Manchester, where new jobs were opening up.",
+    "detail": "Manchester grew from a town of around 10,000 people in the early 1700s into a major industrial center.",
+    "source": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+    "cards": [
+     {
+      "front": "How did industrial growth change where many people in Britain lived?",
+      "back": "They moved from the countryside to cities"
+     }
+    ]
+   },
+   {
+    "id": "industrial-revolution/intercity-railway",
+    "title": "Early intercity rail",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The world’s first intercity railway opened in 1830, linking industrial Manchester to the port of Liverpool.",
+    "detail": "The line carried both passengers and freight.",
+    "source": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+    "cards": [
+     {
+      "front": "Which port did the world’s first intercity railway connect to Manchester?",
+      "back": "Liverpool"
+     },
+     {
+      "front": "In what decade did the world’s first intercity railway open between Liverpool and Manchester?",
+      "back": "The 1830s"
+     }
+    ]
+   },
+   {
+    "id": "industrial-revolution/factory-acts",
+    "title": "Child labor laws",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Britain’s Factory Acts of 1833 and 1844 restricted child labor during the Industrial Revolution.",
+    "detail": "Reports of harsh conditions for children in mines and textile mills helped build support for reform.",
+    "source": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+    "cards": [
+     {
+      "front": "What labor practice did Britain’s 1833 and 1844 Factory Acts restrict?",
+      "back": "Child labor"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Spain",
+  "facts": [
+   {
+    "id": "spain/location",
+    "title": "Iberian Peninsula",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Spain occupies most of the Iberian Peninsula in southwestern Europe, with Portugal along its western side.",
+    "detail": "The Pyrenees run along the northeastern border with France and Andorra.",
+    "source": "https://en.wikipedia.org/wiki/Spain",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Spain",
+      "map": {
+       "latitude": 40.0,
+       "longitude": -3.7,
+       "radiusKm": 510
+      }
+     },
+     {
+      "front": "What peninsula do Spain and Portugal share?",
+      "back": "The Iberian Peninsula"
+     }
+    ]
+   },
+   {
+    "id": "spain/capital",
+    "title": "Capital and largest city",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Madrid is Spain’s capital and its largest city.",
+    "detail": "Barcelona, Valencia, and Seville are among Spain’s other major cities.",
+    "source": "https://en.wikipedia.org/wiki/Spain",
+    "cards": [
+     {
+      "front": "What is the capital of Spain?",
+      "back": "Madrid"
+     }
+    ]
+   },
+   {
+    "id": "spain/castilian",
+    "title": "Castilian Spanish",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Spanish, called Castilian in Spain’s constitution, is the country’s main language and is official nationwide.",
+    "detail": "Catalan, Galician, and Basque have official status in parts of the country.",
+    "source": "https://en.wikipedia.org/wiki/Spain",
+    "cards": [
+     {
+      "front": "What name does Spain’s constitution use for the nationwide official language?",
+      "back": "Castilian (Spanish)"
+     }
+    ]
+   },
+   {
+    "id": "spain/fall-of-granada",
+    "title": "Fall of Granada",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Granada, the last Muslim-ruled kingdom on the Iberian Peninsula, surrendered to the Catholic Monarchs in 1492.",
+    "detail": "Granada became part of the Crown of Castile after the surrender.",
+    "source": "https://en.wikipedia.org/wiki/Spain",
+    "cards": [
+     {
+      "front": "What was the last Muslim-ruled kingdom on the Iberian Peninsula?",
+      "back": "Granada"
+     },
+     {
+      "front": "In what year did Granada surrender to the Catholic Monarchs?",
+      "back": "1492"
+     }
+    ]
+   },
+   {
+    "id": "spain/franco-dictatorship",
+    "title": "Civil war and dictatorship",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Francisco Franco established a dictatorship in Spain after his side won the Spanish Civil War in 1939.",
+    "detail": "Franco remained in power until he died in 1975. A 1978 constitution established the framework for Spain’s restored democracy.",
+    "source": "https://en.wikipedia.org/wiki/Spain",
+    "cards": [
+     {
+      "front": "Who established a dictatorship after winning the Spanish Civil War?",
+      "back": "Francisco Franco"
+     },
+     {
+      "front": "In what year did Franco’s forces win the Spanish Civil War?",
+      "back": "1939"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Tanzania",
+  "facts": [
+   {
+    "id": "tanzania/location",
+    "title": "Indian Ocean coast",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Tanzania lies on the Indian Ocean coast of East Africa, south of Kenya.",
+    "detail": "Tanzania also reaches two of Africa’s biggest lakes, Lake Victoria to the north and Lake Tanganyika to the west.",
+    "source": "https://en.wikipedia.org/wiki/Tanzania",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Tanzania",
+      "map": {
+       "latitude": -6.3,
+       "longitude": 34.9,
+       "radiusKm": 610
+      }
+     },
+     {
+      "front": "Which ocean borders Tanzania to the east?",
+      "back": "The Indian Ocean"
+     }
+    ]
+   },
+   {
+    "id": "tanzania/capital",
+    "title": "Capital and main port",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Dodoma is Tanzania’s capital, and its former capital, Dar es Salaam, is the largest city and main port.",
+    "detail": "Dodoma lies in central Tanzania and is home to the National Assembly.",
+    "source": "https://en.wikipedia.org/wiki/Tanzania",
+    "cards": [
+     {
+      "front": "What is the capital of Tanzania?",
+      "back": "Dodoma"
+     },
+     {
+      "front": "Which major port was Tanzania’s capital before Dodoma?",
+      "back": "Dar es Salaam"
+     }
+    ]
+   },
+   {
+    "id": "tanzania/swahili",
+    "title": "Swahili",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Swahili, also called Kiswahili, is Tanzania’s national language and is widely spoken as a second language.",
+    "detail": "Tanzanians speak more than 100 languages. English is used in diplomacy and the higher courts.",
+    "source": "https://en.wikipedia.org/wiki/Tanzania",
+    "cards": [
+     {
+      "front": "What is the national language of Tanzania?",
+      "back": "Swahili (Kiswahili)"
+     }
+    ]
+   },
+   {
+    "id": "tanzania/union",
+    "title": "Union with Zanzibar",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Mainland Tanganyika and the Zanzibar islands united in 1964 to form what became Tanzania.",
+    "detail": "The name Tanzania combines parts of Tanganyika and Zanzibar.",
+    "source": "https://en.wikipedia.org/wiki/Tanzania",
+    "cards": [
+     {
+      "front": "Which islands united with Tanganyika to form Tanzania?",
+      "back": "Zanzibar"
+     },
+     {
+      "front": "In what year did Tanganyika and Zanzibar unite?",
+      "back": "1964"
+     }
+    ]
+   },
+   {
+    "id": "tanzania/kilimanjaro",
+    "title": "Africa’s highest mountain",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Mount Kilimanjaro in northeastern Tanzania is the highest mountain in Africa.",
+    "detail": "It rises about 19,300 feet above sea level.",
+    "source": "https://en.wikipedia.org/wiki/Tanzania",
+    "cards": [
+     {
+      "front": "Which mountain in Tanzania is Africa’s highest?",
+      "back": "Mount Kilimanjaro"
+     },
+     {
+      "front": "In which country is Mount Kilimanjaro?",
+      "back": "Tanzania"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Louis Armstrong",
+  "facts": [
+   {
+    "id": "louis-armstrong/new-orleans-and-chicago",
+    "title": "From New Orleans to Chicago",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Louis Armstrong got his start in jazz in New Orleans and moved to Chicago in 1922 to play cornet with his mentor King Oliver.",
+    "detail": "Before moving to Chicago, Armstrong played with a band aboard a Mississippi River steamboat.",
+    "source": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+    "cards": [
+     {
+      "front": "In which city did Louis Armstrong start his jazz career?",
+      "back": "New Orleans"
+     },
+     {
+      "front": "Which bandleader brought Louis Armstrong to Chicago in 1922?",
+      "back": "King Oliver"
+     }
+    ]
+   },
+   {
+    "id": "louis-armstrong/scat-singing",
+    "title": "Scat singing",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Louis Armstrong helped popularize scat singing, a style of vocal improvisation using nonsense syllables, with his recording of “Heebie Jeebies.”",
+    "detail": "As his singing became a bigger part of his act, Armstrong played with a song’s rhythm by stretching or shortening phrases.",
+    "source": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+    "cards": [
+     {
+      "front": "What kind of singing did Louis Armstrong popularize with “Heebie Jeebies”?",
+      "back": "Scat singing"
+     },
+     {
+      "front": "What does a scat singer improvise with in place of lyrics?",
+      "back": "Nonsense syllables"
+     }
+    ]
+   },
+   {
+    "id": "louis-armstrong/wonderful-world",
+    "title": "What a Wonderful World",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Louis Armstrong recorded “What a Wonderful World” in 1967, and the song topped the British charts the following year.",
+    "detail": "In the U.S., Armstrong had already reached No. 1 on the Billboard Hot 100 with “Hello, Dolly!” in 1964.",
+    "source": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+    "cards": [
+     {
+      "front": "Which gravelly-voiced jazz musician recorded “What a Wonderful World” in 1967?",
+      "back": "Louis Armstrong"
+     }
+    ]
+   },
+   {
+    "id": "louis-armstrong/little-rock",
+    "title": "Stand on desegregation",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "During the 1957 Little Rock school desegregation crisis, Louis Armstrong spoke out against the handling of the crisis and said he would cancel a government-sponsored tour to the Soviet Union.",
+    "detail": "Armstrong publicly criticized both Arkansas Governor Orval Faubus and President Dwight D. Eisenhower.",
+    "source": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+    "cards": [
+     {
+      "front": "Which school desegregation crisis prompted Louis Armstrong to speak out in 1957?",
+      "back": "The Little Rock crisis"
+     },
+     {
+      "front": "Where was Louis Armstrong due to tour for the U.S. government when he spoke out about Little Rock?",
+      "back": "The Soviet Union"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ludwig van Beethoven",
+  "facts": [
+   {
+    "id": "ludwig-van-beethoven/classical-and-romantic",
+    "title": "Classical to Romantic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The German composer and pianist Ludwig van Beethoven helped lead the transition from the Classical era to the Romantic era in music.",
+    "detail": "His early music followed the Classical style of Haydn and Mozart, and his later work expanded forms such as the symphony and string quartet.",
+    "source": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+    "cards": [
+     {
+      "front": "Which German composer and pianist helped bridge the Classical and Romantic eras?",
+      "back": "Ludwig van Beethoven"
+     },
+     {
+      "front": "Which musical era did Beethoven help usher in as the Classical era ended?",
+      "back": "The Romantic era"
+     }
+    ]
+   },
+   {
+    "id": "ludwig-van-beethoven/hearing-loss",
+    "title": "Composing with hearing loss",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Beethoven continued composing as his hearing deteriorated, even as concert performances became increasingly difficult for him.",
+    "detail": "Later in life he used notebooks to carry on conversations.",
+    "source": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+    "cards": [
+     {
+      "front": "What physical difficulty made it increasingly hard for Beethoven to perform in concerts?",
+      "back": "Hearing loss"
+     }
+    ]
+   },
+   {
+    "id": "ludwig-van-beethoven/ninth-symphony",
+    "title": "Ode to Joy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Beethoven’s Ninth Symphony is a landmark choral symphony whose finale includes “Ode to Joy.”",
+    "detail": "The Ninth was his last symphony and premiered in 1824.",
+    "source": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+    "cards": [
+     {
+      "front": "Which Beethoven symphony includes “Ode to Joy”?",
+      "back": "The Ninth Symphony"
+     }
+    ]
+   },
+   {
+    "id": "ludwig-van-beethoven/moonlight-sonata",
+    "title": "Moonlight Sonata",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Beethoven composed the Moonlight Sonata for solo piano.",
+    "detail": "The sonata was published in 1802 and dedicated to his pupil Julie Guicciardi.",
+    "source": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+    "cards": [
+     {
+      "front": "Who composed the Moonlight Sonata?",
+      "back": "Ludwig van Beethoven"
+     },
+     {
+      "front": "What instrument is the Moonlight Sonata written for?",
+      "back": "Piano"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Anarchism",
+  "facts": [
+   {
+    "id": "anarchism/stateless-cooperation",
+    "title": "Stateless cooperation",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Anarchism seeks to replace the state and other coercive hierarchies with voluntary cooperation among self-governing groups.",
+    "detail": "Anarchists have put this principle into practice through communes and collectives whose members share decision-making.",
+    "source": "https://en.wikipedia.org/wiki/Anarchism",
+    "cards": [
+     {
+      "front": "What political philosophy seeks to replace the state with a network of voluntary associations?",
+      "back": "Anarchism"
+     }
+    ]
+   },
+   {
+    "id": "anarchism/proudhon",
+    "title": "Pierre-Joseph Proudhon",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Pierre-Joseph Proudhon was the first political philosopher to adopt “anarchist” as a positive label for himself.",
+    "detail": "His approach, known as mutualism, emphasized voluntary agreements and reciprocal exchange.",
+    "source": "https://en.wikipedia.org/wiki/Anarchism",
+    "cards": [
+     {
+      "front": "Which political philosopher first used “anarchist” as a positive label for himself?",
+      "back": "Pierre-Joseph Proudhon"
+     }
+    ]
+   },
+   {
+    "id": "anarchism/spanish-revolution",
+    "title": "Spanish Revolution of 1936",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "During the Spanish Civil War, an anarchist-inspired movement of workers and peasants took control of Barcelona and collectively organized farmland in parts of rural Spain.",
+    "detail": "The anarchists and their allies mobilized after part of the Spanish military rebelled in 1936.",
+    "source": "https://en.wikipedia.org/wiki/Anarchism",
+    "cards": [
+     {
+      "front": "Which major Spanish city did an anarchist-inspired workers’ movement take control of in 1936?",
+      "back": "Barcelona"
+     },
+     {
+      "front": "How did anarchist-inspired workers and peasants reorganize farmland in parts of Spain in 1936?",
+      "back": "They collectivized it"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Authoritarianism",
+  "facts": [
+   {
+    "id": "authoritarianism/restricted-elections",
+    "title": "Limits on competition",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Authoritarian governments concentrate political power and may hold elections while restricting opponents’ ability to compete for office.",
+    "detail": "Restrictions can include blocking opposition parties from running or interfering with their campaigns.",
+    "source": "https://en.wikipedia.org/wiki/Authoritarianism",
+    "cards": [
+     {
+      "front": "What makes elections in an authoritarian system less competitive?",
+      "back": "Restrictions on opposition parties and candidates"
+     }
+    ]
+   },
+   {
+    "id": "authoritarianism/democratic-backsliding",
+    "title": "Democratic backsliding",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Democratic backsliding is the erosion of democratic institutions, which can lead to authoritarian rule under a leader who originally won office in a democratic election.",
+    "detail": "An elected executive can extend their power by weakening checks on their authority.",
+    "source": "https://en.wikipedia.org/wiki/Authoritarianism",
+    "cards": [
+     {
+      "front": "What is the gradual erosion of democracy under an elected government called?",
+      "back": "Democratic backsliding"
+     }
+    ]
+   },
+   {
+    "id": "authoritarianism/totalitarianism",
+    "title": "Scope of state control",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Political scientists use totalitarianism for systems that seek near-total control of social and private life as well as political power.",
+    "detail": "Political scientist Juan Linz used Franco’s Spain as an example of authoritarian rule in which institutions such as the Catholic Church retained a role of their own.",
+    "source": "https://en.wikipedia.org/wiki/Authoritarianism",
+    "cards": [
+     {
+      "front": "What term describes a form of authoritarian rule that seeks near-total control of public and private life?",
+      "back": "Totalitarianism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Calendar",
+  "facts": [
+   {
+    "id": "calendar/gregorian-standard",
+    "title": "Gregorian calendar",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Gregorian calendar, introduced in 1582, revised the Julian calendar and became the international standard for civil dates.",
+    "detail": "It brought the average calendar year closer to the length of the solar year.",
+    "source": "https://en.wikipedia.org/wiki/Calendar",
+    "cards": [
+     {
+      "front": "Which calendar is the international standard for civil dates?",
+      "back": "The Gregorian calendar"
+     },
+     {
+      "front": "Which calendar did the Gregorian reform revise in 1582?",
+      "back": "The Julian calendar"
+     }
+    ]
+   },
+   {
+    "id": "calendar/leap-days",
+    "title": "Leap days",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The Gregorian calendar adds February 29 in leap years to keep its dates aligned with the solar year.",
+    "detail": "A solar year lasts slightly longer than 365 days, at roughly 365 and a quarter days.",
+    "source": "https://en.wikipedia.org/wiki/Calendar",
+    "cards": [
+     {
+      "front": "Why does the Gregorian calendar add leap days?",
+      "back": "To stay aligned with the solar year"
+     }
+    ]
+   },
+   {
+    "id": "calendar/lunar-hijri",
+    "title": "Islamic lunar calendar",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The lunar Hijri calendar follows 12 lunar months each year, so its dates move through the seasons.",
+    "detail": "A year on this calendar lasts 354 or 355 days. Muslims use it to set the dates of religious festivals.",
+    "source": "https://en.wikipedia.org/wiki/Calendar",
+    "cards": [
+     {
+      "front": "Which calendar traditionally used by Muslims has 12 lunar months and drifts through the seasons?",
+      "back": "The lunar Hijri calendar"
+     },
+     {
+      "front": "Why do dates in the lunar Hijri calendar move through the seasons?",
+      "back": "Twelve lunar months are shorter than a solar year"
+     }
+    ]
+   },
+   {
+    "id": "calendar/lunisolar",
+    "title": "Lunisolar calendars",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Lunisolar calendars, such as the Hebrew calendar, use lunar months and add a month when needed to stay aligned with the seasons.",
+    "detail": "The traditional Chinese calendar also uses this approach.",
+    "source": "https://en.wikipedia.org/wiki/Calendar",
+    "cards": [
+     {
+      "front": "What kind of calendar uses lunar months but keeps them aligned with the seasons?",
+      "back": "A lunisolar calendar"
+     },
+     {
+      "front": "What does the Hebrew calendar add to keep its lunar months in step with the seasons?",
+      "back": "An extra month"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Clock",
+  "facts": [
+   {
+    "id": "clock/sundial",
+    "title": "Reading a shadow",
+    "kind": "process",
+    "importance": 2,
+    "statement": "A sundial tells local solar time by the position of a shadow on a marked surface.",
+    "detail": "Sundials were widely used in ancient times and could be built with a horizontal or vertical face.",
+    "source": "https://en.wikipedia.org/wiki/Clock",
+    "cards": [
+     {
+      "front": "What does a sundial use to show the hour?",
+      "back": "The position of a shadow"
+     }
+    ]
+   },
+   {
+    "id": "clock/pendulum",
+    "title": "Pendulum timekeeping",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The pendulum clock, usually credited to Christiaan Huygens, improved accuracy by using the regular swing of a suspended weight to keep time.",
+    "detail": "The first model was built in the 1650s. The tall case of a grandfather clock makes room for a long pendulum.",
+    "source": "https://en.wikipedia.org/wiki/Clock",
+    "cards": [
+     {
+      "front": "Who is usually credited with inventing the pendulum clock?",
+      "back": "Christiaan Huygens"
+     },
+     {
+      "front": "What repeating motion regulates a grandfather clock?",
+      "back": "The swing of a pendulum"
+     }
+    ]
+   },
+   {
+    "id": "clock/marine-chronometer",
+    "title": "Finding longitude at sea",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "John Harrison built a highly accurate marine chronometer that helped navigators determine longitude at sea.",
+    "detail": "On a 1761 trial, one of Harrison’s chronometers was off by less than five seconds after ten weeks.",
+    "source": "https://en.wikipedia.org/wiki/Clock",
+    "cards": [
+     {
+      "front": "Which coordinate did accurate marine chronometers help sailors determine?",
+      "back": "Longitude"
+     },
+     {
+      "front": "Who developed the first highly accurate marine chronometer?",
+      "back": "John Harrison"
+     }
+    ]
+   },
+   {
+    "id": "clock/quartz",
+    "title": "Quartz timekeeping",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A quartz clock keeps time by counting the steady vibrations of a quartz crystal driven by an electronic circuit.",
+    "detail": "Quartz clocks and watches became widespread because they were accurate and inexpensive to make.",
+    "source": "https://en.wikipedia.org/wiki/Clock",
+    "cards": [
+     {
+      "front": "How does a quartz clock measure elapsed time?",
+      "back": "It counts vibrations of a quartz crystal"
+     }
+    ]
+   }
+  ]
+ }
+]
