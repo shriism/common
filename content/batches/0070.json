@@ -1,0 +1,1028 @@
+[
+ {
+  "topic": "Radar",
+  "facts": [
+   {
+    "id": "radar/radio-echoes",
+    "title": "Radio echoes",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Radar locates objects by sending out radio waves and picking up their echoes.",
+    "detail": "A radar that sends pulses can measure distance by timing the round trip.",
+    "source": "https://en.wikipedia.org/wiki/Radar",
+    "cards": [
+     {
+      "front": "What kind of waves does radar send out to locate objects?",
+      "back": "Radio waves"
+     }
+    ]
+   },
+   {
+    "id": "radar/acronym",
+    "title": "Name on the screen",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Radar stands for radio detection and ranging.",
+    "detail": "The U.S. Navy coined the term in 1940.",
+    "source": "https://en.wikipedia.org/wiki/Radar",
+    "cards": [
+     {
+      "front": "What does the acronym RADAR stand for?",
+      "back": "Radio detection and ranging"
+     }
+    ]
+   },
+   {
+    "id": "radar/wartime-detection",
+    "title": "Wartime detection",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Several countries secretly developed radar before and during World War II to locate targets in the air, on land and at sea.",
+    "detail": "A British breakthrough made it possible to build relatively small units.",
+    "source": "https://en.wikipedia.org/wiki/Radar",
+    "cards": [
+     {
+      "front": "Which technology, developed in secret around World War II, spots aircraft and ships with radio waves?",
+      "back": "Radar"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Camera",
+  "facts": [
+   {
+    "id": "camera/obscura",
+    "title": "Camera obscura",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Early photography pioneers used the camera obscura in experiments that led to cameras designed for chemical photography.",
+    "detail": "Nicéphore Niépce was among the pioneers, along with Thomas Wedgwood and Henry Fox Talbot.",
+    "source": "https://en.wikipedia.org/wiki/Camera",
+    "cards": [
+     {
+      "front": "What dark box or room with a small hole was the forerunner of the camera?",
+      "back": "The camera obscura"
+     }
+    ]
+   },
+   {
+    "id": "camera/image-formation",
+    "title": "Image formation",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A camera lens focuses light to form an image on film or an electronic sensor.",
+    "detail": "The shutter determines how long light is allowed in.",
+    "source": "https://en.wikipedia.org/wiki/Camera",
+    "cards": [
+     {
+      "front": "Which part of a camera focuses light onto the sensor or film?",
+      "back": "The lens"
+     }
+    ]
+   },
+   {
+    "id": "camera/kodak-roll-film",
+    "title": "Original Kodak",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The original Kodak, introduced in 1888, exemplified the shift toward smaller, more affordable cameras made possible by roll film and dry plates.",
+    "detail": "Color photography also emerged in the latter half of the nineteenth century.",
+    "source": "https://en.wikipedia.org/wiki/Camera",
+    "cards": [
+     {
+      "front": "Which 1888 camera helped make photography small and affordable?",
+      "back": "The original Kodak"
+     }
+    ]
+   },
+   {
+    "id": "camera/digital-sensor",
+    "title": "Film and sensors",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A digital camera records images with an electronic sensor, whereas a film camera records them chemically.",
+    "detail": "Digital cameras became widespread around the turn of the twenty-first century.",
+    "source": "https://en.wikipedia.org/wiki/Camera",
+    "cards": [
+     {
+      "front": "What replaces light-sensitive film in a digital camera?",
+      "back": "An electronic sensor"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Laser",
+  "facts": [
+   {
+    "id": "laser/coherence",
+    "title": "Coherent light",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A laser emits coherent light, which can stay in a narrow beam over long distances.",
+    "detail": "That coherence also lets the beam be focused to a tiny spot for cutting materials.",
+    "source": "https://en.wikipedia.org/wiki/Laser",
+    "cards": [
+     {
+      "front": "What property of laser light helps the beam stay narrow over a long distance?",
+      "back": "Coherence"
+     }
+    ]
+   },
+   {
+    "id": "laser/acronym",
+    "title": "Meaning of LASER",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Laser stands for light amplification by stimulated emission of radiation.",
+    "detail": "In stimulated emission, a passing photon triggers the release of another photon.",
+    "source": "https://en.wikipedia.org/wiki/Laser",
+    "cards": [
+     {
+      "front": "What does LASER stand for?",
+      "back": "Light amplification by stimulated emission of radiation"
+     }
+    ]
+   },
+   {
+    "id": "laser/everyday-uses",
+    "title": "Barcodes and discs",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Lasers are used in barcode scanners and optical disc drives.",
+    "detail": "They also send data over long distances through optical fibers.",
+    "source": "https://en.wikipedia.org/wiki/Laser",
+    "cards": [
+     {
+      "front": "What type of light source is used in some barcode scanners and optical disc drives?",
+      "back": "A laser"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Lens",
+  "facts": [
+   {
+    "id": "lens/curvature",
+    "title": "Convex and concave",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An ordinary double-convex lens brings parallel rays together, while a double-concave lens spreads them apart.",
+    "detail": "A handheld magnifying glass can be made with a single convex lens.",
+    "source": "https://en.wikipedia.org/wiki/Lens",
+    "cards": [
+     {
+      "front": "What does a concave lens do to light rays?",
+      "back": "Spreads them apart"
+     },
+     {
+      "front": "Which type of lens brings light rays together, as in a magnifying glass?",
+      "back": "Convex"
+     }
+    ]
+   },
+   {
+    "id": "lens/vision",
+    "title": "Corrective glasses",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Concave lenses correct nearsightedness, and convex lenses correct farsightedness.",
+    "detail": "Nearsightedness is also called myopia, and farsightedness hyperopia.",
+    "source": "https://en.wikipedia.org/wiki/Glasses",
+    "cards": [
+     {
+      "front": "What shape of lens corrects nearsightedness?",
+      "back": "Concave"
+     },
+     {
+      "front": "What shape of lens corrects farsightedness?",
+      "back": "Convex"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Microscope",
+  "facts": [
+   {
+    "id": "microscope/two-beams",
+    "title": "Light and electron beams",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An optical microscope uses light to image a sample, while an electron microscope uses a beam of electrons and can resolve finer detail.",
+    "detail": "A transmission electron microscope uses electromagnets in place of glass lenses.",
+    "source": "https://en.wikipedia.org/wiki/Microscope",
+    "cards": [
+     {
+      "front": "Why use an electron microscope instead of a light microscope to examine a very small structure?",
+      "back": "It can resolve finer detail"
+     }
+    ]
+   },
+   {
+    "id": "microscope/leeuwenhoek",
+    "title": "Leeuwenhoek’s lens",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Antonie van Leeuwenhoek achieved up to 300-fold magnification with a single-lens microscope.",
+    "detail": "He held a tiny ball of glass between two metal plates to make the lens assembly.",
+    "source": "https://en.wikipedia.org/wiki/Microscope",
+    "cards": [
+     {
+      "front": "Which Dutchman made single-lens microscopes that magnified up to 300 times?",
+      "back": "Antonie van Leeuwenhoek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Telescope",
+  "facts": [
+   {
+    "id": "telescope/mirrors-and-lenses",
+    "title": "Mirrors and lenses",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A refracting telescope gathers light with a lens, while a reflecting telescope gathers it with a mirror.",
+    "detail": "Isaac Newton built the first practical reflector.",
+    "source": "https://en.wikipedia.org/wiki/Telescope",
+    "cards": [
+     {
+      "front": "What does a reflecting telescope use to gather and focus light?",
+      "back": "A mirror"
+     },
+     {
+      "front": "Which kind of telescope gathers light through a glass lens?",
+      "back": "A refracting telescope"
+     }
+    ]
+   },
+   {
+    "id": "telescope/galileo-observations",
+    "title": "Galileo’s telescope",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Galileo built his own version of the telescope in 1609 and used it to observe the sky.",
+    "detail": "The earliest surviving record of a telescope is a Dutch patent application from the previous year.",
+    "source": "https://en.wikipedia.org/wiki/Telescope",
+    "cards": [
+     {
+      "front": "Which scientist built his own telescope in 1609 and turned it toward the sky?",
+      "back": "Galileo"
+     }
+    ]
+   },
+   {
+    "id": "telescope/hubble-and-webb",
+    "title": "Hubble and Webb",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "The Hubble Space Telescope observes visible and ultraviolet light as well as near-infrared, while the James Webb Space Telescope is designed for infrared observations.",
+    "detail": "Webb launched from French Guiana aboard an Ariane 5 rocket.",
+    "source": "https://en.wikipedia.org/wiki/Telescope",
+    "cards": [
+     {
+      "front": "What part of the spectrum is the James Webb Space Telescope designed to observe?",
+      "back": "Infrared"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Rocket",
+  "facts": [
+   {
+    "id": "rocket/thrust",
+    "title": "Exhaust and thrust",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A rocket moves forward by ejecting exhaust backward, an example of Newton’s third law.",
+    "detail": "It carries its own propellant and can fly in a vacuum.",
+    "source": "https://en.wikipedia.org/wiki/Rocket",
+    "cards": [
+     {
+      "front": "How does a rocket produce thrust in empty space?",
+      "back": "By expelling exhaust backward"
+     },
+     {
+      "front": "Which of Newton’s laws explains the opposite forces on a rocket and its exhaust?",
+      "back": "The third law"
+     }
+    ]
+   },
+   {
+    "id": "rocket/goddard",
+    "title": "Goddard’s first rocket",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Robert H. Goddard built the first liquid-fuel rocket.",
+    "detail": "His design put the engine above the fuel tank.",
+    "source": "https://en.wikipedia.org/wiki/Rocket",
+    "cards": [
+     {
+      "front": "Who built the first liquid-fuel rocket?",
+      "back": "Robert H. Goddard"
+     }
+    ]
+   },
+   {
+    "id": "rocket/saturn-v",
+    "title": "Saturn V",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Saturn V rocket launched equipment used in the first crewed Moon landing.",
+    "detail": "Apollo followed the Mercury and Gemini crewed programs.",
+    "source": "https://en.wikipedia.org/wiki/Rocket",
+    "cards": [
+     {
+      "front": "Which giant rocket launched the first crewed Moon landing?",
+      "back": "Saturn V"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Satellite",
+  "facts": [
+   {
+    "id": "satellite/sputnik",
+    "title": "Sputnik 1",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Soviet Union launched Sputnik 1, the first artificial satellite, in 1957.",
+    "detail": "Changes in its orbit helped scientists estimate the density of the upper atmosphere.",
+    "source": "https://en.wikipedia.org/wiki/Satellite",
+    "cards": [
+     {
+      "front": "What was the first artificial satellite to orbit Earth?",
+      "back": "Sputnik 1"
+     },
+     {
+      "front": "Which country launched Sputnik 1 in 1957?",
+      "back": "The Soviet Union"
+     }
+    ]
+   },
+   {
+    "id": "satellite/geostationary",
+    "title": "Fixed in the sky",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A geostationary satellite appears to stay over the same spot on Earth.",
+    "detail": "That makes this orbit useful for observing the same area without interruption.",
+    "source": "https://en.wikipedia.org/wiki/Satellite",
+    "cards": [
+     {
+      "front": "What type of orbit keeps a satellite in the same apparent spot in the sky?",
+      "back": "Geostationary orbit"
+     }
+    ]
+   },
+   {
+    "id": "satellite/applications",
+    "title": "Signals and observations",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Artificial satellites can relay communications, provide navigation and observe Earth.",
+    "detail": "An Earth-observing satellite may carry radar or a camera, depending on its mission.",
+    "source": "https://en.wikipedia.org/wiki/Satellite",
+    "cards": [
+     {
+      "front": "What service do GPS satellites provide to people on Earth?",
+      "back": "Navigation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Space exploration",
+  "facts": [
+   {
+    "id": "space-exploration/voyager",
+    "title": "Voyager beyond the Sun",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Voyager 1 became the first human-made object to enter interstellar space in 2012.",
+    "detail": "Both Voyager probes traveled more than a hundred times the distance from Earth to the Sun.",
+    "source": "https://en.wikipedia.org/wiki/Space_exploration",
+    "cards": [
+     {
+      "front": "What spacecraft was the first to reach interstellar space?",
+      "back": "Voyager 1"
+     },
+     {
+      "front": "In what year did the first human-made object enter interstellar space?",
+      "back": "2012"
+     }
+    ]
+   },
+   {
+    "id": "space-exploration/iss",
+    "title": "International cooperation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The International Space Station was built as a major project in international space cooperation.",
+    "detail": "Assembly took place between 1998 and 2011.",
+    "source": "https://en.wikipedia.org/wiki/Space_exploration",
+    "cards": [
+     {
+      "front": "What orbiting station was assembled from 1998 to 2011 as a major international collaboration?",
+      "back": "The International Space Station"
+     }
+    ]
+   },
+   {
+    "id": "space-exploration/spacewalk",
+    "title": "First spacewalk",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Soviet cosmonaut Alexei Leonov carried out the first spacewalk in 1965.",
+    "detail": "The Soviet Union also launched the first space station, Salyut 1, in 1971.",
+    "source": "https://en.wikipedia.org/wiki/Space_exploration",
+    "cards": [
+     {
+      "front": "Who carried out the first spacewalk, in 1965?",
+      "back": "Alexei Leonov"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Spaceflight",
+  "facts": [
+   {
+    "id": "spaceflight/suborbital",
+    "title": "Suborbital flight",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A spacecraft on a suborbital flight can reach space but has too little energy to stay in orbit.",
+    "detail": "Its path takes it back into the atmosphere, often after just a few minutes.",
+    "source": "https://en.wikipedia.org/wiki/Spaceflight",
+    "cards": [
+     {
+      "front": "What is a spaceflight called when it reaches space but does not go into orbit?",
+      "back": "Suborbital"
+     }
+    ]
+   },
+   {
+    "id": "spaceflight/space-shuttle",
+    "title": "Reusable orbiter",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The U.S. Space Shuttle was the first partially reusable spacecraft to reach orbit.",
+    "detail": "Its first launch came twenty years after Yuri Gagarin’s flight.",
+    "source": "https://en.wikipedia.org/wiki/Spaceflight",
+    "cards": [
+     {
+      "front": "What was the first partially reusable spacecraft to reach orbit?",
+      "back": "The Space Shuttle"
+     }
+    ]
+   },
+   {
+    "id": "spaceflight/escape-velocity",
+    "title": "Escape velocity",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Escape velocity from Earth is about 25,000 miles per hour.",
+    "detail": "It is the speed needed to escape a body’s gravity without further thrust.",
+    "source": "https://en.wikipedia.org/wiki/Escape_velocity",
+    "cards": [
+     {
+      "front": "What is the speed needed to break free of a planet’s gravity called?",
+      "back": "Escape velocity"
+     },
+     {
+      "front": "About how fast is Earth’s escape velocity, in miles per hour?",
+      "back": "About 25,000 miles per hour"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Building",
+  "facts": [
+   {
+    "id": "building/glass-towers",
+    "title": "Glass towers",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "All-glass skyscrapers can trap heat and increase the need for air conditioning.",
+    "detail": "One benefit of all that glass is abundant natural light indoors.",
+    "source": "https://en.wikipedia.org/wiki/Building",
+    "cards": [
+     {
+      "front": "Why can an all-glass skyscraper need more air conditioning?",
+      "back": "The glass can trap heat"
+     }
+    ]
+   },
+   {
+    "id": "building/burj-khalifa",
+    "title": "The tallest building",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Burj Khalifa in Dubai is the tallest building in the world.",
+    "detail": "It is just over half a mile tall and passed Taipei 101 in 2009.",
+    "source": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "cards": [
+     {
+      "front": "What is the tallest building in the world?",
+      "back": "The Burj Khalifa"
+     },
+     {
+      "front": "In which city is the Burj Khalifa?",
+      "back": "Dubai"
+     }
+    ]
+   },
+   {
+    "id": "building/steel-frame",
+    "title": "Steel frames",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A steel frame carries the weight of a typical skyscraper, so its outer walls do not have to.",
+    "detail": "The thin outer layer hung on the frame is called a curtain wall.",
+    "source": "https://en.wikipedia.org/wiki/Skyscraper",
+    "cards": [
+     {
+      "front": "What holds up a typical skyscraper, instead of its outer walls?",
+      "back": "A steel frame"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Dam",
+  "facts": [
+   {
+    "id": "dam/reservoir",
+    "title": "Water storage",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Dams hold back water in reservoirs for purposes such as flood control and irrigation.",
+    "detail": "Stored water can also supply drinking water and help keep waterways navigable.",
+    "source": "https://en.wikipedia.org/wiki/Dam",
+    "cards": [
+     {
+      "front": "How can a dam help control floods downstream?",
+      "back": "By holding water back in a reservoir"
+     },
+     {
+      "front": "How can a reservoir behind a dam help farmers?",
+      "back": "It stores water for irrigation"
+     }
+    ]
+   },
+   {
+    "id": "dam/hoover",
+    "title": "Hoover Dam",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Hoover Dam was built on the Colorado River in the 1930s.",
+    "detail": "The structure combines a concrete arch with a gravity dam.",
+    "source": "https://en.wikipedia.org/wiki/Dam",
+    "cards": [
+     {
+      "front": "Which river did engineers dam to build Hoover Dam?",
+      "back": "Colorado River"
+     }
+    ]
+   },
+   {
+    "id": "dam/three-gorges",
+    "title": "Three Gorges Dam",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "China’s Three Gorges Dam on the Yangtze River is the world’s largest power station by capacity.",
+    "detail": "About 1.4 million people had to move when its reservoir was created.",
+    "source": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+    "cards": [
+     {
+      "front": "What is the world’s largest hydroelectric dam by power capacity?",
+      "back": "Three Gorges Dam"
+     },
+     {
+      "front": "On which river is the Three Gorges Dam?",
+      "back": "The Yangtze"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Fortification",
+  "facts": [
+   {
+    "id": "fortification/cannon-era",
+    "title": "Cannons and forts",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The arrival of cannons led to lower fortifications with more earthworks and ditches.",
+    "detail": "Earth could absorb and spread out the force of cannon fire.",
+    "source": "https://en.wikipedia.org/wiki/Fortification",
+    "cards": [
+     {
+      "front": "What weapon made the tall walls of medieval fortifications largely obsolete?",
+      "back": "Cannons"
+     }
+    ]
+   },
+   {
+    "id": "fortification/great-wall",
+    "title": "Ming reconstruction",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Most of the Great Wall of China in its present form dates to the Ming dynasty.",
+    "detail": "Construction had already begun by the Qin dynasty.",
+    "source": "https://en.wikipedia.org/wiki/Fortification",
+    "cards": [
+     {
+      "front": "Which dynasty was responsible for most of the Great Wall of China as it stands today?",
+      "back": "The Ming dynasty"
+     }
+    ]
+   },
+   {
+    "id": "fortification/maginot",
+    "title": "Maginot Line",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Maginot Line was designed to force a German invasion to detour through another country.",
+    "detail": "Belgium and Switzerland were the two possible detours named in that strategy.",
+    "source": "https://en.wikipedia.org/wiki/Fortification",
+    "cards": [
+     {
+      "front": "Which line of French forts was meant to block a German invasion before World War II?",
+      "back": "The Maginot Line"
+     }
+    ]
+   },
+   {
+    "id": "fortification/castle-residence",
+    "title": "Fortified residence",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A castle serves as a fortified residence for a monarch or noble.",
+    "detail": "It also commands a particular area for defense.",
+    "source": "https://en.wikipedia.org/wiki/Fortification",
+    "cards": [
+     {
+      "front": "What made a castle different from an ordinary fort?",
+      "back": "A lord or monarch lived there"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Infrastructure",
+  "facts": [
+   {
+    "id": "infrastructure/essential-networks",
+    "title": "Public systems",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Infrastructure includes networks that communities rely on, such as transportation, electric power, water supply and sewage treatment.",
+    "detail": "Public works definitions also include telecommunications and solid-waste disposal.",
+    "source": "https://en.wikipedia.org/wiki/Infrastructure",
+    "cards": [
+     {
+      "front": "What term groups a community’s roads, power grid and water supply together?",
+      "back": "Infrastructure"
+     }
+    ]
+   },
+   {
+    "id": "infrastructure/green-infrastructure",
+    "title": "Rainwater and green space",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Green infrastructure uses vegetation and natural processes to help manage stormwater.",
+    "detail": "The approach can also use permeable pavement to let water soak in.",
+    "source": "https://en.wikipedia.org/wiki/Infrastructure",
+    "cards": [
+     {
+      "front": "What kind of infrastructure uses trees and planted roofs to manage urban stormwater?",
+      "back": "Green infrastructure"
+     }
+    ]
+   },
+   {
+    "id": "infrastructure/interstates",
+    "title": "Interstate highways",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The U.S. Interstate Highway System was created in 1956 and is named for President Dwight D. Eisenhower.",
+    "detail": "It is nearly 49,000 miles long.",
+    "source": "https://en.wikipedia.org/wiki/Interstate_Highway_System",
+    "cards": [
+     {
+      "front": "The U.S. Interstate Highway System is named for which president?",
+      "back": "Dwight D. Eisenhower"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Civil engineering",
+  "facts": [
+   {
+    "id": "civil-engineering/public-works",
+    "title": "Public works",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Civil engineering covers the design, construction and upkeep of public works such as bridges, railways and sewer systems.",
+    "detail": "Civil engineers work in both municipal departments and private firms.",
+    "source": "https://en.wikipedia.org/wiki/Civil_engineering",
+    "cards": [
+     {
+      "front": "Which branch of engineering designs and maintains bridges and sewer systems?",
+      "back": "Civil engineering"
+     }
+    ]
+   },
+   {
+    "id": "civil-engineering/roman-works",
+    "title": "Roman public works",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Roman engineers built aqueducts and roads across their empire.",
+    "detail": "The term civil engineering was coined centuries later to distinguish civilian work from military engineering.",
+    "source": "https://en.wikipedia.org/wiki/Civil_engineering",
+    "cards": [
+     {
+      "front": "What water-carrying structures did Roman engineers build throughout the empire?",
+      "back": "Aqueducts"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Electrical engineering",
+  "facts": [
+   {
+    "id": "electrical-engineering/scope",
+    "title": "Circuits and power",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Electrical engineering designs systems that use electricity and electromagnetism, from electronic circuits to power networks.",
+    "detail": "Telegraphs and telephones helped establish it as an occupation in the nineteenth century.",
+    "source": "https://en.wikipedia.org/wiki/Electrical_engineering",
+    "cards": [
+     {
+      "front": "What branch of engineering designs the equipment in a power grid?",
+      "back": "Electrical engineering"
+     }
+    ]
+   },
+   {
+    "id": "electrical-engineering/currents",
+    "title": "War of the currents",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "George Westinghouse backed alternating current and Thomas Edison backed direct current in the American war of the currents.",
+    "detail": "Alternating current became the overall standard.",
+    "source": "https://en.wikipedia.org/wiki/Electrical_engineering",
+    "cards": [
+     {
+      "front": "Which kind of current did Edison back in the war of the currents?",
+      "back": "Direct current"
+     },
+     {
+      "front": "Which businessman competed with Edison by backing alternating current?",
+      "back": "George Westinghouse"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mechanical engineering",
+  "facts": [
+   {
+    "id": "mechanical-engineering/machine-design",
+    "title": "Designing machines",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Mechanical engineers design and analyze machines and systems such as industrial robots and heating and cooling equipment.",
+    "detail": "Computer-aided design is one of the tools they use.",
+    "source": "https://en.wikipedia.org/wiki/Mechanical_engineering",
+    "cards": [
+     {
+      "front": "What branch of engineering designs the moving machinery in an industrial robot?",
+      "back": "Mechanical engineering"
+     }
+    ]
+   },
+   {
+    "id": "mechanical-engineering/industrial-revolution",
+    "title": "Industrial origins",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mechanical engineering emerged as a distinct field in Europe during the Industrial Revolution.",
+    "detail": "Advances in physics helped develop the science of mechanical engineering in the following century.",
+    "source": "https://en.wikipedia.org/wiki/Mechanical_engineering",
+    "cards": [
+     {
+      "front": "During what period did mechanical engineering emerge as a field in Europe?",
+      "back": "The Industrial Revolution"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Waste",
+  "facts": [
+   {
+    "id": "waste/reduce-reuse-recycle",
+    "title": "Reduce, reuse, recycle",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Reducing waste, reusing products and recycling materials all help keep resources in use.",
+    "detail": "Designing products to be repaired can also extend their usefulness.",
+    "source": "https://en.wikipedia.org/wiki/Waste",
+    "cards": [
+     {
+      "front": "What are the three R’s of cutting waste?",
+      "back": "Reduce, reuse and recycle"
+     }
+    ]
+   },
+   {
+    "id": "waste/landfill-and-burning",
+    "title": "Landfill and incineration",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Landfills receive discarded waste, while incineration burns it and can recover energy.",
+    "detail": "Burning waste that contains metals can release toxic gases.",
+    "source": "https://en.wikipedia.org/wiki/Waste",
+    "cards": [
+     {
+      "front": "Which method of disposing of garbage can recover energy by burning it?",
+      "back": "Incineration"
+     }
+    ]
+   },
+   {
+    "id": "waste/e-waste",
+    "title": "Discarded electronics",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Discarded computers, cell phones and other electronics are known as e-waste.",
+    "detail": "Some e-waste winds up in landfills even though recyclers accept discarded electronics.",
+    "source": "https://en.wikipedia.org/wiki/Waste",
+    "cards": [
+     {
+      "front": "What category of waste includes discarded computers and cell phones?",
+      "back": "E-waste"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Electric motor",
+  "facts": [
+   {
+    "id": "electric-motor/motor-and-generator",
+    "title": "Motor and generator",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An electric motor turns electrical energy into motion, while a generator turns motion into electrical energy.",
+    "detail": "Regenerative braking uses a vehicle’s motor as a generator to recover energy.",
+    "source": "https://en.wikipedia.org/wiki/Electric_motor",
+    "cards": [
+     {
+      "front": "What form of energy does an electric motor use to produce motion?",
+      "back": "Electrical energy"
+     },
+     {
+      "front": "What machine turns mechanical motion into electrical energy?",
+      "back": "A generator"
+     }
+    ]
+   },
+   {
+    "id": "electric-motor/faraday-rotation",
+    "title": "Faraday’s demonstration",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Michael Faraday demonstrated electromagnetic rotation in 1821, an early step toward the electric motor.",
+    "detail": "A current through a hanging wire made it circle a magnet.",
+    "source": "https://en.wikipedia.org/wiki/Electric_motor",
+    "cards": [
+     {
+      "front": "Who demonstrated electromagnetic rotation with a wire and a magnet in 1821?",
+      "back": "Michael Faraday"
+     }
+    ]
+   },
+   {
+    "id": "electric-motor/fans-and-pumps",
+    "title": "Everyday motor uses",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Electric motors drive equipment such as fans, pumps and power tools.",
+    "detail": "They come in sizes small enough for electric watches.",
+    "source": "https://en.wikipedia.org/wiki/Electric_motor",
+    "cards": [
+     {
+      "front": "What kind of machine makes fans, pumps and power tools move?",
+      "back": "An electric motor"
+     }
+    ]
+   },
+   {
+    "id": "electric-motor/rotor-stator",
+    "title": "Rotor and stator",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "The rotor is the moving part of an electric motor and the stator is the stationary part.",
+    "detail": "The rotor delivers the motor’s mechanical power.",
+    "source": "https://en.wikipedia.org/wiki/Electric_motor",
+    "cards": [
+     {
+      "front": "What is the moving part of an electric motor called?",
+      "back": "The rotor"
+     },
+     {
+      "front": "What is the fixed part of an electric motor called?",
+      "back": "The stator"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Engine",
+  "facts": [
+   {
+    "id": "engine/combustion",
+    "title": "Where fuel burns",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In an internal combustion engine, the gases from burning fuel directly drive a piston or turbine, while in an external combustion engine, burning fuel heats a separate fluid.",
+    "detail": "Steam can be the working fluid in an external combustion engine.",
+    "source": "https://en.wikipedia.org/wiki/Engine",
+    "cards": [
+     {
+      "front": "In what type of engine do the gases from burning fuel push directly on the pistons?",
+      "back": "An internal combustion engine"
+     },
+     {
+      "front": "What kind of engine transfers heat from burning fuel to a separate working fluid?",
+      "back": "An external combustion engine"
+     }
+    ]
+   },
+   {
+    "id": "engine/otto-cycle",
+    "title": "Four strokes",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The four strokes of a typical gasoline car engine are intake, compression, power and exhaust.",
+    "detail": "This pattern is known as the Otto cycle.",
+    "source": "https://en.wikipedia.org/wiki/Four-stroke_engine",
+    "cards": [
+     {
+      "front": "What are the four strokes of a typical gasoline car engine?",
+      "back": "Intake, compression, power and exhaust"
+     }
+    ]
+   },
+   {
+    "id": "engine/diesel-use",
+    "title": "Diesel in heavy vehicles",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Trucks and buses commonly use diesel engines, which are more thermally efficient than the gasoline engines traditionally used in light cars.",
+    "detail": "Turbocharged diesels have also been used in smaller cars, especially outside the United States.",
+    "source": "https://en.wikipedia.org/wiki/Engine",
+    "cards": [
+     {
+      "front": "Which type of engine is most common in large trucks and buses?",
+      "back": "Diesel"
+     }
+    ]
+   }
+  ]
+ }
+]
