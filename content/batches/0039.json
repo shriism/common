@@ -1,0 +1,662 @@
+[
+ {
+  "topic": "Macroeconomics",
+  "facts": [
+   {
+    "id": "macroeconomics/keynes-and-demand",
+    "title": "Keynes and demand",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "John Maynard Keynes argued during the Great Depression that weak spending across the economy could keep output and employment low.",
+    "detail": "His 1936 book The General Theory of Employment, Interest and Money helped establish macroeconomics as a distinct field.",
+    "source": "https://en.wikipedia.org/wiki/Macroeconomics",
+    "cards": [
+     {
+      "front": "Which economist argued during the Great Depression that weak demand could keep workers out of jobs?",
+      "back": "John Maynard Keynes"
+     },
+     {
+      "front": "What did Keynes argue could keep employment low during an economic slump?",
+      "back": "Weak demand across the economy"
+     }
+    ]
+   },
+   {
+    "id": "macroeconomics/automatic-stabilizers",
+    "title": "Automatic stabilizers",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Automatic stabilizers soften a downturn through changes such as rising unemployment benefit payments and falling tax receipts under existing rules.",
+    "detail": "Because these changes occur under policies already in place, they kick in without waiting for lawmakers to pass a new stimulus package.",
+    "source": "https://en.wikipedia.org/wiki/Macroeconomics",
+    "cards": [
+     {
+      "front": "What is the term for built-in policies that cushion a downturn, such as unemployment payouts rising as people lose jobs?",
+      "back": "Automatic stabilizers"
+     },
+     {
+      "front": "How do tax receipts typically change as automatic stabilizers kick in during a downturn?",
+      "back": "They fall"
+     }
+    ]
+   },
+   {
+    "id": "macroeconomics/quantitative-easing",
+    "title": "Quantitative easing",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In quantitative easing, a central bank buys bonds or other financial assets to support the economy when short-term interest rates are already near zero.",
+    "detail": "Buying assets such as corporate bonds as well as government bonds can help lower interest rates across a wider range of investments.",
+    "source": "https://en.wikipedia.org/wiki/Macroeconomics",
+    "cards": [
+     {
+      "front": "What is the name for large-scale central bank asset purchases used when policy rates are already near zero?",
+      "back": "Quantitative easing"
+     },
+     {
+      "front": "What does a central bank do in quantitative easing to push longer-term borrowing costs down?",
+      "back": "Buys bonds or other financial assets"
+     }
+    ]
+   },
+   {
+    "id": "macroeconomics/frictional-unemployment",
+    "title": "Frictional unemployment",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Frictional unemployment occurs because it takes time for people looking for work and employers with vacancies to find a match.",
+    "detail": "Workers differ in the skills they bring, and employers and applicants may know little about each other at the start of a search.",
+    "source": "https://en.wikipedia.org/wiki/Macroeconomics",
+    "cards": [
+     {
+      "front": "A worker is between jobs while looking for the right opening. What kind of unemployment is that?",
+      "back": "Frictional unemployment"
+     },
+     {
+      "front": "Why might a nurse looking for a new job face frictional unemployment even when hospitals are hiring?",
+      "back": "It takes time to find a match"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Microeconomics",
+  "facts": [
+   {
+    "id": "microeconomics/opportunity-cost",
+    "title": "Opportunity cost",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The opportunity cost of a choice is the value of the best alternative you give up.",
+    "detail": "Choosing waffles over chocolate costs you the enjoyment of chocolate if that was your next-best choice.",
+    "source": "https://en.wikipedia.org/wiki/Microeconomics",
+    "cards": [
+     {
+      "front": "You take a day off and your next-best option was a paid shift. What is your opportunity cost?",
+      "back": "The pay you would have earned"
+     },
+     {
+      "front": "You choose waffles over your next-best option, chocolate. What is the value of the chocolate you give up called?",
+      "back": "Opportunity cost"
+     }
+    ]
+   },
+   {
+    "id": "microeconomics/oligopoly",
+    "title": "Oligopoly",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In an oligopoly, a small number of companies dominate a market.",
+    "detail": "A few large rivals may compete fiercely or try to coordinate to limit competition.",
+    "source": "https://en.wikipedia.org/wiki/Microeconomics",
+    "cards": [
+     {
+      "front": "What kind of market is the cola business when a few companies like Coke and Pepsi dominate?",
+      "back": "An oligopoly"
+     }
+    ]
+   },
+   {
+    "id": "microeconomics/monopsony",
+    "title": "Monopsony",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A monopsony is a market with many sellers and only one buyer.",
+    "detail": "In the classic example, an isolated mining town has only one employer, giving that company leverage to keep wages low.",
+    "source": "https://en.wikipedia.org/wiki/Microeconomics",
+    "cards": [
+     {
+      "front": "What kind of market for labor exists in an isolated town with just one employer?",
+      "back": "A monopsony"
+     },
+     {
+      "front": "If many growers can sell their crop to only one processor, what gives the processor monopsony power?",
+      "back": "It is the only buyer"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Management",
+  "facts": [
+   {
+    "id": "management/board-and-ceo",
+    "title": "Board and CEO",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A corporate board sets broad strategy and can hire or fire the CEO, who puts company policy into practice.",
+    "detail": "Directors typically stay out of daily operations. Major decisions, such as acquisitions, can go to the board.",
+    "source": "https://en.wikipedia.org/wiki/Management",
+    "cards": [
+     {
+      "front": "Who typically has the authority to hire and fire a corporation’s CEO?",
+      "back": "The board of directors"
+     },
+     {
+      "front": "Who puts broad company policy into practice under the board’s oversight?",
+      "back": "The CEO"
+     }
+    ]
+   },
+   {
+    "id": "management/drucker-and-gm",
+    "title": "Drucker at General Motors",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Peter Drucker’s early management book Concept of the Corporation grew out of a study of General Motors commissioned by Alfred Sloan.",
+    "detail": "Sloan chaired General Motors. Drucker published the book in 1946.",
+    "source": "https://en.wikipedia.org/wiki/Management",
+    "cards": [
+     {
+      "front": "Which management writer turned an Alfred Sloan–commissioned study into Concept of the Corporation?",
+      "back": "Peter Drucker"
+     },
+     {
+      "front": "Which company did Peter Drucker study for Concept of the Corporation?",
+      "back": "General Motors"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Marketing",
+  "facts": [
+   {
+    "id": "marketing/four-ps",
+    "title": "The four Ps",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The four Ps of marketing are product, price, place, and promotion.",
+    "detail": "E. Jerome McCarthy presented the modern framework in 1960, and Philip Kotler helped popularize it.",
+    "source": "https://en.wikipedia.org/wiki/Marketing",
+    "cards": [
+     {
+      "front": "What are the four Ps of marketing?",
+      "back": "Product, price, place, and promotion"
+     },
+     {
+      "front": "In the four Ps, which P covers the choice of stores or websites through which a product is sold?",
+      "back": "Place"
+     }
+    ]
+   },
+   {
+    "id": "marketing/business-and-consumer-audiences",
+    "title": "Business and consumer audiences",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Business-to-business marketing targets organizations, while business-to-consumer marketing targets individual shoppers.",
+    "detail": "A business customer may use a purchase to make something else, as when Mattel buys plastic to make toys.",
+    "source": "https://en.wikipedia.org/wiki/Marketing",
+    "cards": [
+     {
+      "front": "What marketing abbreviation describes a printer maker pitching office printers to schools?",
+      "back": "B2B"
+     },
+     {
+      "front": "In B2C marketing, who is the intended buyer?",
+      "back": "An individual consumer"
+     }
+    ]
+   },
+   {
+    "id": "marketing/market-segmentation",
+    "title": "Market segmentation",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Market segmentation divides potential customers into groups with shared traits, needs, or buying habits.",
+    "detail": "A company can use those groups to decide which buyers to serve with a limited budget.",
+    "source": "https://en.wikipedia.org/wiki/Marketing",
+    "cards": [
+     {
+      "front": "What is the marketing term for dividing potential buyers into age groups to plan how to reach them?",
+      "back": "Market segmentation"
+     },
+     {
+      "front": "Why might a marketer who uses segmentation group loyal shoppers separately from frequent brand switchers?",
+      "back": "To tailor outreach to each group"
+     }
+    ]
+   },
+   {
+    "id": "marketing/got-milk",
+    "title": "Got Milk?",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Got Milk? campaign promoted a whole product category, milk, on behalf of the industry.",
+    "detail": "It illustrates how trade groups can advertise a type of food collectively, giving suppliers a way to promote their category together.",
+    "source": "https://en.wikipedia.org/wiki/Marketing",
+    "cards": [
+     {
+      "front": "Which campaign advertised milk as a category?",
+      "back": "Got Milk?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mining",
+  "facts": [
+   {
+    "id": "mining/surface-and-underground",
+    "title": "Surface and underground methods",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Surface mines remove material from above a deposit, while underground mines reach it through shafts or tunnels.",
+    "detail": "Open-pit mining is a surface method. Utah’s Bingham Canyon Mine is an open pit roughly 4,000 feet deep.",
+    "source": "https://en.wikipedia.org/wiki/Mining",
+    "cards": [
+     {
+      "front": "How does a surface mine get to a buried deposit?",
+      "back": "It removes the material above it"
+     },
+     {
+      "front": "A mine reaches ore through shafts and tunnels. What broad method does it use?",
+      "back": "Underground mining"
+     }
+    ]
+   },
+   {
+    "id": "mining/tailings",
+    "title": "Tailings",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Tailings are the waste left after a mill processes ore to recover valuable minerals.",
+    "detail": "The waste is often stored as a muddy mixture behind dams. In the Marcopper disaster, millions of tons spilled into a river.",
+    "source": "https://en.wikipedia.org/wiki/Mining",
+    "cards": [
+     {
+      "front": "What are the leftovers from processing ore at a mine called?",
+      "back": "Tailings"
+     }
+    ]
+   },
+   {
+    "id": "mining/acid-mine-drainage",
+    "title": "Acid mine drainage",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Acid mine drainage forms when sulfide minerals react with air and water, creating acidic runoff that can carry toxic metals.",
+    "detail": "Abandoned mines can keep releasing contaminated water for decades after extraction stops.",
+    "source": "https://en.wikipedia.org/wiki/Mining",
+    "cards": [
+     {
+      "front": "What happens when exposed sulfide minerals at a mine react with air and water?",
+      "back": "They produce acidic runoff"
+     },
+     {
+      "front": "What is the term for acidic, often metal-laden runoff from mines?",
+      "back": "Acid mine drainage"
+     }
+    ]
+   },
+   {
+    "id": "mining/federal-land",
+    "title": "Federal mining lands",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The U.S. General Mining Act of 1872 encouraged mineral extraction on federal lands.",
+    "detail": "Mineral rushes such as the California Gold Rush helped drive U.S. expansion toward the Pacific.",
+    "source": "https://en.wikipedia.org/wiki/Mining",
+    "cards": [
+     {
+      "front": "Which 1872 law encouraged mining on U.S. federal lands?",
+      "back": "The General Mining Act"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Money",
+  "facts": [
+   {
+    "id": "money/fiat-money",
+    "title": "Fiat currency",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Fiat money, such as today’s U.S. dollar, is government-issued currency with no promise of redemption for a commodity like gold.",
+    "detail": "Older representative notes could be exchanged for the gold or silver they stood for.",
+    "source": "https://en.wikipedia.org/wiki/Money",
+    "cards": [
+     {
+      "front": "What kind of money is today’s U.S. dollar, which carries no promise of redemption in gold?",
+      "back": "Fiat money"
+     },
+     {
+      "front": "What separates fiat currency from paper certificates redeemable for silver?",
+      "back": "Fiat currency promises no commodity redemption"
+     }
+    ]
+   },
+   {
+    "id": "money/bretton-woods",
+    "title": "Bretton Woods",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Under Bretton Woods, most countries pegged their currencies to the U.S. dollar, which was itself tied to gold.",
+    "detail": "The postwar system began to unravel after the United States stopped converting dollars to gold in 1971.",
+    "source": "https://en.wikipedia.org/wiki/Money",
+    "cards": [
+     {
+      "front": "What postwar monetary system linked other currencies to the dollar and the dollar to gold?",
+      "back": "Bretton Woods"
+     },
+     {
+      "front": "What was the anchor currency under Bretton Woods?",
+      "back": "The U.S. dollar"
+     }
+    ]
+   },
+   {
+    "id": "money/bank-loans-create-deposits",
+    "title": "Loans create deposits",
+    "kind": "process",
+    "importance": 2,
+    "statement": "When a commercial bank makes a loan, it creates bank money by crediting the borrower with a spendable deposit.",
+    "detail": "These balances exist on bank ledgers and can be used for cashless payments.",
+    "source": "https://en.wikipedia.org/wiki/Money",
+    "cards": [
+     {
+      "front": "How can a commercial bank create spendable money when it lends?",
+      "back": "By crediting the borrower’s deposit account"
+     }
+    ]
+   },
+   {
+    "id": "money/song-paper-money",
+    "title": "Early paper currency",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first paper money appeared in China under the Song dynasty.",
+    "detail": "The notes, called jiaozi, grew out of earlier promises to pay and circulated alongside coins.",
+    "source": "https://en.wikipedia.org/wiki/Money",
+    "cards": [
+     {
+      "front": "Where did the first paper money circulate?",
+      "back": "Song dynasty China"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Retail",
+  "facts": [
+   {
+    "id": "retail/wholesale-and-retail",
+    "title": "Wholesale and retail",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Retailers sell to the people who will use a product, while wholesalers mainly sell to organizations that resell it or use it in their operations.",
+    "detail": "Retailers often buy in bulk from a manufacturer or wholesaler, then sell to shoppers in smaller quantities.",
+    "source": "https://en.wikipedia.org/wiki/Retail",
+    "cards": [
+     {
+      "front": "A distributor sells goods in bulk to stores that will resell them. What kind of trade is that?",
+      "back": "Wholesale"
+     },
+     {
+      "front": "Who is the main customer in retail trade?",
+      "back": "The end consumer"
+     }
+    ]
+   },
+   {
+    "id": "retail/wedgwood-promotions",
+    "title": "Wedgwood’s sales offers",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "The 18th-century English potter Josiah Wedgwood sold his wares with offers such as a money-back guarantee and buy one, get one free.",
+    "detail": "Both offers were meant to entice buyers, one by reducing the risk of a purchase and the other by adding an extra item.",
+    "source": "https://en.wikipedia.org/wiki/Retail",
+    "cards": [
+     {
+      "front": "Which 18th-century English potter sold his wares with money-back guarantees and buy-one-get-one-free offers?",
+      "back": "Josiah Wedgwood"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Service (economics)",
+  "facts": [
+   {
+    "id": "service-economics/unused-capacity",
+    "title": "Unused capacity",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Unused service capacity is perishable: an empty seat on a plane that has departed cannot be saved and sold later.",
+    "detail": "A hairdresser also loses the chance to sell a particular time slot once it passes unused.",
+    "source": "https://en.wikipedia.org/wiki/Service_(economics)",
+    "cards": [
+     {
+      "front": "What feature of services is illustrated by an airplane seat going unsold once the flight leaves?",
+      "back": "Perishability"
+     },
+     {
+      "front": "Why is an unsold haircut appointment different from an unsold bottle of shampoo?",
+      "back": "The missed appointment can’t be stored and sold later"
+     }
+    ]
+   },
+   {
+    "id": "service-economics/public-services",
+    "title": "Public services",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Public services such as public libraries and elementary schools are paid for by the community as a whole.",
+    "detail": "The community that pays for a service can be a whole country or a smaller region.",
+    "source": "https://en.wikipedia.org/wiki/Service_(economics)",
+    "cards": [
+     {
+      "front": "Who pays for a public library in economic terms?",
+      "back": "The community as a whole"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Tax",
+  "facts": [
+   {
+    "id": "tax/progressive-and-regressive",
+    "title": "Progressive and regressive taxes",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A progressive tax takes a rising share of income as income grows, while a regressive tax takes a falling share.",
+    "detail": "A fixed charge per person is regressive relative to income because the same dollar amount takes a bigger bite from a smaller income.",
+    "source": "https://en.wikipedia.org/wiki/Tax",
+    "cards": [
+     {
+      "front": "How does the share of income paid change as income rises under a progressive tax?",
+      "back": "It rises"
+     },
+     {
+      "front": "What term describes a tax that takes a smaller share of income as income rises?",
+      "back": "Regressive"
+     }
+    ]
+   },
+   {
+    "id": "tax/tax-incidence",
+    "title": "Tax incidence",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Tax incidence describes who ultimately bears a tax, which can differ from who has to send the payment to the government.",
+    "detail": "For example, a tax collected from a business can fall partly on customers if prices rise.",
+    "source": "https://en.wikipedia.org/wiki/Tax",
+    "cards": [
+     {
+      "front": "How can customers end up bearing part of a tax that a seller sends to the government?",
+      "back": "The seller can raise prices"
+     },
+     {
+      "front": "What do economists call the distribution of a tax’s actual burden?",
+      "back": "Tax incidence"
+     }
+    ]
+   },
+   {
+    "id": "tax/excise-tax",
+    "title": "Excise taxes",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "An excise tax is a charge on a particular product, such as beer or tobacco, often levied during production or distribution.",
+    "detail": "England’s Parliament introduced excises in the 1640s, initially taxing products including beer, cider, wine, and tobacco.",
+    "source": "https://en.wikipedia.org/wiki/Tax",
+    "cards": [
+     {
+      "front": "What kind of tax singles out products like beer or tobacco?",
+      "back": "An excise tax"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Trade union",
+  "facts": [
+   {
+    "id": "trade-union/collective-bargaining",
+    "title": "Collective bargaining",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In collective bargaining, union representatives negotiate pay, hours, and other job terms with an employer on behalf of workers.",
+    "detail": "The resulting labor contract is called a collective bargaining agreement.",
+    "source": "https://en.wikipedia.org/wiki/Trade_union",
+    "cards": [
+     {
+      "front": "What is it called when a union negotiates wages and schedules for a group of workers?",
+      "back": "Collective bargaining"
+     }
+    ]
+   },
+   {
+    "id": "trade-union/taft-hartley",
+    "title": "Taft–Hartley Act",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The U.S. Taft–Hartley Act of 1947 outlawed the closed shop, where employers could hire only people who already belonged to a union.",
+    "detail": "Historically, a union shop could hire someone outside the union and require them to join after being hired.",
+    "source": "https://en.wikipedia.org/wiki/Trade_union",
+    "cards": [
+     {
+      "front": "Which 1947 federal law outlawed the closed shop?",
+      "back": "Taft–Hartley Act"
+     },
+     {
+      "front": "In a closed shop, when did workers have to be union members?",
+      "back": "Before they could be hired"
+     }
+    ]
+   },
+   {
+    "id": "trade-union/knights-of-labor",
+    "title": "Knights of Labor",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Knights of Labor, founded in 1869, became the first effective nationwide labor organization in the United States.",
+    "detail": "It began to grow after 1880. A separate federation of unions took the name American Federation of Labor in 1886.",
+    "source": "https://en.wikipedia.org/wiki/Trade_union",
+    "cards": [
+     {
+      "front": "Which U.S. labor organization founded in 1869 became the first effective one with nationwide reach?",
+      "back": "Knights of Labor"
+     }
+    ]
+   },
+   {
+    "id": "trade-union/solidarity",
+    "title": "Poland’s Solidarity",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Poland’s Solidarity emerged as a labor union and an anti-communist movement.",
+    "detail": "The union movement also drew on religious and nationalist traditions.",
+    "source": "https://en.wikipedia.org/wiki/Trade_union",
+    "cards": [
+     {
+      "front": "Which Polish labor union emerged as an anti-communist movement?",
+      "back": "Solidarity"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Work (human activity)",
+  "facts": [
+   {
+    "id": "work-human-activity/unpaid-work",
+    "title": "Unpaid work",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Unpaid work includes productive activities such as raising children, doing household chores, and volunteering, even when those activities go uncounted in economic analyses.",
+    "detail": "Work done inside the home can be hard for governments to see and account for in policy.",
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "cards": [
+     {
+      "front": "What kind of labor can economic analyses overlook even though it includes raising your own children and volunteering?",
+      "back": "Unpaid work"
+     }
+    ]
+   },
+   {
+    "id": "work-human-activity/journeyman",
+    "title": "Apprentice to journeyman",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In the traditional skilled-trade progression, a worker goes from apprentice to journeyman to master craftsperson.",
+    "detail": "Versions of this progression have existed in many cultures as a way of ranking skill and experience.",
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "cards": [
+     {
+      "front": "In a traditional skilled trade, what rank comes between apprentice and master?",
+      "back": "Journeyman"
+     }
+    ]
+   },
+   {
+    "id": "work-human-activity/serfdom",
+    "title": "Serfdom and mobility",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Under serfdom, peasants were bound to a piece of land under a landholder’s authority.",
+    "detail": "Serfs had more rights than enslaved people, but could need the landholder’s permission even to travel away from the holding.",
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "cards": [
+     {
+      "front": "Under what labor system were peasants bound to a particular piece of land under a landholder?",
+      "back": "Serfdom"
+     }
+    ]
+   }
+  ]
+ }
+]
