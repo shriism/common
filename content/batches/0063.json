@@ -117,6 +117,29 @@
      {
       "front": "Which river carved the Grand Canyon?",
       "back": "The Colorado River"
+     },
+     {
+      "front": "About how deep is the Grand Canyon at its deepest?",
+      "back": "More than a mile"
+     }
+    ]
+   },
+   {
+    "id": "erosion/downstream-sediment",
+    "title": "Downstream sediment",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Soil washed off land can build up as sediment in streams and overload bodies of water with nutrients, a process called eutrophication.",
+    "detail": "Eroded sediment can also damage roads and houses.",
+    "source": "https://en.wikipedia.org/wiki/Erosion",
+    "cards": [
+     {
+      "front": "What material builds up in streams downstream from eroding land?",
+      "back": "Sediment"
+     },
+     {
+      "front": "What is it called when nutrients carried by eroded soil enrich a body of water enough to disrupt it?",
+      "back": "Eutrophication"
      }
     ]
    }
@@ -137,6 +160,10 @@
      {
       "front": "What kind of flood can surge through a normally dry channel soon after an intense thunderstorm?",
       "back": "A flash flood"
+     },
+     {
+      "front": "Besides heavy rain, what human-made failure can cause a flash flood?",
+      "back": "A dam breaking"
      }
     ]
    },
@@ -152,6 +179,10 @@
      {
       "front": "What are the low areas beside rivers that can go underwater when the channel overflows called?",
       "back": "Floodplains"
+     },
+     {
+      "front": "Why have people long farmed on floodplains despite the danger?",
+      "back": "The land is flat and fertile"
      }
     ]
    },
@@ -167,6 +198,21 @@
      {
       "front": "What raised banks are built along rivers to hold back floods?",
       "back": "Levees"
+     }
+    ]
+   },
+   {
+    "id": "flood/hundred-year-flood",
+    "title": "The 100-year flood",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "A 100-year flood is a flood of a size that has about a 1% chance of occurring or being exceeded in any given year.",
+    "detail": "Over a full century, the chance of a flood that size or larger is about 63%.",
+    "source": "https://en.wikipedia.org/wiki/Flood",
+    "cards": [
+     {
+      "front": "In any one year, what is the chance of a 100-year flood or worse?",
+      "back": "About 1%"
      }
     ]
    }
@@ -300,6 +346,25 @@
       "back": "Their speed changes"
      }
     ]
+   },
+   {
+    "id": "internal-structure-of-earth/crust-types",
+    "title": "Oceanic and continental crust",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Oceanic crust is thinner and denser than continental crust.",
+    "detail": "Oceanic crust is rich in iron and magnesium minerals, while continental crust is rich in elements that form feldspar and quartz.",
+    "source": "https://en.wikipedia.org/wiki/Internal_structure_of_Earth",
+    "cards": [
+     {
+      "front": "Which type of Earth’s crust is thinner?",
+      "back": "Oceanic crust"
+     },
+     {
+      "front": "Which type of Earth’s crust is denser?",
+      "back": "Oceanic crust"
+     }
+    ]
    }
   ]
  },
@@ -333,6 +398,10 @@
      {
       "front": "What causes thunder?",
       "back": "Lightning rapidly heating the air"
+     },
+     {
+      "front": "About how hot can lightning make the surrounding air, in degrees Fahrenheit?",
+      "back": "About 50,000 °F"
      }
     ]
    },
@@ -363,6 +432,21 @@
      {
       "front": "Where does a lightning rod safely channel the electrical discharge?",
       "back": "Into the ground"
+     }
+    ]
+   },
+   {
+    "id": "lightning/heat-lightning",
+    "title": "Heat lightning",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Heat lightning is a far-off lightning flash that can be seen from a place where the thunder is too distant to hear.",
+    "detail": "Lightning can also occur outside thunderstorms, including during volcanic eruptions.",
+    "source": "https://en.wikipedia.org/wiki/Lightning",
+    "cards": [
+     {
+      "front": "What is distant lightning whose thunder is too far away to hear called?",
+      "back": "Heat lightning"
      }
     ]
    }
@@ -419,6 +503,25 @@
       "back": "Talc is the softest and diamond the hardest"
      }
     ]
+   },
+   {
+    "id": "mineral/mineraloids",
+    "title": "Opal and obsidian",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Opal and obsidian are called mineraloids because they lack the definite crystal structure of minerals.",
+    "detail": "Crystal structure can distinguish substances with the same composition, such as quartz and stishovite, both made of silicon dioxide.",
+    "source": "https://en.wikipedia.org/wiki/Mineral",
+    "cards": [
+     {
+      "front": "What are naturally occurring solids such as obsidian that lack a definite crystal structure called?",
+      "back": "Mineraloids"
+     },
+     {
+      "front": "What property of a mineral is missing in opal?",
+      "back": "A definite crystal structure"
+     }
+    ]
    }
   ]
  },
@@ -445,13 +548,43 @@
     "title": "The Bhola cyclone",
     "kind": "fact",
     "importance": 1,
-    "statement": "The Bhola cyclone of 1970 was an exceptionally deadly tropical cyclone.",
-    "detail": "The Great Hurricane of 1780 was a separate disaster in the Atlantic that devastated several Caribbean islands.",
+    "statement": "The Bhola cyclone of 1970, which struck what is now Bangladesh, was the deadliest tropical cyclone on record.",
+    "detail": "It killed at least 300,000 people.",
+    "source": "https://en.wikipedia.org/wiki/1970_Bhola_cyclone",
+    "cards": [
+     {
+      "front": "What 1970 cyclone was the deadliest ever recorded, striking what is now Bangladesh?",
+      "back": "The Bhola cyclone"
+     }
+    ]
+   },
+   {
+    "id": "natural-disaster/katrina",
+    "title": "Hurricane Katrina",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Hurricane Katrina devastated the U.S. Gulf Coast in 2005 and flooded most of New Orleans.",
+    "detail": "The city’s levees failed.",
+    "source": "https://en.wikipedia.org/wiki/Hurricane_Katrina",
+    "cards": [
+     {
+      "front": "Which 2005 hurricane flooded most of New Orleans?",
+      "back": "Hurricane Katrina"
+     }
+    ]
+   },
+   {
+    "id": "natural-disaster/hazard-cascades",
+    "title": "Hazards that compound",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Hazards can set off others, as when a wildfire raises the risk of landslides or pumping groundwater causes the land above it to sink.",
+    "detail": "One review found 90 possible interactions among 21 different natural hazards.",
     "source": "https://en.wikipedia.org/wiki/Natural_disaster",
     "cards": [
      {
-      "front": "What was the name of the exceptionally deadly tropical cyclone of 1970?",
-      "back": "Bhola"
+      "front": "What hazard becomes more likely on hillsides after a wildfire?",
+      "back": "Landslides"
      }
     ]
    }
@@ -487,6 +620,25 @@
      {
       "front": "What term describes the pattern in which a boom in resource extraction contributes to inequality and underdevelopment?",
       "back": "The resource curse"
+     },
+     {
+      "front": "What broad rise in prices can hurt other industries during a resource extraction boom?",
+      "back": "Inflation"
+     }
+    ]
+   },
+   {
+    "id": "natural-resource/circular-economy",
+    "title": "Circular economy",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A circular economy aims to reduce extraction of new resources by reusing and recycling materials and relying more on sustainably managed renewables.",
+    "detail": "Sustainable extraction is also a goal in international development, where resource extraction raises concerns about environmental damage and human rights violations.",
+    "source": "https://en.wikipedia.org/wiki/Natural_resource",
+    "cards": [
+     {
+      "front": "What is an economy called when it reuses and recycles materials instead of throwing them away?",
+      "back": "A circular economy"
      }
     ]
    }
@@ -522,6 +674,10 @@
      {
       "front": "What kind of tectonic collision built the Himalayas?",
       "back": "Continent against continent"
+     },
+     {
+      "front": "Which European mountains, home to Mont Blanc, formed where continents collided?",
+      "back": "The Alps"
      }
     ]
    },
@@ -537,6 +693,21 @@
      {
       "front": "What process is widening the ocean basin at the Mid-Atlantic Ridge?",
       "back": "Seafloor spreading"
+     }
+    ]
+   },
+   {
+    "id": "plate-tectonics/asthenosphere",
+    "title": "The layer beneath plates",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Rigid tectonic plates move over the hotter asthenosphere, a layer beneath them that can flow slowly.",
+    "detail": "The asthenosphere can transfer heat by convection.",
+    "source": "https://en.wikipedia.org/wiki/Plate_tectonics",
+    "cards": [
+     {
+      "front": "What layer lies beneath Earth’s rigid tectonic plates?",
+      "back": "The asthenosphere"
      }
     ]
    }
@@ -604,8 +775,27 @@
     "source": "https://en.wikipedia.org/wiki/Rain",
     "cards": [
      {
-      "front": "Which town in India is famous as one of the wettest places on Earth?",
+      "front": "Which town in India once recorded about 905 inches of rain in a single year?",
       "back": "Cherrapunji"
+     }
+    ]
+   },
+   {
+    "id": "rain/freezing-rain",
+    "title": "Freezing rain",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Freezing rain can form when frozen precipitation melts in warm air aloft and falls as liquid through a shallow layer of below-freezing air near the ground.",
+    "detail": "It freezes when it lands on below-freezing surfaces.",
+    "source": "https://en.wikipedia.org/wiki/Rain",
+    "cards": [
+     {
+      "front": "What happens to falling snow or ice in the warm layer above the ground during a freezing-rain event?",
+      "back": "It melts"
+     },
+     {
+      "front": "Where is the layer of below-freezing air that gives rise to freezing rain?",
+      "back": "Near the ground"
      }
     ]
    }

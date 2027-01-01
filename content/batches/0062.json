@@ -176,6 +176,10 @@
      {
       "front": "What three kinds of well-being are in the World Health Organization’s 1948 definition of health?",
       "back": "Physical, mental and social"
+     },
+     {
+      "front": "What organization adopted a definition of health in 1948 that went beyond the absence of disease?",
+      "back": "World Health Organization"
      }
     ]
    },
@@ -206,6 +210,29 @@
      {
       "front": "Falling death rates in which age group drove much of the 20th century’s rise in life expectancy?",
       "back": "Infants and children"
+     },
+     {
+      "front": "About how many years has U.S. life expectancy risen since 1900?",
+      "back": "About 30"
+     }
+    ]
+   },
+   {
+    "id": "health/osha-and-niosh",
+    "title": "Workplace health agencies",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "In the United States, OSHA handles workplace safety and health regulation, while NIOSH researches workplace hazards.",
+    "detail": "The United Kingdom has its own workplace health and safety body, the Health and Safety Executive.",
+    "source": "https://en.wikipedia.org/wiki/Health",
+    "cards": [
+     {
+      "front": "Which U.S. agency handles workplace safety and health regulation?",
+      "back": "OSHA"
+     },
+     {
+      "front": "Which U.S. agency researches workplace hazards, while OSHA makes and enforces the rules?",
+      "back": "NIOSH"
      }
     ]
    }
@@ -262,6 +289,21 @@
       "back": "1980"
      }
     ]
+   },
+   {
+    "id": "health-care/us-spending-share",
+    "title": "U.S. health spending",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Health care accounted for about 18% of U.S. gross domestic product in 2020.",
+    "detail": "In 2011, the United States spent a larger share of its economy on health care than the Netherlands or France.",
+    "source": "https://en.wikipedia.org/wiki/Health_care",
+    "cards": [
+     {
+      "front": "About what share of the U.S. economy goes to health care?",
+      "back": "Nearly a fifth"
+     }
+    ]
    }
   ]
  },
@@ -312,6 +354,25 @@
       "back": "Asclepius"
      }
     ]
+   },
+   {
+    "id": "hospital/inpatient-stays",
+    "title": "Inpatients and outpatients",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Hospital inpatients are admitted for an overnight or longer stay, while outpatients receive services without staying overnight.",
+    "detail": "Some hospitals have outpatient departments for rehabilitation or behavioral health.",
+    "source": "https://en.wikipedia.org/wiki/Hospital",
+    "cards": [
+     {
+      "front": "What is a patient who stays in the hospital overnight or longer called?",
+      "back": "An inpatient"
+     },
+     {
+      "front": "What is a patient who is treated at a hospital without staying overnight called?",
+      "back": "An outpatient"
+     }
+    ]
    }
   ]
  },
@@ -330,6 +391,10 @@
      {
       "front": "Which Hungarian physician working in Vienna championed handwashing in the mid-1800s?",
       "back": "Ignaz Semmelweis"
+     },
+     {
+      "front": "Which maternity patients were the focus of Ignaz Semmelweis’s handwashing work?",
+      "back": "Women who had recently given birth"
      }
     ]
    },
@@ -416,6 +481,21 @@
       "back": "A placebo"
      }
     ]
+   },
+   {
+    "id": "medication/off-label-use",
+    "title": "Off-label prescribing",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Off-label prescribing means using an approved drug for a purpose outside its regulatory approval.",
+    "detail": "Drug regulators also oversee how medicines are marketed.",
+    "source": "https://en.wikipedia.org/wiki/Medication",
+    "cards": [
+     {
+      "front": "What is it called when a doctor prescribes a drug for a condition it isn’t approved to treat?",
+      "back": "Off-label prescribing"
+     }
+    ]
    }
   ]
  },
@@ -466,6 +546,21 @@
       "back": "Psychotherapy"
      }
     ]
+   },
+   {
+    "id": "mental-health/forms-of-stigma",
+    "title": "Forms of stigma",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Mental illness stigma can take the form of public prejudice, structural stigma in institutional policies, or self-stigma when people internalize shame about their condition.",
+    "detail": "Structural stigma can take the form of lower funding for mental illness research.",
+    "source": "https://en.wikipedia.org/wiki/Mental_health",
+    "cards": [
+     {
+      "front": "What is it called when people with a mental illness feel ashamed of it themselves?",
+      "back": "Self-stigma"
+     }
+    ]
    }
   ]
  },
@@ -484,6 +579,10 @@
      {
       "front": "Who laid the foundations of professional nursing after the Crimean War?",
       "back": "Florence Nightingale"
+     },
+     {
+      "front": "How did Florence Nightingale prove that sanitation saved soldiers’ lives?",
+      "back": "With statistics"
      }
     ]
    },
@@ -514,6 +613,21 @@
      {
       "front": "Which U.S. nursing role has a narrower scope of practice than a registered nurse?",
       "back": "Licensed practical nurse"
+     }
+    ]
+   },
+   {
+    "id": "nursing/mary-seacole",
+    "title": "Mary Seacole",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mary Seacole, a Jamaican healer, cared for wounded and ill soldiers during the Crimean War.",
+    "detail": "She used hygiene and herbal remedies in her work.",
+    "source": "https://en.wikipedia.org/wiki/Nursing",
+    "cards": [
+     {
+      "front": "Which Jamaican healer cared for soldiers in the Crimean War?",
+      "back": "Mary Seacole"
      }
     ]
    }
@@ -570,6 +684,21 @@
       "back": "Water"
      }
     ]
+   },
+   {
+    "id": "nutrition/recommended-allowances",
+    "title": "Recommended dietary allowances",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first recommended dietary allowances were developed amid concerns about deficiency diseases during the Great Depression and World War II.",
+    "detail": "Scientists had only begun identifying individual micronutrients in the 1910s.",
+    "source": "https://en.wikipedia.org/wiki/Nutrition",
+    "cards": [
+     {
+      "front": "Recommended dietary allowances were first developed during which war?",
+      "back": "World War II"
+     }
+    ]
    }
   ]
  },
@@ -603,6 +732,40 @@
      {
       "front": "Which disorder involving blocked breathing during sleep is associated with obesity?",
       "back": "Obstructive sleep apnea"
+     }
+    ]
+   },
+   {
+    "id": "obesity/bmi-and-body-fat",
+    "title": "BMI and body fat",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Body mass index divides weight in kilograms by height in meters squared and serves as a rough estimate of body fat percentage.",
+    "detail": "Athletes and people who do heavy physical work can have a high BMI despite having little body fat.",
+    "source": "https://en.wikipedia.org/wiki/Obesity",
+    "cards": [
+     {
+      "front": "How is body mass index calculated?",
+      "back": "Weight in kilograms divided by height in meters squared"
+     },
+     {
+      "front": "What is BMI used to estimate when assessing obesity?",
+      "back": "Body fat percentage"
+     }
+    ]
+   },
+   {
+    "id": "obesity/bariatric-surgery",
+    "title": "Bariatric surgery",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Bariatric operations such as gastric bypass can help treat obesity by limiting food intake and changing gut hormone release.",
+    "detail": "Sleeve gastrectomy is another operation in this category.",
+    "source": "https://en.wikipedia.org/wiki/Obesity",
+    "cards": [
+     {
+      "front": "What category of surgery for obesity includes gastric bypass?",
+      "back": "Bariatric surgery"
      }
     ]
    }
@@ -726,6 +889,21 @@
      {
       "front": "What is minimally invasive surgery in the abdomen using a scope called?",
       "back": "Laparoscopy"
+     }
+    ]
+   },
+   {
+    "id": "surgery/trepanation",
+    "title": "Prehistoric skull surgery",
+    "kind": "process",
+    "importance": 3,
+    "statement": "Trepanation, a procedure known from prehistoric evidence, involves making a hole in the skull and has been used to address pressure inside it.",
+    "detail": "Drilling or scraping through the bone exposes the membrane called the dura mater.",
+    "source": "https://en.wikipedia.org/wiki/Surgery",
+    "cards": [
+     {
+      "front": "What is the ancient surgical practice of making a hole in the skull called?",
+      "back": "Trepanation"
      }
     ]
    }
@@ -896,6 +1074,10 @@
      {
       "front": "Which part of a joint does the immune system attack in rheumatoid arthritis?",
       "back": "The lining of the joint capsule"
+     },
+     {
+      "front": "Which two extremities are often affected by rheumatoid arthritis?",
+      "back": "The hands and feet"
      }
     ]
    },
@@ -911,6 +1093,25 @@
      {
       "front": "What kind of crystals collect in joints affected by gout?",
       "back": "Urate crystals"
+     }
+    ]
+   },
+   {
+    "id": "arthritis/septic-arthritis",
+    "title": "Septic arthritis",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In septic arthritis, an infection in a joint can cause sudden joint pain with fever and chills.",
+    "detail": "Bacteria can reach the affected joint through the bloodstream from an infection elsewhere in the body.",
+    "source": "https://en.wikipedia.org/wiki/Arthritis",
+    "cards": [
+     {
+      "front": "What form of arthritis occurs when a joint becomes infected?",
+      "back": "Septic arthritis"
+     },
+     {
+      "front": "What two whole-body symptoms can come on suddenly along with joint pain in septic arthritis?",
+      "back": "Fever and chills"
      }
     ]
    }
@@ -982,6 +1183,25 @@
       "back": "Radiation therapy"
      }
     ]
+   },
+   {
+    "id": "cancer/biopsy-confirmation",
+    "title": "Biopsy and diagnosis",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Cancer screening looks for disease before symptoms appear, and a biopsy is typically used to confirm suspected cancer.",
+    "detail": "A pathologist examines the tissue sample to make the diagnosis.",
+    "source": "https://en.wikipedia.org/wiki/Cancer",
+    "cards": [
+     {
+      "front": "What procedure supplies a tissue sample to confirm a suspected cancer?",
+      "back": "A biopsy"
+     },
+     {
+      "front": "What is testing for cancer before any symptoms appear called?",
+      "back": "Screening"
+     }
+    ]
    }
   ]
  },
@@ -1036,6 +1256,21 @@
       "back": "Cholesterol"
      }
     ]
+   },
+   {
+    "id": "cardiovascular-disease/rheumatic-heart-disease",
+    "title": "Rheumatic heart disease",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Rheumatic heart disease can develop after untreated strep throat.",
+    "detail": "Antibiotic treatment of the throat infection lowers the risk of that complication.",
+    "source": "https://en.wikipedia.org/wiki/Cardiovascular_disease",
+    "cards": [
+     {
+      "front": "Which common throat infection can lead to rheumatic heart disease if left untreated?",
+      "back": "Strep throat"
+     }
+    ]
    }
   ]
  },
@@ -1054,6 +1289,10 @@
      {
       "front": "Which group of viruses causes more colds than any other?",
       "back": "Rhinoviruses"
+     },
+     {
+      "front": "About how many kinds of virus can cause the common cold?",
+      "back": "More than 200"
      }
     ]
    },
@@ -1084,6 +1323,21 @@
      {
       "front": "Besides breathing in airborne viruses, how can touching a contaminated object lead to a cold?",
       "back": "By transferring virus to the face"
+     }
+    ]
+   },
+   {
+    "id": "common-cold/typical-course",
+    "title": "Onset and recovery",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Cold symptoms can appear as soon as two days after exposure, and people usually recover in seven to ten days.",
+    "detail": "Some symptoms can linger for as long as three weeks.",
+    "source": "https://en.wikipedia.org/wiki/Common_cold",
+    "cards": [
+     {
+      "front": "How long does it usually take to recover from a common cold?",
+      "back": "Seven to ten days"
      }
     ]
    }
