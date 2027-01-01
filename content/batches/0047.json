@@ -283,21 +283,6 @@
     ]
    },
    {
-    "id": "history-of-technology/bell",
-    "title": "Telephone patent",
-    "kind": "fact",
-    "importance": 1,
-    "statement": "Alexander Graham Bell patented his version of the telephone in 1876.",
-    "detail": "Who built the first working telephone remains disputed.",
-    "source": "https://en.wikipedia.org/wiki/History_of_technology",
-    "cards": [
-     {
-      "front": "Who received a landmark telephone patent in 1876?",
-      "back": "Alexander Graham Bell"
-     }
-    ]
-   },
-   {
     "id": "history-of-technology/edison",
     "title": "Edison's power network",
     "kind": "fact",

@@ -1,0 +1,640 @@
+[
+ {
+  "topic": "Western philosophy",
+  "facts": [
+   {
+    "id": "western-philosophy/trial-of-socrates",
+    "title": "Trial of Socrates",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Athens sentenced Socrates to death after finding him guilty of impiety and corrupting the young.",
+    "detail": "His friends offered to help him escape from prison, but he stayed in Athens and was executed by drinking hemlock.",
+    "source": "https://en.wikipedia.org/wiki/Western_philosophy",
+    "cards": [
+     {
+      "front": "Which Athenian philosopher was sentenced to death for impiety and corrupting the young?",
+      "back": "Socrates"
+     },
+     {
+      "front": "Besides impiety, what charge led to Socrates’s death sentence in Athens?",
+      "back": "Corrupting the young"
+     }
+    ]
+   },
+   {
+    "id": "western-philosophy/zeno-and-stoicism",
+    "title": "Zeno’s school",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Zeno of Citium founded Stoicism, which emphasizes choosing how to respond to circumstances.",
+    "detail": "Zeno drew on the Cynics’ ideals of self-discipline and steadfastness and emphasized carrying out social duties.",
+    "source": "https://en.wikipedia.org/wiki/Western_philosophy",
+    "cards": [
+     {
+      "front": "Which philosophical school did Zeno of Citium found?",
+      "back": "Stoicism"
+     },
+     {
+      "front": "What can people choose in the Stoic approach to external events?",
+      "back": "How they respond"
+     }
+    ]
+   },
+   {
+    "id": "western-philosophy/heraclitus-river",
+    "title": "Heraclitus’s river",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Heraclitus used the image of stepping into a river to express his view that everything is always changing.",
+    "detail": "Parmenides took a different position, arguing that the world was unchanging and that change was an illusion.",
+    "source": "https://en.wikipedia.org/wiki/Western_philosophy",
+    "cards": [
+     {
+      "front": "Which Greek philosopher said you cannot step into the same river twice?",
+      "back": "Heraclitus"
+     },
+     {
+      "front": "What idea was Heraclitus illustrating by saying you cannot step into the same river twice?",
+      "back": "Everything is always changing"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Afterlife",
+  "facts": [
+   {
+    "id": "afterlife/weighing-the-heart",
+    "title": "Weighing the heart",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ancient Egyptians believed that the heart of a dead person was weighed against a feather of truth and justice to judge whether they could pass on.",
+    "detail": "In this account, the feather came from the headdress of the goddess Ma’at, and the demon Ammit would devour the dead person if the heart was too heavy.",
+    "source": "https://en.wikipedia.org/wiki/Afterlife",
+    "cards": [
+     {
+      "front": "In ancient Egyptian accounts of judgment after death, what part of the deceased was weighed?",
+      "back": "The heart"
+     },
+     {
+      "front": "What went on the opposite side of the scale from the heart in ancient Egyptian accounts of the afterlife?",
+      "back": "A feather of truth and justice"
+     }
+    ]
+   },
+   {
+    "id": "afterlife/charon",
+    "title": "Charon’s crossing",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Greek mythology, the ferryman Charon carried the souls of the dead across the River Styx into the underworld.",
+    "detail": "The crossing required payment, and families placed coins under the tongue of the dead at burial.",
+    "source": "https://en.wikipedia.org/wiki/Afterlife",
+    "cards": [
+     {
+      "front": "Who ferried the dead across the Styx in Greek mythology?",
+      "back": "Charon"
+     },
+     {
+      "front": "Which river did Charon ferry the dead across in Greek myth?",
+      "back": "The Styx"
+     }
+    ]
+   },
+   {
+    "id": "afterlife/valhalla",
+    "title": "Odin’s hall",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Norse accounts of the afterlife, Odin receives half the warriors slain in battle in his hall of Valhalla.",
+    "detail": "The other half join the goddess Freyja in a meadow called Fólkvangr.",
+    "source": "https://en.wikipedia.org/wiki/Afterlife",
+    "cards": [
+     {
+      "front": "In Norse tradition, what is the name of Odin’s hall for warriors slain in battle?",
+      "back": "Valhalla"
+     },
+     {
+      "front": "In Norse accounts, which god receives slain warriors in Valhalla?",
+      "back": "Odin"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Atheism",
+  "facts": [
+   {
+    "id": "atheism/mccollum",
+    "title": "Vashti McCollum",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Atheist Vashti McCollum brought the case that led the U.S. Supreme Court to strike down a public-school religious instruction program in 1948.",
+    "detail": "In a later case, atheist Madalyn Murray O’Hair challenged compulsory prayer in public schools.",
+    "source": "https://en.wikipedia.org/wiki/Atheism",
+    "cards": [
+     {
+      "front": "Which atheist brought the 1948 U.S. Supreme Court case over religious instruction in public schools?",
+      "back": "Vashti McCollum"
+     },
+     {
+      "front": "What kind of public-school program did the Supreme Court strike down in the case brought by Vashti McCollum?",
+      "back": "Religious instruction"
+     }
+    ]
+   },
+   {
+    "id": "atheism/system-of-nature",
+    "title": "The System of Nature",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Baron d’Holbach defended atheism in The System of Nature, a work of the French Enlightenment.",
+    "detail": "He also wrote Christianity Unveiled as part of his broader criticism of religion.",
+    "source": "https://en.wikipedia.org/wiki/Atheism",
+    "cards": [
+     {
+      "front": "Which French Enlightenment thinker wrote The System of Nature?",
+      "back": "Baron d’Holbach"
+     }
+    ]
+   },
+   {
+    "id": "atheism/new-atheism",
+    "title": "New Atheism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Early-2000s New Atheist writers such as Richard Dawkins and Christopher Hitchens called for openly challenging religious claims through reasoned argument.",
+    "detail": "Other writers associated with the movement include Sam Harris, Daniel Dennett, and Victor J. Stenger.",
+    "source": "https://en.wikipedia.org/wiki/Atheism",
+    "cards": [
+     {
+      "front": "What early-2000s movement is associated with Richard Dawkins and Christopher Hitchens?",
+      "back": "New Atheism"
+     },
+     {
+      "front": "What approach to religious claims did writers in the New Atheism movement advocate?",
+      "back": "Open criticism through reasoned argument"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "God",
+  "facts": [
+   {
+    "id": "god/yhwh",
+    "title": "YHWH in translation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Hebrew Bible gives God the personal name YHWH, which many English Bibles print as “the LORD.”",
+    "detail": "Yahweh and Jehovah are two ways the Hebrew name has been vocalized.",
+    "source": "https://en.wikipedia.org/wiki/God",
+    "cards": [
+     {
+      "front": "What four-letter personal name for God in the Hebrew Bible often appears as “the LORD” in English?",
+      "back": "YHWH"
+     },
+     {
+      "front": "How do many English Bibles render the Hebrew name YHWH?",
+      "back": "The LORD"
+     }
+    ]
+   },
+   {
+    "id": "god/allah",
+    "title": "Allah in Arabic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Allah is the Arabic term for God used by Muslims and by Arabic-speaking Christians and Jews.",
+    "detail": "Two common names for God in the Quran and hadith are Al-Rahman, meaning “Most Compassionate,” and Al-Rahim, meaning “Most Merciful.”",
+    "source": "https://en.wikipedia.org/wiki/God",
+    "cards": [
+     {
+      "front": "What Arabic term for God is used by Muslims and by Arabic-speaking Christians and Jews?",
+      "back": "Allah"
+     },
+     {
+      "front": "Which two religious communities besides Muslims use Allah for God when speaking Arabic?",
+      "back": "Christians and Jews"
+     }
+    ]
+   },
+   {
+    "id": "god/spinoza-and-nature",
+    "title": "Spinoza’s pantheism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Baruch Spinoza held that the natural universe is one substance, which he called God or Nature.",
+    "detail": "That view is an example of pantheism, the belief that God and the universe are identical.",
+    "source": "https://en.wikipedia.org/wiki/God",
+    "cards": [
+     {
+      "front": "Which philosopher used “God” and “Nature” for the one substance he believed makes up the universe?",
+      "back": "Baruch Spinoza"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Theft",
+  "facts": [
+   {
+    "id": "theft/grand-and-petty",
+    "title": "Grand and petty theft",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "U.S. states that distinguish grand theft from petty theft usually draw the line at a value set by state law.",
+    "detail": "Grand theft can be a felony, while petty theft is generally a misdemeanor.",
+    "source": "https://en.wikipedia.org/wiki/Theft",
+    "cards": [
+     {
+      "front": "What usually determines whether a theft is grand or petty under U.S. state law?",
+      "back": "The value of what was taken"
+     },
+     {
+      "front": "What is the more serious counterpart to petty theft in U.S. law?",
+      "back": "Grand theft"
+     }
+    ]
+   },
+   {
+    "id": "theft/mistaken-scarf",
+    "title": "Mistaken belongings",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Someone who takes another diner’s scarf by mistake can commit theft by dishonestly keeping it after realizing the mix-up.",
+    "detail": "The initial mix-up lacks the dishonest intent required for theft.",
+    "source": "https://en.wikipedia.org/wiki/Theft",
+    "cards": [
+     {
+      "front": "You take someone else’s scarf at a restaurant, thinking it’s yours. Why isn’t the initial taking theft?",
+      "back": "You lacked dishonest intent"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Journalism",
+  "facts": [
+   {
+    "id": "journalism/yellow-journalism",
+    "title": "Yellow journalism",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The newspaper era of William Randolph Hearst and Joseph Pulitzer was associated with yellow journalism, a style that paired sensational coverage with oversized headlines.",
+    "detail": "Newspapers of the era sought larger audiences to bring in more advertising revenue.",
+    "source": "https://en.wikipedia.org/wiki/Journalism",
+    "cards": [
+     {
+      "front": "What name did sensational reporting with oversized headlines acquire in the era of Hearst and Pulitzer?",
+      "back": "Yellow journalism"
+     }
+    ]
+   },
+   {
+    "id": "journalism/chicago-defender",
+    "title": "The Chicago Defender",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Robert Sengstacke Abbott published the Chicago Defender, a prominent newspaper in the Black American press.",
+    "detail": "Black-owned newspapers flourished in major U.S. cities in the early 1900s as communities faced segregation and discrimination.",
+    "source": "https://en.wikipedia.org/wiki/Journalism",
+    "cards": [
+     {
+      "front": "Which Black American newspaper did Robert Sengstacke Abbott publish?",
+      "back": "The Chicago Defender"
+     }
+    ]
+   },
+   {
+    "id": "journalism/missouri-journalism-school",
+    "title": "The first journalism school",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The University of Missouri opened the first school of journalism in 1908.",
+    "detail": "Journalists can also enter the profession without attending a journalism school.",
+    "source": "https://en.wikipedia.org/wiki/Journalism",
+    "cards": [
+     {
+      "front": "Which university opened the first school of journalism in 1908?",
+      "back": "The University of Missouri"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Publishing",
+  "facts": [
+   {
+    "id": "publishing/blocked-simon-schuster-merger",
+    "title": "Blocked book merger",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A U.S. federal court blocked Penguin Random House’s planned purchase of Simon & Schuster in 2022.",
+    "detail": "The Department of Justice sued on antitrust grounds. Penguin and Random House had already merged in 2013.",
+    "source": "https://en.wikipedia.org/wiki/Publishing",
+    "cards": [
+     {
+      "front": "Which publisher was Penguin Random House blocked from buying in 2022?",
+      "back": "Simon & Schuster"
+     }
+    ]
+   },
+   {
+    "id": "publishing/advances",
+    "title": "Royalty advances",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A traditional book publisher may pay an author an advance against the royalties the author will earn on sales.",
+    "detail": "The publisher bears the cost of producing the book and relies on sales to recover it.",
+    "source": "https://en.wikipedia.org/wiki/Publishing",
+    "cards": [
+     {
+      "front": "What is an upfront payment made against an author’s future book royalties called?",
+      "back": "An advance"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sculpture",
+  "facts": [
+   {
+    "id": "sculpture/ghiberti-baptistry-doors",
+    "title": "Gates of Paradise",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Lorenzo Ghiberti made the Gates of Paradise, a set of sculpted doors for the Florence Baptistry.",
+    "detail": "He varied the depth of the relief to give the scenes room for extensive backgrounds.",
+    "source": "https://en.wikipedia.org/wiki/Sculpture",
+    "cards": [
+     {
+      "front": "Who sculpted the Gates of Paradise for the Florence Baptistry?",
+      "back": "Lorenzo Ghiberti"
+     }
+    ]
+   },
+   {
+    "id": "sculpture/bernini-baroque",
+    "title": "Bernini’s Baroque sculpture",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Gian Lorenzo Bernini was a leading Baroque sculptor whose works include The Ecstasy of St. Teresa and Rome’s Fountain of the Four Rivers.",
+    "detail": "Baroque sculpture often used figures that reach out into the surrounding space and compositions designed to be seen from several angles.",
+    "source": "https://en.wikipedia.org/wiki/Sculpture",
+    "cards": [
+     {
+      "front": "Who created both The Ecstasy of St. Teresa and the Fountain of the Four Rivers?",
+      "back": "Gian Lorenzo Bernini"
+     },
+     {
+      "front": "What style is associated with Bernini’s Ecstasy of St. Teresa?",
+      "back": "Baroque"
+     }
+    ]
+   },
+   {
+    "id": "sculpture/bird-in-space",
+    "title": "Bird in Space",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Constantin Brâncuși used streamlined abstract forms in his Bird in Space sculptures.",
+    "detail": "His approach helped pave the way for later abstract sculpture and departed from the naturalism of sculptors such as Auguste Rodin.",
+    "source": "https://en.wikipedia.org/wiki/Sculpture",
+    "cards": [
+     {
+      "front": "Who created the Bird in Space series of sculptures?",
+      "back": "Constantin Brâncuși"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Telecommunications",
+  "facts": [
+   {
+    "id": "telecommunications/chappe-semaphore",
+    "title": "Chappe’s semaphore",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Claude Chappe built a visual telegraph linking Lille and Paris through a chain of semaphore towers.",
+    "detail": "These systems needed skilled operators and towers spaced roughly 6 to 19 miles apart.",
+    "source": "https://en.wikipedia.org/wiki/Telecommunications",
+    "cards": [
+     {
+      "front": "Who built a semaphore telegraph between Lille and Paris?",
+      "back": "Claude Chappe"
+     },
+     {
+      "front": "What carried Claude Chappe’s messages across France before electrical telegraphy?",
+      "back": "A chain of semaphore towers"
+     }
+    ]
+   },
+   {
+    "id": "telecommunications/atlantic-telegraph",
+    "title": "Atlantic telegraph cable",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1866, a successful undersea telegraph cable linked the two sides of the Atlantic.",
+    "detail": "The cable extended electrical telegraphy across an ocean less than 30 years after Cooke and Wheatstone demonstrated their commercial telegraph.",
+    "source": "https://en.wikipedia.org/wiki/Telecommunications",
+    "cards": [
+     {
+      "front": "What did the successful transatlantic communications cable of 1866 carry?",
+      "back": "Telegraph messages"
+     }
+    ]
+   },
+   {
+    "id": "telecommunications/reuter-pigeons",
+    "title": "Reuter’s carrier pigeons",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Paul Julius Reuter used homing pigeons to carry stock prices between Aachen and Brussels in 1849.",
+    "detail": "The service lasted about a year, until the gap in the telegraph line was closed.",
+    "source": "https://en.wikipedia.org/wiki/Telecommunications",
+    "cards": [
+     {
+      "front": "How did Paul Julius Reuter send stock prices between Aachen and Brussels before the telegraph link was complete?",
+      "back": "By homing pigeon"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Telephone",
+  "facts": [
+   {
+    "id": "telephone/bell-patent",
+    "title": "Bell’s telephone patent",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Alexander Graham Bell received the first U.S. patent for an electric telephone in 1876, using a varying electrical current to reproduce sound.",
+    "detail": "Several other inventors had experimented with transmitting voices by wire, and the wider question of who invented the telephone remains disputed.",
+    "source": "https://en.wikipedia.org/wiki/Telephone",
+    "cards": [
+     {
+      "front": "Who received the first U.S. electric telephone patent in 1876?",
+      "back": "Alexander Graham Bell"
+     }
+    ]
+   },
+   {
+    "id": "telephone/sound-powered-phones",
+    "title": "Sound-powered phones",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The speaker’s voice supplies the energy for a sound-powered telephone, allowing it to work through a power outage.",
+    "detail": "On naval vessels, auxiliary wires can follow different routes through a ship so damage to one route does not cut every circuit.",
+    "source": "https://en.wikipedia.org/wiki/Telephone",
+    "cards": [
+     {
+      "front": "What powers the signal on a wired telephone that needs no external electricity?",
+      "back": "The speaker’s voice"
+     }
+    ]
+   },
+   {
+    "id": "telephone/voip",
+    "title": "Internet voice calls",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Voice over Internet Protocol sends phone conversations as digital data over the internet or a private data network.",
+    "detail": "An adapter can convert a conventional analog phone’s signals for use on a data network.",
+    "source": "https://en.wikipedia.org/wiki/Telephone",
+    "cards": [
+     {
+      "front": "What does VoIP send across the internet during a phone conversation?",
+      "back": "Digitized speech"
+     },
+     {
+      "front": "What does VoIP stand for in internet calling?",
+      "back": "Voice over Internet Protocol"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Television",
+  "facts": [
+   {
+    "id": "television/farnsworth-image-dissector",
+    "title": "Farnsworth’s camera tube",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Philo Farnsworth used his image dissector camera tube to transmit a simple straight line in an early electronic television test in 1927.",
+    "detail": "He later demonstrated a fully electronic system with a live camera at Philadelphia’s Franklin Institute.",
+    "source": "https://en.wikipedia.org/wiki/Television",
+    "cards": [
+     {
+      "front": "Who developed the image dissector used in a 1927 electronic television test?",
+      "back": "Philo Farnsworth"
+     },
+     {
+      "front": "What was the first image transmitted by Farnsworth’s image dissector?",
+      "back": "A straight line"
+     }
+    ]
+   },
+   {
+    "id": "television/bulova-commercial",
+    "title": "The first paid U.S. commercial",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first official paid U.S. television commercial advertised Bulova watches before a baseball game in 1941.",
+    "detail": "It showed a station test pattern adapted into a clock face before a game between the Brooklyn Dodgers and Philadelphia Phillies.",
+    "source": "https://en.wikipedia.org/wiki/Television",
+    "cards": [
+     {
+      "front": "What watch brand ran the first official paid U.S. television commercial in 1941?",
+      "back": "Bulova"
+     }
+    ]
+   },
+   {
+    "id": "television/nielsen-ad-rates",
+    "title": "Nielsen ratings",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "U.S. television advertisers use Nielsen audience ratings to help determine what a commercial slot costs.",
+    "detail": "A slot during the Super Bowl can sell for millions, while less-watched weekday morning slots may be sold in bulk.",
+    "source": "https://en.wikipedia.org/wiki/Television",
+    "cards": [
+     {
+      "front": "What audience ratings are used to set U.S. television advertising rates?",
+      "back": "Nielsen ratings"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Video",
+  "facts": [
+   {
+    "id": "video/ampex-videotape",
+    "title": "Ampex videotape recorder",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A team led by Charles Ginsburg at Ampex developed one of the first practical recorders that stored live television images on magnetic videotape.",
+    "detail": "Early machines were expensive, but by 1971 Sony was selling videocassette recorders and tapes to consumers.",
+    "source": "https://en.wikipedia.org/wiki/Video",
+    "cards": [
+     {
+      "front": "Which company’s team under Charles Ginsburg pioneered practical videotape recording?",
+      "back": "Ampex"
+     },
+     {
+      "front": "What material recorded live television images in Ampex’s early video recorder?",
+      "back": "Magnetic videotape"
+     }
+    ]
+   },
+   {
+    "id": "video/interlacing",
+    "title": "Interlaced scanning",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Interlaced video divides the odd and even horizontal lines into two sets, while progressive video updates every line on each refresh.",
+    "detail": "The “i” in a video format label indicates interlaced scanning.",
+    "source": "https://en.wikipedia.org/wiki/Video",
+    "cards": [
+     {
+      "front": "How does interlaced scanning split the lines of a video frame?",
+      "back": "Into odd and even lines"
+     },
+     {
+      "front": "What scanning method updates all the lines instead of alternating odd and even sets?",
+      "back": "Progressive scanning"
+     }
+    ]
+   },
+   {
+    "id": "video/compression-between-frames",
+    "title": "Compression between frames",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Interframe video compression saves data by encoding differences between frames instead of storing every frame independently.",
+    "detail": "Compression within a single frame can also reduce repetition across different parts of that image.",
+    "source": "https://en.wikipedia.org/wiki/Video",
+    "cards": [
+     {
+      "front": "What does interframe video compression encode to avoid storing each frame independently?",
+      "back": "Differences between frames"
+     }
+    ]
+   }
+  ]
+ }
+]
