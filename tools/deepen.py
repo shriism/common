@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Prepare groups that add facts and cards to thin published topics.
 
-Usage: tools/deepen.py <first batch> <last batch> [topics per group]   every topic in those batches under the target
+Usage: tools/deepen.py <first batch> <last batch> [topics per group]   every topic in those batches under the target,
+the thinnest first.
 Each group gets .build/groups/DNNN/brief.txt: what is published, how much to add, and the key parts of every article.
 """
 import json, sys
@@ -19,6 +20,7 @@ def main():
     for path, e in written:
         facts, cards = len(e["facts"]), sum(len(f["cards"]) for f in e["facts"])
         if first <= int(path.stem) <= last and e["topic"] not in taken and (facts < 3 or cards < CARDS): thin.append((e, facts, cards))
+    thin.sort(key=lambda t: not (t[1] < 3 or t[2] < 5))  # the thinnest first
     number = max([int(p.name[1:]) for p in GROUPS.glob("D*")] + [0]) + 1
     for start in range(0, len(thin), size):
         folder, group = GROUPS / f"D{number:03}", thin[start:start + size]
