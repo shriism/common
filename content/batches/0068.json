@@ -1,0 +1,1519 @@
+[
+ {
+  "topic": "United States",
+  "facts": [
+   {
+    "id": "united-states/louisiana-purchase",
+    "title": "Louisiana Purchase",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The United States bought the Louisiana Territory from France in 1803.",
+    "detail": "The purchase nearly doubled the country's territory.",
+    "source": "https://en.wikipedia.org/wiki/United_States",
+    "cards": [
+     {
+      "front": "Which country sold the Louisiana Territory to the United States?",
+      "back": "France"
+     },
+     {
+      "front": "In what year did the United States make the Louisiana Purchase?",
+      "back": "1803"
+     }
+    ]
+   },
+   {
+    "id": "united-states/bill-of-rights",
+    "title": "Bill of Rights",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The Bill of Rights, the first ten amendments to the U.S. Constitution, was adopted in 1791.",
+    "detail": "It answered fears about the power of the new federal government.",
+    "source": "https://en.wikipedia.org/wiki/United_States_Bill_of_Rights",
+    "cards": [
+     {
+      "front": "In what year was the U.S. Bill of Rights adopted?",
+      "back": "1791"
+     },
+     {
+      "front": "What are the first ten amendments to the U.S. Constitution called?",
+      "back": "The Bill of Rights"
+     }
+    ]
+   },
+   {
+    "id": "united-states/alaska-purchase",
+    "title": "Alaska purchase",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The United States bought Alaska from Russia in 1867.",
+    "detail": "Alaska is geographically separate from the 48 contiguous states.",
+    "source": "https://en.wikipedia.org/wiki/United_States",
+    "cards": [
+     {
+      "front": "Which country sold Alaska to the United States?",
+      "back": "Russia"
+     },
+     {
+      "front": "In what year did the United States buy Alaska?",
+      "back": "1867"
+     }
+    ]
+   },
+   {
+    "id": "united-states/senate-representation",
+    "title": "Senate representation",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Each U.S. state elects two senators.",
+    "detail": "A senator serves a six-year term.",
+    "source": "https://en.wikipedia.org/wiki/United_States",
+    "cards": [
+     {
+      "front": "How many U.S. senators does each state elect?",
+      "back": "Two"
+     }
+    ]
+   },
+   {
+    "id": "united-states/california",
+    "title": "Largest state by population",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "California is the largest U.S. state by population, with over 39 million people.",
+    "detail": "It is third in area, after Alaska and Texas.",
+    "source": "https://en.wikipedia.org/wiki/California",
+    "cards": [
+     {
+      "front": "Which U.S. state has the most people?",
+      "back": "California"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Vietnam",
+  "facts": [
+   {
+    "id": "vietnam/eastern-mainland",
+    "title": "Eastern mainland",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Vietnam lies along the eastern edge of mainland Southeast Asia, with China on its northern border.",
+    "detail": "Its neighbors to the west are Laos and Cambodia.",
+    "source": "https://en.wikipedia.org/wiki/Vietnam",
+    "cards": [
+     {
+      "front": "Which Southeast Asian country is marked?",
+      "back": "Vietnam",
+      "map": {
+       "latitude": 16.2,
+       "longitude": 107.8,
+       "radiusKm": 700
+      }
+     },
+     {
+      "front": "Which country borders Vietnam immediately to the north?",
+      "back": "China"
+     }
+    ]
+   },
+   {
+    "id": "vietnam/hanoi",
+    "title": "Hanoi",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Hanoi, in northern Vietnam, is the country's capital.",
+    "detail": "The Red River flows past the city on its way to the Gulf of Tonkin.",
+    "source": "https://en.wikipedia.org/wiki/Vietnam",
+    "cards": [
+     {
+      "front": "Which city in northern Vietnam is marked?",
+      "back": "Hanoi",
+      "map": {
+       "latitude": 21.033,
+       "longitude": 105.85,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "What is the capital of Vietnam?",
+      "back": "Hanoi"
+     }
+    ]
+   },
+   {
+    "id": "vietnam/ho-chi-minh-city",
+    "title": "Ho Chi Minh City",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Ho Chi Minh City in southern Vietnam has the country's largest urban population.",
+    "detail": "A cross-country train called the Reunification Express links it with Hanoi.",
+    "source": "https://en.wikipedia.org/wiki/Vietnam",
+    "cards": [
+     {
+      "front": "Which city in southern Vietnam is marked?",
+      "back": "Ho Chi Minh City",
+      "map": {
+       "latitude": 10.8,
+       "longitude": 106.65,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Which Vietnamese city has the largest urban population?",
+      "back": "Ho Chi Minh City"
+     }
+    ]
+   },
+   {
+    "id": "vietnam/reunification",
+    "title": "Reunification",
+    "kind": "date",
+    "importance": 1,
+    "statement": "North and South Vietnam formally reunited in 1976.",
+    "detail": "Saigon had fallen to North Vietnamese forces the previous year.",
+    "source": "https://en.wikipedia.org/wiki/Vietnam",
+    "cards": [
+     {
+      "front": "In what year did North and South Vietnam formally reunite?",
+      "back": "1976"
+     }
+    ]
+   },
+   {
+    "id": "vietnam/french-indochina",
+    "title": "French Indochina",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1887 the three French-ruled regions of Vietnam were incorporated into French Indochina.",
+    "detail": "The south was called Cochinchina, the center Annam and the north Tonkin.",
+    "source": "https://en.wikipedia.org/wiki/Vietnam",
+    "cards": [
+     {
+      "front": "What French colonial union incorporated Cochinchina, Annam and Tonkin?",
+      "back": "French Indochina"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Bangkok",
+  "facts": [
+   {
+    "id": "bangkok/river-delta",
+    "title": "River delta",
+    "kind": "place",
+    "importance": 1,
+    "statement": "The Chao Phraya River delta is where Bangkok grew in central Thailand.",
+    "detail": "Historically, canals were a major way to get around the city.",
+    "source": "https://en.wikipedia.org/wiki/Bangkok",
+    "cards": [
+     {
+      "front": "Which Thai city is marked?",
+      "back": "Bangkok",
+      "map": {
+       "latitude": 13.756,
+       "longitude": 100.502,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Bangkok sits in the delta of which river?",
+      "back": "Chao Phraya"
+     }
+    ]
+   },
+   {
+    "id": "bangkok/grand-palace",
+    "title": "Grand Palace",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bangkok's Grand Palace is the official residence of the Thai king.",
+    "detail": "The city is also known for Buddhist temples such as Wat Arun and Wat Pho.",
+    "source": "https://en.wikipedia.org/wiki/Bangkok",
+    "cards": [
+     {
+      "front": "What palace in Bangkok is the Thai king's official residence?",
+      "back": "The Grand Palace"
+     }
+    ]
+   },
+   {
+    "id": "bangkok/city-of-angels",
+    "title": "City of Angels",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bangkok's full ceremonial name begins with words commonly translated as “City of Angels.”",
+    "detail": "The official Thai name is a shortened form of the ceremonial name.",
+    "source": "https://en.wikipedia.org/wiki/Bangkok",
+    "cards": [
+     {
+      "front": "What English phrase begins Bangkok's ceremonial name and is also a nickname for Los Angeles?",
+      "back": "City of Angels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Beijing",
+  "facts": [
+   {
+    "id": "beijing/northern-plain",
+    "title": "Northern plain",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Beijing lies at the northern edge of the North China Plain.",
+    "detail": "The plain opens out south and east of the city.",
+    "source": "https://en.wikipedia.org/wiki/Beijing",
+    "cards": [
+     {
+      "front": "Which northern Chinese city is marked?",
+      "back": "Beijing",
+      "map": {
+       "latitude": 39.904,
+       "longitude": 116.407,
+       "radiusKm": 60
+      }
+     },
+     {
+      "front": "Beijing lies at the northern edge of what plain?",
+      "back": "North China Plain"
+     }
+    ]
+   },
+   {
+    "id": "beijing/forbidden-city",
+    "title": "Forbidden City",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Beijing's Forbidden City was the palace compound of the Ming and Qing emperors.",
+    "detail": "Its Palace Museum holds imperial collections of Chinese art.",
+    "source": "https://en.wikipedia.org/wiki/Beijing",
+    "cards": [
+     {
+      "front": "What Beijing palace compound housed the Ming and Qing emperors?",
+      "back": "The Forbidden City"
+     }
+    ]
+   },
+   {
+    "id": "beijing/tiananmen-square",
+    "title": "Tiananmen Square",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Tiananmen Square, directly south of Beijing's Forbidden City, gave its name to the protests of 1989.",
+    "detail": "The square is near the mausoleum of Mao Zedong.",
+    "source": "https://en.wikipedia.org/wiki/Beijing",
+    "cards": [
+     {
+      "front": "Which square gave its name to the 1989 protests in Beijing?",
+      "back": "Tiananmen Square"
+     }
+    ]
+   },
+   {
+    "id": "beijing/northern-capital",
+    "title": "Northern capital",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The name Beijing means “Northern Capital.”",
+    "detail": "The name distinguished the city from Nanjing, whose name means “Southern Capital.”",
+    "source": "https://en.wikipedia.org/wiki/Beijing",
+    "cards": [
+     {
+      "front": "What does the name Beijing mean?",
+      "back": "Northern Capital"
+     }
+    ]
+   },
+   {
+    "id": "beijing/yuan-capital",
+    "title": "Yuan capital",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Kublai Khan built his Yuan capital, Dadu, at what is now Beijing.",
+    "detail": "It stood northeast of the ruins of the earlier city of Zhongdu.",
+    "source": "https://en.wikipedia.org/wiki/Beijing",
+    "cards": [
+     {
+      "front": "Which Mongol ruler built his capital at what is now Beijing?",
+      "back": "Kublai Khan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cairo",
+  "facts": [
+   {
+    "id": "cairo/nile-delta",
+    "title": "Nile delta",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Cairo lies on the Nile just upstream of the Nile Delta.",
+    "detail": "It lies about a hundred miles south of the Mediterranean.",
+    "source": "https://en.wikipedia.org/wiki/Cairo",
+    "cards": [
+     {
+      "front": "Which Egyptian city is marked?",
+      "back": "Cairo",
+      "map": {
+       "latitude": 30.044,
+       "longitude": 31.236,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Which river runs through Cairo?",
+      "back": "The Nile"
+     }
+    ]
+   },
+   {
+    "id": "cairo/giza",
+    "title": "Giza",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Giza, known for its ancient pyramids, is part of the Cairo urban area.",
+    "detail": "It lies on the west bank of the Nile.",
+    "source": "https://en.wikipedia.org/wiki/Cairo",
+    "cards": [
+     {
+      "front": "Which neighboring city in greater Cairo is famous for its ancient pyramids?",
+      "back": "Giza"
+     }
+    ]
+   },
+   {
+    "id": "cairo/al-azhar",
+    "title": "Al-Azhar University",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cairo's Al-Azhar University, Egypt's oldest university, grew out of a mosque.",
+    "detail": "The mosque was founded under the Fatimids.",
+    "source": "https://en.wikipedia.org/wiki/Cairo",
+    "cards": [
+     {
+      "front": "What is the name of Egypt's oldest university, which grew out of a Cairo mosque?",
+      "back": "Al-Azhar University"
+     }
+    ]
+   },
+   {
+    "id": "cairo/arab-world-metropolis",
+    "title": "Arab world's largest metropolis",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Greater Cairo is the largest urban agglomeration in the Arab world.",
+    "detail": "The Arab League has its headquarters in Cairo.",
+    "source": "https://en.wikipedia.org/wiki/Cairo",
+    "cards": [
+     {
+      "front": "Which metropolitan area is the largest in the Arab world?",
+      "back": "Greater Cairo"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "City",
+  "facts": [
+   {
+    "id": "city/uruk",
+    "title": "Early cities",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Most archaeologists consider Uruk in Mesopotamia the first true city.",
+    "detail": "Uruk stood in what is now Iraq.",
+    "source": "https://en.wikipedia.org/wiki/City",
+    "cards": [
+     {
+      "front": "Which Mesopotamian settlement is widely considered the first true city?",
+      "back": "Uruk"
+     },
+     {
+      "front": "In what present-day country was ancient Uruk?",
+      "back": "Iraq"
+     }
+    ]
+   },
+   {
+    "id": "city/urban-majority",
+    "title": "Urban majority",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "More than half the world's people live in cities.",
+    "detail": "A UN report in 2014 identified the shift to an urban majority.",
+    "source": "https://en.wikipedia.org/wiki/City",
+    "cards": [
+     {
+      "front": "Roughly what share of the world's population lives in cities?",
+      "back": "More than half"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Delhi",
+  "facts": [
+   {
+    "id": "delhi/yamuna",
+    "title": "Yamuna River",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Delhi straddles the Yamuna River in northern India.",
+    "detail": "Most of the city is on the west bank.",
+    "source": "https://en.wikipedia.org/wiki/Delhi",
+    "cards": [
+     {
+      "front": "Which city in northern India is marked?",
+      "back": "Delhi",
+      "map": {
+       "latitude": 28.61,
+       "longitude": 77.23,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Which river runs through Delhi?",
+      "back": "The Yamuna"
+     }
+    ]
+   },
+   {
+    "id": "delhi/shahjahanabad",
+    "title": "Mughal capital",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Shah Jahan built the Mughal capital now known as Old Delhi.",
+    "detail": "He named the city Shahjahanabad after himself.",
+    "source": "https://en.wikipedia.org/wiki/Delhi",
+    "cards": [
+     {
+      "front": "Which Mughal ruler built the capital now called Old Delhi?",
+      "back": "Shah Jahan"
+     }
+    ]
+   },
+   {
+    "id": "delhi/red-fort",
+    "title": "Red Fort",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Delhi's Red Fort is a Mughal-era landmark and World Heritage Site in the Old City.",
+    "detail": "India's prime minister addresses the nation from the fort on Independence Day.",
+    "source": "https://en.wikipedia.org/wiki/Delhi",
+    "cards": [
+     {
+      "front": "Which Mughal-era fort in Old Delhi is a UNESCO World Heritage Site?",
+      "back": "The Red Fort"
+     }
+    ]
+   },
+   {
+    "id": "delhi/calcutta-transfer",
+    "title": "British capital transfer",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1911 the British announced they would move the capital of British India from Calcutta to Delhi.",
+    "detail": "New Delhi was inaugurated in 1931.",
+    "source": "https://en.wikipedia.org/wiki/Delhi",
+    "cards": [
+     {
+      "front": "Which city was the capital of British India before the transfer to Delhi?",
+      "back": "Calcutta"
+     },
+     {
+      "front": "In what year did the British announce the transfer of their Indian capital to Delhi?",
+      "back": "1911"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Hong Kong",
+  "facts": [
+   {
+    "id": "hong-kong/pearl-river",
+    "title": "Pearl River estuary",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Hong Kong lies on the eastern side of the Pearl River estuary.",
+    "detail": "Macau lies across the estuary to the west.",
+    "source": "https://en.wikipedia.org/wiki/Hong_Kong",
+    "cards": [
+     {
+      "front": "Which place on China's southern coast is marked?",
+      "back": "Hong Kong",
+      "map": {
+       "latitude": 22.319,
+       "longitude": 114.169,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Hong Kong sits on which river's estuary?",
+      "back": "The Pearl River"
+     }
+    ]
+   },
+   {
+    "id": "hong-kong/two-systems",
+    "title": "One country, two systems",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "“One country, two systems” is the principle under which Hong Kong has separate governing and economic systems from mainland China.",
+    "detail": "Hong Kong's regional constitution is called the Basic Law.",
+    "source": "https://en.wikipedia.org/wiki/Hong_Kong",
+    "cards": [
+     {
+      "front": "What phrase describes Hong Kong's arrangement of having separate governing and economic systems within China?",
+      "back": "One country, two systems"
+     }
+    ]
+   },
+   {
+    "id": "hong-kong/cantonese",
+    "title": "Cantonese",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cantonese is the predominant spoken language in Hong Kong.",
+    "detail": "This variety of Chinese originated in Guangzhou.",
+    "source": "https://en.wikipedia.org/wiki/Hong_Kong",
+    "cards": [
+     {
+      "front": "What is the predominant spoken language in Hong Kong?",
+      "back": "Cantonese"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Istanbul",
+  "facts": [
+   {
+    "id": "istanbul/bosporus",
+    "title": "Bosporus Strait",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Istanbul spans Europe and Asia on opposite banks of the Bosporus.",
+    "detail": "The strait links the Black Sea to the Sea of Marmara on the route to the Mediterranean.",
+    "source": "https://en.wikipedia.org/wiki/Istanbul",
+    "cards": [
+     {
+      "front": "Which city in northwestern Turkey is marked?",
+      "back": "Istanbul",
+      "map": {
+       "latitude": 41.013,
+       "longitude": 28.978,
+       "radiusKm": 60
+      }
+     },
+     {
+      "front": "Which strait divides Istanbul's European and Asian sides?",
+      "back": "The Bosporus"
+     },
+     {
+      "front": "Which two continents does Istanbul span?",
+      "back": "Europe and Asia"
+     }
+    ]
+   },
+   {
+    "id": "istanbul/byzantium",
+    "title": "Byzantium and Constantinople",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The city now called Istanbul began as Byzantium and was reestablished as Constantinople in 330 CE.",
+    "detail": "Greek colonists founded Byzantium.",
+    "source": "https://en.wikipedia.org/wiki/Istanbul",
+    "cards": [
+     {
+      "front": "What did Greek colonists call their settlement on the site of modern Istanbul?",
+      "back": "Byzantium"
+     },
+     {
+      "front": "What was Istanbul called when it was the capital of the Byzantine Empire?",
+      "back": "Constantinople"
+     }
+    ]
+   },
+   {
+    "id": "istanbul/hagia-sophia",
+    "title": "Hagia Sophia",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Istanbul's Hagia Sophia, built as a cathedral under Justinian I, later became an imperial mosque.",
+    "detail": "It stood as the world's largest cathedral for about a thousand years.",
+    "source": "https://en.wikipedia.org/wiki/Istanbul",
+    "cards": [
+     {
+      "front": "Which Byzantine cathedral in Istanbul later became an imperial mosque?",
+      "back": "Hagia Sophia"
+     },
+     {
+      "front": "Which Byzantine emperor had Hagia Sophia built?",
+      "back": "Justinian I"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Jakarta",
+  "facts": [
+   {
+    "id": "jakarta/ciliwung",
+    "title": "Jakarta Bay",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Jakarta lies at the mouth of the Ciliwung River, on a bay that opens onto the Java Sea.",
+    "detail": "The city sits on Java's northwest coast.",
+    "source": "https://en.wikipedia.org/wiki/Jakarta",
+    "cards": [
+     {
+      "front": "Which Indonesian city is marked?",
+      "back": "Jakarta",
+      "map": {
+       "latitude": -6.175,
+       "longitude": 106.827,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Which sea does Jakarta Bay open onto?",
+      "back": "The Java Sea"
+     }
+    ]
+   },
+   {
+    "id": "jakarta/batavia",
+    "title": "Batavia",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Dutch East India Company rebuilt the city now called Jakarta as Batavia.",
+    "detail": "It became the center of Dutch colonial rule in the Indonesian archipelago.",
+    "source": "https://en.wikipedia.org/wiki/Jakarta",
+    "cards": [
+     {
+      "front": "What did the Dutch East India Company call the city now known as Jakarta?",
+      "back": "Batavia"
+     }
+    ]
+   },
+   {
+    "id": "jakarta/sinking",
+    "title": "Sinking ground",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Parts of Jakarta are sinking, in large part because too much groundwater has been pumped out.",
+    "detail": "Sinking land leaves the city more exposed to tidal flooding.",
+    "source": "https://en.wikipedia.org/wiki/Jakarta",
+    "cards": [
+     {
+      "front": "What has been pumped out in excess, contributing to Jakarta's sinking?",
+      "back": "Groundwater"
+     }
+    ]
+   },
+   {
+    "id": "jakarta/nusantara",
+    "title": "Planned capital",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Indonesia chose Nusantara in East Kalimantan as the site of its planned new capital.",
+    "detail": "Flooding and sinking land in Jakarta helped prompt the move.",
+    "source": "https://en.wikipedia.org/wiki/Jakarta",
+    "cards": [
+     {
+      "front": "What city is Indonesia developing as its new capital?",
+      "back": "Nusantara"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Jerusalem",
+  "facts": [
+   {
+    "id": "jerusalem/mountain-plateau",
+    "title": "Mountain plateau",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Jerusalem sits on a mountain plateau between the Mediterranean and the Dead Sea.",
+    "detail": "The city is sacred in Judaism, Christianity and Islam.",
+    "source": "https://en.wikipedia.org/wiki/Jerusalem",
+    "cards": [
+     {
+      "front": "Which city is marked?",
+      "back": "Jerusalem",
+      "map": {
+       "latitude": 31.778,
+       "longitude": 35.226,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Which city between the Mediterranean and the Dead Sea is sacred to Jews, Christians and Muslims?",
+      "back": "Jerusalem"
+     }
+    ]
+   },
+   {
+    "id": "jerusalem/western-wall",
+    "title": "Western Wall",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Jerusalem's Western Wall is a remnant of the wall that surrounded the Second Temple, on Judaism's holiest site.",
+    "detail": "Jewish worshippers around the world turn toward the Temple Mount in prayer.",
+    "source": "https://en.wikipedia.org/wiki/Jerusalem",
+    "cards": [
+     {
+      "front": "What wall in Jerusalem is a remnant of the enclosure around the Second Temple?",
+      "back": "The Western Wall"
+     }
+    ]
+   },
+   {
+    "id": "jerusalem/holy-sepulchre",
+    "title": "Holy Sepulchre",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Christians venerate Jerusalem's Church of the Holy Sepulchre as the site of Jesus' crucifixion and tomb.",
+    "detail": "Constantine the Great supported its construction.",
+    "source": "https://en.wikipedia.org/wiki/Jerusalem",
+    "cards": [
+     {
+      "front": "Which Jerusalem church marks the traditional sites of Jesus' crucifixion and burial?",
+      "back": "Church of the Holy Sepulchre"
+     }
+    ]
+   },
+   {
+    "id": "jerusalem/al-aqsa",
+    "title": "Al-Aqsa Mosque",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Jerusalem's Al-Aqsa Mosque stands on the compound from which Muslims believe Muhammad ascended to heaven.",
+    "detail": "The mosque was built under the Umayyad caliph Al-Walid.",
+    "source": "https://en.wikipedia.org/wiki/Jerusalem",
+    "cards": [
+     {
+      "front": "What is the name of the major mosque on Jerusalem’s Temple Mount?",
+      "back": "Al-Aqsa Mosque"
+     }
+    ]
+   },
+   {
+    "id": "jerusalem/capital-claims",
+    "title": "Disputed capital claims",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Israel claims Jerusalem as its capital, and Palestinians claim East Jerusalem as the capital of a future Palestinian state.",
+    "detail": "The Oslo Accords left the city's final status to negotiations.",
+    "source": "https://en.wikipedia.org/wiki/Jerusalem",
+    "cards": [
+     {
+      "front": "Which part of Jerusalem does the Palestinian Authority envision as its capital?",
+      "back": "East Jerusalem"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Lagos",
+  "facts": [
+   {
+    "id": "lagos/coastal-port",
+    "title": "Coastal port",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Lagos, a port on Nigeria’s southwestern coast, was the country’s capital until Abuja replaced it in 1991.",
+    "detail": "Barrier islands and sand spits shelter its lagoon from the Atlantic.",
+    "source": "https://en.wikipedia.org/wiki/Abuja",
+    "cards": [
+     {
+      "front": "Which Nigerian port city is marked?",
+      "back": "Lagos",
+      "map": {
+       "latitude": 6.455,
+       "longitude": 3.394,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Which port city was Nigeria’s capital before Abuja?",
+      "back": "Lagos"
+     }
+    ]
+   },
+   {
+    "id": "lagos/lakes",
+    "title": "Meaning of the name",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The name Lagos comes from the Portuguese word for lakes.",
+    "detail": "In Yoruba, the city is called Èkó.",
+    "source": "https://en.wikipedia.org/wiki/Lagos",
+    "cards": [
+     {
+      "front": "The name Lagos comes from the Portuguese word for what?",
+      "back": "Lakes"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "London",
+  "facts": [
+   {
+    "id": "london/thames",
+    "title": "Thames estuary",
+    "kind": "place",
+    "importance": 1,
+    "statement": "London stands on the River Thames in southeastern England.",
+    "detail": "The tidal estuary leads to the North Sea.",
+    "source": "https://en.wikipedia.org/wiki/London",
+    "cards": [
+     {
+      "front": "Which English city is marked?",
+      "back": "London",
+      "map": {
+       "latitude": 51.507,
+       "longitude": -0.128,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "What river runs through London?",
+      "back": "The Thames"
+     }
+    ]
+   },
+   {
+    "id": "london/londinium",
+    "title": "Londinium",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Romans founded Londinium at the site of what is now the City of London.",
+    "detail": "The modern financial district retains its medieval boundaries.",
+    "source": "https://en.wikipedia.org/wiki/London",
+    "cards": [
+     {
+      "front": "What was Roman London called?",
+      "back": "Londinium"
+     }
+    ]
+   },
+   {
+    "id": "london/great-fire",
+    "title": "Great Fire",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The Great Fire of 1666 destroyed much of wooden-built London.",
+    "detail": "The fire destroyed the medieval St. Paul's Cathedral, which was replaced by a building designed by Christopher Wren.",
+    "source": "https://en.wikipedia.org/wiki/London",
+    "cards": [
+     {
+      "front": "In what year was the Great Fire of London?",
+      "back": "1666"
+     }
+    ]
+   },
+   {
+    "id": "london/blitz",
+    "title": "The Blitz",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The World War II bombing campaign known as the Blitz devastated London.",
+    "detail": "It killed more than thirty thousand Londoners.",
+    "source": "https://en.wikipedia.org/wiki/London",
+    "cards": [
+     {
+      "front": "What was the World War II bombing campaign that devastated London called?",
+      "back": "The Blitz"
+     }
+    ]
+   },
+   {
+    "id": "london/underground",
+    "title": "First metro",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The London Underground, opened in 1863, is the world's oldest metro system.",
+    "detail": "Londoners also call it the Tube.",
+    "source": "https://en.wikipedia.org/wiki/London",
+    "cards": [
+     {
+      "front": "Which city built the world's oldest metro system?",
+      "back": "London"
+     },
+     {
+      "front": "In what year did the London Underground open?",
+      "back": "1863"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mecca",
+  "facts": [
+   {
+    "id": "mecca/inland-from-jeddah",
+    "title": "Inland from Jeddah",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Mecca lies in a narrow valley inland from the Red Sea port of Jeddah.",
+    "detail": "The two cities are about 43 miles apart.",
+    "source": "https://en.wikipedia.org/wiki/Mecca",
+    "cards": [
+     {
+      "front": "Which city in western Saudi Arabia is marked?",
+      "back": "Mecca",
+      "map": {
+       "latitude": 21.422,
+       "longitude": 39.826,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Which Red Sea port lies west of Mecca?",
+      "back": "Jeddah"
+     }
+    ]
+   },
+   {
+    "id": "mecca/kaaba",
+    "title": "Kaaba and prayer",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Muslims face the Kaaba in Mecca's Great Mosque when they pray.",
+    "detail": "Muslim tradition ascribes the shrine's construction to Abraham and Ishmael.",
+    "source": "https://en.wikipedia.org/wiki/Mecca",
+    "cards": [
+     {
+      "front": "What shrine do Muslims face in prayer?",
+      "back": "The Kaaba"
+     }
+    ]
+   },
+   {
+    "id": "mecca/hajj",
+    "title": "Hajj",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Hajj is the annual Muslim pilgrimage to Mecca.",
+    "detail": "Muslims who are able to make the journey must do so at least once in their lifetime.",
+    "source": "https://en.wikipedia.org/wiki/Mecca",
+    "cards": [
+     {
+      "front": "What is the annual Muslim pilgrimage to Mecca called?",
+      "back": "The Hajj"
+     }
+    ]
+   },
+   {
+    "id": "mecca/birthplace",
+    "title": "Muhammad's birthplace",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mecca is considered the birthplace of the Islamic prophet Muhammad.",
+    "detail": "Muslims believe he received his first Quranic revelation in a cave just outside the city.",
+    "source": "https://en.wikipedia.org/wiki/Mecca",
+    "cards": [
+     {
+      "front": "In which city was the Islamic prophet Muhammad born?",
+      "back": "Mecca"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mexico City",
+  "facts": [
+   {
+    "id": "mexico-city/high-plateau",
+    "title": "High plateau",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Mexico City lies on a high plateau about 7,350 feet above sea level.",
+    "detail": "Mountains and volcanoes surround the valley where it sits.",
+    "source": "https://en.wikipedia.org/wiki/Mexico_City",
+    "cards": [
+     {
+      "front": "Which city on the central plateau is marked?",
+      "back": "Mexico City",
+      "map": {
+       "latitude": 19.433,
+       "longitude": -99.133,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "About how high above sea level is Mexico City, in feet?",
+      "back": "About 7,350 feet"
+     }
+    ]
+   },
+   {
+    "id": "mexico-city/sinking-lakebed",
+    "title": "Sinking lakebed",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Groundwater pumping causes the soft clay of Mexico City's former lakebed to sink.",
+    "detail": "As the land sinks, managing runoff and preventing floods becomes harder.",
+    "source": "https://en.wikipedia.org/wiki/Mexico_City",
+    "cards": [
+     {
+      "front": "Why is Mexico City sinking?",
+      "back": "Groundwater is being pumped from under it"
+     }
+    ]
+   },
+   {
+    "id": "mexico-city/lake-texcoco",
+    "title": "Lake Texcoco",
+    "kind": "place",
+    "importance": 1,
+    "statement": "The Mexica built Tenochtitlan on islands in Lake Texcoco.",
+    "detail": "It later came to dominate other settlements in the Valley of Mexico.",
+    "source": "https://en.wikipedia.org/wiki/Mexico_City",
+    "cards": [
+     {
+      "front": "On what lake did the Mexica build Tenochtitlan?",
+      "back": "Lake Texcoco"
+     }
+    ]
+   },
+   {
+    "id": "mexico-city/teotihuacan",
+    "title": "Teotihuacan",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Teotihuacan, the ancient city of the Pyramids of the Sun and the Moon, lies about 25 miles northeast of Mexico City.",
+    "detail": "It predates the Aztec Empire by many centuries.",
+    "source": "https://en.wikipedia.org/wiki/Teotihuacan",
+    "cards": [
+     {
+      "front": "What ancient city near Mexico City is known for its Pyramids of the Sun and the Moon?",
+      "back": "Teotihuacan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Moscow",
+  "facts": [
+   {
+    "id": "moscow/moskva",
+    "title": "Moskva River",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Moscow sits on the Moskva River in the East European Plain.",
+    "detail": "The river runs for 311 miles.",
+    "source": "https://en.wikipedia.org/wiki/Moscow",
+    "cards": [
+     {
+      "front": "Which Russian city is marked?",
+      "back": "Moscow",
+      "map": {
+       "latitude": 55.756,
+       "longitude": 37.617,
+       "radiusKm": 60
+      }
+     },
+     {
+      "front": "Which river flows through Moscow?",
+      "back": "The Moskva"
+     }
+    ]
+   },
+   {
+    "id": "moscow/kremlin",
+    "title": "Kremlin and Red Square",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Moscow Kremlin, grouped with Red Square as a World Heritage Site, is the seat of Russia's government.",
+    "detail": "The city's road network is centered on the Kremlin.",
+    "source": "https://en.wikipedia.org/wiki/Moscow",
+    "cards": [
+     {
+      "front": "What fortified complex in Moscow is a symbol of Russia’s government?",
+      "back": "The Kremlin"
+     },
+     {
+      "front": "What historic square shares a World Heritage listing with the Moscow Kremlin?",
+      "back": "Red Square"
+     }
+    ]
+   },
+   {
+    "id": "moscow/saint-basils",
+    "title": "Saint Basil's Cathedral",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Moscow's Saint Basil's Cathedral is known for its onion domes.",
+    "detail": "It is one of the city's best-known examples of Russian architecture.",
+    "source": "https://en.wikipedia.org/wiki/Moscow",
+    "cards": [
+     {
+      "front": "Which Moscow cathedral is famous for its onion domes?",
+      "back": "Saint Basil's Cathedral"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mumbai",
+  "facts": [
+   {
+    "id": "mumbai/konkan-coast",
+    "title": "Konkan coast",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Mumbai has a deep natural harbor on India's Konkan coast.",
+    "detail": "The Konkan lies on the western side of India.",
+    "source": "https://en.wikipedia.org/wiki/Mumbai",
+    "cards": [
+     {
+      "front": "Which Indian city is marked?",
+      "back": "Mumbai",
+      "map": {
+       "latitude": 19.076,
+       "longitude": 72.878,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "What is the name of the coastal region where Mumbai lies?",
+      "back": "The Konkan coast"
+     }
+    ]
+   },
+   {
+    "id": "mumbai/bombay",
+    "title": "Former name",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mumbai was officially known as Bombay until 1995.",
+    "detail": "It is the capital of the Indian state of Maharashtra.",
+    "source": "https://en.wikipedia.org/wiki/Mumbai",
+    "cards": [
+     {
+      "front": "What was Mumbai's official name until 1995?",
+      "back": "Bombay"
+     }
+    ]
+   },
+   {
+    "id": "mumbai/bollywood",
+    "title": "Bollywood",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mumbai is home to Bollywood, the Hindi film industry whose name combines Bombay and Hollywood.",
+    "detail": "Bollywood grew more popular overseas in the 2000s.",
+    "source": "https://en.wikipedia.org/wiki/Mumbai",
+    "cards": [
+     {
+      "front": "What film industry based in Mumbai takes its name in part from the city's former name?",
+      "back": "Bollywood"
+     }
+    ]
+   },
+   {
+    "id": "mumbai/gateway-of-india",
+    "title": "Gateway of India",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Gateway of India is a landmark arch on the waterfront in Mumbai.",
+    "detail": "It is built in the Indo-Saracenic style.",
+    "source": "https://en.wikipedia.org/wiki/Gateway_of_India",
+    "cards": [
+     {
+      "front": "What famous arch stands on Mumbai’s waterfront?",
+      "back": "Gateway of India"
+     }
+    ]
+   },
+   {
+    "id": "mumbai/seven-islands",
+    "title": "Seven original islands",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Mumbai grew out of seven islands that were joined by engineering works.",
+    "detail": "The Hornby Vellard project reclaimed land between the islands from the Arabian Sea.",
+    "source": "https://en.wikipedia.org/wiki/Mumbai",
+    "cards": [
+     {
+      "front": "How many islands originally made up the site of Mumbai?",
+      "back": "Seven"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "New York City",
+  "facts": [
+   {
+    "id": "new-york-city/hudson-mouth",
+    "title": "Hudson River mouth",
+    "kind": "place",
+    "importance": 1,
+    "statement": "New York City sits at the mouth of the Hudson River.",
+    "detail": "Its naturally sheltered harbor helped it grow as a trading port.",
+    "source": "https://en.wikipedia.org/wiki/New_York_City",
+    "cards": [
+     {
+      "front": "Which U.S. city is marked?",
+      "back": "New York City",
+      "map": {
+       "latitude": 40.713,
+       "longitude": -74.006,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Which river empties into New York Harbor?",
+      "back": "The Hudson River"
+     }
+    ]
+   },
+   {
+    "id": "new-york-city/boroughs",
+    "title": "Five boroughs",
+    "kind": "set",
+    "importance": 1,
+    "statement": "New York City's five boroughs are Manhattan, Brooklyn, Queens, the Bronx and Staten Island.",
+    "detail": "They were consolidated into the modern city in 1898.",
+    "source": "https://en.wikipedia.org/wiki/New_York_City",
+    "cards": [
+     {
+      "front": "Name the five boroughs of New York City.",
+      "back": "Manhattan, Brooklyn, Queens, the Bronx and Staten Island"
+     }
+    ]
+   },
+   {
+    "id": "new-york-city/ellis-island",
+    "title": "Ellis Island and Liberty",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Millions of immigrants sailed past the Statue of Liberty on their way to Ellis Island.",
+    "detail": "France gave the statue to the United States. It was dedicated in New York Harbor in 1886.",
+    "source": "https://en.wikipedia.org/wiki/New_York_City",
+    "cards": [
+     {
+      "front": "What island received millions of immigrants who arrived by ship in New York Harbor?",
+      "back": "Ellis Island"
+     },
+     {
+      "front": "What monument greeted immigrants arriving at Ellis Island by ship?",
+      "back": "The Statue of Liberty"
+     }
+    ]
+   },
+   {
+    "id": "new-york-city/first-capital",
+    "title": "First constitutional capital",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "New York City was the first U.S. capital under the Constitution.",
+    "detail": "It was also the last capital under the Articles of Confederation.",
+    "source": "https://en.wikipedia.org/wiki/New_York_City",
+    "cards": [
+     {
+      "front": "Which city was the first U.S. capital under the Constitution?",
+      "back": "New York City"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Paris",
+  "facts": [
+   {
+    "id": "paris/seine-islands",
+    "title": "Seine islands",
+    "kind": "place",
+    "importance": 1,
+    "statement": "The Île de la Cité, in the oldest part of Paris, is an island in the Seine.",
+    "detail": "It is larger than the neighboring Île Saint-Louis.",
+    "source": "https://en.wikipedia.org/wiki/Paris",
+    "cards": [
+     {
+      "front": "Which French city is marked?",
+      "back": "Paris",
+      "map": {
+       "latitude": 48.857,
+       "longitude": 2.352,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Which river runs through central Paris?",
+      "back": "The Seine"
+     },
+     {
+      "front": "On which island in the Seine did Paris begin, now home to Notre-Dame?",
+      "back": "Île de la Cité"
+     }
+    ]
+   },
+   {
+    "id": "paris/eiffel-tower",
+    "title": "Eiffel Tower",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The new Eiffel Tower was featured at the 1889 Universal Exposition in Paris.",
+    "detail": "The fair marked the centennial of the French Revolution.",
+    "source": "https://en.wikipedia.org/wiki/Paris",
+    "cards": [
+     {
+      "front": "What landmark was new at the Paris world’s fair of 1889?",
+      "back": "The Eiffel Tower"
+     }
+    ]
+   },
+   {
+    "id": "paris/louvre",
+    "title": "Louvre",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Louvre in Paris houses the Mona Lisa and the Venus de Milo.",
+    "detail": "Its pyramid and underground courtyard were added under President François Mitterrand.",
+    "source": "https://en.wikipedia.org/wiki/Paris",
+    "cards": [
+     {
+      "front": "Which Paris museum houses the Mona Lisa and the Venus de Milo?",
+      "back": "The Louvre"
+     }
+    ]
+   },
+   {
+    "id": "paris/haussmann",
+    "title": "Haussmann's renovation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Baron Haussmann helped remake Paris with wide boulevards, parks and public works under Napoleon III.",
+    "detail": "The project also included new aqueducts and sewers.",
+    "source": "https://en.wikipedia.org/wiki/Paris",
+    "cards": [
+     {
+      "front": "Who led the nineteenth-century redesign that gave Paris wide new boulevards?",
+      "back": "Baron Haussmann"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Rome",
+  "facts": [
+   {
+    "id": "rome/tiber",
+    "title": "Tiber River",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Rome stands on the Tiber River in central Italy.",
+    "detail": "The original settlement grew around hills overlooking a river crossing near Tiber Island.",
+    "source": "https://en.wikipedia.org/wiki/Rome",
+    "cards": [
+     {
+      "front": "Which city in central Italy is marked?",
+      "back": "Rome",
+      "map": {
+       "latitude": 41.903,
+       "longitude": 12.496,
+       "radiusKm": 50
+      }
+     },
+     {
+      "front": "Which river runs through Rome?",
+      "back": "The Tiber"
+     }
+    ]
+   },
+   {
+    "id": "rome/legendary-twins",
+    "title": "Legendary twins",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Rome's founding legend, the twins Romulus and Remus were nursed by a she-wolf.",
+    "detail": "Romulus killed Remus after an argument, and the city took Romulus's name.",
+    "source": "https://en.wikipedia.org/wiki/Rome",
+    "cards": [
+     {
+      "front": "Which twins were nursed by a she-wolf in Rome's founding legend?",
+      "back": "Romulus and Remus"
+     },
+     {
+      "front": "Which of the legendary twins gave Rome its name?",
+      "back": "Romulus"
+     }
+    ]
+   },
+   {
+    "id": "rome/seven-hills",
+    "title": "Seven hills",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Ancient Rome was built on seven hills.",
+    "detail": "They include the Palatine and the Capitoline.",
+    "source": "https://en.wikipedia.org/wiki/Rome",
+    "cards": [
+     {
+      "front": "How many hills was ancient Rome built on?",
+      "back": "Seven"
+     }
+    ]
+   },
+   {
+    "id": "rome/colosseum",
+    "title": "Colosseum",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Flavian emperors built Rome's amphitheater known as the Colosseum.",
+    "detail": "The Flavians ruled between the Julio-Claudian and Antonine dynasties.",
+    "source": "https://en.wikipedia.org/wiki/Rome",
+    "cards": [
+     {
+      "front": "What amphitheater did the Flavian emperors build in Rome?",
+      "back": "The Colosseum"
+     }
+    ]
+   },
+   {
+    "id": "rome/vatican-city",
+    "title": "Vatican City",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Vatican City is an independent country entirely within Rome.",
+    "detail": "It is the seat of the papacy.",
+    "source": "https://en.wikipedia.org/wiki/Rome",
+    "cards": [
+     {
+      "front": "Which independent country lies entirely within Rome?",
+      "back": "Vatican City"
+     }
+    ]
+   }
+  ]
+ }
+]
