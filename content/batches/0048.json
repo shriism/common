@@ -320,6 +320,36 @@
       "back": "They help create the design."
      }
     ]
+   },
+   {
+    "id": "design/lifecycle",
+    "title": "Design for the life cycle",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Ecological design weighs a product’s environmental effects over its entire life cycle.",
+    "detail": "Researchers in this area study what keeps designers from putting the approach into practice, as well as tools that help them do it.",
+    "source": "https://en.wikipedia.org/wiki/Design",
+    "cards": [
+     {
+      "front": "Ecological design looks at a product’s impact over what span?",
+      "back": "Its entire life, from making to disposal"
+     }
+    ]
+   },
+   {
+    "id": "design/rational-model",
+    "title": "Design in stages",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In the rational model, designers work through a sequence of stages to find the best fit for known objectives and constraints.",
+    "detail": "The model underlies the waterfall approach used in systems development.",
+    "source": "https://en.wikipedia.org/wiki/Design",
+    "cards": [
+     {
+      "front": "What is the project method called in which each stage is finished before the next begins?",
+      "back": "The waterfall model"
+     }
+    ]
    }
   ]
  },
@@ -368,6 +398,25 @@
      {
       "front": "What invention made accurate drawing less essential in Western art?",
       "back": "Photography"
+     }
+    ]
+   },
+   {
+    "id": "drawing/linear-perspective",
+    "title": "Linear perspective",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In linear perspective, objects appear smaller with distance and parallel edges running away from the viewer appear to meet at a vanishing point.",
+    "detail": "On a straight, level street, the horizontal edges of the buildings typically converge at a point on the horizon.",
+    "source": "https://en.wikipedia.org/wiki/Drawing",
+    "cards": [
+     {
+      "front": "In a drawing, railroad tracks seem to meet at a far-off spot. What is it called?",
+      "back": "The vanishing point"
+     },
+     {
+      "front": "What drawing technique makes a flat picture look deep by shrinking distant things?",
+      "back": "Linear perspective"
      }
     ]
    }

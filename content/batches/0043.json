@@ -685,8 +685,42 @@
     "source": "https://en.wikipedia.org/wiki/Reality",
     "cards": [
      {
-      "front": "What hypothesis proposes that the world around us and the people in it are running inside a computer simulation?",
+      "front": "What does the simulation hypothesis claim about our world?",
+      "back": "It is a computer simulation"
+     },
+     {
+      "front": "The Matrix is a popular version of which philosophical idea?",
       "back": "The simulation hypothesis"
+     }
+    ]
+   },
+   {
+    "id": "reality/mind-independent-world",
+    "title": "Mind-independent world",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In philosophy, realism about the external world holds that it exists independently of what people believe or perceive.",
+    "detail": "Philosophers can take this position on a narrower question too, such as whether universals exist independently of us.",
+    "source": "https://en.wikipedia.org/wiki/Reality",
+    "cards": [
+     {
+      "front": "The moon is still there when nobody looks. What is the view that the world exists apart from our minds?",
+      "back": "Realism"
+     }
+    ]
+   },
+   {
+    "id": "reality/rare-events-in-news",
+    "title": "Rare events in the news",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Heavy news coverage of rare but severe accidents can make the public overestimate those risks.",
+    "detail": "Editorial choices about which events to cover and how prominently to feature them can also shape what the public sees as a priority.",
+    "source": "https://en.wikipedia.org/wiki/Reality",
+    "cards": [
+     {
+      "front": "Why do many people overestimate the danger of plane crashes?",
+      "back": "The news covers rare disasters heavily"
      }
     ]
    }

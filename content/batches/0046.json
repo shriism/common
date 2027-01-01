@@ -74,8 +74,12 @@
     "source": "https://en.wikipedia.org/wiki/Human_sexuality",
     "cards": [
      {
-      "front": "Which research pair pioneered direct laboratory observation of human sexual response?",
+      "front": "Which research pair pioneered the study of people’s physical responses to sex in a lab?",
       "back": "William Masters and Virginia Johnson"
+     },
+     {
+      "front": "What kind of therapy did Masters and Johnson help develop in 1970?",
+      "back": "Sex therapy"
      }
     ]
    },
@@ -110,6 +114,21 @@
      {
       "front": "Which area of human rights includes deciding whether and when to have children?",
       "back": "Reproductive rights"
+     }
+    ]
+   },
+   {
+    "id": "human-sexuality/sex-education-start",
+    "title": "When sex education begins",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The starting age for school-based sex education varies across countries, with age-appropriate instruction often beginning in preschool in Australia and much of Europe.",
+    "detail": "Sex education can cover social and emotional aspects of sexuality as well as physical ones.",
+    "source": "https://en.wikipedia.org/wiki/Human_sexuality",
+    "cards": [
+     {
+      "front": "In much of Europe, sex education often starts at what stage of schooling?",
+      "back": "Preschool"
      }
     ]
    }
@@ -400,6 +419,25 @@
      {
       "front": "What two skills improve as the prefrontal cortex develops in adolescence?",
       "back": "Planning and impulse control"
+     }
+    ]
+   },
+   {
+    "id": "adolescence/hypothetical-reasoning",
+    "title": "Thinking through possibilities",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Adolescents become better at reasoning through hypothetical situations, which helps them anticipate consequences and consider different explanations for an event.",
+    "detail": "Growing ability to think abstractly also makes it easier to understand metaphors and sarcasm.",
+    "source": "https://en.wikipedia.org/wiki/Adolescence",
+    "cards": [
+     {
+      "front": "Why do teenagers get sarcasm better than young children do?",
+      "back": "Their abstract thinking has grown"
+     },
+     {
+      "front": "What kind of “what if” thinking improves during the teenage years?",
+      "back": "Hypothetical reasoning"
      }
     ]
    }

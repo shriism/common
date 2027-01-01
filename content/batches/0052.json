@@ -50,6 +50,21 @@
       "back": "Jean Perrin"
      }
     ]
+   },
+   {
+    "id": "molecule/spectroscopy-motion",
+    "title": "Molecules in motion",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Microwave spectroscopy can detect changes in how molecules rotate, while infrared spectroscopy detects how they vibrate.",
+    "detail": "Astronomers can use the microwave technique to identify molecules in space.",
+    "source": "https://en.wikipedia.org/wiki/Molecule",
+    "cards": [
+     {
+      "front": "How can astronomers tell which molecules float in distant space?",
+      "back": "From the microwaves they absorb or give off"
+     }
+    ]
    }
   ]
  },
@@ -102,6 +117,21 @@
      {
       "front": "Which gas is used to give some stouts their fine bubbles and smooth texture?",
       "back": "Nitrogen"
+     }
+    ]
+   },
+   {
+    "id": "nitrogen/triple-bond",
+    "title": "The strong triple bond",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The two atoms in a nitrogen gas molecule are held together by a triple bond, which makes the gas hard to convert into other compounds.",
+    "detail": "Among two-atom molecules, only carbon monoxide has a stronger bond.",
+    "source": "https://en.wikipedia.org/wiki/Nitrogen",
+    "cards": [
+     {
+      "front": "Nitrogen is all around us, so why is it hard to turn into fertilizer?",
+      "back": "A strong triple bond holds its atoms together"
      }
     ]
    }

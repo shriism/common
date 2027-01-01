@@ -12,8 +12,12 @@
     "source": "https://en.wikipedia.org/wiki/Textile",
     "cards": [
      {
-      "front": "What plant supplied the dyed fibers found in a Stone Age cave in Georgia?",
+      "front": "Which plant, the source of linen, was used for some of the oldest known dyed fibers?",
       "back": "Flax"
+     },
+     {
+      "front": "Cloth rarely survives for thousands of years. What tells us that ancient people made it?",
+      "back": "Their spinning and weaving tools"
      }
     ]
    },
@@ -29,6 +33,36 @@
      {
       "front": "What step can a felt maker skip that usually comes before weaving cloth?",
       "back": "Spinning fibers into yarn"
+     }
+    ]
+   },
+   {
+    "id": "textile/technical-textiles",
+    "title": "Fabrics with a job",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Technical textiles are chosen for what they do, as with geotextiles that reinforce embankments.",
+    "detail": "The category also includes textiles used in medical implants or to protect crops.",
+    "source": "https://en.wikipedia.org/wiki/Textile",
+    "cards": [
+     {
+      "front": "What are fabrics made for a job, not for looks, called, like those in implants or roadbeds?",
+      "back": "Technical textiles"
+     }
+    ]
+   },
+   {
+    "id": "textile/coir",
+    "title": "Coconut fiber",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Coir is coconut fiber used to make products such as doormats, brushes and twine.",
+    "detail": "It also turns up in mattresses and floor tiles.",
+    "source": "https://en.wikipedia.org/wiki/Textile",
+    "cards": [
+     {
+      "front": "Scratchy brown doormats are often made from the fiber of what fruit?",
+      "back": "The coconut"
      }
     ]
    }
@@ -126,6 +160,44 @@
      {
       "front": "Who demonstrated mechanical television at Selfridges in 1925?",
       "back": "John Logie Baird"
+     },
+     {
+      "front": "In which city did John Logie Baird show off an early television in a department store?",
+      "back": "London"
+     }
+    ]
+   },
+   {
+    "id": "broadcasting/one-to-many",
+    "title": "One signal, many homes",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Over-the-air broadcasting sends audio or video by radio waves from one station to many receivers.",
+    "detail": "Cable television systems can carry programs from stations that also transmit over the air.",
+    "source": "https://en.wikipedia.org/wiki/Broadcasting",
+    "cards": [
+     {
+      "front": "What carries an over-the-air television signal from the station to a home antenna?",
+      "back": "Radio waves"
+     }
+    ]
+   },
+   {
+    "id": "broadcasting/live-time-zones",
+    "title": "Performing the show twice",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In the 1930s and 1940s, American radio networks usually kept recordings off the air and repeated live programs three hours later for Pacific listeners.",
+    "detail": "The 1937 Hindenburg disaster was an exception to the policy on recorded material.",
+    "source": "https://en.wikipedia.org/wiki/Broadcasting",
+    "cards": [
+     {
+      "front": "In the 1930s, why did radio stars perform the same show twice in one night?",
+      "back": "To reach listeners in a later time zone live"
+     },
+     {
+      "front": "Which 1937 airship disaster was played on U.S. radio from a recording, breaking network rules?",
+      "back": "The Hindenburg"
      }
     ]
    }
@@ -202,8 +274,12 @@
     "source": "https://en.wikipedia.org/wiki/Mail",
     "cards": [
      {
-      "front": "What adhesive stamp grew out of Rowland Hill's British postal reforms?",
+      "front": "What was the first postage stamp that could be stuck on a letter?",
       "back": "The Penny Black"
+     },
+     {
+      "front": "Before postage stamps, who usually paid for a letter in Britain?",
+      "back": "The person who received it"
      }
     ]
    },
@@ -217,8 +293,12 @@
     "source": "https://en.wikipedia.org/wiki/Mail",
     "cards": [
      {
-      "front": "Who set up the Mongol Empire's network of messenger stations?",
+      "front": "Which conqueror built a network of messenger stations across Asia?",
       "back": "Genghis Khan"
+     },
+     {
+      "front": "What did Genghis Khan’s riders use to relay messages quickly across his empire?",
+      "back": "A network of postal stations"
      }
     ]
    },
@@ -234,6 +314,21 @@
      {
       "front": "What job do ZIP codes help postal machines do?",
       "back": "Sort mail for delivery"
+     }
+    ]
+   },
+   {
+    "id": "mail/universal-postal-union",
+    "title": "International mail rules",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Universal Postal Union sets rules that let national postal systems exchange mail internationally.",
+    "detail": "Founded in 1874, it is now a specialized agency of the United Nations.",
+    "source": "https://en.wikipedia.org/wiki/Mail",
+    "cards": [
+     {
+      "front": "How can a letter cross borders with just one country’s stamp on it?",
+      "back": "Countries follow shared rules set by the Universal Postal Union"
      }
     ]
    }
@@ -327,6 +422,10 @@
      {
       "front": "Which Korean book from 1377 is the earliest known to have been printed with movable metal type?",
       "back": "The Jikji"
+     },
+     {
+      "front": "In which country was the oldest surviving book printed with metal type made, in 1377?",
+      "back": "Korea"
      }
     ]
    },
@@ -342,6 +441,25 @@
      {
       "front": "What carries the ink from the plate to the paper in offset printing?",
       "back": "A rubber blanket"
+     }
+    ]
+   },
+   {
+    "id": "printing/bi-sheng",
+    "title": "Movable type in China",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Around 1040, Bi Sheng made the earliest known system of movable type in China using fired clay.",
+    "detail": "The clay broke easily, and the later inventor Wang Zhen made more durable type from wood.",
+    "source": "https://en.wikipedia.org/wiki/Printing",
+    "cards": [
+     {
+      "front": "Which country had movable type about 400 years before Gutenberg?",
+      "back": "China"
+     },
+     {
+      "front": "Bi Sheng’s movable type was made of what material?",
+      "back": "Baked clay"
      }
     ]
    }
@@ -396,6 +514,25 @@
      {
       "front": "What property of a radio wave does FM vary to carry sound?",
       "back": "Its frequency"
+     }
+    ]
+   },
+   {
+    "id": "radio/kdka-election",
+    "title": "Election returns on KDKA",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Pittsburgh station KDKA carried live returns from the 1920 U.S. presidential election in a landmark early commercial radio broadcast.",
+    "detail": "Westinghouse put the broadcast on the air.",
+    "source": "https://en.wikipedia.org/wiki/Radio",
+    "cards": [
+     {
+      "front": "What news did Pittsburgh’s KDKA carry in its landmark 1920 broadcast?",
+      "back": "The presidential election results"
+     },
+     {
+      "front": "KDKA, a pioneer of commercial radio, is in which U.S. city?",
+      "back": "Pittsburgh"
      }
     ]
    }
@@ -506,8 +643,27 @@
     "source": "https://en.wikipedia.org/wiki/Sport_of_athletics",
     "cards": [
      {
-      "front": "Where did the ekiden relay originate?",
+      "front": "In which country is the ekiden, a long road relay, a beloved sport?",
       "back": "Japan"
+     }
+    ]
+   },
+   {
+    "id": "sport-of-athletics/stadion",
+    "title": "The stadion",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first ancient Olympics featured just one event, the stadion, a footrace the length of the stadium.",
+    "detail": "The ancient Games later added jumping and throwing events as part of the pentathlon.",
+    "source": "https://en.wikipedia.org/wiki/Sport_of_athletics",
+    "cards": [
+     {
+      "front": "What was the only event at the first ancient Olympics?",
+      "back": "A footrace the length of the stadium"
+     },
+     {
+      "front": "Our word “stadium” goes back to the stadion, which was what at the first Olympics?",
+      "back": "A short footrace"
      }
     ]
    }
@@ -586,6 +742,10 @@
      {
       "front": "What was the traditional educational trip around Europe for wealthy young men called?",
       "back": "The Grand Tour"
+     },
+     {
+      "front": "On the Grand Tour, young aristocrats flocked to which country for its classical and Renaissance art?",
+      "back": "Italy"
      }
     ]
    },
@@ -620,6 +780,21 @@
      {
       "front": "Which French Riviera city has a seafront walkway called the Promenade des Anglais?",
       "back": "Nice"
+     }
+    ]
+   },
+   {
+    "id": "tourism/roman-resorts",
+    "title": "Roman seaside resorts",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Travelers in the Roman Republic went to coastal resorts such as Baiae for leisure.",
+    "detail": "Wealthy Romans also spent their free time at private villas, some of them by the sea.",
+    "source": "https://en.wikipedia.org/wiki/Tourism",
+    "cards": [
+     {
+      "front": "What did wealthy ancient Romans visit at Baiae?",
+      "back": "A seaside resort"
      }
     ]
    }
@@ -670,6 +845,25 @@
      {
       "front": "What was Play-Doh originally used for?",
       "back": "Cleaning wallpaper"
+     },
+     {
+      "front": "Which bouncy toy came from a wartime search for a rubber substitute?",
+      "back": "Silly Putty"
+     }
+    ]
+   },
+   {
+    "id": "toy/indus-valley-toys",
+    "title": "Indus Valley playthings",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Excavations at Indus Valley sites have turned up miniature carts, bird-shaped whistles and toy monkeys that slid down strings.",
+    "detail": "Another ancient find, from a child’s grave at Banpo in China, was a set of three stone balls.",
+    "source": "https://en.wikipedia.org/wiki/Toy",
+    "cards": [
+     {
+      "front": "Archaeologists found toy carts, bird whistles and sliding monkeys from which ancient South Asian civilization?",
+      "back": "The Indus Valley civilization"
      }
     ]
    }

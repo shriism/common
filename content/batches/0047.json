@@ -296,6 +296,25 @@
       "back": "An electric power network"
      }
     ]
+   },
+   {
+    "id": "history-of-technology/potters-wheel",
+    "title": "The potter’s wheel",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The wheel and axle appeared in ancient Mesopotamia in the form of the potter’s wheel, before the invention of wheeled vehicles there.",
+    "detail": "The potter’s wheel dates to the fifth millennium BCE, with wheeled vehicles following in the early fourth.",
+    "source": "https://en.wikipedia.org/wiki/History_of_technology",
+    "cards": [
+     {
+      "front": "In which ancient region did the potter’s wheel appear in the 5th millennium BCE?",
+      "back": "Mesopotamia"
+     },
+     {
+      "front": "What were the first known wheels used for, before vehicles?",
+      "back": "Making pottery"
+     }
+    ]
    }
   ]
  },

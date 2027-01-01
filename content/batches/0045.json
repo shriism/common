@@ -46,8 +46,23 @@
     "source": "https://en.wikipedia.org/wiki/Organism",
     "cards": [
      {
-      "front": "What term describes an ant colony viewed as a single functioning organism?",
-      "back": "Superorganism"
+      "front": "An ant colony works so much like one creature that biologists call it what?",
+      "back": "A superorganism"
+     }
+    ]
+   },
+   {
+    "id": "organism/one-cell-or-many",
+    "title": "One cell or many",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A bacterium carries out the functions of an organism in one cell, while an animal performs those functions with many cells that often specialize.",
+    "detail": "A single-celled organism can have structures with specific jobs, known as organelles.",
+    "source": "https://en.wikipedia.org/wiki/Organism",
+    "cards": [
+     {
+      "front": "How many cells does a bacterium have?",
+      "back": "One"
      }
     ]
    }
@@ -166,6 +181,25 @@
       "back": "Puma concolor"
      }
     ]
+   },
+   {
+    "id": "species/biological-species-concept",
+    "title": "The interbreeding test",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The biological species concept groups organisms by their ability to mate and produce fertile offspring, a test that breaks down for asexual organisms.",
+    "detail": "Paleontologists face a related problem when classifying fossils because the fossils cannot be tested for reproduction.",
+    "source": "https://en.wikipedia.org/wiki/Species",
+    "cards": [
+     {
+      "front": "A horse and a donkey can mate, so why are they separate species?",
+      "back": "Their offspring, mules, are almost always infertile"
+     },
+     {
+      "front": "Why can’t biologists use the interbreeding test on bacteria?",
+      "back": "They reproduce asexually"
+     }
+    ]
    }
   ]
  },
@@ -220,6 +254,25 @@
       "back": "A clade"
      }
     ]
+   },
+   {
+    "id": "taxonomy-biology/nested-ranks",
+    "title": "Nested ranks",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In the main ranks of biological classification, a genus can group several species, and a family can group several genera.",
+    "detail": "The same nesting continues upward to broader ranks, including order, class and phylum.",
+    "source": "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+    "cards": [
+     {
+      "front": "In the name Homo sapiens, Homo is which rank, just above species?",
+      "back": "Genus"
+     },
+     {
+      "front": "In biology, several related genera are grouped into what?",
+      "back": "A family"
+     }
+    ]
    }
   ]
  },
@@ -236,8 +289,12 @@
     "source": "https://en.wikipedia.org/wiki/Biochemistry",
     "cards": [
      {
-      "front": "Who demonstrated alcoholic fermentation in a cell-free extract?",
-      "back": "Eduard Buchner"
+      "front": "In 1897 Eduard Buchner fermented sugar without any living what?",
+      "back": "Cells"
+     },
+     {
+      "front": "What process did Eduard Buchner show could take place in a cell-free extract?",
+      "back": "Alcoholic fermentation"
      }
     ]
    },
@@ -253,6 +310,44 @@
      {
       "front": "What is the modern name of the enzyme Anselme Payen discovered as diastase?",
       "back": "Amylase"
+     }
+    ]
+   },
+   {
+    "id": "biochemistry/major-biomolecules",
+    "title": "Four major biomolecules",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Biochemistry studies four main classes of biological molecules: carbohydrates, lipids, proteins and nucleic acids.",
+    "detail": "Much smaller molecules also matter to a cell’s chemistry, including the amino acids it uses to make proteins.",
+    "source": "https://en.wikipedia.org/wiki/Biochemistry",
+    "cards": [
+     {
+      "front": "Carbohydrates, lipids and nucleic acids are three of life’s four main kinds of molecule. What is the fourth?",
+      "back": "Proteins"
+     },
+     {
+      "front": "DNA and RNA belong to which class of molecule?",
+      "back": "Nucleic acids"
+     }
+    ]
+   },
+   {
+    "id": "biochemistry/glycolysis",
+    "title": "Breaking down glucose",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In glycolysis, cells split glucose into pyruvate and gain a small amount of ATP without using oxygen.",
+    "detail": "In humans, pyruvate can then be converted to lactate when the cell cannot use oxygen.",
+    "source": "https://en.wikipedia.org/wiki/Biochemistry",
+    "cards": [
+     {
+      "front": "Which sugar do cells split in the process called glycolysis?",
+      "back": "Glucose"
+     },
+     {
+      "front": "What molecule do cells make from sugar to carry energy?",
+      "back": "ATP"
      }
     ]
    }
@@ -607,6 +702,25 @@
       "back": "Reverse transcriptase"
      }
     ]
+   },
+   {
+    "id": "rna/structure-and-bases",
+    "title": "Strands and bases",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "RNA usually consists of a single strand and uses uracil in place of the thymine found in DNA.",
+    "detail": "Parts of an RNA strand can pair with other parts of the same strand, creating short double helices.",
+    "source": "https://en.wikipedia.org/wiki/RNA",
+    "cards": [
+     {
+      "front": "DNA uses the bases A, T, G and C. Which one does RNA swap for uracil (U)?",
+      "back": "T (thymine)"
+     },
+     {
+      "front": "How many strands does an RNA molecule usually have?",
+      "back": "One"
+     }
+    ]
    }
   ]
  },
@@ -681,8 +795,12 @@
     "source": "https://en.wikipedia.org/wiki/Fruit",
     "cards": [
      {
-      "front": "What are the seedlike specks on a strawberry called?",
-      "back": "Achenes"
+      "front": "Botanically, what are the specks on the outside of a strawberry?",
+      "back": "The true fruits, called achenes"
+     },
+     {
+      "front": "What is inside each tiny speck on a strawberry?",
+      "back": "A seed"
      }
     ]
    },
@@ -713,6 +831,25 @@
      {
       "front": "What part of the rhubarb plant goes into a rhubarb pie?",
       "back": "The leaf stalk"
+     }
+    ]
+   },
+   {
+    "id": "fruit/parthenocarpy",
+    "title": "Fruit without fertilization",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In parthenocarpy, a fruit develops without fertilization, although some varieties still need pollination to start growing.",
+    "detail": "Most seedless citrus fruits need that stimulus from pollination.",
+    "source": "https://en.wikipedia.org/wiki/Fruit",
+    "cards": [
+     {
+      "front": "Seedless fruits develop without what step?",
+      "back": "Fertilization"
+     },
+     {
+      "front": "What is missing from a fruit that develops without fertilization?",
+      "back": "Seeds"
      }
     ]
    }
