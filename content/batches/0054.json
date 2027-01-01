@@ -1,0 +1,560 @@
+[
+ {
+  "topic": "Carl Friedrich Gauss",
+  "facts": [
+   {
+    "id": "carl-friedrich-gauss/gottingen",
+    "title": "Observatory director",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Carl Friedrich Gauss was a German mathematician and astronomer who directed the Göttingen Observatory for nearly half a century.",
+    "detail": "He also taught astronomy at the university and worked in fields ranging from number theory to geophysics.",
+    "source": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+    "cards": [
+     {
+      "front": "Which German mathematician directed the Göttingen Observatory from 1807 to 1855?",
+      "back": "Carl Friedrich Gauss"
+     }
+    ]
+   },
+   {
+    "id": "carl-friedrich-gauss/ceres",
+    "title": "Finding Ceres again",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Gauss predicted where astronomers could find Ceres again after it disappeared in the Sun's glare.",
+    "detail": "Giuseppe Piazzi had observed Ceres only briefly before losing sight of it. Other astronomers found it close to Gauss's predicted position.",
+    "source": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+    "cards": [
+     {
+      "front": "Which dwarf planet did Gauss help astronomers find again?",
+      "back": "Ceres"
+     },
+     {
+      "front": "What did Gauss predict from the brief initial observations of Ceres?",
+      "back": "Where it would reappear"
+     }
+    ]
+   },
+   {
+    "id": "carl-friedrich-gauss/normal-distribution",
+    "title": "Gaussian distribution",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The normal distribution is also called the Gaussian distribution after Gauss, who used it to model measurement errors.",
+    "detail": "He studied how to combine imperfect observations to get a more reliable estimate.",
+    "source": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+    "cards": [
+     {
+      "front": "What is another name for the normal distribution?",
+      "back": "Gaussian distribution"
+     },
+     {
+      "front": "What did Gauss model with a normal distribution when combining observations?",
+      "back": "Measurement errors"
+     }
+    ]
+   },
+   {
+    "id": "carl-friedrich-gauss/earth-magnetism",
+    "title": "Earth's magnetic field",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Gauss showed that most of Earth's magnetic field comes from sources inside the planet.",
+    "detail": "He and Wilhelm Eduard Weber developed ways to measure the field's strength on an absolute scale.",
+    "source": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+    "cards": [
+     {
+      "front": "Where did Gauss show that most of Earth's magnetic field originates?",
+      "back": "Inside Earth"
+     }
+    ]
+   },
+   {
+    "id": "carl-friedrich-gauss/schoolroom-story",
+    "title": "Schoolroom story",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "In a popular story about Gauss as a child, he astonished his teacher by quickly adding the numbers from 1 through 100.",
+    "detail": "In the usual telling, he pairs the first number with the last and works inward. The details are anecdotal.",
+    "source": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+    "cards": [
+     {
+      "front": "What task does the famous schoolroom story say young Gauss finished surprisingly fast?",
+      "back": "Adding the numbers from 1 to 100"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Euclid",
+  "facts": [
+   {
+    "id": "euclid/alexandria",
+    "title": "Alexandria",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Euclid was an ancient Greek mathematician generally thought to have worked in Alexandria around 300 BCE.",
+    "detail": "Much of his traditional biography comes from Pappus and Proclus, who wrote centuries later.",
+    "source": "https://en.wikipedia.org/wiki/Euclid",
+    "cards": [
+     {
+      "front": "In which city do historians generally place Euclid's career?",
+      "back": "Alexandria"
+     }
+    ]
+   },
+   {
+    "id": "euclid/textbook-legacy",
+    "title": "Textbook legacy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Euclid's Elements became the leading mathematics textbook in both the medieval Arabic-speaking and Latin-speaking worlds.",
+    "detail": "The geometry it made standard is now called Euclidean geometry, a name that distinguishes it from alternatives developed in the 1800s.",
+    "source": "https://en.wikipedia.org/wiki/Euclid",
+    "cards": [
+     {
+      "front": "Which work by Euclid became a standard mathematics text in both medieval Arabic and Latin scholarship?",
+      "back": "Elements"
+     },
+     {
+      "front": "In which two medieval scholarly traditions was Euclid's Elements the leading mathematics text?",
+      "back": "Arabic and Latin"
+     }
+    ]
+   },
+   {
+    "id": "euclid/infinitely-many-primes",
+    "title": "Infinitely many primes",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Euclid's Elements proves that there are infinitely many prime numbers.",
+    "detail": "The proof appears in Book 9, one of the books dealing with whole numbers.",
+    "source": "https://en.wikipedia.org/wiki/Euclid",
+    "cards": [
+     {
+      "front": "What does Euclid's Elements prove about how many primes there are?",
+      "back": "There are infinitely many"
+     },
+     {
+      "front": "Who proved in Elements that there is no largest prime?",
+      "back": "Euclid"
+     }
+    ]
+   },
+   {
+    "id": "euclid/perspective",
+    "title": "Perspective",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Euclid's Optics is the earliest surviving Greek treatise on perspective.",
+    "detail": "It sets out geometric rules for how objects appear to a viewer.",
+    "source": "https://en.wikipedia.org/wiki/Euclid",
+    "cards": [
+     {
+      "front": "Which work by Euclid deals with the geometry of how objects appear to a viewer?",
+      "back": "Optics"
+     }
+    ]
+   },
+   {
+    "id": "euclid/royal-road",
+    "title": "Royal road story",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "In an unverified story, Euclid tells King Ptolemy that there is no royal road to geometry.",
+    "detail": "Proclus recorded the anecdote centuries later. A similar story features Alexander the Great and another mathematician.",
+    "source": "https://en.wikipedia.org/wiki/Euclid",
+    "cards": [
+     {
+      "front": "In a story about Euclid, what does he say there is no royal road to?",
+      "back": "Geometry"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Leonhard Euler",
+  "facts": [
+   {
+    "id": "leonhard-euler/swiss-mathematician",
+    "title": "Swiss mathematician",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Leonhard Euler was an 18th-century Swiss mathematician who spent most of his adult life in Saint Petersburg and Berlin.",
+    "detail": "His work extended into astronomy, mechanics, and engineering.",
+    "source": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+    "cards": [
+     {
+      "front": "What was Leonhard Euler's nationality?",
+      "back": "Swiss"
+     },
+     {
+      "front": "In which two cities did Euler spend most of his adult life?",
+      "back": "Saint Petersburg and Berlin"
+     }
+    ]
+   },
+   {
+    "id": "leonhard-euler/pi-symbol",
+    "title": "The symbol π",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Euler popularized π as the symbol for pi, following its earlier use by William Jones.",
+    "detail": "Euler's widely circulated textbooks helped spread several conventions that mathematicians still use.",
+    "source": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+    "cards": [
+     {
+      "front": "Who popularized π as the symbol for pi?",
+      "back": "Leonhard Euler"
+     },
+     {
+      "front": "Who used π for pi before Euler popularized it?",
+      "back": "William Jones"
+     }
+    ]
+   },
+   {
+    "id": "leonhard-euler/polyhedron-formula",
+    "title": "Corners, edges, and faces",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Euler's formula for a convex polyhedron says that the number of corners plus faces is two more than the number of edges.",
+    "detail": "The formula applies to cubes and other convex solids with flat faces. Generalizing it helped lay the groundwork for topology.",
+    "source": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+    "cards": [
+     {
+      "front": "What three features does Euler's formula for convex polyhedra relate?",
+      "back": "Corners, edges, and faces"
+     },
+     {
+      "front": "In Euler's formula for convex polyhedra, how do the corner and face counts together compare with the edge count?",
+      "back": "They exceed it by two"
+     }
+    ]
+   },
+   {
+    "id": "leonhard-euler/blindness",
+    "title": "Working after blindness",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Euler continued producing mathematics after becoming nearly blind, with scribes helping put his work on paper.",
+    "detail": "In 1775 he averaged about one mathematical paper a week.",
+    "source": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+    "cards": [
+     {
+      "front": "Which Swiss mathematician kept producing papers prolifically after losing most of his sight?",
+      "back": "Leonhard Euler"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Johann Sebastian Bach",
+  "facts": [
+   {
+    "id": "johann-sebastian-bach/brandenburg-concertos",
+    "title": "Brandenburg Concertos",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Johann Sebastian Bach was a German composer of the late Baroque whose orchestral works include the Brandenburg Concertos.",
+    "detail": "The harpsichord takes a solo role in the fifth concerto, an example of Bach's role in developing the keyboard concerto.",
+    "source": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+    "cards": [
+     {
+      "front": "Which late Baroque composer wrote the Brandenburg Concertos?",
+      "back": "Johann Sebastian Bach"
+     },
+     {
+      "front": "To which musical era does the composer of the Brandenburg Concertos belong?",
+      "back": "Late Baroque"
+     }
+    ]
+   },
+   {
+    "id": "johann-sebastian-bach/leipzig",
+    "title": "Church music in Leipzig",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bach directed church music in Leipzig for the last 27 years of his life.",
+    "detail": "His job included teaching singing at St. Thomas School and providing music for services at several churches.",
+    "source": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+    "cards": [
+     {
+      "front": "In which German city did Bach spend his last decades directing church music?",
+      "back": "Leipzig"
+     }
+    ]
+   },
+   {
+    "id": "johann-sebastian-bach/counterpoint",
+    "title": "Master of counterpoint",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bach was a master of counterpoint, the art of fitting independent melodic lines together, as heard in The Art of Fugue.",
+    "detail": "He worked on the collection of fugues and canons until shortly before his death.",
+    "source": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+    "cards": [
+     {
+      "front": "What technique of combining independent melodic lines did Bach showcase in The Art of Fugue?",
+      "back": "Counterpoint"
+     },
+     {
+      "front": "Which collection of fugues and canons did Bach work on near the end of his life?",
+      "back": "The Art of Fugue"
+     }
+    ]
+   },
+   {
+    "id": "johann-sebastian-bach/mendelssohn-revival",
+    "title": "The Bach revival",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Felix Mendelssohn's 1829 performance of Bach's St Matthew Passion helped revive public interest in Bach's music.",
+    "detail": "Bach's large choral works had circulated in some musical circles before the revival. More of them appeared in print in the following decades.",
+    "source": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+    "cards": [
+     {
+      "front": "Who helped revive interest in Bach by performing the St Matthew Passion in 1829?",
+      "back": "Felix Mendelssohn"
+     },
+     {
+      "front": "Which Bach work did Mendelssohn perform in the concert that helped launch the Bach revival?",
+      "back": "St Matthew Passion"
+     }
+    ]
+   },
+   {
+    "id": "johann-sebastian-bach/uncertain-organ-attribution",
+    "title": "Disputed organ work",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Scholars have questioned Bach's authorship of the famous organ work Toccata and Fugue in D minor.",
+    "detail": "Bach copied and arranged works by other composers. Some music associated with him was copied by members of his household.",
+    "source": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+    "cards": [
+     {
+      "front": "Which famous D-minor organ work is traditionally attributed to Bach despite doubts about its authorship?",
+      "back": "Toccata and Fugue in D minor"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Volume",
+  "facts": [
+   {
+    "id": "volume/metric-equivalence",
+    "title": "Milliliters and cubic centimeters",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "One milliliter is the same volume as one cubic centimeter.",
+    "detail": "A liter, in turn, occupies one cubic decimeter, the space inside a cube ten centimeters on each side.",
+    "source": "https://en.wikipedia.org/wiki/Volume",
+    "cards": [
+     {
+      "front": "What cubic unit is equal to one milliliter?",
+      "back": "One cubic centimeter"
+     },
+     {
+      "front": "What metric liquid unit equals the space inside a cube one centimeter on each side?",
+      "back": "One milliliter"
+     }
+    ]
+   },
+   {
+    "id": "volume/flow-rate",
+    "title": "Volumetric flow rate",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Volumetric flow rate is the volume of fluid that passes through a cross section per unit of time.",
+    "detail": "Gallons per minute is one way to report it. The same type of measurement applies to gases.",
+    "source": "https://en.wikipedia.org/wiki/Volume",
+    "cards": [
+     {
+      "front": "What kind of rate is measured when water flows through a pipe at a given number of gallons per minute?",
+      "back": "Volumetric flow rate"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Algorithm",
+  "facts": [
+   {
+    "id": "algorithm/step-by-step",
+    "title": "A precise procedure",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "An algorithm gives precise instructions for carrying out a task in a finite number of steps.",
+    "detail": "A person or a computer can follow the instructions. A sufficiently precise recipe is an everyday analogy.",
+    "source": "https://en.wikipedia.org/wiki/Algorithm",
+    "cards": [
+     {
+      "front": "What is the general term for a finite set of precise steps to sort a list?",
+      "back": "An algorithm"
+     }
+    ]
+   },
+   {
+    "id": "algorithm/binary-search",
+    "title": "Searching a sorted list",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Binary search looks for an item in a sorted list by repeatedly ruling out about half of the remaining candidates.",
+    "detail": "A search that checks entries in order can inspect every entry. On a large sorted list, binary search can take far fewer checks.",
+    "source": "https://en.wikipedia.org/wiki/Algorithm",
+    "cards": [
+     {
+      "front": "What search method keeps ruling out roughly half the remaining entries in a sorted list?",
+      "back": "Binary search"
+     },
+     {
+      "front": "What property must a list have for ordinary binary search to work?",
+      "back": "It must be sorted"
+     }
+    ]
+   },
+   {
+    "id": "algorithm/flowchart",
+    "title": "Reading a flowchart",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A flowchart can show the steps of an algorithm, using arrows for the path through the steps and diamonds for decisions.",
+    "detail": "A decision can send the procedure down different paths depending on the outcome.",
+    "source": "https://en.wikipedia.org/wiki/Algorithm",
+    "cards": [
+     {
+      "front": "In a flowchart for an algorithm, what does a diamond mark?",
+      "back": "A decision"
+     },
+     {
+      "front": "What do arrows show in a flowchart for an algorithm?",
+      "back": "Where to go next"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Discrete mathematics",
+  "facts": [
+   {
+    "id": "discrete-mathematics/discrete-and-continuous",
+    "title": "Separate values",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Discrete mathematics studies structures made of separate items, such as the integers, which can form an infinite collection.",
+    "detail": "A continuous number line also includes all the real values between successive integers.",
+    "source": "https://en.wikipedia.org/wiki/Discrete_mathematics",
+    "cards": [
+     {
+      "front": "Why are the integers discrete even though there are infinitely many of them?",
+      "back": "They are separate, countable values"
+     },
+     {
+      "front": "What branch of mathematics studies countable structures such as the integers?",
+      "back": "Discrete mathematics"
+     }
+    ]
+   },
+   {
+    "id": "discrete-mathematics/network-models",
+    "title": "Networks as graphs",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In discrete mathematics, a graph can model a network by representing its points and the connections between them.",
+    "detail": "Computer scientists use graphs to represent communication networks and relationships between pieces of data.",
+    "source": "https://en.wikipedia.org/wiki/Discrete_mathematics",
+    "cards": [
+     {
+      "front": "What mathematical structure can model which devices are linked in a computer network?",
+      "back": "A graph"
+     }
+    ]
+   },
+   {
+    "id": "discrete-mathematics/four-color-theorem",
+    "title": "Four colors for maps",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The four-color theorem says that four colors suffice to color a flat map so regions sharing a border have different colors.",
+    "detail": "Kenneth Appel and Wolfgang Haken proved it in 1976 with substantial help from a computer.",
+    "source": "https://en.wikipedia.org/wiki/Discrete_mathematics",
+    "cards": [
+     {
+      "front": "How many colors are guaranteed to suffice for a flat map if regions sharing a border must differ?",
+      "back": "Four"
+     },
+     {
+      "front": "What kind of contact requires two regions to have different colors under the four-color theorem?",
+      "back": "A shared border"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Function (mathematics)",
+  "facts": [
+   {
+    "id": "function-mathematics/one-output",
+    "title": "One output per input",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A mathematical function assigns exactly one output to each allowed input.",
+    "detail": "A planet's position is a function of time because at any one instant the planet has one position.",
+    "source": "https://en.wikipedia.org/wiki/Function_(mathematics)",
+    "cards": [
+     {
+      "front": "Why can a planet's position be treated as a function of time?",
+      "back": "Each instant gives exactly one position"
+     },
+     {
+      "front": "Why does a circle fail to give y as a function of x across its full width?",
+      "back": "Some x-values have two y-values"
+     }
+    ]
+   },
+   {
+    "id": "function-mathematics/domain-and-range",
+    "title": "Domain and range",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A function's domain is the set of inputs it accepts, and its range is the set of outputs it actually produces.",
+    "detail": "For example, the domain of the real square function includes negative numbers, and its range contains zero and every positive real number.",
+    "source": "https://en.wikipedia.org/wiki/Function_(mathematics)",
+    "cards": [
+     {
+      "front": "In a function giving a planet's position by time, what do we call the set of times the function accepts?",
+      "back": "The domain"
+     },
+     {
+      "front": "In a function that squares real numbers, what do we call the set of results it can actually produce?",
+      "back": "The range"
+     }
+    ]
+   },
+   {
+    "id": "function-mathematics/tables-and-formulas",
+    "title": "Functions in tables",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A table can fully describe a function with finitely many inputs if it gives the output for each one.",
+    "detail": "A multiplication table is a familiar example. A sine table that lists only selected angles covers just part of that function.",
+    "source": "https://en.wikipedia.org/wiki/Function_(mathematics)",
+    "cards": [
+     {
+      "front": "How can a multiplication table fully specify multiplication for a fixed set of inputs?",
+      "back": "It lists a product for every input pair"
+     }
+    ]
+   }
+  ]
+ }
+]
