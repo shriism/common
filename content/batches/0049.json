@@ -1,0 +1,736 @@
+[
+ {
+  "topic": "Textile",
+  "facts": [
+   {
+    "id": "textile/prehistoric-flax",
+    "title": "Prehistoric flax",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Dyed flax fibers found in a cave in the country of Georgia date to around 34,000 BCE.",
+    "detail": "Fabric rarely lasts for thousands of years, so spinning and weaving tools account for much of the evidence for prehistoric textile work.",
+    "source": "https://en.wikipedia.org/wiki/Textile",
+    "cards": [
+     {
+      "front": "What plant supplied the dyed fibers found in a Stone Age cave in Georgia?",
+      "back": "Flax"
+     }
+    ]
+   },
+   {
+    "id": "textile/felt",
+    "title": "Making felt",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Felting turns loose fibers directly into fabric without first spinning them into yarn.",
+    "detail": "Weaving and knitting usually start with yarn spun from fibers.",
+    "source": "https://en.wikipedia.org/wiki/Textile",
+    "cards": [
+     {
+      "front": "What step can a felt maker skip that usually comes before weaving cloth?",
+      "back": "Spinning fibers into yarn"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Wood",
+  "facts": [
+   {
+    "id": "wood/hardwood-and-softwood",
+    "title": "Hardwood and softwood",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Hardwood comes from trees such as oak, while softwood comes from conifers such as pine.",
+    "detail": "Balsa is a hardwood even though it is softer than commercial softwoods such as pine.",
+    "source": "https://en.wikipedia.org/wiki/Wood",
+    "cards": [
+     {
+      "front": "What determines whether balsa is classed as hardwood despite being so soft?",
+      "back": "The type of tree it comes from"
+     },
+     {
+      "front": "What class of lumber does pine belong to?",
+      "back": "Softwood"
+     }
+    ]
+   },
+   {
+    "id": "wood/sapwood",
+    "title": "Sapwood",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sapwood is the younger outer wood that carries water from a tree's roots to its leaves.",
+    "detail": "In trees that form heartwood, the older inner wood often looks darker and has undergone chemical changes that help it resist decay.",
+    "source": "https://en.wikipedia.org/wiki/Wood",
+    "cards": [
+     {
+      "front": "What is the younger outer wood of a tree called?",
+      "back": "Sapwood"
+     },
+     {
+      "front": "What does sapwood carry from a tree's roots to its leaves?",
+      "back": "Water"
+     }
+    ]
+   },
+   {
+    "id": "wood/knots",
+    "title": "Knots in lumber",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A knot in a board can form where the trunk grew around the base of a side branch.",
+    "detail": "A dead branch can leave a loose knot that drops out after the log is sawn into boards.",
+    "source": "https://en.wikipedia.org/wiki/Wood",
+    "cards": [
+     {
+      "front": "What part of a tree can leave a knot when the trunk grows around it?",
+      "back": "The base of a side branch"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Broadcasting",
+  "facts": [
+   {
+    "id": "broadcasting/theatrophone",
+    "title": "Opera by telephone",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1881, Clément Ader created a system that let subscribers hear live opera and theater over telephone lines.",
+    "detail": "Later telephone services carried news and entertainment in large European cities.",
+    "source": "https://en.wikipedia.org/wiki/Broadcasting",
+    "cards": [
+     {
+      "front": "What technology carried live opera to subscribers on Clément Ader's 1881 system?",
+      "back": "Telephone lines"
+     },
+     {
+      "front": "Who created the system that carried live opera over telephone lines in 1881?",
+      "back": "Clément Ader"
+     }
+    ]
+   },
+   {
+    "id": "broadcasting/baird-mechanical-television",
+    "title": "Mechanical television",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "John Logie Baird demonstrated a mechanical television system at London's Selfridges department store in 1925.",
+    "detail": "His system used a Nipkow disk and became the basis for early experimental BBC broadcasts.",
+    "source": "https://en.wikipedia.org/wiki/Broadcasting",
+    "cards": [
+     {
+      "front": "Who demonstrated mechanical television at Selfridges in 1925?",
+      "back": "John Logie Baird"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Book",
+  "facts": [
+   {
+    "id": "book/codex",
+    "title": "From scroll to codex",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The codex introduced the familiar book format of separate pages bound along one edge and gradually replaced the scroll in the Roman world.",
+    "detail": "Early codices were written by hand, often on parchment or vellum made from animal hides.",
+    "source": "https://en.wikipedia.org/wiki/Book",
+    "cards": [
+     {
+      "front": "What book format gradually replaced the scroll in the Roman world?",
+      "back": "The codex"
+     },
+     {
+      "front": "How are the pages of a codex held together?",
+      "back": "They are bound along one edge."
+     }
+    ]
+   },
+   {
+    "id": "book/mass-market-paperbacks",
+    "title": "Mass-market paperbacks",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Publishers such as Penguin and Pocket Books brought inexpensive mass-market paperbacks to outlets such as pharmacies and newsstands.",
+    "detail": "The typical paperback has a flexible cover made from a single sheet folded around the spine.",
+    "source": "https://en.wikipedia.org/wiki/Book",
+    "cards": [
+     {
+      "front": "Which inexpensive book format did Penguin and Pocket Books bring to pharmacies and newsstands?",
+      "back": "Mass-market paperbacks"
+     }
+    ]
+   },
+   {
+    "id": "book/isbn",
+    "title": "ISBN",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "An International Standard Book Number identifies a specific edition of a book.",
+    "detail": "The numbering system has been in use since 1970.",
+    "source": "https://en.wikipedia.org/wiki/Book",
+    "cards": [
+     {
+      "front": "What does ISBN stand for?",
+      "back": "International Standard Book Number"
+     },
+     {
+      "front": "What does an ISBN identify about a book beyond its title?",
+      "back": "Its specific edition"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mail",
+  "facts": [
+   {
+    "id": "mail/penny-black",
+    "title": "Penny Black",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Rowland Hill's reforms to let senders prepay British postage led to the Penny Black adhesive stamp.",
+    "detail": "Before the reforms, recipients paid a charge that depended on how far the letter traveled and how many sheets it contained.",
+    "source": "https://en.wikipedia.org/wiki/Mail",
+    "cards": [
+     {
+      "front": "What adhesive stamp grew out of Rowland Hill's British postal reforms?",
+      "back": "The Penny Black"
+     }
+    ]
+   },
+   {
+    "id": "mail/mongol-postal-stations",
+    "title": "Mongol postal stations",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Genghis Khan set up a network of messenger stations across the Mongol Empire.",
+    "detail": "Under Kublai Khan, the network extended into China and served travelers such as officials and foreign dignitaries as well as carrying official mail.",
+    "source": "https://en.wikipedia.org/wiki/Mail",
+    "cards": [
+     {
+      "front": "Who set up the Mongol Empire's network of messenger stations?",
+      "back": "Genghis Khan"
+     }
+    ]
+   },
+   {
+    "id": "mail/zip-codes",
+    "title": "ZIP codes",
+    "kind": "process",
+    "importance": 1,
+    "statement": "ZIP codes help automate the sorting and routing of U.S. mail.",
+    "detail": "Mail barcodes can encode more precise information about how to route a letter or package.",
+    "source": "https://en.wikipedia.org/wiki/Mail",
+    "cards": [
+     {
+      "front": "What job do ZIP codes help postal machines do?",
+      "back": "Sort mail for delivery"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mobile phone",
+  "facts": [
+   {
+    "id": "mobile-phone/first-handheld-call",
+    "title": "First handheld call",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Motorola's Martin Cooper made the first call from a handheld cell phone in 1973.",
+    "detail": "He demonstrated the device in New York City by calling Joel Engel, a rival at AT&T.",
+    "source": "https://en.wikipedia.org/wiki/Mobile_phone",
+    "cards": [
+     {
+      "front": "Who made the first handheld cell phone call in 1973?",
+      "back": "Martin Cooper"
+     },
+     {
+      "front": "Which company built the handheld phone Martin Cooper demonstrated in 1973?",
+      "back": "Motorola"
+     }
+    ]
+   },
+   {
+    "id": "mobile-phone/frequency-reuse",
+    "title": "Frequency reuse",
+    "kind": "process",
+    "importance": 2,
+    "statement": "A cellular network can use the same radio frequency again in cells far enough apart to avoid interference.",
+    "detail": "Reusing frequencies lets more people make calls at the same time within the same overall service area.",
+    "source": "https://en.wikipedia.org/wiki/Mobile_phone",
+    "cards": [
+     {
+      "front": "How can a cellular network use one radio frequency for simultaneous calls?",
+      "back": "Use it in cells far enough apart."
+     }
+    ]
+   },
+   {
+    "id": "mobile-phone/cell-handoff",
+    "title": "Handoff between cells",
+    "kind": "process",
+    "importance": 1,
+    "statement": "During a call, a mobile network can hand the connection from one cell to another as the caller moves.",
+    "detail": "The phone and base stations handle the transfer automatically and can change channels as needed.",
+    "source": "https://en.wikipedia.org/wiki/Mobile_phone",
+    "cards": [
+     {
+      "front": "How does a cell network keep your call going as you drive out of one cell and into another?",
+      "back": "It hands the connection to the new cell."
+     },
+     {
+      "front": "What is the name for transferring an active call between cells?",
+      "back": "A handoff"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Printing",
+  "facts": [
+   {
+    "id": "printing/rotary-press",
+    "title": "Rotary press",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A rotary printing press carries the printing image on a cylinder, which can print onto a continuous roll of paper.",
+    "detail": "Richard M. Hoe invented a steam-powered rotary press in the 1840s. Feeding paper from rolls let presses run much faster.",
+    "source": "https://en.wikipedia.org/wiki/Printing",
+    "cards": [
+     {
+      "front": "What shape holds the printing image on a rotary press?",
+      "back": "A cylinder"
+     }
+    ]
+   },
+   {
+    "id": "printing/jikji",
+    "title": "Jikji",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Jikji, printed in Korea in 1377, is the earliest known book printed with movable metal type.",
+    "detail": "Korean printers cast bronze type using a technique adapted from coin making.",
+    "source": "https://en.wikipedia.org/wiki/Printing",
+    "cards": [
+     {
+      "front": "Which Korean book from 1377 is the earliest known to have been printed with movable metal type?",
+      "back": "The Jikji"
+     }
+    ]
+   },
+   {
+    "id": "printing/offset-blanket",
+    "title": "Offset printing",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In offset printing, ink transfers from a plate to a rubber blanket before it reaches the paper.",
+    "detail": "The first transfer reverses the image, and the second makes it read correctly on the printed sheet.",
+    "source": "https://en.wikipedia.org/wiki/Printing",
+    "cards": [
+     {
+      "front": "What carries the ink from the plate to the paper in offset printing?",
+      "back": "A rubber blanket"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Radio",
+  "facts": [
+   {
+    "id": "radio/hertz-experiment",
+    "title": "Hertz's experiment",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Heinrich Hertz demonstrated that radio waves exist in 1886.",
+    "detail": "He generated them with a spark-gap transmitter while testing James Clerk Maxwell's predictions about electromagnetic waves.",
+    "source": "https://en.wikipedia.org/wiki/Radio",
+    "cards": [
+     {
+      "front": "Who first demonstrated that radio waves exist?",
+      "back": "Heinrich Hertz"
+     }
+    ]
+   },
+   {
+    "id": "radio/marconi-atlantic",
+    "title": "Across the Atlantic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Guglielmo Marconi is credited with the first transatlantic radio signal, received in 1901.",
+    "detail": "His early wireless equipment sent Morse code using pulses of radio waves.",
+    "source": "https://en.wikipedia.org/wiki/Radio",
+    "cards": [
+     {
+      "front": "Who is credited with the first transatlantic radio signal, in 1901?",
+      "back": "Guglielmo Marconi"
+     }
+    ]
+   },
+   {
+    "id": "radio/am-and-fm",
+    "title": "AM and FM",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "AM encodes sound by changing the strength of a carrier wave, while FM changes its frequency.",
+    "detail": "At the other end, the receiver tunes in to the desired station's carrier frequency.",
+    "source": "https://en.wikipedia.org/wiki/Radio",
+    "cards": [
+     {
+      "front": "What property of a radio wave does AM vary to carry sound?",
+      "back": "Its amplitude, or strength"
+     },
+     {
+      "front": "What property of a radio wave does FM vary to carry sound?",
+      "back": "Its frequency"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sport",
+  "facts": [
+   {
+    "id": "sport/olympia-and-zeus",
+    "title": "Ancient Olympic Games",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The ancient Greeks held the Olympic Games at Olympia in honor of Zeus.",
+    "detail": "The games took place every four years and drew people who traveled to Olympia as spectators and pilgrims.",
+    "source": "https://en.wikipedia.org/wiki/Sport",
+    "cards": [
+     {
+      "front": "Where in ancient Greece were the Olympic Games held?",
+      "back": "Olympia"
+     },
+     {
+      "front": "Which god did the ancient Greeks honor at the Olympic Games?",
+      "back": "Zeus"
+     }
+    ]
+   },
+   {
+    "id": "sport/coubertin",
+    "title": "Modern Olympic founder",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Pierre de Coubertin founded the modern Olympic Games and used their creed to emphasize taking part over winning.",
+    "detail": "His emphasis on participation is one way to express the ideal of sportsmanship.",
+    "source": "https://en.wikipedia.org/wiki/Sport",
+    "cards": [
+     {
+      "front": "Who founded the modern Olympic Games?",
+      "back": "Pierre de Coubertin"
+     },
+     {
+      "front": "What did Pierre de Coubertin's Olympic creed value above winning?",
+      "back": "Taking part"
+     }
+    ]
+   },
+   {
+    "id": "sport/hawk-eye",
+    "title": "Hawk-Eye reviews",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hawk-Eye is used to review umpire calls in tennis and can also be used in international cricket.",
+    "detail": "Cricket reviews may use several tools, including instant replay, depending on the technology the broadcaster has available.",
+    "source": "https://en.wikipedia.org/wiki/Sport",
+    "cards": [
+     {
+      "front": "What review technology is used for umpire challenges in tennis and can also be used in cricket?",
+      "back": "Hawk-Eye"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sport of athletics",
+  "facts": [
+   {
+    "id": "sport-of-athletics/racewalking-technique",
+    "title": "Racewalking rules",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Racewalking rules require a foot to stay in contact with the ground and the advancing leg to straighten.",
+    "detail": "Racewalking grew out of pedestrianism, a competitive walking sport that emerged in England in the late 1700s.",
+    "source": "https://en.wikipedia.org/wiki/Sport_of_athletics",
+    "cards": [
+     {
+      "front": "What ground-contact rule separates racewalking from running?",
+      "back": "One foot must stay on the ground."
+     },
+     {
+      "front": "What must a racewalker do with the knee of the advancing leg?",
+      "back": "Straighten it."
+     }
+    ]
+   },
+   {
+    "id": "sport-of-athletics/womens-olympic-events",
+    "title": "Women's Olympic events",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Women's track and field events were added to the Olympic program in 1928.",
+    "detail": "Athletics had been part of the modern Olympics since the first games in 1896, with men's events only at the outset.",
+    "source": "https://en.wikipedia.org/wiki/Sport_of_athletics",
+    "cards": [
+     {
+      "front": "In what year were women's track and field events added to the Olympics?",
+      "back": "1928"
+     }
+    ]
+   },
+   {
+    "id": "sport-of-athletics/ekiden",
+    "title": "Ekiden",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The ekiden is a long-distance road relay that originated in Japan.",
+    "detail": "It adapts an event usually run by individuals, the marathon, into a team race.",
+    "source": "https://en.wikipedia.org/wiki/Sport_of_athletics",
+    "cards": [
+     {
+      "front": "Where did the ekiden relay originate?",
+      "back": "Japan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Swimming",
+  "facts": [
+   {
+    "id": "swimming/front-crawl",
+    "title": "Front crawl",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The front crawl, commonly called freestyle, is generally the fastest of the four main competitive swimming strokes.",
+    "detail": "The other three are backstroke, breaststroke, and butterfly.",
+    "source": "https://en.wikipedia.org/wiki/Swimming",
+    "cards": [
+     {
+      "front": "Which competitive swimming stroke is generally the fastest?",
+      "back": "Front crawl"
+     },
+     {
+      "front": "What is the name of the stroke commonly called freestyle?",
+      "back": "Front crawl"
+     }
+    ]
+   },
+   {
+    "id": "swimming/butterfly-origins",
+    "title": "Origins of butterfly",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Butterfly developed in the 1930s as a variation of breaststroke and gained recognition as a separate stroke in 1953.",
+    "detail": "Breaststroke had been the main stroke in early European swimming competitions.",
+    "source": "https://en.wikipedia.org/wiki/Swimming",
+    "cards": [
+     {
+      "front": "Which stroke developed as a variation of breaststroke in the 1930s?",
+      "back": "Butterfly"
+     }
+    ]
+   },
+   {
+    "id": "swimming/olympic-debut",
+    "title": "Olympic debut",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Swimming was part of the first modern Summer Olympics, held in Athens in 1896.",
+    "detail": "The sport has featured in every modern Summer Olympics since then.",
+    "source": "https://en.wikipedia.org/wiki/Swimming",
+    "cards": [
+     {
+      "front": "In what year did swimming debut at the modern Summer Olympics?",
+      "back": "1896"
+     },
+     {
+      "front": "Which city hosted swimming's debut at the modern Summer Olympics?",
+      "back": "Athens"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Tourism",
+  "facts": [
+   {
+    "id": "tourism/grand-tour",
+    "title": "The Grand Tour",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Grand Tour was an educational trip around Europe traditionally undertaken by wealthy young men.",
+    "detail": "Travelers went to places such as France and Italy to see classical and Renaissance art and encounter continental high society.",
+    "source": "https://en.wikipedia.org/wiki/Tourism",
+    "cards": [
+     {
+      "front": "What was the traditional educational trip around Europe for wealthy young men called?",
+      "back": "The Grand Tour"
+     }
+    ]
+   },
+   {
+    "id": "tourism/thomas-cook",
+    "title": "Thomas Cook's rail trips",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Travel agency pioneer Thomas Cook organized a group rail trip to a temperance rally in England in 1841.",
+    "detail": "The fare covered both train travel and food. Cook went on to organize rail outings for pleasure and package tours abroad.",
+    "source": "https://en.wikipedia.org/wiki/Tourism",
+    "cards": [
+     {
+      "front": "Which travel agency pioneer arranged a group rail trip to a temperance rally in 1841?",
+      "back": "Thomas Cook"
+     },
+     {
+      "front": "What kind of event did Thomas Cook take passengers to on his 1841 rail excursion?",
+      "back": "A temperance rally"
+     }
+    ]
+   },
+   {
+    "id": "tourism/promenade-des-anglais",
+    "title": "Promenade des Anglais",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Promenade des Anglais in Nice reflects the influence of English visitors on early leisure tourism.",
+    "detail": "English visitors were also prominent at other continental resorts, where some hotels took names such as the Hotel Bristol or Hotel Carlton.",
+    "source": "https://en.wikipedia.org/wiki/Tourism",
+    "cards": [
+     {
+      "front": "Which French Riviera city has a seafront walkway called the Promenade des Anglais?",
+      "back": "Nice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Toy",
+  "facts": [
+   {
+    "id": "toy/peter-rabbit",
+    "title": "Peter Rabbit merchandise",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Beatrix Potter created a Peter Rabbit soft toy and registered it at the London Patent Office in 1903.",
+    "detail": "Her book about the rabbit had come out the year before. Painting books and board games followed the toy.",
+    "source": "https://en.wikipedia.org/wiki/Toy",
+    "cards": [
+     {
+      "front": "Which character did Beatrix Potter turn into a registered soft toy in 1903?",
+      "back": "Peter Rabbit"
+     }
+    ]
+   },
+   {
+    "id": "toy/slinky",
+    "title": "The Slinky",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Richard James came up with the Slinky after watching a spring fall and flop on the floor during an experiment in 1943.",
+    "detail": "He spent two years adjusting the steel and coil before the toy reached stores.",
+    "source": "https://en.wikipedia.org/wiki/Toy",
+    "cards": [
+     {
+      "front": "What toy did Richard James devise after seeing a spring fall during an experiment?",
+      "back": "The Slinky"
+     }
+    ]
+   },
+   {
+    "id": "toy/play-doh",
+    "title": "Play-Doh's first use",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Play-Doh began as a product for cleaning wallpaper.",
+    "detail": "Silly Putty also had a different purpose at first. It came from an attempt to find a rubber substitute.",
+    "source": "https://en.wikipedia.org/wiki/Toy",
+    "cards": [
+     {
+      "front": "What was Play-Doh originally used for?",
+      "back": "Cleaning wallpaper"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Video game",
+  "facts": [
+   {
+    "id": "video-game/magnavox-odyssey",
+    "title": "First home console",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Magnavox Odyssey, released in 1972, was the first home video game console and grew out of Ralph Baer's prototype.",
+    "detail": "Baer called his prototype the Brown Box. His employer licensed the technology to Magnavox.",
+    "source": "https://en.wikipedia.org/wiki/Video_game",
+    "cards": [
+     {
+      "front": "What was the first home video game console?",
+      "back": "Magnavox Odyssey"
+     },
+     {
+      "front": "Whose prototype became the basis for the Magnavox Odyssey?",
+      "back": "Ralph Baer's"
+     }
+    ]
+   },
+   {
+    "id": "video-game/crash-and-nes",
+    "title": "Crash of 1983",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A glut of games helped crash the North American home video game market in 1983, and Nintendo helped revive it with the Nintendo Entertainment System.",
+    "detail": "Many North American companies went out of business after the crash. Nintendo released its console in North America in 1985.",
+    "source": "https://en.wikipedia.org/wiki/Video_game",
+    "cards": [
+     {
+      "front": "What supply problem helped cause the North American home video game crash of 1983?",
+      "back": "An oversupply of games"
+     },
+     {
+      "front": "Which console helped revive the North American home video game market after the 1983 crash?",
+      "back": "Nintendo Entertainment System"
+     }
+    ]
+   },
+   {
+    "id": "video-game/cloud-gaming",
+    "title": "Cloud gaming",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Cloud gaming runs the game on remote hardware and sends the resulting video to the player's device.",
+    "detail": "The service can work on relatively basic devices. A good connection helps keep the delay between input and on-screen response short.",
+    "source": "https://en.wikipedia.org/wiki/Video_game",
+    "cards": [
+     {
+      "front": "Where are the graphics rendered when you play through a cloud gaming service?",
+      "back": "On remote hardware"
+     }
+    ]
+   }
+  ]
+ }
+]
