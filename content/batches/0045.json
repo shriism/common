@@ -1,0 +1,721 @@
+[
+ {
+  "topic": "Organism",
+  "facts": [
+   {
+    "id": "organism/siphonophore-colonies",
+    "title": "Siphonophore colonies",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The body of a siphonophore is a colony of units called zooids that work together like a single animal.",
+    "detail": "The colony resembles a jellyfish in both appearance and behavior.",
+    "source": "https://en.wikipedia.org/wiki/Organism",
+    "cards": [
+     {
+      "front": "What are the individual units in a siphonophore called?",
+      "back": "Zooids"
+     },
+     {
+      "front": "How does a siphonophore function as one animal?",
+      "back": "Its zooids work together as a colony."
+     }
+    ]
+   },
+   {
+    "id": "organism/lichen-partners",
+    "title": "Lichen partners",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A lichen includes a fungus living with an alga or a cyanobacterium, a partnership that can thrive on dry rock.",
+    "detail": "The partners depend on one another to grow in places where they could not live alone.",
+    "source": "https://en.wikipedia.org/wiki/Organism",
+    "cards": [
+     {
+      "front": "What kind of organism partners with an alga or a cyanobacterium in a lichen?",
+      "back": "A fungus"
+     }
+    ]
+   },
+   {
+    "id": "organism/ant-superorganism",
+    "title": "Ant colonies as units",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "An ant colony can be viewed as a superorganism because its members work together as one functional unit.",
+    "detail": "In colonies of highly social insects, some members reproduce while others do not, much as cells in an animal have different jobs.",
+    "source": "https://en.wikipedia.org/wiki/Organism",
+    "cards": [
+     {
+      "front": "What term describes an ant colony viewed as a single functioning organism?",
+      "back": "Superorganism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Paleontology",
+  "facts": [
+   {
+    "id": "paleontology/anning-marine-reptiles",
+    "title": "Mary Anning’s finds",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mary Anning and her family uncovered skeletons of prehistoric marine reptiles, including ichthyosaurs and plesiosaurs, near Lyme Regis.",
+    "detail": "These reptiles lived earlier than the fossil mammals that Georges Cuvier had studied.",
+    "source": "https://en.wikipedia.org/wiki/Paleontology",
+    "cards": [
+     {
+      "front": "Who helped uncover ichthyosaur and plesiosaur skeletons near Lyme Regis?",
+      "back": "Mary Anning"
+     },
+     {
+      "front": "What sort of animals were the ichthyosaurs and plesiosaurs Mary Anning helped uncover?",
+      "back": "Marine reptiles"
+     }
+    ]
+   },
+   {
+    "id": "paleontology/cuvier-elephant-fossils",
+    "title": "Cuvier and extinction",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Georges Cuvier used differences between fossil mammoths and living elephants to make the case that species can go extinct.",
+    "detail": "His 1796 paper on living and fossil elephants helped lay the groundwork for paleontology.",
+    "source": "https://en.wikipedia.org/wiki/Paleontology",
+    "cards": [
+     {
+      "front": "Who used fossil mammoths and living elephants to make an early case for extinction?",
+      "back": "Georges Cuvier"
+     },
+     {
+      "front": "What did Cuvier’s study of fossil mammoths and living elephants help establish?",
+      "back": "That species can go extinct"
+     }
+    ]
+   },
+   {
+    "id": "paleontology/trace-fossils",
+    "title": "Trace fossils",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Footprints and burrows can survive as trace fossils, preserving evidence of what ancient organisms did.",
+    "detail": "Bones and teeth are body fossils, preserving part of the organism itself.",
+    "source": "https://en.wikipedia.org/wiki/Paleontology",
+    "cards": [
+     {
+      "front": "What kind of fossil is a preserved footprint?",
+      "back": "A trace fossil"
+     },
+     {
+      "front": "Why is a fossilized burrow classed as a trace fossil?",
+      "back": "It records the animal’s activity."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Species",
+  "facts": [
+   {
+    "id": "species/crow-hybrids",
+    "title": "Interbreeding crows",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Carrion crows and hooded crows can interbreed where their ranges overlap even though they are classified as separate species.",
+    "detail": "When hybrids are fertile, they can pass genes between the two populations.",
+    "source": "https://en.wikipedia.org/wiki/Species",
+    "cards": [
+     {
+      "front": "Which crow species can interbreed with carrion crows where their ranges overlap?",
+      "back": "Hooded crows"
+     }
+    ]
+   },
+   {
+    "id": "species/dna-barcoding",
+    "title": "DNA barcoding",
+    "kind": "process",
+    "importance": 1,
+    "statement": "DNA barcoding identifies an organism’s species by comparing a short, standard stretch of its DNA with reference sequences.",
+    "detail": "One widely used barcode comes from a gene in mitochondrial DNA.",
+    "source": "https://en.wikipedia.org/wiki/Species",
+    "cards": [
+     {
+      "front": "What method uses a short, standard stretch of DNA to identify a species?",
+      "back": "DNA barcoding"
+     }
+    ]
+   },
+   {
+    "id": "species/puma-common-names",
+    "title": "Pumas and cougars",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cougar and mountain lion both mean Puma concolor, while the name panther can also refer to a jaguar or a leopard.",
+    "detail": "Other regional names for Puma concolor include puma and catamount.",
+    "source": "https://en.wikipedia.org/wiki/Species",
+    "cards": [
+     {
+      "front": "What common name can refer to a mountain lion, a jaguar or a leopard?",
+      "back": "Panther"
+     },
+     {
+      "front": "What is the scientific name of the cougar or mountain lion?",
+      "back": "Puma concolor"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Taxonomy (biology)",
+  "facts": [
+   {
+    "id": "taxonomy-biology/woese-domains",
+    "title": "Woese’s three domains",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Carl Woese’s three-domain system places Archaea, Bacteria and Eukaryota in separate groups.",
+    "detail": "The system split archaea and bacteria, which had previously been grouped in one kingdom.",
+    "source": "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+    "cards": [
+     {
+      "front": "What are the three domains in Carl Woese’s classification?",
+      "back": "Archaea, Bacteria and Eukaryota"
+     },
+     {
+      "front": "Which scientist proposed the three-domain system that separated Archaea from Bacteria?",
+      "back": "Carl Woese"
+     }
+    ]
+   },
+   {
+    "id": "taxonomy-biology/type-specimens",
+    "title": "Type specimens",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A type specimen provides a physical reference for a scientific species name.",
+    "detail": "The formal description for a new species identifies features that help distinguish it from related species.",
+    "source": "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+    "cards": [
+     {
+      "front": "What is the specimen that anchors a scientific species name called?",
+      "back": "A type specimen"
+     }
+    ]
+   },
+   {
+    "id": "taxonomy-biology/clades",
+    "title": "Complete branches",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A clade includes a common ancestor and all its descendants.",
+    "detail": "Cladistic classification arranges groups as branches of an evolutionary tree.",
+    "source": "https://en.wikipedia.org/wiki/Taxonomy_(biology)",
+    "cards": [
+     {
+      "front": "What do biologists call a group that includes an ancestor and all its descendants?",
+      "back": "A clade"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Biochemistry",
+  "facts": [
+   {
+    "id": "biochemistry/buchner-fermentation",
+    "title": "Cell-free fermentation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Eduard Buchner showed that alcoholic fermentation could happen in an extract containing no living cells.",
+    "detail": "His 1897 experiment is often treated as a starting point for biochemistry.",
+    "source": "https://en.wikipedia.org/wiki/Biochemistry",
+    "cards": [
+     {
+      "front": "Who demonstrated alcoholic fermentation in a cell-free extract?",
+      "back": "Eduard Buchner"
+     }
+    ]
+   },
+   {
+    "id": "biochemistry/payen-amylase",
+    "title": "An early enzyme discovery",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1833, Anselme Payen discovered diastase, an enzyme now called amylase.",
+    "detail": "Some historians trace the beginning of biochemistry to this discovery.",
+    "source": "https://en.wikipedia.org/wiki/Biochemistry",
+    "cards": [
+     {
+      "front": "What is the modern name of the enzyme Anselme Payen discovered as diastase?",
+      "back": "Amylase"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Carbohydrate",
+  "facts": [
+   {
+    "id": "carbohydrate/glycogen-storage",
+    "title": "Stored glucose",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Glycogen is an energy reserve made of long chains of glucose.",
+    "detail": "Skeletal muscle holds a large share of the body’s stored carbohydrate.",
+    "source": "https://en.wikipedia.org/wiki/Carbohydrate",
+    "cards": [
+     {
+      "front": "In what carbohydrate form does the human body store chains of glucose for later use?",
+      "back": "Glycogen"
+     }
+    ]
+   },
+   {
+    "id": "carbohydrate/cellulose-fiber",
+    "title": "Cellulose as fiber",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Humans cannot digest cellulose, a structural carbohydrate in plants that contributes to insoluble dietary fiber.",
+    "detail": "Cellulose can still help keep bowel movements regular.",
+    "source": "https://en.wikipedia.org/wiki/Carbohydrate",
+    "cards": [
+     {
+      "front": "What structural carbohydrate in plants provides insoluble fiber that humans cannot digest?",
+      "back": "Cellulose"
+     },
+     {
+      "front": "Why does cellulose count as fiber in the human diet?",
+      "back": "Humans lack the enzymes to digest it."
+     }
+    ]
+   },
+   {
+    "id": "carbohydrate/glycemic-index",
+    "title": "Glycemic index",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A high glycemic index indicates a large rise in blood glucose compared with the response to a reference food such as pure glucose.",
+    "detail": "White bread often has a high glycemic index. Fiber-rich whole grains are digested more slowly.",
+    "source": "https://en.wikipedia.org/wiki/Carbohydrate",
+    "cards": [
+     {
+      "front": "What index compares the blood glucose response to a food with the response to pure glucose?",
+      "back": "The glycemic index"
+     },
+     {
+      "front": "What does a high glycemic index tell you about a food’s effect on blood glucose?",
+      "back": "It tends to cause a large rise."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "DNA",
+  "facts": [
+   {
+    "id": "dna/photo-51",
+    "title": "Photo 51",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Photo 51, taken by Raymond Gosling under Rosalind Franklin’s supervision, helped Watson and Crick work out the double helix of DNA.",
+    "detail": "Franklin’s analysis also showed that the backbones belonged on the outside of the molecule.",
+    "source": "https://en.wikipedia.org/wiki/DNA",
+    "cards": [
+     {
+      "front": "Which scientist supervised Raymond Gosling when he took Photo 51?",
+      "back": "Rosalind Franklin"
+     },
+     {
+      "front": "What structure did Photo 51 help Watson and Crick work out?",
+      "back": "The DNA double helix"
+     }
+    ]
+   },
+   {
+    "id": "dna/base-pairs",
+    "title": "Base-pair partners",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Across DNA’s two strands, adenine pairs with thymine and guanine pairs with cytosine.",
+    "detail": "The pairing pattern means that the sequence on one strand points to the sequence on the other.",
+    "source": "https://en.wikipedia.org/wiki/DNA",
+    "cards": [
+     {
+      "front": "Which DNA base pairs with adenine?",
+      "back": "Thymine"
+     },
+     {
+      "front": "Which DNA base pairs with guanine?",
+      "back": "Cytosine"
+     }
+    ]
+   },
+   {
+    "id": "dna/forensic-profiling",
+    "title": "Forensic DNA profiling",
+    "kind": "process",
+    "importance": 1,
+    "statement": "DNA profiling can match a biological sample to a person by comparing the lengths of variable regions where DNA sequences repeat.",
+    "detail": "Alec Jeffreys developed the technique in 1984. It can also help identify disaster victims by comparison with relatives.",
+    "source": "https://en.wikipedia.org/wiki/DNA",
+    "cards": [
+     {
+      "front": "What does a forensic DNA profile compare at selected stretches of repeated DNA?",
+      "back": "The lengths of those stretches"
+     },
+     {
+      "front": "What technique can match a saliva sample from a crime scene to a person using variable DNA repeats?",
+      "back": "DNA profiling"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Hormone",
+  "facts": [
+   {
+    "id": "hormone/insulin-blood-sugar",
+    "title": "Insulin feedback",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A rise in blood glucose promotes insulin production, and insulin in turn lowers blood glucose.",
+    "detail": "As glucose levels fall, the stimulus for insulin production also declines.",
+    "source": "https://en.wikipedia.org/wiki/Hormone",
+    "cards": [
+     {
+      "front": "Which hormone rises in response to high blood glucose and helps bring it down?",
+      "back": "Insulin"
+     },
+     {
+      "front": "What change in blood glucose stimulates insulin production?",
+      "back": "A rise in blood glucose"
+     }
+    ]
+   },
+   {
+    "id": "hormone/secretin-pancreas",
+    "title": "Secretin and digestion",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Secretin travels from the intestine through the blood and signals the pancreas to release digestive fluid.",
+    "detail": "William Bayliss and Ernest Starling identified this chemical signal after finding that the response persisted when nerves to the pancreas were cut.",
+    "source": "https://en.wikipedia.org/wiki/Hormone",
+    "cards": [
+     {
+      "front": "Which hormone carries a signal from the intestine to the pancreas to release digestive fluid?",
+      "back": "Secretin"
+     },
+     {
+      "front": "How does secretin travel from the intestine to the pancreas?",
+      "back": "Through the bloodstream"
+     }
+    ]
+   },
+   {
+    "id": "hormone/thyroxine-replacement",
+    "title": "Thyroid replacement",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Levothyroxine is a form of the thyroid hormone thyroxine used to treat hypothyroidism.",
+    "detail": "In the blood, thyroxine can travel attached to a carrier protein.",
+    "source": "https://en.wikipedia.org/wiki/Hormone",
+    "cards": [
+     {
+      "front": "Which thyroid hormone does levothyroxine replace?",
+      "back": "Thyroxine"
+     },
+     {
+      "front": "What thyroid condition is levothyroxine used to treat?",
+      "back": "Hypothyroidism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Lipid",
+  "facts": [
+   {
+    "id": "lipid/phospholipid-bilayer",
+    "title": "Membrane bilayers",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Phospholipids form a double layer in cell membranes with water-attracting heads facing the water and water-avoiding tails tucked inside.",
+    "detail": "Animal cell membranes also contain cholesterol.",
+    "source": "https://en.wikipedia.org/wiki/Lipid",
+    "cards": [
+     {
+      "front": "In a cell membrane, which parts of phospholipids face the surrounding water?",
+      "back": "Their heads"
+     },
+     {
+      "front": "Why do phospholipid tails point inward in a membrane?",
+      "back": "They avoid contact with water."
+     }
+    ]
+   },
+   {
+    "id": "lipid/fat-soluble-vitamins",
+    "title": "Fat-soluble vitamins",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Vitamins A, D, E and K are fat-soluble, and dietary fat helps the body absorb them.",
+    "detail": "The body can store these vitamins in the liver and fatty tissues.",
+    "source": "https://en.wikipedia.org/wiki/Lipid",
+    "cards": [
+     {
+      "front": "Which four vitamins are fat-soluble?",
+      "back": "A, D, E and K"
+     },
+     {
+      "front": "How does dietary fat help the body make use of vitamins A, D, E and K?",
+      "back": "It helps the body absorb them."
+     }
+    ]
+   },
+   {
+    "id": "lipid/triglyceride-energy",
+    "title": "Stored fat",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Triglycerides are the main form of stored fat in animals and can fuel birds on long migratory flights.",
+    "detail": "Breaking down fatty acids releases about nine calories per gram.",
+    "source": "https://en.wikipedia.org/wiki/Lipid",
+    "cards": [
+     {
+      "front": "What type of lipid makes up most of the fat stored in animal tissues?",
+      "back": "Triglycerides"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Protein",
+  "facts": [
+   {
+    "id": "protein/collagen",
+    "title": "Collagen in tissues",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Collagen is a stiff, fibrous protein that gives structure to connective tissues such as cartilage.",
+    "detail": "Elastin has a different role in tissues such as blood vessels, where it helps them stretch.",
+    "source": "https://en.wikipedia.org/wiki/Protein",
+    "cards": [
+     {
+      "front": "Which fibrous protein helps give cartilage its structure?",
+      "back": "Collagen"
+     }
+    ]
+   },
+   {
+    "id": "protein/antibodies",
+    "title": "Antibodies and antigens",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Antibodies are proteins that bind to specific targets called antigens and mark them for destruction.",
+    "detail": "Antibodies are part of the adaptive immune system.",
+    "source": "https://en.wikipedia.org/wiki/Protein",
+    "cards": [
+     {
+      "front": "What are the immune proteins that bind to specific antigens?",
+      "back": "Antibodies"
+     },
+     {
+      "front": "Why do antibodies bind to antigens?",
+      "back": "To mark them for destruction."
+     }
+    ]
+   },
+   {
+    "id": "protein/protein-digestion",
+    "title": "Dietary protein breakdown",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Digestive enzymes called proteases break dietary protein into smaller peptides and amino acids for absorption in the small intestine.",
+    "detail": "Proteases are themselves proteins.",
+    "source": "https://en.wikipedia.org/wiki/Protein",
+    "cards": [
+     {
+      "front": "What type of digestive enzyme cuts proteins into smaller pieces?",
+      "back": "Proteases"
+     },
+     {
+      "front": "What are dietary proteins broken into before absorption?",
+      "back": "Small peptides and amino acids"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "RNA",
+  "facts": [
+   {
+    "id": "rna/mrna-vaccine-discovery",
+    "title": "COVID-19 vaccine breakthrough",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Katalin Karikó and Drew Weissman made discoveries about modified RNA that enabled effective mRNA vaccines against COVID-19.",
+    "detail": "They shared the 2023 Nobel Prize in Physiology or Medicine for this work.",
+    "source": "https://en.wikipedia.org/wiki/RNA",
+    "cards": [
+     {
+      "front": "Who shared a Nobel Prize for RNA discoveries that enabled COVID-19 mRNA vaccines?",
+      "back": "Katalin Karikó and Drew Weissman"
+     },
+     {
+      "front": "Which vaccines did Karikó and Weissman’s discoveries about modified RNA help make possible?",
+      "back": "COVID-19 mRNA vaccines"
+     }
+    ]
+   },
+   {
+    "id": "rna/transfer-rna",
+    "title": "Amino acid delivery",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Transfer RNA carries amino acids to the ribosome and matches them to instructions in messenger RNA.",
+    "detail": "Each transfer RNA can recognize a particular sequence in the message.",
+    "source": "https://en.wikipedia.org/wiki/RNA",
+    "cards": [
+     {
+      "front": "Which type of RNA delivers amino acids to the ribosome?",
+      "back": "Transfer RNA (tRNA)"
+     }
+    ]
+   },
+   {
+    "id": "rna/reverse-transcription",
+    "title": "Reverse transcription",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Reverse transcriptase copies genetic information from RNA into DNA.",
+    "detail": "Its discovery in retroviruses showed that copying can go in the opposite direction from ordinary transcription.",
+    "source": "https://en.wikipedia.org/wiki/RNA",
+    "cards": [
+     {
+      "front": "What enzyme copies genetic information from RNA into DNA?",
+      "back": "Reverse transcriptase"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Bean",
+  "facts": [
+   {
+    "id": "bean/three-sisters",
+    "title": "Three Sisters planting",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the Indigenous Three Sisters method, corn, beans and squash grow together, with corn stalks supporting the climbing beans.",
+    "detail": "Before European contact, the method was practiced as far north as the Atlantic seaboard.",
+    "source": "https://en.wikipedia.org/wiki/Bean",
+    "cards": [
+     {
+      "front": "Which three crops are grown together in Three Sisters planting?",
+      "back": "Beans, corn and squash"
+     },
+     {
+      "front": "In Three Sisters planting, how does the corn help the climbing beans?",
+      "back": "The stalks support them."
+     }
+    ]
+   },
+   {
+    "id": "bean/tofu-and-tempeh",
+    "title": "Tofu and tempeh",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Soybeans can be made into tofu by turning them into bean curd or into tempeh by fermenting them into a cake.",
+    "detail": "Both foods can be fried or roasted and used in dishes such as stir-fries.",
+    "source": "https://en.wikipedia.org/wiki/Bean",
+    "cards": [
+     {
+      "front": "Which bean is traditionally used to make both tofu and tempeh?",
+      "back": "Soybeans"
+     },
+     {
+      "front": "What soybean food is made by fermenting the beans into a cake?",
+      "back": "Tempeh"
+     }
+    ]
+   },
+   {
+    "id": "bean/cowpea-origins",
+    "title": "Black-eyed pea origins",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Black-eyed peas are a kind of cowpea, a crop domesticated in sub-Saharan Africa.",
+    "detail": "Cowpeas were domesticated in the second millennium BCE.",
+    "source": "https://en.wikipedia.org/wiki/Bean",
+    "cards": [
+     {
+      "front": "In what part of the world were cowpeas first domesticated?",
+      "back": "Sub-Saharan Africa"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Fruit",
+  "facts": [
+   {
+    "id": "fruit/strawberry-specks",
+    "title": "Strawberry specks",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The seedlike specks on the outside of a strawberry are tiny dry fruits called achenes, each with a seed inside.",
+    "detail": "The red flesh develops from the part of the flower that holds the ovaries.",
+    "source": "https://en.wikipedia.org/wiki/Fruit",
+    "cards": [
+     {
+      "front": "What are the seedlike specks on a strawberry called?",
+      "back": "Achenes"
+     }
+    ]
+   },
+   {
+    "id": "fruit/pineapple-flowers",
+    "title": "Pineapple flower clusters",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A pineapple forms as the small fruits from a cluster of flowers fuse into one.",
+    "detail": "Figs and mulberries also develop from clusters of flowers.",
+    "source": "https://en.wikipedia.org/wiki/Fruit",
+    "cards": [
+     {
+      "front": "What happens to the small fruits from the individual flowers of a pineapple?",
+      "back": "They fuse into one fruit."
+     }
+    ]
+   },
+   {
+    "id": "fruit/rhubarb-stalks",
+    "title": "Rhubarb in pies",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The part of rhubarb used in pies is a leaf stalk, even though cooks use it like a fruit.",
+    "detail": "Botanists call a leaf stalk a petiole.",
+    "source": "https://en.wikipedia.org/wiki/Fruit",
+    "cards": [
+     {
+      "front": "What part of the rhubarb plant goes into a rhubarb pie?",
+      "back": "The leaf stalk"
+     }
+    ]
+   }
+  ]
+ }
+]
