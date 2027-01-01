@@ -14,6 +14,10 @@
      {
       "front": "What kind of waves does radar send out to locate objects?",
       "back": "Radio waves"
+     },
+     {
+      "front": "How does pulsed radar use an echo to measure distance?",
+      "back": "By timing the round trip"
      }
     ]
    },
@@ -44,6 +48,25 @@
      {
       "front": "Which technology, developed in secret around World War II, spots aircraft and ships with radio waves?",
       "back": "Radar"
+     }
+    ]
+   },
+   {
+    "id": "radar/doppler-speed",
+    "title": "Doppler radar",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Doppler radar measures motion toward or away from it by detecting a shift in the frequency of the returning radio waves, and sees no Doppler shift from motion directly across its beam.",
+    "detail": "Radar is also used to track motor vehicles and weather formations.",
+    "source": "https://en.wikipedia.org/wiki/Radar",
+    "cards": [
+     {
+      "front": "What kind of radar do police use to measure a car’s speed?",
+      "back": "Doppler radar"
+     },
+     {
+      "front": "How can radar tell how fast something is approaching?",
+      "back": "The echo’s frequency shifts"
      }
     ]
    }
@@ -79,6 +102,10 @@
      {
       "front": "Which part of a camera focuses light onto the sensor or film?",
       "back": "The lens"
+     },
+     {
+      "front": "Which camera part controls how long film or a sensor is exposed to light?",
+      "back": "The shutter"
      }
     ]
    },
@@ -109,6 +136,25 @@
      {
       "front": "What replaces light-sensitive film in a digital camera?",
       "back": "An electronic sensor"
+     }
+    ]
+   },
+   {
+    "id": "camera/aperture",
+    "title": "Aperture and exposure",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A camera’s aperture is an adjustable opening in the lens that lets in more light when widened, and lower f-numbers indicate wider settings.",
+    "detail": "At each full stop up, the camera lets in half as much light.",
+    "source": "https://en.wikipedia.org/wiki/Camera",
+    "cards": [
+     {
+      "front": "What is the adjustable opening in a camera lens called?",
+      "back": "The aperture"
+     },
+     {
+      "front": "How do you change the f-number on a camera to let more light in?",
+      "back": "Use a lower f-number"
      }
     ]
    }
@@ -159,6 +205,29 @@
      {
       "front": "What type of light source is used in some barcode scanners and optical disc drives?",
       "back": "A laser"
+     },
+     {
+      "front": "What carries internet data as pulses of laser light?",
+      "back": "Optical fibers"
+     }
+    ]
+   },
+   {
+    "id": "laser/first-ruby-laser",
+    "title": "First working laser",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Theodore Maiman built the first working laser in 1960 using a synthetic ruby crystal.",
+    "detail": "A flashlamp energized the crystal, which emitted red light in pulses.",
+    "source": "https://en.wikipedia.org/wiki/Laser",
+    "cards": [
+     {
+      "front": "Who built the first working laser in 1960?",
+      "back": "Theodore Maiman"
+     },
+     {
+      "front": "What kind of crystal produced the beam in the first working laser?",
+      "back": "Synthetic ruby"
      }
     ]
    }
@@ -204,6 +273,25 @@
       "back": "Convex"
      }
     ]
+   },
+   {
+    "id": "lens/focal-length",
+    "title": "Focal length",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "For a thin converging lens, the focal length is the distance from the lens to the point where incoming parallel rays meet.",
+    "detail": "Light coming from that point travels out through the lens as parallel rays.",
+    "source": "https://en.wikipedia.org/wiki/Lens",
+    "cards": [
+     {
+      "front": "What is the distance from a thin converging lens to the point where incoming parallel rays meet?",
+      "back": "The focal length"
+     },
+     {
+      "front": "How far from a magnifying glass does it bring sunlight to a point?",
+      "back": "At its focal length"
+     }
+    ]
    }
   ]
  },
@@ -222,6 +310,10 @@
      {
       "front": "Why use an electron microscope instead of a light microscope to examine a very small structure?",
       "back": "It can resolve finer detail"
+     },
+     {
+      "front": "What does an electron microscope use instead of light?",
+      "back": "A beam of electrons"
      }
     ]
    },
@@ -237,6 +329,40 @@
      {
       "front": "Which Dutchman made single-lens microscopes that magnified up to 300 times?",
       "back": "Antonie van Leeuwenhoek"
+     }
+    ]
+   },
+   {
+    "id": "microscope/objective-and-eyepiece",
+    "title": "Objective and eyepiece",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A compound light microscope has an objective lens near the specimen to form an image and an eyepiece through which the viewer sees it.",
+    "detail": "Early compound microscopes appeared in Europe around 1620, and their inventor is unknown.",
+    "source": "https://en.wikipedia.org/wiki/Microscope",
+    "cards": [
+     {
+      "front": "What is the image-forming lens nearest the specimen in a compound microscope called?",
+      "back": "The objective lens"
+     },
+     {
+      "front": "Through which part of a compound microscope does the viewer see the image made by the objective?",
+      "back": "The eyepiece"
+     }
+    ]
+   },
+   {
+    "id": "microscope/phase-contrast",
+    "title": "Watching living cells",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Phase-contrast microscopes reveal detail in transparent living cells by turning small phase shifts in light into visible differences in brightness.",
+    "detail": "The technique let researchers study the stages of the cell cycle in living cells.",
+    "source": "https://en.wikipedia.org/wiki/Microscope",
+    "cards": [
+     {
+      "front": "What can a phase-contrast microscope show clearly without killing or staining it?",
+      "back": "Living cells"
      }
     ]
    }
@@ -291,6 +417,29 @@
      {
       "front": "What part of the spectrum is the James Webb Space Telescope designed to observe?",
       "back": "Infrared"
+     },
+     {
+      "front": "Which space telescope sees visible light, Hubble or James Webb?",
+      "back": "Hubble"
+     }
+    ]
+   },
+   {
+    "id": "telescope/above-atmosphere",
+    "title": "Above the atmosphere",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Astronomers put X-ray telescopes in space because Earth’s atmosphere blocks X-rays, and they can also get clearer visible-light views from orbit by avoiding problems such as clouds and light pollution.",
+    "detail": "Putting a telescope in orbit also makes maintenance and upgrades harder.",
+    "source": "https://en.wikipedia.org/wiki/Telescope",
+    "cards": [
+     {
+      "front": "Why do astronomers put X-ray telescopes in space?",
+      "back": "Earth’s atmosphere blocks X-rays"
+     },
+     {
+      "front": "Besides clouds, what human-made problem for visible-light observatories can a space telescope avoid?",
+      "back": "Light pollution"
      }
     ]
    }
@@ -347,6 +496,25 @@
       "back": "Saturn V"
      }
     ]
+   },
+   {
+    "id": "rocket/staging",
+    "title": "Rocket staging",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A multistage launch rocket sheds hardware on the way to orbit so it can continue the climb with less mass.",
+    "detail": "Some launch systems recover discarded hardware for reuse by landing it under power or by parachute.",
+    "source": "https://en.wikipedia.org/wiki/Rocket",
+    "cards": [
+     {
+      "front": "Why do rockets drop parts of themselves on the way to orbit?",
+      "back": "To shed weight they no longer need"
+     },
+     {
+      "front": "What are the separate sections of a rocket that fire one after another called?",
+      "back": "Stages"
+     }
+    ]
    }
   ]
  },
@@ -384,6 +552,10 @@
      {
       "front": "What type of orbit keeps a satellite in the same apparent spot in the sky?",
       "back": "Geostationary orbit"
+     },
+     {
+      "front": "Why are TV satellites placed in geostationary orbit?",
+      "back": "They stay above the same spot on Earth"
      }
     ]
    },
@@ -399,6 +571,21 @@
      {
       "front": "What service do GPS satellites provide to people on Earth?",
       "back": "Navigation"
+     }
+    ]
+   },
+   {
+    "id": "satellite/sun-synchronous",
+    "title": "Consistent sunlight",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "An Earth-imaging satellite in a Sun-synchronous orbit can survey the globe under similar lighting conditions from pass to pass.",
+    "detail": "Many Earth-observing satellites fly in low Earth orbit to get more detailed images.",
+    "source": "https://en.wikipedia.org/wiki/Satellite",
+    "cards": [
+     {
+      "front": "Why use a Sun-synchronous orbit to photograph Earth on repeated passes?",
+      "back": "To keep the lighting conditions similar"
      }
     ]
    }
@@ -453,6 +640,25 @@
      {
       "front": "Who carried out the first spacewalk, in 1965?",
       "back": "Alexei Leonov"
+     },
+     {
+      "front": "What was the name of the first space station, launched by the Soviet Union in 1971?",
+      "back": "Salyut 1"
+     }
+    ]
+   },
+   {
+    "id": "space-exploration/luna-nine",
+    "title": "First soft landing",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Soviet probe Luna 9 made the first soft landing on another celestial body when it touched down on the Moon in 1966.",
+    "detail": "An earlier Soviet probe, Luna 2, had already become the first artificial object to reach another celestial body in 1959.",
+    "source": "https://en.wikipedia.org/wiki/Space_exploration",
+    "cards": [
+     {
+      "front": "Which country was first to land a working probe softly on the Moon, in 1966?",
+      "back": "The Soviet Union"
      }
     ]
    }
@@ -509,6 +715,25 @@
       "back": "About 25,000 miles per hour"
      }
     ]
+   },
+   {
+    "id": "spaceflight/debris-cascade",
+    "title": "Orbital debris cascade",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In a Kessler syndrome scenario, collisions in orbit scatter debris that can cause still more collisions.",
+    "detail": "Discarded rocket stages can be a source of hundreds of fragments when they break apart.",
+    "source": "https://en.wikipedia.org/wiki/Spaceflight",
+    "cards": [
+     {
+      "front": "What is the runaway chain of satellite collisions that scientists fear called?",
+      "back": "Kessler syndrome"
+     },
+     {
+      "front": "What makes old satellites and rocket parts in orbit dangerous?",
+      "back": "They can collide and create more debris"
+     }
+    ]
    }
   ]
  },
@@ -561,6 +786,29 @@
      {
       "front": "What holds up a typical skyscraper, instead of its outer walls?",
       "back": "A steel frame"
+     },
+     {
+      "front": "What is the non-load-bearing exterior hung on a skyscraper’s frame called?",
+      "back": "A curtain wall"
+     }
+    ]
+   },
+   {
+    "id": "building/subsidence",
+    "title": "Sinking ground",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Subsidence can damage buildings when the ground beneath them sinks, sometimes after groundwater is withdrawn.",
+    "detail": "Mining and poor foundations can also contribute to subsidence.",
+    "source": "https://en.wikipedia.org/wiki/Building",
+    "cards": [
+     {
+      "front": "What is the name for the sinking of ground that can damage buildings above it?",
+      "back": "Subsidence"
+     },
+     {
+      "front": "Pumping what out from under a city can make it sink?",
+      "back": "Groundwater"
      }
     ]
    }
@@ -621,6 +869,25 @@
       "back": "The Yangtze"
      }
     ]
+   },
+   {
+    "id": "dam/embankment-dam",
+    "title": "Embankment dams",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "An embankment dam holds back water with a mound of earth and rock whose broad base spreads its weight.",
+    "detail": "Engineers can often build these dams with earth and rock available nearby.",
+    "source": "https://en.wikipedia.org/wiki/Dam",
+    "cards": [
+     {
+      "front": "What kind of dam holds back water with a mound of earth and rock?",
+      "back": "An embankment dam"
+     },
+     {
+      "front": "Why can an embankment dam stand on softer ground than a heavy gravity dam?",
+      "back": "Its broad base spreads the weight"
+     }
+    ]
    }
   ]
  },
@@ -654,6 +921,10 @@
      {
       "front": "Which dynasty was responsible for most of the Great Wall of China as it stands today?",
       "back": "The Ming dynasty"
+     },
+     {
+      "front": "Construction of the Great Wall was already under way in which dynasty, China’s first imperial one?",
+      "back": "The Qin dynasty"
      }
     ]
    },
@@ -684,6 +955,21 @@
      {
       "front": "What made a castle different from an ordinary fort?",
       "back": "A lord or monarch lived there"
+     }
+    ]
+   },
+   {
+    "id": "fortification/mycenaean-walls",
+    "title": "Walls of Mycenae",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "At Mycenae in Bronze Age Greece, builders fortified the site with massive stones fitted together without mortar.",
+    "detail": "This kind of ancient stonework is known as Cyclopean masonry.",
+    "source": "https://en.wikipedia.org/wiki/Fortification",
+    "cards": [
+     {
+      "front": "The huge stones of Bronze Age Greek walls like those at Mycenae were laid without what?",
+      "back": "Mortar"
      }
     ]
    }
@@ -719,6 +1005,10 @@
      {
       "front": "What kind of infrastructure uses trees and planted roofs to manage urban stormwater?",
       "back": "Green infrastructure"
+     },
+     {
+      "front": "What kind of pavement lets rainwater soak into the ground in green infrastructure projects?",
+      "back": "Permeable pavement"
      }
     ]
    },
@@ -734,6 +1024,25 @@
      {
       "front": "The U.S. Interstate Highway System is named for which president?",
       "back": "Dwight D. Eisenhower"
+     }
+    ]
+   },
+   {
+    "id": "infrastructure/hard-and-soft",
+    "title": "Hard and soft infrastructure",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Hard infrastructure includes physical networks such as rail lines, while soft infrastructure includes institutions and services such as public education and emergency response.",
+    "detail": "Engineers often use the word infrastructure for physical networks alone.",
+    "source": "https://en.wikipedia.org/wiki/Infrastructure",
+    "cards": [
+     {
+      "front": "What kind of infrastructure includes services such as public schools and emergency response?",
+      "back": "Soft infrastructure"
+     },
+     {
+      "front": "Roads, pipes and power lines are which kind of infrastructure, hard or soft?",
+      "back": "Hard"
      }
     ]
    }
@@ -754,6 +1063,10 @@
      {
       "front": "Which branch of engineering designs and maintains bridges and sewer systems?",
       "back": "Civil engineering"
+     },
+     {
+      "front": "Name two kinds of things civil engineers build.",
+      "back": "Any two of bridges, roads, railways, dams and sewers"
      }
     ]
    },
@@ -769,6 +1082,29 @@
      {
       "front": "What water-carrying structures did Roman engineers build throughout the empire?",
       "back": "Aqueducts"
+     },
+     {
+      "front": "The term civil engineering originally distinguished civilian work from which other kind of engineering?",
+      "back": "Military engineering"
+     }
+    ]
+   },
+   {
+    "id": "civil-engineering/ground-and-foundations",
+    "title": "Ground and foundations",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Geotechnical engineers study the soil and rock beneath a site to help design foundations that can safely support structures.",
+    "detail": "Their work also informs the design of retaining walls.",
+    "source": "https://en.wikipedia.org/wiki/Civil_engineering",
+    "cards": [
+     {
+      "front": "Which civil engineering specialty studies the ground beneath a proposed building site?",
+      "back": "Geotechnical engineering"
+     },
+     {
+      "front": "What part of a new building do geotechnical engineers help design by studying the soil and rock beneath it?",
+      "back": "The foundation"
      }
     ]
    }
@@ -810,6 +1146,40 @@
       "back": "George Westinghouse"
      }
     ]
+   },
+   {
+    "id": "electrical-engineering/ac-transformers",
+    "title": "Transformers and transmission",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Transformers helped alternating current take hold by making it practical to transmit electric power efficiently over long distances.",
+    "detail": "Practical AC induction motors were developed independently by Galileo Ferraris and Nikola Tesla.",
+    "source": "https://en.wikipedia.org/wiki/Electrical_engineering",
+    "cards": [
+     {
+      "front": "What devices made it practical for early AC grids to transmit power efficiently over long distances?",
+      "back": "Transformers"
+     },
+     {
+      "front": "Which type of current won out for power grids, AC or DC?",
+      "back": "AC (alternating current)"
+     }
+    ]
+   },
+   {
+    "id": "electrical-engineering/mems",
+    "title": "Tiny moving devices",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Microelectromechanical systems, or MEMS, combine tiny mechanical and electrical parts in devices such as sensors that tell car airbags when to deploy.",
+    "detail": "These systems also help produce images in some digital projectors.",
+    "source": "https://en.wikipedia.org/wiki/Electrical_engineering",
+    "cards": [
+     {
+      "front": "Tiny MEMS motion sensors tell what safety device to go off in a car crash?",
+      "back": "The airbags"
+     }
+    ]
    }
   ]
  },
@@ -828,6 +1198,10 @@
      {
       "front": "What branch of engineering designs the moving machinery in an industrial robot?",
       "back": "Mechanical engineering"
+     },
+     {
+      "front": "What does CAD, a tool engineers design with, stand for?",
+      "back": "Computer-aided design"
      }
     ]
    },
@@ -843,6 +1217,40 @@
      {
       "front": "During what period did mechanical engineering emerge as a field in Europe?",
       "back": "The Industrial Revolution"
+     }
+    ]
+   },
+   {
+    "id": "mechanical-engineering/fatigue-failure",
+    "title": "Fatigue failure",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In fatigue failure, repeated loading and unloading can make a small crack grow until a part breaks.",
+    "detail": "A single application of a load can instead cause static failure, through either breakage or permanent deformation.",
+    "source": "https://en.wikipedia.org/wiki/Mechanical_engineering",
+    "cards": [
+     {
+      "front": "What kind of failure can break a metal part after many cycles of loading and unloading?",
+      "back": "Fatigue failure"
+     },
+     {
+      "front": "What can gradually grow inside or on a part as it undergoes repeated loading?",
+      "back": "A crack"
+     }
+    ]
+   },
+   {
+    "id": "mechanical-engineering/gears",
+    "title": "Gears",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Gears are toothed wheels that mesh to pass on motion, and they can trade speed for turning force.",
+    "detail": "When a small gear drives a larger one, the larger gear turns more slowly but with more torque.",
+    "source": "https://en.wikipedia.org/wiki/Gear",
+    "cards": [
+     {
+      "front": "When a small gear drives a bigger one, does the bigger one turn faster or slower?",
+      "back": "Slower, but with more force"
      }
     ]
    }
@@ -863,6 +1271,10 @@
      {
       "front": "What are the three R’s of cutting waste?",
       "back": "Reduce, reuse and recycle"
+     },
+     {
+      "front": "Of reduce, reuse and recycle, which means making less waste in the first place?",
+      "back": "Reduce"
      }
     ]
    },
@@ -878,6 +1290,10 @@
      {
       "front": "Which method of disposing of garbage can recover energy by burning it?",
       "back": "Incineration"
+     },
+     {
+      "front": "What is a site where garbage is buried called?",
+      "back": "A landfill"
      }
     ]
    },
@@ -893,6 +1309,21 @@
      {
       "front": "What category of waste includes discarded computers and cell phones?",
       "back": "E-waste"
+     }
+    ]
+   },
+   {
+    "id": "waste/hazardous-waste",
+    "title": "Hazardous waste",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Under the Resource Conservation and Recovery Act, the U.S. Environmental Protection Agency oversees hazardous waste from the moment it is generated until final disposal.",
+    "detail": "Hazardous waste can include discarded explosives and some discarded electronics.",
+    "source": "https://en.wikipedia.org/wiki/Waste",
+    "cards": [
+     {
+      "front": "Which U.S. agency oversees hazardous waste from generation to final disposal?",
+      "back": "The Environmental Protection Agency"
      }
     ]
    }
@@ -999,7 +1430,7 @@
     "kind": "set",
     "importance": 1,
     "statement": "The four strokes of a typical gasoline car engine are intake, compression, power and exhaust.",
-    "detail": "This pattern is known as the Otto cycle.",
+    "detail": "Engines that work this way are based on the Otto cycle, named for the German engineer Nicolaus Otto.",
     "source": "https://en.wikipedia.org/wiki/Four-stroke_engine",
     "cards": [
      {
@@ -1020,6 +1451,25 @@
      {
       "front": "Which type of engine is most common in large trucks and buses?",
       "back": "Diesel"
+     }
+    ]
+   },
+   {
+    "id": "engine/crankshaft",
+    "title": "From pistons to rotation",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In a piston engine, expanding combustion gases push the pistons to turn the crankshaft, whose speed is measured in revolutions per minute.",
+    "detail": "The Bugatti Veyron’s W16 engine shares one crankshaft between two sets of eight cylinders.",
+    "source": "https://en.wikipedia.org/wiki/Engine",
+    "cards": [
+     {
+      "front": "What rotating shaft in a car engine is driven by the pistons?",
+      "back": "The crankshaft"
+     },
+     {
+      "front": "What does RPM stand for?",
+      "back": "Revolutions per minute"
      }
     ]
    }

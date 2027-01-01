@@ -44,6 +44,10 @@
      {
       "front": "What organ passes nutrients and oxygen from mother to baby during pregnancy?",
       "back": "The placenta"
+     },
+     {
+      "front": "What connects a developing baby to the placenta?",
+      "back": "The umbilical cord"
      }
     ]
    },
@@ -59,6 +63,21 @@
      {
       "front": "Which vitamin helps lower the risk of spina bifida when taken around conception?",
       "back": "Folic acid (folate)"
+     }
+    ]
+   },
+   {
+    "id": "pregnancy/pregnancy-test-hormone",
+    "title": "Pregnancy test hormone",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Home pregnancy tests detect human chorionic gonadotropin (hCG), a hormone made by the developing placenta, in urine.",
+    "detail": "Blood tests can pick up lower hormone levels than urine tests can.",
+    "source": "https://en.wikipedia.org/wiki/Pregnancy",
+    "cards": [
+     {
+      "front": "What does a home pregnancy test look for in urine?",
+      "back": "The hormone hCG"
      }
     ]
    }
@@ -79,6 +98,10 @@
      {
       "front": "What two broad modes alternate as you sleep?",
       "back": "REM and non-REM sleep"
+     },
+     {
+      "front": "During which sleep phase is most of the body virtually paralyzed?",
+      "back": "REM sleep"
      }
     ]
    },
@@ -124,6 +147,25 @@
      {
       "front": "About how many hours of sleep a night should adults aim for, at minimum?",
       "back": "Seven"
+     }
+    ]
+   },
+   {
+    "id": "sleep/adenosine-and-caffeine",
+    "title": "Adenosine and caffeine",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Adenosine builds up in the brain during prolonged wakefulness, and caffeine temporarily blocks its effects.",
+    "detail": "Adenosine levels fall during recovery sleep.",
+    "source": "https://en.wikipedia.org/wiki/Sleep",
+    "cards": [
+     {
+      "front": "How does caffeine keep you awake?",
+      "back": "It blocks adenosine"
+     },
+     {
+      "front": "What chemical builds up in the brain and makes you sleepier the longer you are awake?",
+      "back": "Adenosine"
      }
     ]
    }
@@ -180,6 +222,25 @@
       "back": "Pollination"
      }
     ]
+   },
+   {
+    "id": "flower/cross-pollination",
+    "title": "Cross-pollination",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Cross-pollination carries pollen between separate plants of the same species, mixing genes from different plants and increasing genetic diversity in their offspring.",
+    "detail": "Self-pollination can happen between flowers on the same plant or within one flower.",
+    "source": "https://en.wikipedia.org/wiki/Flower",
+    "cards": [
+     {
+      "front": "What is it called when pollen travels from a flower on one apple tree to a flower on another apple tree?",
+      "back": "Cross-pollination"
+     },
+     {
+      "front": "Why can cross-pollination produce more genetically varied offspring?",
+      "back": "It mixes genes from different plants"
+     }
+    ]
    }
   ]
  },
@@ -213,6 +274,10 @@
      {
       "front": "What is the process called when a seed starts growing into a seedling?",
       "back": "Germination"
+     },
+     {
+      "front": "Besides a shoot, what grows out of a sprouting seed?",
+      "back": "A root"
      }
     ]
    },
@@ -228,6 +293,25 @@
      {
       "front": "How do the hairs on milkweed seeds help them disperse?",
       "back": "They catch the wind"
+     }
+    ]
+   },
+   {
+    "id": "seed/dormancy",
+    "title": "Waiting to sprout",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A viable seed can stay dormant even in warm, moist soil, and a hard coat can keep some seeds dormant by blocking water entry.",
+    "detail": "Spreading germination over time helps prevent a late frost or drought from wiping out all of a plant’s offspring at once.",
+    "source": "https://en.wikipedia.org/wiki/Seed",
+    "cards": [
+     {
+      "front": "What is it called when a living seed waits instead of sprouting?",
+      "back": "Dormancy"
+     },
+     {
+      "front": "How can a hard seed coat keep a seed dormant in moist soil?",
+      "back": "It keeps water out"
      }
     ]
    }
@@ -278,6 +362,10 @@
      {
       "front": "What is the average score on a modern IQ test?",
       "back": "100"
+     },
+     {
+      "front": "About what share of people score between 85 and 115 on an IQ test?",
+      "back": "Two-thirds"
      }
     ]
    },
@@ -293,6 +381,21 @@
      {
       "front": "What is the long-term rise in raw IQ scores during the 20th century called?",
       "back": "The Flynn effect"
+     }
+    ]
+   },
+   {
+    "id": "intelligence/iq-and-school",
+    "title": "What IQ captures",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "IQ tests measure abilities that help people do well in school, and psychologists debate how well the tests capture intelligence as a whole.",
+    "detail": "A person’s intellectual performance can vary across domains and from one occasion to another.",
+    "source": "https://en.wikipedia.org/wiki/Intelligence",
+    "cards": [
+     {
+      "front": "What kind of success were IQ tests built to predict?",
+      "back": "Success in school"
      }
     ]
    }
