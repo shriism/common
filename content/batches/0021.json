@@ -1,0 +1,697 @@
+[
+ {
+  "topic": "Abstract art",
+  "facts": [
+   {
+    "id": "abstract-art/mondrian",
+    "title": "Mondrian’s grids",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Piet Mondrian used black horizontal and vertical lines to frame rectangles of primary color in abstract paintings such as Composition No. 10.",
+    "detail": "In that painting, the colored rectangles sit against a white background.",
+    "source": "https://en.wikipedia.org/wiki/Abstract_art",
+    "cards": [
+     {
+      "front": "Who made the abstract painting Composition No. 10 with black grid lines and blocks of primary color?",
+      "back": "Piet Mondrian"
+     },
+     {
+      "front": "What kinds of lines form Mondrian’s grids?",
+      "back": "Horizontal and vertical lines"
+     }
+    ]
+   },
+   {
+    "id": "abstract-art/black-square",
+    "title": "Black Square",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Kazimir Malevich painted Black Square, a wholly abstract work in the style of Suprematism.",
+    "detail": "It was his first painting to do away with recognizable subject matter entirely.",
+    "source": "https://en.wikipedia.org/wiki/Abstract_art",
+    "cards": [
+     {
+      "front": "Who painted Black Square?",
+      "back": "Kazimir Malevich"
+     },
+     {
+      "front": "What movement is Malevich’s Black Square associated with?",
+      "back": "Suprematism"
+     }
+    ]
+   },
+   {
+    "id": "abstract-art/fauvism",
+    "title": "Fauvism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Fauvist painters such as Henri Matisse and André Derain used vivid colors that deliberately departed from the colors of their subjects.",
+    "detail": "Their approach to color helped inspire the abstract painter Wassily Kandinsky.",
+    "source": "https://en.wikipedia.org/wiki/Abstract_art",
+    "cards": [
+     {
+      "front": "What movement did critics name after seeing Matisse and other painters use wildly expressive color?",
+      "back": "Fauvism"
+     },
+     {
+      "front": "How might a Fauvist such as André Derain handle color in a landscape?",
+      "back": "Use vivid colors that depart from nature"
+     }
+    ]
+   },
+   {
+    "id": "abstract-art/new-york-school",
+    "title": "New York School",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "New York City became the center of Abstract Expressionism, the movement associated with Jackson Pollock and Mark Rothko.",
+    "detail": "Pollock put special emphasis on the physical gestures of painting. Rothko moved from surrealist imagery to compositions built around color.",
+    "source": "https://en.wikipedia.org/wiki/Abstract_art",
+    "cards": [
+     {
+      "front": "Which city became the center of Abstract Expressionism?",
+      "back": "New York City"
+     },
+     {
+      "front": "What movement brought Jackson Pollock and Mark Rothko under the same banner?",
+      "back": "Abstract Expressionism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Modernism",
+  "facts": [
+   {
+    "id": "modernism/joyce-ulysses",
+    "title": "Joyce’s Ulysses",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "James Joyce used stream of consciousness in Ulysses, a landmark of modernist fiction.",
+    "detail": "Virginia Woolf and Dorothy Richardson also used stream of consciousness, a way to follow the workings of a character’s mind.",
+    "source": "https://en.wikipedia.org/wiki/Modernism",
+    "cards": [
+     {
+      "front": "Who wrote the modernist novel Ulysses?",
+      "back": "James Joyce"
+     },
+     {
+      "front": "What narrative technique is Joyce’s Ulysses known for?",
+      "back": "Stream of consciousness"
+     }
+    ]
+   },
+   {
+    "id": "modernism/duchamp-fountain",
+    "title": "Duchamp’s Fountain",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Marcel Duchamp submitted a urinal as a sculpture titled Fountain, an example of the Dada works he called readymades.",
+    "detail": "He signed the piece “R. Mutt” and submitted it to a New York exhibition in 1917.",
+    "source": "https://en.wikipedia.org/wiki/Modernism",
+    "cards": [
+     {
+      "front": "Which artist submitted a urinal as a sculpture called Fountain?",
+      "back": "Marcel Duchamp"
+     },
+     {
+      "front": "What did Duchamp call works like Fountain that turn ordinary manufactured objects into art?",
+      "back": "Readymades"
+     }
+    ]
+   },
+   {
+    "id": "modernism/le-corbusier",
+    "title": "Le Corbusier",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Modernist architect Le Corbusier described homes as machines for living, taking inspiration from how cars were designed to serve a purpose.",
+    "detail": "Modernist designers often emphasized simple geometric forms and the materials they built with.",
+    "source": "https://en.wikipedia.org/wiki/Modernism",
+    "cards": [
+     {
+      "front": "Which modernist architect described homes as machines for living?",
+      "back": "Le Corbusier"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Realism (arts)",
+  "facts": [
+   {
+    "id": "realism-arts/french-painters",
+    "title": "Courbet and Millet",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Gustave Courbet and Jean-François Millet were leading French Realist painters who made ordinary people and working life their subjects.",
+    "detail": "The movement took shape after France’s 1848 revolution as painters turned away from Romanticism and traditional history painting.",
+    "source": "https://en.wikipedia.org/wiki/Realism_(arts)",
+    "cards": [
+     {
+      "front": "What movement did Gustave Courbet and Jean-François Millet help lead in nineteenth-century France?",
+      "back": "Realism"
+     },
+     {
+      "front": "What kinds of people did French Realist painters such as Courbet and Millet put at the center of their work?",
+      "back": "Ordinary people, especially laborers"
+     }
+    ]
+   },
+   {
+    "id": "realism-arts/italian-neorealism",
+    "title": "Italian neorealism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Vittorio De Sica and Roberto Rossellini were leading figures in Italian neorealism, a film movement that emerged after World War II.",
+    "detail": "Some realist filmmakers used real locations, natural lighting and nonprofessional actors.",
+    "source": "https://en.wikipedia.org/wiki/Realism_(arts)",
+    "cards": [
+     {
+      "front": "What film movement was associated with Vittorio De Sica and Roberto Rossellini?",
+      "back": "Italian neorealism"
+     },
+     {
+      "front": "When did the film movement led by De Sica and Rossellini emerge?",
+      "back": "After World War II"
+     }
+    ]
+   },
+   {
+    "id": "realism-arts/verismo",
+    "title": "Verismo",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Italian composers such as Giacomo Puccini helped bring realism to opera through verismo, a style that put flawed working-class characters onstage.",
+    "detail": "Pietro Mascagni’s Cavalleria rusticana was an early example.",
+    "source": "https://en.wikipedia.org/wiki/Realism_(arts)",
+    "cards": [
+     {
+      "front": "What is the Italian opera tradition associated with Puccini and gritty stories about ordinary people?",
+      "back": "Verismo"
+     },
+     {
+      "front": "What kind of protagonists did verismo bring to Italian opera?",
+      "back": "Flawed characters from the lower classes"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Romanticism",
+  "facts": [
+   {
+    "id": "romanticism/lyrical-ballads",
+    "title": "Lyrical Ballads",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "William Wordsworth and Samuel Taylor Coleridge published Lyrical Ballads, a collection often taken as the beginning of English literary Romanticism.",
+    "detail": "Many of Wordsworth’s poems drew on nature or the lives of poor people in his native Lake District.",
+    "source": "https://en.wikipedia.org/wiki/Romanticism",
+    "cards": [
+     {
+      "front": "In what collection did Wordsworth and Coleridge help launch English literary Romanticism?",
+      "back": "Lyrical Ballads"
+     },
+     {
+      "front": "Who collaborated with Wordsworth on Lyrical Ballads?",
+      "back": "Samuel Taylor Coleridge"
+     }
+    ]
+   },
+   {
+    "id": "romanticism/liberty-leading",
+    "title": "Liberty Leading the People",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Eugène Delacroix painted Liberty Leading the People, one of the best-known works of French Romantic painting.",
+    "detail": "Delacroix also made paintings inspired by Shakespeare and Lord Byron.",
+    "source": "https://en.wikipedia.org/wiki/Romanticism",
+    "cards": [
+     {
+      "front": "Who painted Liberty Leading the People?",
+      "back": "Eugène Delacroix"
+     },
+     {
+      "front": "What movement does Delacroix’s Liberty Leading the People exemplify?",
+      "back": "Romanticism"
+     }
+    ]
+   },
+   {
+    "id": "romanticism/hudson-river-school",
+    "title": "Hudson River School",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Hudson River School painters such as Thomas Cole and Albert Bierstadt expressed American Romanticism through dramatic scenes of the American wilderness.",
+    "detail": "Thomas Cole’s The Voyage of Life series sets the stages of human life against vast landscapes.",
+    "source": "https://en.wikipedia.org/wiki/Romanticism",
+    "cards": [
+     {
+      "front": "Which American school of painters included Thomas Cole and Albert Bierstadt?",
+      "back": "Hudson River School"
+     },
+     {
+      "front": "What subject dominates the Romantic paintings of the Hudson River School?",
+      "back": "The American wilderness"
+     }
+    ]
+   },
+   {
+    "id": "romanticism/frankenstein",
+    "title": "Frankenstein",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Romantic-era writer Mary Shelley developed Frankenstein after a stay at Lake Geneva with Percy Bysshe Shelley and Lord Byron.",
+    "detail": "The same gathering also gave rise to The Vampyre by Byron’s doctor, John William Polidori.",
+    "source": "https://en.wikipedia.org/wiki/Romanticism",
+    "cards": [
+     {
+      "front": "Which novel grew out of Mary Shelley’s stay near Lake Geneva with Lord Byron?",
+      "back": "Frankenstein"
+     },
+     {
+      "front": "Who wrote Frankenstein?",
+      "back": "Mary Shelley"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Art",
+  "facts": [
+   {
+    "id": "art/black-paintings",
+    "title": "Goya’s Black Paintings",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Francisco Goya painted his Black Paintings directly on the walls of his home in Spain late in his life.",
+    "detail": "His isolation and experience of war have been suggested as reasons for their bleak tone.",
+    "source": "https://en.wikipedia.org/wiki/Art",
+    "cards": [
+     {
+      "front": "Who created the Black Paintings late in his life in Spain?",
+      "back": "Francisco Goya"
+     },
+     {
+      "front": "What surface did Goya paint his Black Paintings on?",
+      "back": "The walls of his home"
+     }
+    ]
+   },
+   {
+    "id": "art/manet-scandal",
+    "title": "Manet’s scandalous picnic",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Édouard Manet’s Le Déjeuner sur l’Herbe scandalized viewers by placing a nude woman beside men in contemporary dress.",
+    "detail": "Modern clothes made the scene harder to read as a remote episode from the ancient world.",
+    "source": "https://en.wikipedia.org/wiki/Art",
+    "cards": [
+     {
+      "front": "Who painted Le Déjeuner sur l’Herbe?",
+      "back": "Édouard Manet"
+     },
+     {
+      "front": "What combination of figures scandalized viewers of Manet’s Le Déjeuner sur l’Herbe?",
+      "back": "A nude woman beside men in modern clothes"
+     }
+    ]
+   },
+   {
+    "id": "art/ice-age-art",
+    "title": "Ice Age cave art",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Surviving cave paintings and carvings date back roughly 40,000 years to the Upper Paleolithic.",
+    "detail": "Researchers often disagree about what the images meant because so little is known about the cultures that made them.",
+    "source": "https://en.wikipedia.org/wiki/Art",
+    "cards": [
+     {
+      "front": "About how old are some of the surviving cave paintings and rock carvings from the Upper Paleolithic?",
+      "back": "About 40,000 years"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Fiction",
+  "facts": [
+   {
+    "id": "fiction/historical-fiction",
+    "title": "Historical fiction",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Walter Scott’s historical novel Waverley places an invented character in the Battle of Prestonpans, an actual event.",
+    "detail": "Scott’s invented hero also meets the real Bonnie Prince Charlie.",
+    "source": "https://en.wikipedia.org/wiki/Fiction",
+    "cards": [
+     {
+      "front": "What kind of fiction is Waverley, in which Walter Scott places an invented hero in a real battle?",
+      "back": "Historical fiction"
+     },
+     {
+      "front": "Who wrote Waverley, the historical novel set in part at the Battle of Prestonpans?",
+      "back": "Walter Scott"
+     }
+    ]
+   },
+   {
+    "id": "fiction/verne-moon",
+    "title": "Verne’s lunar voyage",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Jules Verne imagined lunar travel in his science fiction novel From the Earth to the Moon more than a century before astronauts landed there.",
+    "detail": "The book came out in 1865, and the first Moon landing came in 1969.",
+    "source": "https://en.wikipedia.org/wiki/Fiction",
+    "cards": [
+     {
+      "front": "Who wrote From the Earth to the Moon?",
+      "back": "Jules Verne"
+     }
+    ]
+   },
+   {
+    "id": "fiction/great-dictator",
+    "title": "The Great Dictator",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Charlie Chaplin played the fictional despot Adenoid Hynkel in The Great Dictator, a satire inspired by Hitler and the ongoing Second World War.",
+    "detail": "Chaplin made the dictator absurd to ridicule fascism.",
+    "source": "https://en.wikipedia.org/wiki/Fiction",
+    "cards": [
+     {
+      "front": "Which Chaplin film features the fictional dictator Adenoid Hynkel?",
+      "back": "The Great Dictator"
+     },
+     {
+      "front": "Which real dictator inspired Chaplin’s Adenoid Hynkel?",
+      "back": "Adolf Hitler"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Narrative",
+  "facts": [
+   {
+    "id": "narrative/unreliable-narrator",
+    "title": "Unreliable narrator",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "An unreliable narrator tells a story in a way that gives the audience reason to doubt their account.",
+    "detail": "This device is often found in noir fiction, where even the viewpoint character’s version of events can be suspect.",
+    "source": "https://en.wikipedia.org/wiki/Narrative",
+    "cards": [
+     {
+      "front": "What do you call a narrator whose account the story invites you to doubt?",
+      "back": "An unreliable narrator"
+     }
+    ]
+   },
+   {
+    "id": "narrative/nested-narrative",
+    "title": "Story within a story",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A nested narrative occurs when a character in one story tells a second story inside it.",
+    "detail": "The inner story can give the audience a different point of view from the one in the surrounding story.",
+    "source": "https://en.wikipedia.org/wiki/Narrative",
+    "cards": [
+     {
+      "front": "When a character tells a story inside the main story, what is that technique called?",
+      "back": "A story within a story (nested narrative)"
+     }
+    ]
+   },
+   {
+    "id": "narrative/icarus",
+    "title": "Icarus as a cautionary tale",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Greek myth of Icarus uses his flight too close to the sun as a warning about ignoring elders’ advice.",
+    "detail": "Myths can teach lessons about behavior or offer explanations for natural events, as flood myths do in many cultures.",
+    "source": "https://en.wikipedia.org/wiki/Narrative",
+    "cards": [
+     {
+      "front": "Which Greek mythological figure ignored his elders and flew too close to the sun?",
+      "back": "Icarus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Non-fiction",
+  "facts": [
+   {
+    "id": "non-fiction/creative-nonfiction",
+    "title": "Creative nonfiction",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Creative nonfiction treats real people or events using literary storytelling techniques.",
+    "detail": "Memoirs and biographies are two forms of life writing that can use these techniques.",
+    "source": "https://en.wikipedia.org/wiki/Non-fiction",
+    "cards": [
+     {
+      "front": "What publishing term describes factual writing that uses literary storytelling techniques?",
+      "back": "Creative nonfiction"
+     }
+    ]
+   },
+   {
+    "id": "non-fiction/opinion",
+    "title": "Editorials",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A newspaper editorial is a form of nonfiction that argues a position on a real issue.",
+    "detail": "Nonfiction can express a sincerely held judgment as well as report factual information.",
+    "source": "https://en.wikipedia.org/wiki/Non-fiction",
+    "cards": [
+     {
+      "front": "Why can a newspaper editorial count as nonfiction even when it takes a side?",
+      "back": "It offers a sincere opinion on real events"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Novel",
+  "facts": [
+   {
+    "id": "novel/don-quixote",
+    "title": "Don Quixote",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Miguel de Cervantes’s Don Quixote helped establish the modern European novel by parodying chivalric romances.",
+    "detail": "Its hero loses his grip on reality after reading too many tales about knights.",
+    "source": "https://en.wikipedia.org/wiki/Novel",
+    "cards": [
+     {
+      "front": "Who wrote Don Quixote?",
+      "back": "Miguel de Cervantes"
+     },
+     {
+      "front": "What kind of stories does Don Quixote parody?",
+      "back": "Chivalric romances"
+     }
+    ]
+   },
+   {
+    "id": "novel/tale-of-genji",
+    "title": "The Tale of Genji",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Lady Murasaki wrote The Tale of Genji, an early Japanese novel dating to the eleventh century.",
+    "detail": "Its intimate view of characters’ lives led critic Harold Bloom to see Murasaki as a forerunner of Cervantes.",
+    "source": "https://en.wikipedia.org/wiki/Novel",
+    "cards": [
+     {
+      "front": "Who wrote The Tale of Genji?",
+      "back": "Lady Murasaki"
+     },
+     {
+      "front": "In which country was The Tale of Genji written?",
+      "back": "Japan"
+     }
+    ]
+   },
+   {
+    "id": "novel/robinson-crusoe",
+    "title": "Robinson Crusoe",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Daniel Defoe’s Robinson Crusoe, an early English novel of survival in isolation, helped give rise to the modern adventure novel.",
+    "detail": "Defoe’s preface presented the account to readers as a true personal history.",
+    "source": "https://en.wikipedia.org/wiki/Novel",
+    "cards": [
+     {
+      "front": "Who wrote Robinson Crusoe?",
+      "back": "Daniel Defoe"
+     },
+     {
+      "front": "What kind of novel traces its roots to Robinson Crusoe’s story of survival in isolation?",
+      "back": "The adventure novel"
+     }
+    ]
+   },
+   {
+    "id": "novel/uncle-toms-cabin",
+    "title": "Uncle Tom’s Cabin",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Harriet Beecher Stowe’s Uncle Tom’s Cabin broadened public debate over slavery and racism in the United States.",
+    "detail": "The novel turned issues often discussed in the abstract into a story about people.",
+    "source": "https://en.wikipedia.org/wiki/Novel",
+    "cards": [
+     {
+      "front": "Who wrote Uncle Tom’s Cabin?",
+      "back": "Harriet Beecher Stowe"
+     },
+     {
+      "front": "What issues did Uncle Tom’s Cabin bring into wider public debate?",
+      "back": "Slavery and racism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Poetry",
+  "facts": [
+   {
+    "id": "poetry/haiku",
+    "title": "Bashō’s haiku",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Matsuo Bashō was a master of haiku, the Japanese verse form traditionally built in a 5–7–5 pattern of sound units.",
+    "detail": "A traditional haiku also includes a word that points to the season.",
+    "source": "https://en.wikipedia.org/wiki/Poetry",
+    "cards": [
+     {
+      "front": "What Japanese poetic form is Matsuo Bashō famous for?",
+      "back": "Haiku"
+     },
+     {
+      "front": "What is the traditional sound-unit pattern of a Japanese haiku?",
+      "back": "5–7–5"
+     }
+    ]
+   },
+   {
+    "id": "poetry/sonnet",
+    "title": "The English sonnet",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The traditional English sonnet has fourteen lines arranged in three four-line groups and a final rhyming couplet.",
+    "detail": "A turn in the poem’s argument or thought often comes at the start of the closing couplet.",
+    "source": "https://en.wikipedia.org/wiki/Poetry",
+    "cards": [
+     {
+      "front": "How many lines are in a traditional Shakespearean sonnet?",
+      "back": "Fourteen"
+     },
+     {
+      "front": "What closes a traditional Shakespearean sonnet after its three quatrains?",
+      "back": "A rhyming couplet"
+     }
+    ]
+   },
+   {
+    "id": "poetry/ghazal",
+    "title": "Rumi’s ghazals",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Persian poet Rumi wrote ghazals, poems whose classic form repeats a refrain at the end of the second line of each couplet.",
+    "detail": "Ghazals often explore unattainable love or the divine, and the form has close ties to Sufi poetry.",
+    "source": "https://en.wikipedia.org/wiki/Poetry",
+    "cards": [
+     {
+      "front": "What form of verse used by Rumi is known for a repeated refrain in its couplets?",
+      "back": "Ghazal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Short story",
+  "facts": [
+   {
+    "id": "short-story/washington-irving",
+    "title": "Washington Irving",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Washington Irving wrote two early American short stories, “Rip Van Winkle” and “The Legend of Sleepy Hollow.”",
+    "detail": "These appeared in the early nineteenth century, when the modern short story was taking shape.",
+    "source": "https://en.wikipedia.org/wiki/Short_story",
+    "cards": [
+     {
+      "front": "Who wrote “The Legend of Sleepy Hollow” and “Rip Van Winkle”?",
+      "back": "Washington Irving"
+     }
+    ]
+   },
+   {
+    "id": "short-story/poe-detective-fiction",
+    "title": "Poe’s detective fiction",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Edgar Allan Poe wrote “The Murders in the Rue Morgue” and “The Purloined Letter,” two early detective stories.",
+    "detail": "Poe also helped shape the short story with his idea that it should be brief enough to read in one sitting.",
+    "source": "https://en.wikipedia.org/wiki/Short_story",
+    "cards": [
+     {
+      "front": "Who wrote “The Purloined Letter” and “The Murders in the Rue Morgue”?",
+      "back": "Edgar Allan Poe"
+     },
+     {
+      "front": "What kind of story did Poe help pioneer with “The Murders in the Rue Morgue”?",
+      "back": "The detective story"
+     }
+    ]
+   },
+   {
+    "id": "short-story/chekhov-endings",
+    "title": "Chekhov’s open endings",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Anton Chekhov treated the short story as a slice of life and often left the ending open for readers to interpret.",
+    "detail": "A Chekhov story can offer a glimpse of ordinary life and end before the central problem is resolved.",
+    "source": "https://en.wikipedia.org/wiki/Short_story",
+    "cards": [
+     {
+      "front": "Which Russian writer treated the short story as a slice of life and left its ending open?",
+      "back": "Anton Chekhov"
+     }
+    ]
+   },
+   {
+    "id": "short-story/lottery",
+    "title": "The Lottery",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Shirley Jackson’s short story “The Lottery” drew an unusually strong response when The New Yorker published it in 1948.",
+    "detail": "The magazine had become influential as a weekly venue for short fiction.",
+    "source": "https://en.wikipedia.org/wiki/Short_story",
+    "cards": [
+     {
+      "front": "Who wrote the short story “The Lottery”?",
+      "back": "Shirley Jackson"
+     },
+     {
+      "front": "Which magazine first published Shirley Jackson’s “The Lottery”?",
+      "back": "The New Yorker"
+     }
+    ]
+   }
+  ]
+ }
+]
