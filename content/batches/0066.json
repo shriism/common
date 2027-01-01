@@ -1293,6 +1293,25 @@
       "back": "William Gilbert"
      }
     ]
+   },
+   {
+    "id": "magnetism/lodestone",
+    "title": "Lodestones",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A lodestone is a naturally magnetized piece of magnetite that can attract iron.",
+    "detail": "By the 12th century, Chinese navigators were using lodestone compasses.",
+    "source": "https://en.wikipedia.org/wiki/Magnetism",
+    "cards": [
+     {
+      "front": "What is a naturally magnetized piece of magnetite called?",
+      "back": "A lodestone"
+     },
+     {
+      "front": "What metal did people in the ancient world notice that lodestones could attract?",
+      "back": "Iron"
+     }
+    ]
    }
   ]
  },
@@ -1311,6 +1330,10 @@
      {
       "front": "Which property decreases when you take an object from Earth to the Moon?",
       "back": "Its weight"
+     },
+     {
+      "front": "If you flew to the Moon, would your mass change?",
+      "back": "It would stay the same; only your weight drops"
      }
     ]
    },
@@ -1362,6 +1385,21 @@
       "back": "Inertial mass"
      }
     ]
+   },
+   {
+    "id": "mass/dalton",
+    "title": "The dalton",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "A dalton, or unified atomic mass unit, is one twelfth of the mass of a carbon-12 atom.",
+    "detail": "It is more convenient than the kilogram for comparing the masses of individual atoms.",
+    "source": "https://en.wikipedia.org/wiki/Mass",
+    "cards": [
+     {
+      "front": "Scientists measure the mass of atoms in daltons, based on an atom of which element?",
+      "back": "Carbon"
+     }
+    ]
    }
   ]
  },
@@ -1380,6 +1418,10 @@
      {
       "front": "What quantity describes how quickly velocity changes?",
       "back": "Acceleration"
+     },
+     {
+      "front": "In physics, what do speeding up, slowing down and turning have in common?",
+      "back": "They are all acceleration"
      }
     ]
    },
@@ -1412,6 +1454,25 @@
       "back": "Direction"
      }
     ]
+   },
+   {
+    "id": "motion/projectile-motion",
+    "title": "Projectile motion",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Ignoring air resistance, a thrown object follows a parabola: it keeps a steady sideways speed while gravity changes its up-and-down speed.",
+    "detail": "Classical mechanics can describe the paths of projectiles as well as those of spacecraft.",
+    "source": "https://en.wikipedia.org/wiki/Projectile_motion",
+    "cards": [
+     {
+      "front": "What curved path does a thrown ball follow, ignoring air resistance?",
+      "back": "A parabola"
+     },
+     {
+      "front": "When you throw a ball, which part of its motion does gravity change, sideways or up-and-down?",
+      "back": "Up-and-down"
+     }
+    ]
    }
   ]
  },
@@ -1430,6 +1491,10 @@
      {
       "front": "Who discovered the neutron?",
       "back": "James Chadwick"
+     },
+     {
+      "front": "Who proposed a neutral particle before James Chadwick discovered the neutron?",
+      "back": "Ernest Rutherford"
      }
     ]
    },
@@ -1460,6 +1525,25 @@
      {
       "front": "What stellar remnant formed by the collapse of a massive star consists of matter at roughly the density of an atomic nucleus?",
       "back": "A neutron star"
+     }
+    ]
+   },
+   {
+    "id": "neutron/charge-and-mass",
+    "title": "Charge and mass",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A neutron has no electric charge and is slightly heavier than a proton.",
+    "detail": "Outside a nucleus, a free neutron has an average lifetime of about 15 minutes.",
+    "source": "https://en.wikipedia.org/wiki/Neutron",
+    "cards": [
+     {
+      "front": "What electric charge does a neutron carry?",
+      "back": "Zero"
+     },
+     {
+      "front": "How does a neutron’s mass compare with a proton’s?",
+      "back": "It is slightly greater."
      }
     ]
    }

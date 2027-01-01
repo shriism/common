@@ -222,6 +222,10 @@
      {
       "front": "Bangkok sits in the delta of which river?",
       "back": "Chao Phraya"
+     },
+     {
+      "front": "What waterways were once the main way to get around Bangkok?",
+      "back": "Canals"
      }
     ]
    },
@@ -252,6 +256,21 @@
      {
       "front": "What English phrase begins Bangkok's ceremonial name and is also a nickname for Los Angeles?",
       "back": "City of Angels"
+     }
+    ]
+   },
+   {
+    "id": "bangkok/skytrain",
+    "title": "The Skytrain",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Bangkok’s Skytrain opened in 1999 as the city’s first rapid transit system.",
+    "detail": "Bangkok had introduced conventional rail service more than a century earlier.",
+    "source": "https://en.wikipedia.org/wiki/Bangkok",
+    "cards": [
+     {
+      "front": "What is the common name for Bangkok’s first rapid transit system, the BTS?",
+      "back": "The Skytrain"
      }
     ]
    }
@@ -415,6 +434,25 @@
      {
       "front": "Which metropolitan area is the largest in the Arab world?",
       "back": "Greater Cairo"
+     }
+    ]
+   },
+   {
+    "id": "cairo/tahrir-square",
+    "title": "Tahrir Square",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cairo’s Tahrir Square was the main gathering place of the 2011 uprising against President Hosni Mubarak.",
+    "detail": "The square sits beside the Egyptian Museum in downtown Cairo.",
+    "source": "https://en.wikipedia.org/wiki/Cairo",
+    "cards": [
+     {
+      "front": "Which Cairo square was the focus of Egypt’s 2011 uprising?",
+      "back": "Tahrir Square"
+     },
+     {
+      "front": "Which Egyptian president was the target of the 2011 protests centered in Tahrir Square?",
+      "back": "Hosni Mubarak"
      }
     ]
    }

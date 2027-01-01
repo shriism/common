@@ -48,6 +48,25 @@
      {
       "front": "What mass for the dead was Mozart still writing when he died?",
       "back": "His Requiem"
+     },
+     {
+      "front": "How old was Mozart when he died, leaving his Requiem unfinished?",
+      "back": "35"
+     }
+    ]
+   },
+   {
+    "id": "wolfgang-amadeus-mozart/jupiter-symphony",
+    "title": "Jupiter Symphony",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mozart’s last symphony is known as the Jupiter Symphony.",
+    "detail": "Its finale brings contrasting themes together using techniques Mozart drew from Bach.",
+    "source": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "cards": [
+     {
+      "front": "What planet gives Mozart’s last symphony its nickname?",
+      "back": "Jupiter"
      }
     ]
    }
@@ -98,6 +117,29 @@
      {
       "front": "What did Adam Smith argue would happen to productivity if competing businesses divided work into more specialized tasks?",
       "back": "Productivity would rise."
+     },
+     {
+      "front": "What did Adam Smith think higher productivity from specialization could do for consumers?",
+      "back": "Lower prices"
+     }
+    ]
+   },
+   {
+    "id": "adam-smith/moral-sentiments",
+    "title": "Moral sentiments",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Adam Smith argued in his first book, The Theory of Moral Sentiments, that our capacity to sympathize with others underlies moral judgment.",
+    "detail": "He drew on lectures he had given in Glasgow.",
+    "source": "https://en.wikipedia.org/wiki/Adam_Smith",
+    "cards": [
+     {
+      "front": "What was Adam Smith’s first book, published before The Wealth of Nations?",
+      "back": "The Theory of Moral Sentiments"
+     },
+     {
+      "front": "What capacity did Adam Smith argue underlies moral judgment in The Theory of Moral Sentiments?",
+      "back": "Sympathy for others"
      }
     ]
    }
@@ -116,8 +158,12 @@
     "source": "https://en.wikipedia.org/wiki/Aristotle",
     "cards": [
      {
-      "front": "In Aristotle’s ethics, what two extremes does the virtuous mean fall between?",
-      "back": "Excess and deficiency"
+      "front": "For Aristotle, courage is the balance between cowardice and what?",
+      "back": "Recklessness"
+     },
+     {
+      "front": "What did Aristotle call the best course between too much and too little?",
+      "back": "The mean (the “golden mean”)"
      }
     ]
    },
@@ -152,6 +198,25 @@
      {
       "front": "Who founded the Peripatetic school in Athens?",
       "back": "Aristotle"
+     }
+    ]
+   },
+   {
+    "id": "aristotle/efficient-and-final-causes",
+    "title": "Agency and purpose",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Aristotle distinguished what brings something about, its efficient cause, from what it is for, its final cause.",
+    "detail": "In a row of falling dominoes, the first domino falling is the efficient cause of the second one falling.",
+    "source": "https://en.wikipedia.org/wiki/Aristotle",
+    "cards": [
+     {
+      "front": "In Aristotle’s philosophy, what does a thing’s final cause explain?",
+      "back": "Its purpose"
+     },
+     {
+      "front": "What term did Aristotle use for what brings an event about?",
+      "back": "Its efficient cause"
      }
     ]
    }
@@ -208,6 +273,25 @@
       "back": "Octavian"
      }
     ]
+   },
+   {
+    "id": "cicero/first-triumvirate",
+    "title": "Refusing Caesar’s invitation",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cicero turned down Julius Caesar’s invitation to join the alliance that became the First Triumvirate because he feared it would undermine the Roman Republic.",
+    "detail": "Pompey and Marcus Licinius Crassus were already part of the alliance.",
+    "source": "https://en.wikipedia.org/wiki/Cicero",
+    "cards": [
+     {
+      "front": "Which alliance did Cicero refuse to join when Julius Caesar invited him?",
+      "back": "The First Triumvirate"
+     },
+     {
+      "front": "Which three men formed Rome’s First Triumvirate?",
+      "back": "Julius Caesar, Pompey and Crassus"
+     }
+    ]
    }
   ]
  },
@@ -226,6 +310,10 @@
      {
       "front": "What social unit did Confucius see as the foundation of an ideal government?",
       "back": "The family"
+     },
+     {
+      "front": "What did Confucius say rulers should rely on to set an example?",
+      "back": "Their own virtue"
      }
     ]
    },
@@ -256,6 +344,25 @@
      {
       "front": "What name is given in the West to the form of Confucianism that developed during the Tang and Song dynasties?",
       "back": "Neo-Confucianism"
+     }
+    ]
+   },
+   {
+    "id": "confucius/mencius-and-xunzi",
+    "title": "Mencius and Xunzi",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Mencius stressed innate human goodness, while Xunzi stressed the role of training in moral life.",
+    "detail": "Both developed Confucius’s ideas, and their writings became part of the Confucian tradition alongside the Analects.",
+    "source": "https://en.wikipedia.org/wiki/Confucius",
+    "cards": [
+     {
+      "front": "Which later Confucian philosopher stressed that human beings are innately good?",
+      "back": "Mencius"
+     },
+     {
+      "front": "Which later Confucian philosopher emphasized moral training as the way people learn virtue?",
+      "back": "Xunzi"
      }
     ]
    }
@@ -310,6 +417,25 @@
      {
       "front": "Which medieval Arab historian is widely seen as a forerunner of sociology?",
       "back": "Ibn Khaldun"
+     },
+     {
+      "front": "Which social science do many scholars credit Ibn Khaldun with anticipating?",
+      "back": "Sociology"
+     }
+    ]
+   },
+   {
+    "id": "ibn-khaldun/rise-and-fall",
+    "title": "Rise and fall of dynasties",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Ibn Khaldun argued that strong social bonds help groups rise to power and that dynasties give way to groups with stronger or more vigorous bonds.",
+    "detail": "He thought these bonds arose in small kinship groups and could grow stronger through shared religious beliefs.",
+    "source": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+    "cards": [
+     {
+      "front": "According to Ibn Khaldun, why do ruling dynasties fall to outside groups?",
+      "back": "The outsiders have stronger bonds with one another"
      }
     ]
    }
@@ -345,6 +471,10 @@
      {
       "front": "In which book did Kant argue that space and time structure experience?",
       "back": "Critique of Pure Reason"
+     },
+     {
+      "front": "Which astronomer’s revolution did Kant compare his own philosophy to?",
+      "back": "Copernicus"
      }
     ]
    },
@@ -366,6 +496,21 @@
       "back": "Kaliningrad"
      }
     ]
+   },
+   {
+    "id": "immanuel-kant/perpetual-peace",
+    "title": "Perpetual peace",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Kant proposed that a federation of republican states could help end wars and secure lasting peace.",
+    "detail": "He set out his conditions for peace in Towards Perpetual Peace.",
+    "source": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+    "cards": [
+     {
+      "front": "What kind of international federation did Kant think could secure lasting peace?",
+      "back": "A federation of republics"
+     }
+    ]
    }
   ]
  },
@@ -384,6 +529,10 @@
      {
       "front": "Which work by Locke is believed to have influenced Jefferson’s wording in the Declaration of Independence?",
       "back": "Two Treatises of Government"
+     },
+     {
+      "front": "What did John Locke say people may do when a government becomes tyrannical?",
+      "back": "Resist or replace it"
      }
     ]
    },
@@ -399,6 +548,40 @@
      {
       "front": "In which work did Locke argue for voluntary membership in churches?",
       "back": "A Letter Concerning Toleration"
+     },
+     {
+      "front": "Which principle of U.S. government did Locke’s ideas on religious toleration help inspire?",
+      "back": "Separation of church and state"
+     }
+    ]
+   },
+   {
+    "id": "john-locke/labor-and-property",
+    "title": "Labor and property",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Locke argued that people could acquire private property by mixing their labor with resources held in common.",
+    "detail": "He treated private property as a natural right.",
+    "source": "https://en.wikipedia.org/wiki/John_Locke",
+    "cards": [
+     {
+      "front": "In Locke’s account, what does someone mix with a natural resource to make it private property?",
+      "back": "Their labor"
+     }
+    ]
+   },
+   {
+    "id": "john-locke/animal-minds",
+    "title": "Animal minds",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Against the Cartesian view of animals as mindless machines, Locke argued that animals have perception and memory.",
+    "detail": "He attributed some degree of perception even to oysters and cockles.",
+    "source": "https://en.wikipedia.org/wiki/John_Locke",
+    "cards": [
+     {
+      "front": "Which philosopher, later challenged by Locke, saw animals as unconscious machines?",
+      "back": "René Descartes"
      }
     ]
    }
@@ -453,6 +636,25 @@
      {
       "front": "Who published the second and third volumes of Das Kapital after Marx died?",
       "back": "Friedrich Engels"
+     },
+     {
+      "front": "Who was Karl Marx’s lifelong friend and co-author?",
+      "back": "Friedrich Engels"
+     }
+    ]
+   },
+   {
+    "id": "karl-marx/surplus-value",
+    "title": "Surplus value",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Marx argued that unpaid labor is the source of surplus value under capitalism.",
+    "detail": "In Theories of Surplus Value, he examined earlier economists, particularly Adam Smith and David Ricardo.",
+    "source": "https://en.wikipedia.org/wiki/Karl_Marx",
+    "cards": [
+     {
+      "front": "According to Marx, where do a capitalist’s profits come from?",
+      "back": "Workers’ unpaid labor"
      }
     ]
    }
@@ -473,6 +675,10 @@
      {
       "front": "Which Chinese sage is traditionally credited as a founder of Taoism and was claimed as an ancestor by the Tang dynasty?",
       "back": "Laozi"
+     },
+     {
+      "front": "Laozi is traditionally called the founder of which Chinese philosophy and religion?",
+      "back": "Taoism"
      }
     ]
    },
@@ -488,6 +694,10 @@
      {
       "front": "How do many scholars explain the authorship of the Tao Te Ching if Laozi was a legendary figure?",
       "back": "It was compiled from multiple authors’ sayings."
+     },
+     {
+      "front": "Which Taoist classic is traditionally credited to Laozi?",
+      "back": "The Tao Te Ching"
      }
     ]
    },
@@ -503,6 +713,21 @@
      {
       "front": "Which Chinese sage was worshipped as a god by the Taoist Celestial Masters?",
       "back": "Laozi"
+     }
+    ]
+   },
+   {
+    "id": "laozi/writing-at-the-gate",
+    "title": "The gatekeeper’s request",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "In one legend, Laozi wrote down his teachings as the Tao Te Ching at a gatekeeper’s request before leaving to live as a hermit.",
+    "detail": "In the story, Laozi heads west to the unsettled frontier at the age of eighty.",
+    "source": "https://en.wikipedia.org/wiki/Laozi",
+    "cards": [
+     {
+      "front": "In the legend of Laozi’s departure for the frontier, what did the gatekeeper ask him to do before letting him pass?",
+      "back": "Write down his teachings"
      }
     ]
    }
@@ -538,6 +763,10 @@
      {
       "front": "Which early feminist writer was the mother of the author of Frankenstein?",
       "back": "Mary Wollstonecraft"
+     },
+     {
+      "front": "What novel did Mary Wollstonecraft’s daughter write about a scientist and his creation?",
+      "back": "Frankenstein"
      }
     ]
    },
@@ -553,6 +782,25 @@
      {
       "front": "Whose critique of the French Revolution prompted Wollstonecraft to write A Vindication of the Rights of Men?",
       "back": "Edmund Burke"
+     },
+     {
+      "front": "Mary Wollstonecraft defended which 1789 revolution against Edmund Burke?",
+      "back": "The French Revolution"
+     }
+    ]
+   },
+   {
+    "id": "mary-wollstonecraft/scandinavian-letters",
+    "title": "Scandinavian letters",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Wollstonecraft published a travel narrative in the form of letters about Sweden, Norway, and Denmark.",
+    "detail": "The book influenced Romantic poets such as William Wordsworth and Samuel Taylor Coleridge.",
+    "source": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+    "cards": [
+     {
+      "front": "Mary Wollstonecraft’s popular travel letters describe which part of Europe?",
+      "back": "Scandinavia"
      }
     ]
    }
@@ -603,6 +851,29 @@
      {
       "front": "Which Italian republic did Machiavelli serve as a secretary?",
       "back": "Florence"
+     },
+     {
+      "front": "Which powerful family ruled Florence before and after Machiavelli’s time in office?",
+      "back": "The Medici"
+     }
+    ]
+   },
+   {
+    "id": "niccolo-machiavelli/discourses-on-livy",
+    "title": "Discourses on Livy",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In Discourses on Livy, Machiavelli used early Roman history to explore how to found and organize a republic.",
+    "detail": "It became a major text of modern republican thought.",
+    "source": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli",
+    "cards": [
+     {
+      "front": "Which of Machiavelli’s political works draws on the history of early Rome?",
+      "back": "Discourses on Livy"
+     },
+     {
+      "front": "In Discourses on Livy, what form of government did Machiavelli offer lessons on how to found?",
+      "back": "A republic"
      }
     ]
    }
@@ -704,6 +975,10 @@
      {
       "front": "What two things did Descartes treat as distinct in Cartesian dualism?",
       "back": "Mind and body"
+     },
+     {
+      "front": "Where did Descartes propose that mind and body interact?",
+      "back": "The pineal gland"
      }
     ]
    },
@@ -719,6 +994,25 @@
      {
       "front": "What method did Descartes use to set aside questionable beliefs before looking for certain knowledge?",
       "back": "Methodical doubt"
+     }
+    ]
+   },
+   {
+    "id": "rene-descartes/queen-christina",
+    "title": "Queen Christina’s court",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Queen Christina of Sweden invited Descartes to her court to help establish a scientific academy and tutor her.",
+    "detail": "His lessons with the queen were scheduled for five in the morning.",
+    "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+    "cards": [
+     {
+      "front": "Which Swedish queen invited Descartes to be her tutor?",
+      "back": "Queen Christina"
+     },
+     {
+      "front": "At what early hour did Queen Christina make Descartes give her lessons?",
+      "back": "Five in the morning"
      }
     ]
    }
@@ -754,6 +1048,10 @@
      {
       "front": "What three parts make up Freud’s model of the mind?",
       "back": "Id, ego and superego"
+     },
+     {
+      "front": "In Freud’s model, which part of the mind is ruled by raw desires?",
+      "back": "The id"
      }
     ]
    },
@@ -769,6 +1067,25 @@
      {
       "front": "Which book by Freud develops his theory that dreams express wishes?",
       "back": "The Interpretation of Dreams"
+     }
+    ]
+   },
+   {
+    "id": "sigmund-freud/exile-in-london",
+    "title": "Exile in London",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Freud left Vienna for London after Nazi Germany annexed Austria.",
+    "detail": "He and his family left Vienna by train on the Orient Express.",
+    "source": "https://en.wikipedia.org/wiki/Sigmund_Freud",
+    "cards": [
+     {
+      "front": "In which city did Freud settle after leaving Nazi-occupied Austria?",
+      "back": "London"
+     },
+     {
+      "front": "Why did Sigmund Freud leave Vienna in 1938?",
+      "back": "Nazi Germany had taken over Austria"
      }
     ]
    }
@@ -840,6 +1157,25 @@
       "back": "Hemlock"
      }
     ]
+   },
+   {
+    "id": "socrates/platos-apology",
+    "title": "Plato’s Apology",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Plato’s Apology recounts Socrates’s defense at his trial and has him propose free meals from Athens after his conviction.",
+    "detail": "Xenophon’s account says Socrates proposed no penalty at all.",
+    "source": "https://en.wikipedia.org/wiki/Socrates",
+    "cards": [
+     {
+      "front": "In which work by Plato does Socrates defend himself before an Athenian jury?",
+      "back": "The Apology"
+     },
+     {
+      "front": "After being found guilty, what “punishment” did Socrates suggest in Plato’s account?",
+      "back": "Free meals for life from Athens"
+     }
+    ]
    }
   ]
  },
@@ -877,6 +1213,29 @@
      {
       "front": "Whom do traditional accounts credit with founding four Hindu mathas?",
       "back": "Adi Shankara"
+     },
+     {
+      "front": "What title derived from Adi Shankara’s name is used by the heads of certain Hindu monasteries?",
+      "back": "Shankaracharya"
+     }
+    ]
+   },
+   {
+    "id": "adi-shankara/scriptural-commentaries",
+    "title": "Scriptural commentaries",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Shankara wrote commentaries on the Brahma Sutras, the Bhagavad Gita, and ten principal Upanishads.",
+    "detail": "Hundreds of works have been attributed to him, but most are likely the work of other authors.",
+    "source": "https://en.wikipedia.org/wiki/Adi_Shankara",
+    "cards": [
+     {
+      "front": "Besides the Upanishads and the Brahma Sutras, what Hindu scripture did Shankara write a commentary on?",
+      "back": "The Bhagavad Gita"
+     },
+     {
+      "front": "Adi Shankara was a great philosopher of which religion?",
+      "back": "Hinduism"
      }
     ]
    }
@@ -935,6 +1294,21 @@
      {
       "front": "In Shia belief, whose rightful religious and political successor was Ali?",
       "back": "Muhammad"
+     }
+    ]
+   },
+   {
+    "id": "ali/hasans-succession",
+    "title": "Hasan’s succession",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "After Ali died, his son Hasan was recognized as caliph in Kufa.",
+    "detail": "Hasan later stepped down in favor of Mu’awiya, who founded the Umayyad Caliphate.",
+    "source": "https://en.wikipedia.org/wiki/Ali",
+    "cards": [
+     {
+      "front": "Which son of Ali was recognized as caliph after Ali died?",
+      "back": "Hasan"
      }
     ]
    }
@@ -1051,13 +1425,51 @@
     "title": "Diet of Worms",
     "kind": "fact",
     "importance": 1,
-    "statement": "Holy Roman Emperor Charles V condemned Luther as an outlaw at the Diet of Worms.",
-    "detail": "Pope Leo X had already excommunicated Luther earlier that year after he refused to renounce his writings.",
+    "statement": "After the Diet of Worms in 1521, Holy Roman Emperor Charles V declared Luther an outlaw.",
+    "detail": "The decree is known as the Edict of Worms. Pope Leo X had already excommunicated Luther earlier that year.",
     "source": "https://en.wikipedia.org/wiki/Martin_Luther",
     "cards": [
      {
-      "front": "At which imperial assembly did Charles V condemn Luther as an outlaw?",
-      "back": "Diet of Worms"
+      "front": "At which 1521 assembly did Martin Luther refuse to take back his writings?",
+      "back": "The Diet of Worms"
+     },
+     {
+      "front": "Which pope excommunicated Martin Luther before the Diet of Worms?",
+      "back": "Leo X"
+     }
+    ]
+   },
+   {
+    "id": "martin-luther/clerical-marriage",
+    "title": "Clerical marriage",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Luther’s marriage to former nun Katharina von Bora set a precedent for married clergy in Protestant churches.",
+    "detail": "The couple made their home in a former monastery called the Black Cloister.",
+    "source": "https://en.wikipedia.org/wiki/Martin_Luther",
+    "cards": [
+     {
+      "front": "Which former nun married Martin Luther?",
+      "back": "Katharina von Bora"
+     },
+     {
+      "front": "What practice among Protestant clergy did Luther’s marriage help establish?",
+      "back": "Clerical marriage"
+     }
+    ]
+   },
+   {
+    "id": "martin-luther/hymns",
+    "title": "Hymns for worship",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Martin Luther wrote the hymn “A Mighty Fortress Is Our God” as part of a body of work that helped shape Protestant church singing.",
+    "detail": "He also wrote “From Heaven Above to Earth I Come.”",
+    "source": "https://en.wikipedia.org/wiki/Martin_Luther",
+    "cards": [
+     {
+      "front": "Who wrote the Protestant hymn “A Mighty Fortress Is Our God”?",
+      "back": "Martin Luther"
      }
     ]
    }

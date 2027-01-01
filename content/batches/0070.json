@@ -1202,6 +1202,10 @@
      {
       "front": "What does CAD, a tool engineers design with, stand for?",
       "back": "Computer-aided design"
+     },
+     {
+      "front": "What does HVAC stand for?",
+      "back": "Heating, ventilation and air conditioning"
      }
     ]
    },
@@ -1236,21 +1240,6 @@
      {
       "front": "What can gradually grow inside or on a part as it undergoes repeated loading?",
       "back": "A crack"
-     }
-    ]
-   },
-   {
-    "id": "mechanical-engineering/gears",
-    "title": "Gears",
-    "kind": "process",
-    "importance": 1,
-    "statement": "Gears are toothed wheels that mesh to pass on motion, and they can trade speed for turning force.",
-    "detail": "When a small gear drives a larger one, the larger gear turns more slowly but with more torque.",
-    "source": "https://en.wikipedia.org/wiki/Gear",
-    "cards": [
-     {
-      "front": "When a small gear drives a bigger one, does the bigger one turn faster or slower?",
-      "back": "Slower, but with more force"
      }
     ]
    }
