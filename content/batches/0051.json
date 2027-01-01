@@ -1,0 +1,656 @@
+[
+ {
+  "topic": "Simón Bolívar",
+  "facts": [
+   {
+    "id": "sim-n-bol-var/liberator",
+    "title": "The Liberator",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Simón Bolívar was a Venezuelan military and political leader known as El Libertador, or the Liberator.",
+    "detail": "Caracas formally gave him the title in 1813 after his campaign against the Spanish royalists brought him back to the city. The Venezuelan town of Mérida had used it earlier that year.",
+    "source": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+    "cards": [
+     {
+      "front": "Which Venezuelan revolutionary is known as El Libertador?",
+      "back": "Simón Bolívar"
+     },
+     {
+      "front": "What title did Caracas formally give Simón Bolívar in 1813?",
+      "back": "El Libertador (the Liberator)"
+     }
+    ]
+   },
+   {
+    "id": "sim-n-bol-var/haitian-backing",
+    "title": "Support from Haiti",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Haitian president Alexandre Pétion backed Bolívar's return from exile after Bolívar pledged to free enslaved people in areas his forces took.",
+    "detail": "Pétion supplied money and military supplies. He backed Bolívar again after the first expedition faltered.",
+    "source": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+    "cards": [
+     {
+      "front": "Which Haitian president helped Bolívar return from exile?",
+      "back": "Alexandre Pétion"
+     },
+     {
+      "front": "What did Bolívar pledge to do in territory he took to secure Pétion's help?",
+      "back": "Free enslaved people"
+     }
+    ]
+   },
+   {
+    "id": "sim-n-bol-var/gran-colombia",
+    "title": "Gran Colombia",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bolívar presided over Gran Colombia, a republic that included what are now Colombia, Venezuela, Ecuador, and Panama.",
+    "detail": "At the time, the republic was officially called the Republic of Colombia.",
+    "source": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+    "cards": [
+     {
+      "front": "Which republic led by Bolívar included present-day Colombia, Venezuela, Ecuador, and Panama?",
+      "back": "Gran Colombia"
+     },
+     {
+      "front": "Besides present-day Colombia and Venezuela, which two modern countries were part of Bolívar's Gran Colombia?",
+      "back": "Ecuador and Panama"
+     }
+    ]
+   },
+   {
+    "id": "sim-n-bol-var/supreme-power",
+    "title": "Concentration of power",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1828 Bolívar took supreme power in Gran Colombia and abolished the office of vice president.",
+    "detail": "The move followed the breakdown of a constitutional convention that looked likely to favor a federal system.",
+    "source": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+    "cards": [
+     {
+      "front": "How did Bolívar change his own role in Gran Colombia in 1828, after a constitutional convention broke down?",
+      "back": "He took supreme power."
+     }
+    ]
+   },
+   {
+    "id": "sim-n-bol-var/bolivia-name",
+    "title": "Bolivia's name",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bolivia took its name from Simón Bolívar when a congress declared Upper Peru a new country in 1825.",
+    "detail": "The congress asked Bolívar to write a constitution for the new state.",
+    "source": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+    "cards": [
+     {
+      "front": "Which country took its name from Simón Bolívar?",
+      "back": "Bolivia"
+     },
+     {
+      "front": "What was the region that became Bolivia called before it declared independence in 1825?",
+      "back": "Upper Peru"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Suleiman the Magnificent",
+  "facts": [
+   {
+    "id": "suleiman-the-magnificent/longest-reign",
+    "title": "Longest Ottoman reign",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Suleiman I was the longest-reigning Ottoman sultan, ruling from 1520 to 1566 as the empire reached a peak in power.",
+    "detail": "Later Ottoman writers held him up as an ideal ruler. Historians describe the period after his death as one of crisis and adaptation.",
+    "source": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+    "cards": [
+     {
+      "front": "Who was the longest-reigning Ottoman sultan?",
+      "back": "Suleiman I (Suleiman the Magnificent)"
+     },
+     {
+      "front": "In which century did Suleiman the Magnificent rule the Ottoman Empire?",
+      "back": "The 16th century"
+     }
+    ]
+   },
+   {
+    "id": "suleiman-the-magnificent/hungary-and-vienna",
+    "title": "Hungary and Vienna",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Suleiman's victory at Mohács broke the power of the Kingdom of Hungary, but his army failed to take Vienna in 1529.",
+    "detail": "Hungary was eventually divided between Ottoman, Habsburg, and Transylvanian rule.",
+    "source": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+    "cards": [
+     {
+      "front": "At which battle in 1526 did Suleiman defeat the Kingdom of Hungary?",
+      "back": "Mohács"
+     },
+     {
+      "front": "Which Habsburg city did Suleiman besiege unsuccessfully in 1529?",
+      "back": "Vienna"
+     }
+    ]
+   },
+   {
+    "id": "suleiman-the-magnificent/lawgiver",
+    "title": "The Lawgiver",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Suleiman earned the epithet the Lawgiver for reforms that brought the sultan's law, or kanun, into line with Islamic law, or sharia.",
+    "detail": "He made the reforms with the chief religious legal official, Ebussuud Efendi. The exact date when the epithet came into use is uncertain.",
+    "source": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+    "cards": [
+     {
+      "front": "What epithet reflects Suleiman's reforms to Ottoman law?",
+      "back": "The Lawgiver (Kanuni)"
+     },
+     {
+      "front": "What Islamic legal tradition did Suleiman reconcile the sultan's kanun with?",
+      "back": "Sharia"
+     }
+    ]
+   },
+   {
+    "id": "suleiman-the-magnificent/hurrem",
+    "title": "Marriage to Hürrem",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Suleiman broke with Ottoman tradition by legally marrying Hürrem Sultan, a woman in his imperial harem known in the West as Roxelana.",
+    "detail": "Hürrem gained political influence at court, and their son Selim II succeeded Suleiman.",
+    "source": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+    "cards": [
+     {
+      "front": "Whom did Suleiman marry in a break with Ottoman tradition?",
+      "back": "Hürrem Sultan (Roxelana)"
+     }
+    ]
+   },
+   {
+    "id": "suleiman-the-magnificent/suleymaniye",
+    "title": "Imperial architecture",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Suleiman commissioned his chief architect, Mimar Sinan, to build Istanbul's Süleymaniye Mosque complex.",
+    "detail": "The complex was built around the mosque on a hilltop and included schools.",
+    "source": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+    "cards": [
+     {
+      "front": "Who designed the Süleymaniye Mosque complex for Suleiman?",
+      "back": "Mimar Sinan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Timur",
+  "facts": [
+   {
+    "id": "timur/tamerlane",
+    "title": "Conqueror of Central Asia",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror who founded the Timurid Empire in Central Asia.",
+    "detail": "His rule extended into what are now Iran and Afghanistan. The empire began to break apart soon after his death.",
+    "source": "https://en.wikipedia.org/wiki/Timur",
+    "cards": [
+     {
+      "front": "Which empire did the conqueror known as Tamerlane found?",
+      "back": "The Timurid Empire"
+     },
+     {
+      "front": "What name besides Timur is used for the founder of the Timurid Empire?",
+      "back": "Tamerlane"
+     }
+    ]
+   },
+   {
+    "id": "timur/ankara",
+    "title": "Battle of Ankara",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Timur captured the Ottoman sultan Bayezid I at the Battle of Ankara in 1402, setting off a struggle over the Ottoman succession.",
+    "detail": "Bayezid died in captivity. The struggle that followed is known as the Ottoman Interregnum.",
+    "source": "https://en.wikipedia.org/wiki/Timur",
+    "cards": [
+     {
+      "front": "Which Ottoman sultan did Timur capture at Ankara?",
+      "back": "Bayezid I"
+     }
+    ]
+   },
+   {
+    "id": "timur/samarkand",
+    "title": "Court at Samarkand",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Timur held court in Samarkand, where a Castilian embassy visited him and where his tomb still stands.",
+    "detail": "After sacking Damascus, his forces forcibly relocated artisans to Samarkand.",
+    "source": "https://en.wikipedia.org/wiki/Timur",
+    "cards": [
+     {
+      "front": "Which city hosted Timur's court and is home to his tomb?",
+      "back": "Samarkand"
+     }
+    ]
+   },
+   {
+    "id": "timur/babur",
+    "title": "Link to the Mughals",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Babur, who established the Mughal Empire in India, was a direct descendant of Timur.",
+    "detail": "Timur was Babur's great-great-great-grandfather.",
+    "source": "https://en.wikipedia.org/wiki/Timur",
+    "cards": [
+     {
+      "front": "Which descendant of Timur founded a dynasty that ruled much of India?",
+      "back": "Babur"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Al-Khwarizmi",
+  "facts": [
+   {
+    "id": "al-khwarizmi/baghdad-scholar",
+    "title": "Scholar in Baghdad",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Al-Khwarizmi was a mathematician of the Islamic Golden Age who worked at Baghdad's House of Wisdom in the 800s.",
+    "detail": "He wrote scientific works in Arabic. He is often associated with Khwarazm, but accounts differ about his birthplace.",
+    "source": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+    "cards": [
+     {
+      "front": "In which city did Al-Khwarizmi work during the Islamic Golden Age?",
+      "back": "Baghdad"
+     },
+     {
+      "front": "At which Baghdad institution did Al-Khwarizmi work in the 800s?",
+      "back": "The House of Wisdom"
+     }
+    ]
+   },
+   {
+    "id": "al-khwarizmi/al-jabr",
+    "title": "Algebra's name",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The word algebra comes from Al-Jabr, the short title of Al-Khwarizmi's influential mathematics book.",
+    "detail": "A Latin version was used as a major mathematics textbook at European universities for centuries.",
+    "source": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+    "cards": [
+     {
+      "front": "Which English branch of mathematics takes its name from Al-Jabr?",
+      "back": "Algebra"
+     },
+     {
+      "front": "What short Arabic title of Al-Khwarizmi's book gave algebra its name?",
+      "back": "Al-Jabr"
+     }
+    ]
+   },
+   {
+    "id": "al-khwarizmi/algorithm",
+    "title": "Algorithm's name",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The word algorithm comes from a Latin form of Al-Khwarizmi's name that circulated with his work on arithmetic.",
+    "detail": "His instructions for working with Indian numerals could be followed on a dust board, where figures could be erased and rewritten.",
+    "source": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+    "cards": [
+     {
+      "front": "Whose name is the source of the word algorithm?",
+      "back": "Al-Khwarizmi"
+     },
+     {
+      "front": "What familiar word grew out of the Latin name used for Al-Khwarizmi in his arithmetic works?",
+      "back": "Algorithm"
+     }
+    ]
+   },
+   {
+    "id": "al-khwarizmi/geography",
+    "title": "Revising Ptolemy",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Al-Khwarizmi revised Ptolemy's Geography with a new list of latitudes and longitudes for cities and other features.",
+    "detail": "One correction shortened the estimated east–west span of the Mediterranean.",
+    "source": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+    "cards": [
+     {
+      "front": "Whose Geography did Al-Khwarizmi revise?",
+      "back": "Ptolemy's"
+     }
+    ]
+   },
+   {
+    "id": "al-khwarizmi/astronomical-tables",
+    "title": "Astronomical tables",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Al-Khwarizmi compiled astronomical tables based on Indian methods that helped later astronomers predict eclipses and the positions of celestial bodies.",
+    "detail": "The original Arabic version is lost. A later adaptation survives in Latin.",
+    "source": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+    "cards": [
+     {
+      "front": "From which region did Al-Khwarizmi draw the methods behind his astronomical tables?",
+      "back": "India"
+     },
+     {
+      "front": "What events involving the Sun and Moon could astronomers predict with Al-Khwarizmi's tables?",
+      "back": "Eclipses"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Alan Turing",
+  "facts": [
+   {
+    "id": "alan-turing/computing-model",
+    "title": "A model of computation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Alan Turing, an English mathematician, devised the Turing machine as a theoretical model of computation.",
+    "detail": "His universal machine could carry out the same computations as any other Turing machine, an idea central to general-purpose computing.",
+    "source": "https://en.wikipedia.org/wiki/Alan_Turing",
+    "cards": [
+     {
+      "front": "What abstract model of computation did Alan Turing devise?",
+      "back": "The Turing machine"
+     }
+    ]
+   },
+   {
+    "id": "alan-turing/bletchley-park",
+    "title": "Wartime work",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "During World War II, Turing worked at Bletchley Park and helped the Allies read German naval Enigma messages.",
+    "detail": "The intelligence helped the Allies in the Battle of the Atlantic. Turing's work stayed secret for years after the war.",
+    "source": "https://en.wikipedia.org/wiki/Alan_Turing",
+    "cards": [
+     {
+      "front": "At which British center did Turing work on German wartime messages?",
+      "back": "Bletchley Park"
+     },
+     {
+      "front": "What German cipher machine was used for the naval messages Turing's team worked on?",
+      "back": "Enigma"
+     }
+    ]
+   },
+   {
+    "id": "alan-turing/imitation-game",
+    "title": "Machine conversation",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In the Turing test, a human judge tries to tell a computer from a person by conversing with them.",
+    "detail": "Turing proposed the test in a 1950 paper that helped frame the debate about machine intelligence.",
+    "source": "https://en.wikipedia.org/wiki/Alan_Turing",
+    "cards": [
+     {
+      "front": "In what test does a judge try to tell a computer from a person by conversing with both?",
+      "back": "The Turing test"
+     },
+     {
+      "front": "What must a computer do to pass the Turing test?",
+      "back": "Converse without the judge identifying it as a machine."
+     }
+    ]
+   },
+   {
+    "id": "alan-turing/conviction-and-pardon",
+    "title": "Conviction and pardon",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Britain convicted Turing for a sexual relationship with another man in 1952 and granted him a posthumous royal pardon in 2013.",
+    "detail": "His probation required chemical castration. A later UK law commonly associated with his name pardoned men penalized under former laws against homosexual acts.",
+    "source": "https://en.wikipedia.org/wiki/Alan_Turing",
+    "cards": [
+     {
+      "front": "What led to Alan Turing's 1952 conviction?",
+      "back": "A sexual relationship with another man"
+     },
+     {
+      "front": "What did Queen Elizabeth II grant Turing in 2013?",
+      "back": "A posthumous pardon"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Archimedes",
+  "facts": [
+   {
+    "id": "archimedes/syracuse",
+    "title": "Scientist of Syracuse",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Archimedes was an ancient Greek mathematician and engineer from Syracuse, a city in Sicily.",
+    "detail": "A Roman soldier killed him when Rome took the city. Ancient accounts disagree about the circumstances.",
+    "source": "https://en.wikipedia.org/wiki/Archimedes",
+    "cards": [
+     {
+      "front": "Which ancient Greek mathematician and engineer is associated with Syracuse?",
+      "back": "Archimedes"
+     },
+     {
+      "front": "Which Sicilian city was home to Archimedes?",
+      "back": "Syracuse"
+     }
+    ]
+   },
+   {
+    "id": "archimedes/buoyancy",
+    "title": "The law of buoyancy",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Archimedes' principle says that a fluid pushes up on an immersed object with a force equal to the weight of the fluid it displaces.",
+    "detail": "Archimedes set out the principle in On Floating Bodies, a work that also examined how shapes resembling ships' hulls float.",
+    "source": "https://en.wikipedia.org/wiki/Archimedes",
+    "cards": [
+     {
+      "front": "What determines the size of the upward buoyant force on a hull in water?",
+      "back": "The weight of the water it displaces"
+     },
+     {
+      "front": "A submerged object seems lighter by the weight of the water it pushes aside. What principle explains this?",
+      "back": "Archimedes' principle"
+     }
+    ]
+   },
+   {
+    "id": "archimedes/eureka",
+    "title": "The bathtub story",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In a story told long after Archimedes died, rising bathwater gave him the idea for testing whether a king's gold wreath contained silver.",
+    "detail": "The Roman writer Vitruvius tells the version in which Archimedes runs out crying 'Eureka!' Another ancient account uses a balance instead of a bath.",
+    "source": "https://en.wikipedia.org/wiki/Archimedes",
+    "cards": [
+     {
+      "front": "In the Archimedes bathtub story, what was he asked to find out about the king's wreath?",
+      "back": "Whether it contained silver"
+     },
+     {
+      "front": "What observation supposedly gave Archimedes the idea for testing the king's gold wreath?",
+      "back": "The bathwater rose as he got in."
+     }
+    ]
+   },
+   {
+    "id": "archimedes/pi-bounds",
+    "title": "Bounding pi",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Archimedes narrowed down the value of pi by comparing a circle with polygons drawn inside and around it.",
+    "detail": "He started with hexagons and repeatedly doubled the number of sides until each polygon had 96 sides.",
+    "source": "https://en.wikipedia.org/wiki/Archimedes",
+    "cards": [
+     {
+      "front": "Which mathematical constant did Archimedes pin down using polygons inside and outside a circle?",
+      "back": "Pi"
+     }
+    ]
+   },
+   {
+    "id": "archimedes/sphere-and-cylinder",
+    "title": "Sphere inside a cylinder",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Archimedes proved that a sphere has two-thirds the volume of a cylinder that fits it exactly.",
+    "detail": "He took special pride in this result. The Fields Medal shows a portrait of him and an illustration of his work on the sphere and cylinder.",
+    "source": "https://en.wikipedia.org/wiki/Archimedes",
+    "cards": [
+     {
+      "front": "What fraction of an exactly fitting cylinder's volume does a sphere fill?",
+      "back": "Two-thirds"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Triangle",
+  "facts": [
+   {
+    "id": "triangle/side-types",
+    "title": "Types by side length",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An equilateral triangle has three equal sides, an isosceles triangle has two equal sides, and a scalene triangle has three different side lengths.",
+    "detail": "The triangular faces of the Great Pyramid of Giza are isosceles. A yield sign has an equilateral outline.",
+    "source": "https://en.wikipedia.org/wiki/Triangle",
+    "cards": [
+     {
+      "front": "What kind of triangle has three sides of different lengths?",
+      "back": "Scalene"
+     },
+     {
+      "front": "What kind of triangle has three sides of the same length?",
+      "back": "Equilateral"
+     },
+     {
+      "front": "What kind of triangle has exactly two equal sides?",
+      "back": "Isosceles"
+     }
+    ]
+   },
+   {
+    "id": "triangle/rigidity",
+    "title": "Structural rigidity",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A triangle's angles are fixed once its side lengths are set, which makes triangular bracing useful in structures.",
+    "detail": "A four-sided frame can skew at its joints while its sides keep the same lengths.",
+    "source": "https://en.wikipedia.org/wiki/Triangle",
+    "cards": [
+     {
+      "front": "Why can't a hinged triangular frame skew the way a rectangular frame can?",
+      "back": "Its side lengths fix its angles."
+     },
+     {
+      "front": "A rectangular frame wobbles at its joints. What single brace turns it into two rigid triangles?",
+      "back": "A diagonal brace"
+     }
+    ]
+   },
+   {
+    "id": "triangle/angles-on-a-sphere",
+    "title": "Angles on curved surfaces",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A triangle on a flat surface has angles that add up to 180°, while a triangle made of shortest paths on a sphere has a larger total.",
+    "detail": "A sphere can even have a triangle with three right angles.",
+    "source": "https://en.wikipedia.org/wiki/Triangle",
+    "cards": [
+     {
+      "front": "What is the sum of the interior angles of a triangle on a flat surface?",
+      "back": "180°"
+     },
+     {
+      "front": "How does the angle sum of a spherical triangle compare with 180°?",
+      "back": "It is greater than 180°."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Trigonometry",
+  "facts": [
+   {
+    "id": "trigonometry/side-ratios",
+    "title": "Right-triangle ratios",
+    "kind": "set",
+    "importance": 1,
+    "statement": "For an acute angle in a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent.",
+    "detail": "The mnemonic SOH-CAH-TOA puts the function and the two sides of each ratio in order.",
+    "source": "https://en.wikipedia.org/wiki/Trigonometry",
+    "cards": [
+     {
+      "front": "In a right triangle, which function gives the opposite leg divided by the hypotenuse?",
+      "back": "Sine"
+     },
+     {
+      "front": "In a right triangle, what side ratio gives the cosine of an acute angle?",
+      "back": "Adjacent leg over hypotenuse"
+     },
+     {
+      "front": "In a right triangle, what side ratio gives the tangent of an acute angle?",
+      "back": "Opposite leg over adjacent leg"
+     }
+    ]
+   },
+   {
+    "id": "trigonometry/distance",
+    "title": "Measuring at a distance",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Trigonometry links distances and angles, letting surveyors measure between landmarks and astronomers find distances to nearby stars by triangulation.",
+    "detail": "Navigators have also used trigonometry to plot courses and find their position at sea.",
+    "source": "https://en.wikipedia.org/wiki/Trigonometry",
+    "cards": [
+     {
+      "front": "What branch of math lets a surveyor use angles to find the distance between landmarks?",
+      "back": "Trigonometry"
+     },
+     {
+      "front": "What triangle-based technique lets astronomers measure distances to nearby stars?",
+      "back": "Triangulation"
+     }
+    ]
+   },
+   {
+    "id": "trigonometry/waves",
+    "title": "Describing waves",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Sine and cosine functions describe repeating patterns such as sound and light waves.",
+    "detail": "Their graphs repeat at regular intervals, a property called periodicity.",
+    "source": "https://en.wikipedia.org/wiki/Trigonometry",
+    "cards": [
+     {
+      "front": "Which two trigonometric functions are commonly used to describe sound waves?",
+      "back": "Sine and cosine"
+     },
+     {
+      "front": "What property of sine and cosine makes them useful for describing light waves?",
+      "back": "They repeat at regular intervals."
+     }
+    ]
+   }
+  ]
+ }
+]
