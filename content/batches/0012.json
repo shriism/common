@@ -1,0 +1,1464 @@
+[
+ {
+  "topic": "Hokusai",
+  "facts": [
+   {
+    "id": "hokusai/landscapes-in-ukiyo-e",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Hokusai, a Japanese painter and printmaker, helped make landscapes a major subject of ukiyo-e.",
+    "detail": "He began by publishing prints of kabuki actors and later made series of city views, waterfalls, and bridges.",
+    "source": "https://en.wikipedia.org/wiki/Hokusai",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which subject did Hokusai help bring to the forefront of ukiyo-e?",
+      "answer": "Landscapes",
+      "wrong": [
+       "Actor portraits",
+       "Courtesan portraits",
+       "Theater scenes"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How did Hokusai broaden the subject matter of ukiyo-e?",
+      "answer": "He helped move the genre beyond its traditional portraits of actors and courtesans by making landscapes a major subject."
+     }
+    ]
+   },
+   {
+    "id": "hokusai/great-wave-and-fuji",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Hokusai's woodblock print The Great Wave off Kanagawa is part of his series Thirty-Six Views of Mount Fuji.",
+    "detail": "The series was popular enough that ten more prints were added.",
+    "source": "https://en.wikipedia.org/wiki/Hokusai",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Hokusai print belongs to Thirty-Six Views of Mount Fuji?",
+      "answer": "The Great Wave off Kanagawa",
+      "wrong": [
+       "Poppies and Flock of Chickens",
+       "Fireworks at Ryōgoku Bridge",
+       "The Dream of the Fisherman's Wife"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What mountain links the prints in the Hokusai series that includes The Great Wave off Kanagawa?",
+      "accepted": [
+       "Mount Fuji",
+       "Mt Fuji",
+       "Mt. Fuji",
+       "Fuji",
+       "Fujisan"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "hokusai/hokusai-manga",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hokusai published a collection of sketches known as Hokusai Manga.",
+    "detail": "The volumes contain thousands of drawings, including animals, plants, and people in everyday life.",
+    "source": "https://en.wikipedia.org/wiki/Hokusai",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What would you find in Hokusai Manga?",
+      "answer": "Volumes of sketches",
+      "wrong": [
+       "Maps of pilgrimage routes",
+       "Scripts for kabuki plays",
+       "Collections of folk songs"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is Hokusai's multivolume collection of sketches called?",
+      "accepted": [
+       "Hokusai Manga",
+       "Hokusai's Manga",
+       "The Hokusai Manga",
+       "Manga"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "hokusai/european-influence",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hokusai's work influenced French Impressionist painters including Claude Monet and Pierre-Auguste Renoir.",
+    "detail": "The wider European enthusiasm for Japanese art in the late 1800s is known as Japonisme.",
+    "source": "https://en.wikipedia.org/wiki/Hokusai",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which European art movement drew on Hokusai's work through Monet and Renoir?",
+      "answer": "Impressionism",
+      "wrong": [
+       "Cubism",
+       "Neoclassicism",
+       "Surrealism"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which Impressionist named Claude was influenced by Hokusai's work?",
+      "accepted": [
+       "Claude Monet",
+       "Monet"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Leonardo da Vinci",
+  "facts": [
+   {
+    "id": "leonardo-da-vinci/mona-lisa",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Leonardo da Vinci, an Italian High Renaissance artist, painted the Mona Lisa.",
+    "detail": "Subtle shadows around the sitter's eyes and mouth make her smile hard to pin down.",
+    "source": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which portrait did Leonardo da Vinci paint?",
+      "answer": "Mona Lisa",
+      "wrong": [
+       "Girl with a Pearl Earring",
+       "The Blue Boy",
+       "The Woman with a Veil"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is Leonardo's portrait of Lisa del Giocondo best known as?",
+      "accepted": [
+       "Mona Lisa",
+       "The Mona Lisa",
+       "La Gioconda",
+       "La Joconde"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "leonardo-da-vinci/last-supper",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Leonardo's The Last Supper depicts Jesus telling his disciples that one of them will betray him.",
+    "detail": "Leonardo painted it for a convent dining hall in Milan.",
+    "source": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What announcement sets off the disciples' reactions in Leonardo's The Last Supper?",
+      "answer": "One of them will betray him",
+      "wrong": [
+       "The temple will be destroyed",
+       "He will feed the crowd",
+       "One of them will baptize him"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which Leonardo painting shows the disciples reacting to the news of a betrayal over a meal?",
+      "accepted": [
+       "The Last Supper",
+       "Last Supper",
+       "Il Cenacolo",
+       "L'Ultima Cena"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "leonardo-da-vinci/vitruvian-man",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Leonardo explored the proportions of the human body in his drawing Vitruvian Man.",
+    "detail": "His interest in anatomy went as far as dissecting bodies and drawing muscles, nerves, and blood vessels.",
+    "source": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What did Leonardo study in Vitruvian Man?",
+      "answer": "Proportions of the human body",
+      "wrong": [
+       "Muscles of the human face",
+       "Structure of a bird's wing",
+       "Mechanics of a horse's gait"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is the name of Leonardo's famous drawing that studies the proportions of the human figure?",
+      "accepted": [
+       "Vitruvian Man",
+       "The Vitruvian Man",
+       "L'Uomo Vitruviano",
+       "Uomo Vitruviano"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "leonardo-da-vinci/flying-machines",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Leonardo sketched designs for flying machines, an example of his work as a Renaissance engineer as well as an artist.",
+    "detail": "Few of his mechanical designs were built in his lifetime.",
+    "source": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What kind of machine appears in Leonardo's design notebooks?",
+      "answer": "Flying machines",
+      "wrong": [
+       "Steam locomotives",
+       "Electric generators",
+       "Internal combustion engines"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which High Renaissance painter filled notebooks with engineering designs that included flying machines?",
+      "accepted": [
+       "Leonardo da Vinci",
+       "Leonardo",
+       "Da Vinci",
+       "Leonardo di ser Piero da Vinci"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Michelangelo",
+  "facts": [
+   {
+    "id": "michelangelo/sistine-frescoes",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Michelangelo, an Italian High Renaissance sculptor and painter, painted scenes from Genesis on the Sistine Chapel ceiling and The Last Judgment on its altar wall.",
+    "detail": "The ceiling includes nine episodes from Genesis, among them The Creation of Adam.",
+    "source": "https://en.wikipedia.org/wiki/Michelangelo",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which work did Michelangelo paint on the Sistine Chapel's altar wall?",
+      "answer": "The Last Judgment",
+      "wrong": [
+       "The Creation of Adam",
+       "The Creation of Eve",
+       "The Deluge"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Where did Michelangelo paint these scenes in the Sistine Chapel?",
+      "groups": [
+       {
+        "name": "Ceiling",
+        "items": [
+         "The Creation of Adam",
+         "The Garden of Eden",
+         "The Deluge"
+        ]
+       },
+       {
+        "name": "Altar wall",
+        "items": [
+         "The Last Judgment"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "michelangelo/david",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Michelangelo's marble David became a symbol of freedom for Florence.",
+    "detail": "He carved it from a block of Carrara marble that another sculptor had begun working on decades earlier.",
+    "source": "https://en.wikipedia.org/wiki/Michelangelo",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Michelangelo statue was commissioned as a symbol of Florentine freedom?",
+      "answer": "David",
+      "wrong": [
+       "Moses",
+       "Bacchus",
+       "Pietà"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which biblical figure did Michelangelo carve for the colossal marble statue that came to symbolize Florence's liberty?",
+      "accepted": [
+       "David",
+       "King David"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "michelangelo/pieta",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Michelangelo's Pietà shows the Virgin Mary grieving over the body of Jesus.",
+    "detail": "Michelangelo completed the sculpture while he was still in his twenties.",
+    "source": "https://en.wikipedia.org/wiki/Michelangelo",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which scene does Michelangelo's Vatican Pietà portray?",
+      "answer": "Mary mourning over Jesus",
+      "wrong": [
+       "Mary cradling the infant Jesus",
+       "Mary hearing the angel Gabriel",
+       "Mary visiting her cousin Elizabeth"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is Michelangelo's famous Vatican sculpture of Mary with the dead Jesus called?",
+      "accepted": [
+       "Pietà",
+       "The Pietà",
+       "Pieta",
+       "The Pieta",
+       "Vatican Pietà",
+       "Vatican Pieta"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "michelangelo/saint-peters-dome",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Michelangelo reshaped the design of St. Peter's Basilica, including its dome.",
+    "detail": "The basilica had been under construction for decades when he took over, and the dome was completed after his death with some changes.",
+    "source": "https://en.wikipedia.org/wiki/Michelangelo",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which part of St. Peter's Basilica was completed from Michelangelo's design after he died?",
+      "answer": "The dome",
+      "wrong": [
+       "The entrance colonnade",
+       "The bronze altar canopy",
+       "The main facade"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which basilica did Michelangelo help redesign late in his career, shaping the plan for its dome?",
+      "accepted": [
+       "St. Peter's Basilica",
+       "Saint Peter's Basilica",
+       "St Peters Basilica",
+       "Saint Peters Basilica",
+       "St. Peter's",
+       "Saint Peter's",
+       "Basilica di San Pietro"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pablo Picasso",
+  "facts": [
+   {
+    "id": "pablo-picasso/cubism",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Pablo Picasso, a Spanish artist who spent much of his life in France, developed Cubism with Georges Braque.",
+    "detail": "In their early Cubist paintings, objects break into shapes painted in muted browns and other neutral colors.",
+    "source": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which movement did Picasso and Georges Braque develop together?",
+      "answer": "Cubism",
+      "wrong": [
+       "Fauvism",
+       "Surrealism",
+       "Futurism"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which artist worked with Picasso to develop Cubism?",
+      "accepted": [
+       "Georges Braque",
+       "Braque"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pablo-picasso/guernica",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Picasso painted Guernica in response to the bombing of a town during the Spanish Civil War.",
+    "detail": "The painting was shown at the Spanish Pavilion in Paris and later helped raise support for Spanish refugees.",
+    "source": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which conflict prompted Picasso to paint Guernica?",
+      "answer": "Spanish Civil War",
+      "wrong": [
+       "Spanish–American War",
+       "First World War",
+       "Second World War"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which Picasso painting takes its name from a town bombed during the Spanish Civil War?",
+      "accepted": [
+       "Guernica",
+       "Gernika"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pablo-picasso/blue-and-rose-periods",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Picasso's somber Blue Period gave way to a warmer Rose Period with frequent circus subjects.",
+    "detail": "In his Rose Period, the harlequin, a comic figure in patterned clothes, became a recurring image.",
+    "source": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What changed between Picasso's Blue Period and his Rose Period?",
+      "answer": "Warmer colors and more circus figures",
+      "wrong": [
+       "Darker colors and more religious scenes",
+       "Brighter colors and more landscapes",
+       "Muted colors and more still lifes"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Match these subjects and palettes to Picasso's periods.",
+      "groups": [
+       {
+        "name": "Blue Period",
+        "items": [
+         "Begging figures",
+         "Somber blue-green tones"
+        ]
+       },
+       {
+        "name": "Rose Period",
+        "items": [
+         "Circus acrobats",
+         "Warm orange and pink tones"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pablo-picasso/collage",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Picasso helped pioneer collage in his Cubist work by attaching separate materials directly to his artworks.",
+    "detail": "Picasso once used a piece of printed oilcloth to suggest the woven pattern of a chair seat.",
+    "source": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What technique did Picasso use when he attached printed oilcloth to a Cubist still life?",
+      "answer": "Collage",
+      "wrong": [
+       "Etching",
+       "Fresco",
+       "Linocut"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What technique did Picasso help pioneer by pasting pieces of material onto Cubist artworks?",
+      "accepted": [
+       "Collage",
+       "Cubist collage"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Rembrandt",
+  "facts": [
+   {
+    "id": "rembrandt/dutch-golden-age",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Rembrandt was a leading painter and printmaker of the seventeenth-century Dutch Golden Age.",
+    "detail": "He taught many Dutch painters, and his etchings stayed popular even when he ran into financial trouble.",
+    "source": "https://en.wikipedia.org/wiki/Rembrandt",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which period is most closely associated with Rembrandt?",
+      "answer": "Dutch Golden Age",
+      "wrong": [
+       "Italian High Renaissance",
+       "Spanish Golden Age",
+       "French Rococo"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which present-day country was home to Rembrandt during its seventeenth-century Golden Age?",
+      "accepted": [
+       "The Netherlands",
+       "Netherlands",
+       "Holland"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "rembrandt/night-watch",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Rembrandt's The Night Watch is a group portrait of an Amsterdam civic militia company.",
+    "detail": "Rembrandt departed from the formal poses typical of group portraits and showed the men in action.",
+    "source": "https://en.wikipedia.org/wiki/Rembrandt",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Who are the subjects of Rembrandt's The Night Watch?",
+      "answer": "Members of a civic militia",
+      "wrong": [
+       "Officers on a merchant ship",
+       "Students at an anatomy lesson",
+       "Officials of a cloth guild"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is Rembrandt's famous group portrait of Captain Frans Banninck Cocq's company commonly called?",
+      "accepted": [
+       "The Night Watch",
+       "Night Watch",
+       "De Nachtwacht",
+       "Nachtwacht"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "rembrandt/self-portraits",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Rembrandt made self-portraits throughout his career, leaving a visual record of himself as he aged.",
+    "detail": "He used different media for them, including painting and etching.",
+    "source": "https://en.wikipedia.org/wiki/Rembrandt",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which group of works traces Rembrandt's changing appearance over his career?",
+      "answer": "His self-portraits",
+      "wrong": [
+       "His militia portraits",
+       "His biblical paintings",
+       "His landscape etchings"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How did Rembrandt's self-portraits come to form a visual autobiography?",
+      "answer": "He depicted himself at different ages over the course of his career."
+     }
+    ]
+   },
+   {
+    "id": "rembrandt/biblical-paintings",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Rembrandt painted dramatic biblical subjects, including Belshazzar's Feast and The Blinding of Samson.",
+    "detail": "He made both paintings in his early Amsterdam years, when he was working on large biblical and mythological scenes.",
+    "source": "https://en.wikipedia.org/wiki/Rembrandt",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which scene did Rembrandt paint in his early Amsterdam years?",
+      "answer": "Belshazzar's Feast",
+      "wrong": [
+       "The Calling of Saint Matthew",
+       "The Massacre of the Innocents",
+       "The Conversion of Saint Paul"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which Dutch Golden Age artist painted Belshazzar's Feast and The Blinding of Samson?",
+      "accepted": [
+       "Rembrandt",
+       "Rembrandt van Rijn",
+       "Rembrandt Harmenszoon van Rijn"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Vincent van Gogh",
+  "facts": [
+   {
+    "id": "vincent-van-gogh/post-impressionism",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Vincent van Gogh was a Dutch Post-Impressionist whose expressive brushwork and bold colors helped shape modern painting.",
+    "detail": "He had little success in his lifetime, but Fauvist and German Expressionist artists later drew on his style.",
+    "source": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which movement is most closely associated with Van Gogh?",
+      "answer": "Post-Impressionism",
+      "wrong": [
+       "Pre-Raphaelitism",
+       "Art Nouveau",
+       "Abstract Expressionism"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What movement groups Van Gogh with painters who developed new styles in response to Impressionism?",
+      "accepted": [
+       "Post-Impressionism",
+       "Post Impressionism",
+       "Postimpressionism",
+       "Post-Impressionist",
+       "Post Impressionist"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vincent-van-gogh/starry-night",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Van Gogh painted The Starry Night, with its swirling sky and prominent cypress, while staying at a psychiatric hospital in Saint-Rémy.",
+    "detail": "He used one of his two rooms there as a studio and also painted the grounds of the hospital.",
+    "source": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which of these night scenes did Van Gogh paint while living at the hospital in Saint-Rémy?",
+      "answer": "The Starry Night",
+      "wrong": [
+       "Starry Night Over the Rhône",
+       "Café Terrace at Night",
+       "The Night Café"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is Van Gogh's Saint-Rémy painting with a cypress in the foreground and stars swirling overhead called?",
+      "accepted": [
+       "The Starry Night",
+       "Starry Night",
+       "De sterrennacht",
+       "La Nuit étoilée"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vincent-van-gogh/sunflowers",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Van Gogh painted several versions of Sunflowers as he prepared to host the artist Paul Gauguin in Arles.",
+    "detail": "He hung paintings of the flowers in the guest room of his Yellow House.",
+    "source": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which artist was Van Gogh preparing to host when he painted Sunflowers in Arles?",
+      "answer": "Paul Gauguin",
+      "wrong": [
+       "Paul Cézanne",
+       "Claude Monet",
+       "Henri de Toulouse-Lautrec"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which flowers did Van Gogh paint repeatedly to decorate the Yellow House before Gauguin arrived?",
+      "accepted": [
+       "Sunflowers",
+       "Sunflower",
+       "Sun Flowers"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vincent-van-gogh/theo",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Van Gogh's brother Theo supported him financially and exchanged letters with him for years.",
+    "detail": "Theo sent him money for painting supplies when Vincent wanted to work outdoors.",
+    "source": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Who gave Van Gogh financial support and carried on a long correspondence with him?",
+      "answer": "His brother Theo",
+      "wrong": [
+       "His brother Cor",
+       "His sister Wil",
+       "His friend Gauguin"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which of Van Gogh's brothers helped pay for his painting supplies?",
+      "accepted": [
+       "Theo",
+       "Theodorus",
+       "Theo van Gogh",
+       "Theodorus van Gogh"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Henry Ford",
+  "facts": [
+   {
+    "id": "henry-ford/model-t",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "American industrialist Henry Ford made car ownership more affordable with the Ford Motor Company's Model T.",
+    "detail": "By the late 1910s, about half the cars in the United States were Model Ts.",
+    "source": "https://en.wikipedia.org/wiki/Henry_Ford",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which model first made Henry Ford's company a mass-market carmaker?",
+      "answer": "Model T",
+      "wrong": [
+       "Model A",
+       "Model N",
+       "Model B"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which Ford model accounted for about half of U.S. cars by the late 1910s?",
+      "accepted": [
+       "Model T",
+       "Ford Model T",
+       "The Model T"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "henry-ford/dealer-network",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Henry Ford's network of independently owned dealerships helped make Ford cars widely available across North America.",
+    "detail": "Local dealers also promoted driving itself by helping start motor clubs.",
+    "source": "https://en.wikipedia.org/wiki/Henry_Ford",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What sales strategy helped Ford reach car buyers across North America?",
+      "answer": "A network of franchised dealers",
+      "wrong": [
+       "A chain of factory-owned showrooms",
+       "Direct sales by mail order",
+       "Exclusive deals with department stores"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How did Ford's dealership system help it reach buyers far from its factories?",
+      "answer": "Independent franchise owners sold and promoted Ford cars in their own cities."
+     }
+    ]
+   },
+   {
+    "id": "henry-ford/five-dollar-day",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ford offered qualifying workers five dollars a day to attract skilled mechanics and cut employee turnover.",
+    "detail": "The offer more than doubled the daily rate for most Ford workers and reduced the company's training costs.",
+    "source": "https://en.wikipedia.org/wiki/Henry_Ford",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What staffing problem did Ford tackle by offering workers five dollars a day?",
+      "answer": "High employee turnover",
+      "wrong": [
+       "A shortage of car buyers",
+       "Rising prices for parts",
+       "Delays at local dealerships"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How did Ford's five-dollar day benefit the company?",
+      "answer": "The higher pay helped Ford attract skilled workers and reduced the cost of constantly replacing and training employees."
+     }
+    ]
+   },
+   {
+    "id": "henry-ford/workweek",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ford was an early adopter of the five-day, 40-hour workweek for his factory workers.",
+    "detail": "Office workers at the company switched to the shorter week a few months later.",
+    "source": "https://en.wikipedia.org/wiki/Henry_Ford",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which schedule did Ford adopt for his factory workers in the 1920s?",
+      "answer": "Five eight-hour days",
+      "wrong": [
+       "Four ten-hour days",
+       "Six seven-hour days",
+       "Six eight-hour days"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "How many days per week did Ford's factory workers work under the 40-hour schedule he introduced in the 1920s?",
+      "accepted": [
+       "Five",
+       "5",
+       "Five days",
+       "5 days"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Christopher Columbus",
+  "facts": [
+   {
+    "id": "christopher-columbus/west-to-asia",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Christopher Columbus was an Italian navigator who secured Spanish backing to sail west in search of a route to the East Indies.",
+    "detail": "He hoped to gain access to the profitable spice trade.",
+    "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What was Columbus hoping to reach by sailing west across the Atlantic?",
+      "answer": "The East Indies",
+      "wrong": [
+       "The Canary Islands",
+       "The Cape of Good Hope",
+       "The Caribbean islands"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which kingdom backed Columbus's first attempt to reach Asia by sailing west?",
+      "accepted": [
+       "Spain",
+       "Castile",
+       "The Crown of Castile",
+       "Kingdom of Castile",
+       "Spanish Crown"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "christopher-columbus/first-landfall",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Columbus first reached the Americas on an island in what are now the Bahamas.",
+    "detail": "Its inhabitants called it Guanahani, and Columbus named it San Salvador.",
+    "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Where did Columbus first make landfall in the Americas?",
+      "answer": "The Bahamas",
+      "wrong": [
+       "Cuba",
+       "Hispaniola",
+       "Trinidad"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is the present-day country containing the island called Guanahani, Columbus's first landfall in the Americas?",
+      "accepted": [
+       "The Bahamas",
+       "Bahamas",
+       "Commonwealth of the Bahamas"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "christopher-columbus/lasting-contact",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Columbus's voyages began sustained contact between Europe and the Americas centuries after Norse voyagers reached North America.",
+    "detail": "The Norse settlement at L'Anse aux Meadows in Newfoundland provides evidence of the earlier voyages.",
+    "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Europeans reached North America centuries before Columbus?",
+      "answer": "Norse voyagers",
+      "wrong": [
+       "Spanish merchants",
+       "Portuguese navigators",
+       "English explorers"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "Why were Columbus's voyages a turning point even though Europeans had reached North America earlier?",
+      "answer": "They led to lasting contact between Europe and the Americas and opened the way for widespread European colonization."
+     }
+    ]
+   },
+   {
+    "id": "christopher-columbus/hispaniola-governor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Columbus was arrested and removed as colonial governor of Hispaniola after accusations of brutal rule.",
+    "detail": "The Spanish Crown sent an investigator, who returned Columbus to Spain in chains.",
+    "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which island was Columbus governing when he was arrested and sent back to Spain?",
+      "answer": "Hispaniola",
+      "wrong": [
+       "Cuba",
+       "Jamaica",
+       "Puerto Rico"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "What brought Columbus's rule as governor of Hispaniola to an end?",
+      "answer": "The Spanish Crown sent an investigator after receiving accusations of brutal rule. The investigator removed Columbus and sent him back to Spain under arrest."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Charlie Chaplin",
+  "facts": [
+   {
+    "id": "charlie-chaplin/tramp",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Charlie Chaplin was an English comic actor and filmmaker who became a silent-film star as the Tramp.",
+    "detail": "The Tramp's baggy pants and oversized shoes made him easy to recognize, and his struggles gave Chaplin's slapstick an emotional side.",
+    "source": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which silent-film star made the Tramp his signature character?",
+      "answer": "Charlie Chaplin",
+      "wrong": [
+       "Buster Keaton",
+       "Harold Lloyd",
+       "Roscoe Arbuckle"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What was Charlie Chaplin's recurring silent-film character with baggy pants and oversized shoes called?",
+      "accepted": [
+       "The Tramp",
+       "Tramp",
+       "The Little Tramp",
+       "Little Tramp",
+       "The Little Fellow"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "charlie-chaplin/modern-times",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Modern Times, Chaplin used the Tramp to satirize industrial life during the Great Depression.",
+    "detail": "The film uses sound effects and gives the Tramp a voice in a song made up of nonsense words.",
+    "source": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Chaplin film makes comedy out of harsh factory working conditions?",
+      "answer": "Modern Times",
+      "wrong": [
+       "City Lights",
+       "The Gold Rush",
+       "The Kid"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What kind of workplace does Chaplin satirize with the Tramp in Modern Times?",
+      "accepted": [
+       "A factory",
+       "Factory",
+       "Factories",
+       "A manufacturing plant",
+       "Manufacturing plant",
+       "Industrial factory",
+       "The factory floor"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "charlie-chaplin/great-dictator",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Chaplin used his first film with sustained spoken dialogue, The Great Dictator, to satirize Adolf Hitler.",
+    "detail": "Spoken dialogue let Chaplin send a political message directly, including a closing speech against nationalism.",
+    "source": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Chaplin film satirizes Hitler?",
+      "answer": "The Great Dictator",
+      "wrong": [
+       "A King in New York",
+       "Monsieur Verdoux",
+       "The Gold Rush"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which dictator did Chaplin parody in his first film with sustained spoken dialogue?",
+      "accepted": [
+       "Adolf Hitler",
+       "Hitler"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "charlie-chaplin/united-artists",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Chaplin co-founded United Artists so filmmakers could keep creative control of their own pictures.",
+    "detail": "His partners included screen stars Mary Pickford and Douglas Fairbanks, and director D. W. Griffith.",
+    "source": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which film distribution company did Chaplin help found?",
+      "answer": "United Artists",
+      "wrong": [
+       "First National",
+       "Keystone Studios",
+       "Mutual Film"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "What control did Chaplin and the other founders gain by setting up United Artists?",
+      "answer": "They could finance and control their own pictures and use their company to distribute them."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Walt Disney",
+  "facts": [
+   {
+    "id": "walt-disney/mickey-mouse",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Walt Disney, an American animation pioneer, developed Mickey Mouse with animator Ub Iwerks.",
+    "detail": "Disney supplied Mickey's voice for years, and the synchronized sound in Steamboat Willie helped the cartoons take off.",
+    "source": "https://en.wikipedia.org/wiki/Walt_Disney",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which character did Walt Disney develop with Ub Iwerks after losing control of Oswald?",
+      "answer": "Mickey Mouse",
+      "wrong": [
+       "Donald Duck",
+       "Goofy",
+       "Pluto"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which animator worked with Walt Disney to create Mickey Mouse?",
+      "accepted": [
+       "Ub Iwerks",
+       "Iwerks",
+       "Ubbe Iwerks"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "walt-disney/snow-white",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Disney's Snow White and the Seven Dwarfs was the first animated feature made in full color with sound.",
+    "detail": "Some film insiders expected the expensive project to bankrupt the studio.",
+    "source": "https://en.wikipedia.org/wiki/Walt_Disney",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Disney film pioneered full-color animated features with sound?",
+      "answer": "Snow White",
+      "wrong": [
+       "Pinocchio",
+       "Fantasia",
+       "Dumbo"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which fairy tale became Walt Disney's first animated feature?",
+      "accepted": [
+       "Snow White and the Seven Dwarfs",
+       "Snow White and the Seven Dwarves",
+       "Snow White",
+       "Little Snow White"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "walt-disney/disneyland",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Walt Disney opened his first theme park, Disneyland, in Anaheim, California.",
+    "detail": "A television deal with ABC helped finance the park, and the network aired a series called Walt Disney's Disneyland.",
+    "source": "https://en.wikipedia.org/wiki/Walt_Disney",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which park did Walt Disney open in Southern California?",
+      "answer": "Disneyland",
+      "wrong": [
+       "Magic Kingdom",
+       "Epcot",
+       "Disney's Animal Kingdom"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which California city did Walt Disney choose for the original Disneyland?",
+      "accepted": [
+       "Anaheim",
+       "Anaheim, California",
+       "Anaheim CA"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "walt-disney/epcot",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Walt Disney originally envisioned EPCOT as an experimental city that would test new technology.",
+    "detail": "After his death the company shifted the plans toward an attraction more like a permanent world's fair.",
+    "source": "https://en.wikipedia.org/wiki/Walt_Disney",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What did Walt Disney originally want EPCOT to be?",
+      "answer": "A working experimental city",
+      "wrong": [
+       "An animation production campus",
+       "A permanent film festival",
+       "A historical village"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "What did Walt Disney originally plan EPCOT to do?",
+      "answer": "He planned a working city that would test and showcase new technology and systems."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Fashion",
+  "facts": [
+   {
+    "id": "fashion/fashion-capitals",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The four traditional fashion capitals host their major fashion weeks in this order: New York, London, Milan, and Paris.",
+    "detail": "Fashion weeks give designers a stage to show their new collections.",
+    "source": "https://en.wikipedia.org/wiki/Fashion",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Italian city is one of the four traditional fashion capitals?",
+      "answer": "Milan",
+      "wrong": [
+       "Florence",
+       "Rome",
+       "Venice"
+      ]
+     },
+     {
+      "format": "list",
+      "prompt": "Name the four cities traditionally grouped as the major fashion capitals.",
+      "items": [
+       [
+        "New York City",
+        "New York",
+        "NYC"
+       ],
+       [
+        "London"
+       ],
+       [
+        "Milan",
+        "Milano"
+       ],
+       [
+        "Paris"
+       ]
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put the four major fashion weeks in their usual order.",
+      "items": [
+       "New York City",
+       "London",
+       "Milan",
+       "Paris"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fashion/haute-couture",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In France, the haute couture label is reserved for fashion houses that belong to a designated Paris trade organization.",
+    "detail": "Charles Frederick Worth opened a Paris fashion house in the nineteenth century, widely regarded as the first haute couture house.",
+    "source": "https://en.wikipedia.org/wiki/Fashion",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What determines whether a fashion house can officially use the haute couture label in France?",
+      "answer": "Membership in a Paris fashion body",
+      "wrong": [
+       "Showing a collection at Paris Fashion Week",
+       "Making all its garments in France",
+       "Selling designs only in private boutiques"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What fashion label can a house in France officially use only if it belongs to the designated Paris industry group?",
+      "accepted": [
+       "Haute couture"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fashion/chanel-and-corsets",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "After World War I, Coco Chanel introduced silhouettes that challenged the restrictive fashions of the corset era.",
+    "detail": "Decades later, a Chanel runway show staged a feminist march, echoing the house's association with women's independence.",
+    "source": "https://en.wikipedia.org/wiki/Fashion",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which designer challenged corset-era fashions with new silhouettes after World War I?",
+      "answer": "Coco Chanel",
+      "wrong": [
+       "Christian Dior",
+       "Hubert de Givenchy",
+       "Vivienne Westwood"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which restrictive undergarment did Chanel challenge with her designs after World War I?",
+      "accepted": [
+       "The corset",
+       "Corset",
+       "Corsets",
+       "The corsets"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fashion/seasonal-collections",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Fashion designers traditionally show fall collections in spring and spring collections in fall.",
+    "detail": "The advance schedule gives fashion magazines a chance to cover each season's clothes months ahead of time.",
+    "source": "https://en.wikipedia.org/wiki/Fashion",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What season's collections do designers traditionally show on spring runways?",
+      "answer": "The coming fall",
+      "wrong": [
+       "The current spring",
+       "The previous winter",
+       "The following spring"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "In which season do designers traditionally show collections for the following spring?",
+      "accepted": [
+       "Fall",
+       "Autumn",
+       "The fall",
+       "The autumn"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Museum",
+  "facts": [
+   {
+    "id": "museum/louvre",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Louvre opened to the public during the French Revolution, giving people access to the former royal collections.",
+    "detail": "Admission was free on public days, which were scheduled on the new French Republican calendar.",
+    "source": "https://en.wikipedia.org/wiki/Museum",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which museum opened the former French royal collections to the public during the Revolution?",
+      "answer": "The Louvre",
+      "wrong": [
+       "The Musée d'Orsay",
+       "The Centre Pompidou",
+       "The Musée de l'Orangerie"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "During which revolution did the Louvre open to the public as a museum?",
+      "accepted": [
+       "The French Revolution",
+       "French Revolution",
+       "Revolution of 1789",
+       "French Revolution of 1789"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "museum/cabinets-of-curiosities",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Some early European museums grew out of private cabinets of curiosities that mixed art, artifacts, and rare natural objects.",
+    "detail": "Also called wonder rooms, they were assembled by wealthy people, families, or institutions.",
+    "source": "https://en.wikipedia.org/wiki/Museum",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which early private collections mixed rare natural objects, art, and artifacts?",
+      "answer": "Private cabinets of curiosities",
+      "wrong": [
+       "Private lending libraries",
+       "Royal portrait galleries",
+       "Church parish archives"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What were the private collections of rare natural objects, artworks, and artifacts that preceded some European museums called?",
+      "accepted": [
+       "Cabinets of curiosities",
+       "Cabinet of curiosities",
+       "Wonder rooms",
+       "Wonder room",
+       "Wunderkammern",
+       "Wunderkammer"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "museum/parthenon-marbles",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Greece has asked for the return of the Parthenon marbles removed by Lord Elgin in the early nineteenth century.",
+    "detail": "The dispute is one of several involving objects taken abroad and later sought by the people or countries they came from.",
+    "source": "https://en.wikipedia.org/wiki/Museum",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which sculptures has Greece asked to have returned after their removal by Lord Elgin?",
+      "answer": "The Parthenon marbles",
+      "wrong": [
+       "The Riace bronzes",
+       "The Pergamon Altar reliefs",
+       "The Terracotta Army"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which country has petitioned for the return of the Parthenon marbles?",
+      "accepted": [
+       "Greece",
+       "The Hellenic Republic",
+       "Hellenic Republic"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
