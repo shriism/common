@@ -1,0 +1,736 @@
+[
+ {
+  "topic": "Calculus",
+  "facts": [
+   {
+    "id": "calculus/instantaneous-rate",
+    "title": "Instantaneous rate",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A derivative describes how fast a quantity is changing at a particular point.",
+    "detail": "The derivative of a ball’s position over time gives its velocity at that instant.",
+    "source": "https://en.wikipedia.org/wiki/Calculus",
+    "cards": [
+     {
+      "front": "In calculus, what tells you how fast a ball’s position is changing at a particular instant?",
+      "back": "The derivative of its position"
+     },
+     {
+      "front": "On a curved graph, what does the derivative at a point tell you?",
+      "back": "The slope of the tangent there"
+     }
+    ]
+   },
+   {
+    "id": "calculus/accumulation",
+    "title": "Accumulation",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "An integral can add up the effect of a changing rate over an interval.",
+    "detail": "A definite integral can be pictured as the signed area between a graph and the horizontal axis.",
+    "source": "https://en.wikipedia.org/wiki/Calculus",
+    "cards": [
+     {
+      "front": "Which calculus tool gives the distance traveled when speed changes over time?",
+      "back": "A definite integral"
+     },
+     {
+      "front": "When a positive rate is plotted over time, what does the area under the curve represent?",
+      "back": "The accumulated total"
+     }
+    ]
+   },
+   {
+    "id": "calculus/fundamental-theorem",
+    "title": "Fundamental theorem",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The fundamental theorem of calculus explains how differentiation and integration undo one another.",
+    "detail": "It lets mathematicians evaluate many definite integrals by finding a function with the right derivative.",
+    "source": "https://en.wikipedia.org/wiki/Calculus",
+    "cards": [
+     {
+      "front": "Which theorem links differentiation and integration as inverse operations?",
+      "back": "The fundamental theorem of calculus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Infinity",
+  "facts": [
+   {
+    "id": "infinity/same-size-as-part",
+    "title": "As many as the whole",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "An infinite set can have as many members as a part of itself, as long as the two sets can be paired up with no leftovers.",
+    "detail": "For example, the points in a line segment can be matched one for one with the points in its left half.",
+    "source": "https://en.wikipedia.org/wiki/Infinity",
+    "cards": [
+     {
+      "front": "What kind of set can have as many members as one of its proper subsets?",
+      "back": "An infinite set"
+     },
+     {
+      "front": "How do mathematicians show that a line segment and its left half have equally many points?",
+      "back": "By matching their points one to one"
+     }
+    ]
+   },
+   {
+    "id": "infinity/achilles-and-tortoise",
+    "title": "Achilles and the tortoise",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Zeno’s paradox of Achilles and the tortoise makes a faster runner seem unable to pass a slower one by dividing the chase into infinitely many stages.",
+    "detail": "Whenever Achilles reaches the tortoise’s previous position, the tortoise has moved a little farther ahead.",
+    "source": "https://en.wikipedia.org/wiki/Infinity",
+    "cards": [
+     {
+      "front": "Which Greek thinker posed the paradox of Achilles racing a tortoise?",
+      "back": "Zeno of Elea"
+     },
+     {
+      "front": "In Zeno’s paradox, why does Achilles seem unable to catch the tortoise?",
+      "back": "The chase is divided into infinitely many stages"
+     }
+    ]
+   },
+   {
+    "id": "infinity/infinity-sign",
+    "title": "Infinity sign",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "John Wallis introduced the mathematical infinity sign ∞ in 1655.",
+    "detail": "He first used it in a work on conic sections, curves such as ellipses and parabolas.",
+    "source": "https://en.wikipedia.org/wiki/Infinity",
+    "cards": [
+     {
+      "front": "Which mathematician introduced the ∞ sign in the 1600s?",
+      "back": "John Wallis"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Limit (mathematics)",
+  "facts": [
+   {
+    "id": "limit-mathematics/arbitrary-closeness",
+    "title": "Arbitrary closeness",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A sequence converges to a limit if its terms eventually stay as close to that value as you like.",
+    "detail": "For example, 0.3, 0.33, 0.333, and so on approach one third.",
+    "source": "https://en.wikipedia.org/wiki/Limit_(mathematics)",
+    "cards": [
+     {
+      "front": "In mathematics, what is the name for the value that the sequence 0.3, 0.33, 0.333, and so on approaches?",
+      "back": "Its limit"
+     }
+    ]
+   },
+   {
+    "id": "limit-mathematics/missing-point",
+    "title": "A missing point",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A function can have a limit at an input where the function itself has no value.",
+    "detail": "A missing point on a graph can still have a height that the curve approaches from both sides.",
+    "source": "https://en.wikipedia.org/wiki/Limit_(mathematics)",
+    "cards": [
+     {
+      "front": "Why can a curve have a limit at a hole in its graph?",
+      "back": "Both sides can approach the same height"
+     }
+    ]
+   },
+   {
+    "id": "limit-mathematics/one-sided-limits",
+    "title": "One-sided limits",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A function has no two-sided limit at a point if it approaches different values from the left and right.",
+    "detail": "A step that jumps from 0 to 1 is an example: its two sides approach different heights.",
+    "source": "https://en.wikipedia.org/wiki/Limit_(mathematics)",
+    "cards": [
+     {
+      "front": "At a jump in a step graph, how do the left-hand and right-hand limits compare?",
+      "back": "They are different"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mathematical analysis",
+  "facts": [
+   {
+    "id": "mathematical-analysis/rigorous-foundations",
+    "title": "Rigorous foundations",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the 1800s, Augustin-Louis Cauchy helped put calculus on a more rigorous footing, laying groundwork for modern mathematical analysis.",
+    "detail": "His 1821 textbook Cours d’analyse was part of that effort.",
+    "source": "https://en.wikipedia.org/wiki/Mathematical_analysis",
+    "cards": [
+     {
+      "front": "Who helped lay the foundations of modern analysis by making calculus more rigorous in the early 1800s?",
+      "back": "Augustin-Louis Cauchy"
+     }
+    ]
+   },
+   {
+    "id": "mathematical-analysis/fourier-signals",
+    "title": "Fourier analysis",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Fourier analysis separates a complex signal into its individual frequency components.",
+    "detail": "The same idea applies to ordinary sound, radio signals, and seismic waves.",
+    "source": "https://en.wikipedia.org/wiki/Mathematical_analysis",
+    "cards": [
+     {
+      "front": "Which mathematical technique can separate the frequencies in a seismic signal?",
+      "back": "Fourier analysis"
+     },
+     {
+      "front": "What does Fourier analysis reveal about a recording that mixes several tones?",
+      "back": "Which frequencies make up the sound"
+     }
+    ]
+   },
+   {
+    "id": "mathematical-analysis/continuity-and-smoothness",
+    "title": "Continuity and smoothness",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A continuous function can have a graph with no well-defined slope at any point.",
+    "detail": "Mathematicians once called counterintuitive examples like these “monsters.”",
+    "source": "https://en.wikipedia.org/wiki/Mathematical_analysis",
+    "cards": [
+     {
+      "front": "What can fail to exist at every point on a continuous graph, even when it has no breaks?",
+      "back": "A well-defined slope"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Series (mathematics)",
+  "facts": [
+   {
+    "id": "series-mathematics/geometric-series",
+    "title": "Geometric series",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In a geometric series, each term is the previous term multiplied by the same factor.",
+    "detail": "A geometric series can have a finite total even with infinitely many terms: 1 plus one half plus one quarter and so on adds up to 2.",
+    "source": "https://en.wikipedia.org/wiki/Series_(mathematics)",
+    "cards": [
+     {
+      "front": "What kind of series adds 1, one half, one quarter, one eighth, and so on?",
+      "back": "A geometric series"
+     },
+     {
+      "front": "What stays constant from term to term in a geometric series?",
+      "back": "The factor you multiply by"
+     }
+    ]
+   },
+   {
+    "id": "series-mathematics/harmonic-series",
+    "title": "Harmonic series",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The harmonic series adds 1, one half, one third, one quarter, and so on, and its running total grows without bound.",
+    "detail": "Its terms approach zero, showing that shrinking terms alone do not guarantee a finite sum.",
+    "source": "https://en.wikipedia.org/wiki/Series_(mathematics)",
+    "cards": [
+     {
+      "front": "What is the name of the series that adds the reciprocals of the positive whole numbers?",
+      "back": "The harmonic series"
+     },
+     {
+      "front": "What happens to the running total of the harmonic series?",
+      "back": "It grows without bound"
+     }
+    ]
+   },
+   {
+    "id": "series-mathematics/reordering-terms",
+    "title": "Order can matter",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Riemann’s rearrangement theorem says that reordering a conditionally convergent series can make it sum to any real number.",
+    "detail": "The alternating harmonic series is one example: it converges with alternating signs, but the series of the same terms taken as positive diverges.",
+    "source": "https://en.wikipedia.org/wiki/Series_(mathematics)",
+    "cards": [
+     {
+      "front": "What can change when the terms of a conditionally convergent series are reordered?",
+      "back": "Its sum"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Angle",
+  "facts": [
+   {
+    "id": "angle/radians",
+    "title": "Radians",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "One radian is the angle at the center of a circle that spans an arc as long as the radius.",
+    "detail": "A full turn measures 2π radians, about 6.28.",
+    "source": "https://en.wikipedia.org/wiki/Angle",
+    "cards": [
+     {
+      "front": "What unit corresponds to the central angle spanning an arc the length of a circle’s radius?",
+      "back": "The radian"
+     }
+    ]
+   },
+   {
+    "id": "angle/bearings",
+    "title": "Navigation bearings",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In navigation, a bearing is measured clockwise from north.",
+    "detail": "A northeast bearing, for example, is written as 45°.",
+    "source": "https://en.wikipedia.org/wiki/Angle",
+    "cards": [
+     {
+      "front": "What direction marks zero degrees on a standard navigational bearing?",
+      "back": "North"
+     },
+     {
+      "front": "In which direction do navigational bearings increase as viewed from above?",
+      "back": "Clockwise"
+     }
+    ]
+   },
+   {
+    "id": "angle/angular-diameter",
+    "title": "Angular diameter",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "The full Moon’s angular diameter as seen from Earth is about half a degree.",
+    "detail": "Angular diameter describes the apparent width of an object in the sky.",
+    "source": "https://en.wikipedia.org/wiki/Angle",
+    "cards": [
+     {
+      "front": "About how wide does the full Moon appear from Earth, in degrees?",
+      "back": "Half a degree"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Area",
+  "facts": [
+   {
+    "id": "area/square-meter",
+    "title": "Square meter",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The standard metric unit of area is the square meter, the area of a square one meter on each side.",
+    "detail": "The same convention gives units such as square centimeters and square kilometers.",
+    "source": "https://en.wikipedia.org/wiki/Area",
+    "cards": [
+     {
+      "front": "What is the standard SI unit for area?",
+      "back": "The square meter"
+     }
+    ]
+   },
+   {
+    "id": "area/hectare",
+    "title": "Hectare",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "A hectare is a land-area unit equal to 10,000 square meters.",
+    "detail": "Acres are also used for land, and one acre is about 40 percent of a hectare.",
+    "source": "https://en.wikipedia.org/wiki/Area",
+    "cards": [
+     {
+      "front": "Which land-area unit equals 10,000 square meters?",
+      "back": "The hectare"
+     }
+    ]
+   },
+   {
+    "id": "area/flattening-surfaces",
+    "title": "Flattening surfaces",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "The curved side of a cylinder can be unrolled flat, while a sphere’s surface cannot be flattened without distortion.",
+    "detail": "Cutting a cylinder’s side lengthwise gives a rectangle, which makes its area easier to determine.",
+    "source": "https://en.wikipedia.org/wiki/Area",
+    "cards": [
+     {
+      "front": "What flat shape does the curved side of a cylinder make when cut lengthwise and unrolled?",
+      "back": "A rectangle"
+     },
+     {
+      "front": "What happens if you try to flatten a spherical surface onto a plane?",
+      "back": "The surface must be distorted"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Circle",
+  "facts": [
+   {
+    "id": "circle/tangent",
+    "title": "Tangent",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A tangent to a circle touches it at one point and is perpendicular to the radius drawn to that point.",
+    "detail": "From a point outside a circle, the two tangent segments to the circle have equal lengths.",
+    "source": "https://en.wikipedia.org/wiki/Circle",
+    "cards": [
+     {
+      "front": "What is a straight line called when it meets a circle at exactly one point?",
+      "back": "A tangent"
+     },
+     {
+      "front": "How does a tangent meet the radius drawn to its point of contact?",
+      "back": "At a right angle"
+     }
+    ]
+   },
+   {
+    "id": "circle/squaring-the-circle",
+    "title": "Squaring the circle",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The ancient challenge of squaring the circle, constructing a square of equal area with only a compass and straightedge, was proved impossible.",
+    "detail": "The proof came in the 1800s, when Ferdinand von Lindemann showed that pi is transcendental.",
+    "source": "https://en.wikipedia.org/wiki/Circle",
+    "cards": [
+     {
+      "front": "What is the ancient compass-and-straightedge challenge of matching a circle’s area with a square called?",
+      "back": "Squaring the circle"
+     },
+     {
+      "front": "What did mathematicians ultimately prove about the classical challenge of squaring the circle?",
+      "back": "It is impossible"
+     }
+    ]
+   },
+   {
+    "id": "circle/incircle",
+    "title": "Incircle",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Every triangle has exactly one incircle, a circle inside it that touches all three sides.",
+    "detail": "A triangle also has a circumcircle, which passes through its three corners.",
+    "source": "https://en.wikipedia.org/wiki/Circle",
+    "cards": [
+     {
+      "front": "What is the circle that fits inside a triangle and touches all three sides called?",
+      "back": "The incircle"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Line (geometry)",
+  "facts": [
+   {
+    "id": "line-geometry/segment",
+    "title": "Line segment",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A line segment is the part of a straight line between two endpoints, while the full line extends endlessly in both directions.",
+    "detail": "A straightedge or a taut string gives a physical model of straightness.",
+    "source": "https://en.wikipedia.org/wiki/Line_(geometry)",
+    "cards": [
+     {
+      "front": "What is the part of a line bounded by two endpoints called?",
+      "back": "A line segment"
+     },
+     {
+      "front": "How far does a straight line extend past the ends of a segment?",
+      "back": "Infinitely far in both directions"
+     }
+    ]
+   },
+   {
+    "id": "line-geometry/skew-lines",
+    "title": "Skew lines",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Skew lines never meet and have no plane in common, while parallel lines share a plane.",
+    "detail": "Skew lines are possible in three dimensions because one line can pass above another at an angle.",
+    "source": "https://en.wikipedia.org/wiki/Line_(geometry)",
+    "cards": [
+     {
+      "front": "What are two lines called if they never meet and no plane contains both?",
+      "back": "Skew lines"
+     }
+    ]
+   },
+   {
+    "id": "line-geometry/geodesics",
+    "title": "Geodesic",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "On a curved surface, a geodesic plays the role of a straight line as a locally shortest path.",
+    "detail": "For example, arcs of great circles are geodesics on a sphere.",
+    "source": "https://en.wikipedia.org/wiki/Line_(geometry)",
+    "cards": [
+     {
+      "front": "What name do geometers give a path that plays the role of a straight line on a curved surface?",
+      "back": "A geodesic"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Polygon",
+  "facts": [
+   {
+    "id": "polygon/regular-polygons",
+    "title": "Regular shapes",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A regular polygon has equal side lengths and equal corner angles.",
+    "detail": "The corners of a regular polygon all lie on one circle.",
+    "source": "https://en.wikipedia.org/wiki/Polygon",
+    "cards": [
+     {
+      "front": "What kind of polygon is a square, with all sides and corner angles equal?",
+      "back": "A regular polygon"
+     },
+     {
+      "front": "A nonsquare rhombus has sides of equal length. What keeps it from being a regular polygon?",
+      "back": "Its corner angles are unequal"
+     }
+    ]
+   },
+   {
+    "id": "polygon/hexagons-in-nature",
+    "title": "Hexagons in nature",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hexagons occur in both bees’ honeycombs and the basalt columns at the Giant’s Causeway in Northern Ireland.",
+    "detail": "The basalt columns formed as lava cooled.",
+    "source": "https://en.wikipedia.org/wiki/Polygon",
+    "cards": [
+     {
+      "front": "What polygon is repeated across the face of a bees’ wax honeycomb?",
+      "back": "Hexagon"
+     },
+     {
+      "front": "What polygon commonly appears in the basalt columns of the Giant’s Causeway?",
+      "back": "Hexagon"
+     }
+    ]
+   },
+   {
+    "id": "polygon/polygon-mesh",
+    "title": "Polygon mesh",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Computer graphics can model the surface of a 3D object with flat polygons joined in a mesh.",
+    "detail": "A model can store where the corners lie, how the polygons connect, and what materials to display.",
+    "source": "https://en.wikipedia.org/wiki/Polygon",
+    "cards": [
+     {
+      "front": "What is a 3D computer model’s network of connected flat faces called?",
+      "back": "A polygon mesh"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Three-dimensional space",
+  "facts": [
+   {
+    "id": "three-dimensional-space/platonic-solids",
+    "title": "Platonic solids",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "There are five convex regular polyhedra in three-dimensional space, known as the Platonic solids.",
+    "detail": "Examples include the cube, the octahedron, and the dodecahedron.",
+    "source": "https://en.wikipedia.org/wiki/Three-dimensional_space",
+    "cards": [
+     {
+      "front": "What collective name includes the cube, octahedron, and dodecahedron as convex regular polyhedra?",
+      "back": "The Platonic solids"
+     },
+     {
+      "front": "How many Platonic solids are there?",
+      "back": "Five"
+     }
+    ]
+   },
+   {
+    "id": "three-dimensional-space/knots",
+    "title": "Room for knots",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Tying a knot in a piece of string requires at least three spatial dimensions.",
+    "detail": "The third dimension lets one part of the string pass over another.",
+    "source": "https://en.wikipedia.org/wiki/Three-dimensional_space",
+    "cards": [
+     {
+      "front": "How many spatial dimensions are needed at minimum to tie a knot in string?",
+      "back": "Three"
+     },
+     {
+      "front": "What does the third dimension let strands of a knot do?",
+      "back": "Pass over and under each other"
+     }
+    ]
+   },
+   {
+    "id": "three-dimensional-space/surfaces-of-revolution",
+    "title": "Surfaces of revolution",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Rotating a flat curve around a fixed line in its plane generates a surface of revolution, such as a cylinder formed by spinning a straight line around a parallel axis.",
+    "detail": "Slices perpendicular to the axis have circular outlines.",
+    "source": "https://en.wikipedia.org/wiki/Three-dimensional_space",
+    "cards": [
+     {
+      "front": "A straight line spinning around a parallel axis traces the surface of what solid?",
+      "back": "A circular cylinder"
+     },
+     {
+      "front": "How is a surface of revolution generated?",
+      "back": "By spinning a curve around an axis"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Topology",
+  "facts": [
+   {
+    "id": "topology/mug-and-doughnut",
+    "title": "Mug and doughnut",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A doughnut and a one-handled coffee mug are equivalent in topology because one can be reshaped into the other without cutting or gluing.",
+    "detail": "In the doughnut-to-mug transformation, the center hole becomes the opening in the mug’s handle.",
+    "source": "https://en.wikipedia.org/wiki/Topology",
+    "cards": [
+     {
+      "front": "Which branch of math treats a doughnut and a one-handled mug as equivalent shapes?",
+      "back": "Topology"
+     },
+     {
+      "front": "Why are a doughnut and a one-handled mug equivalent in topology?",
+      "back": "One can be reshaped into the other without cutting or gluing"
+     }
+    ]
+   },
+   {
+    "id": "topology/seven-bridges",
+    "title": "Seven Bridges of Königsberg",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Leonhard Euler proved that no route through Königsberg could cross each of its seven bridges exactly once.",
+    "detail": "What mattered was which islands and banks the bridges connected. This approach helped start graph theory.",
+    "source": "https://en.wikipedia.org/wiki/Topology",
+    "cards": [
+     {
+      "front": "Who solved the Seven Bridges of Königsberg problem?",
+      "back": "Leonhard Euler"
+     },
+     {
+      "front": "What did Euler show about a walk that would cross every Königsberg bridge exactly once?",
+      "back": "Such a walk was impossible"
+     }
+    ]
+   },
+   {
+    "id": "topology/hairy-ball",
+    "title": "Hairy ball theorem",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The hairy ball theorem says that hair covering a sphere cannot be combed flat everywhere without leaving a cowlick.",
+    "detail": "Stretching the sphere into a smooth, hole-free blob leaves the same obstacle.",
+    "source": "https://en.wikipedia.org/wiki/Topology",
+    "cards": [
+     {
+      "front": "What theorem explains why a hair-covered sphere must have a cowlick when combed flat?",
+      "back": "The hairy ball theorem"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of mathematics",
+  "facts": [
+   {
+    "id": "history-of-mathematics/roman-land-surveys",
+    "title": "Roman land surveys",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Roman land surveyors used mathematics to measure areas when land was divided into allotments.",
+    "detail": "The Roman surveyor Siculus Flaccus wrote Categories of Fields to help surveyors with this work.",
+    "source": "https://en.wikipedia.org/wiki/History_of_mathematics",
+    "cards": [
+     {
+      "front": "What did Roman land surveyors measure when land was divided into allotments?",
+      "back": "The areas of the plots"
+     }
+    ]
+   },
+   {
+    "id": "history-of-mathematics/hilberts-problems",
+    "title": "Hilbert’s problems",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "David Hilbert laid out 23 open problems in 1900 that helped set the direction of twentieth-century mathematics.",
+    "detail": "He presented his list at the International Congress of Mathematicians, and it ranged across many areas of the subject.",
+    "source": "https://en.wikipedia.org/wiki/History_of_mathematics",
+    "cards": [
+     {
+      "front": "Who set out a famous list of 23 open math problems in 1900?",
+      "back": "David Hilbert"
+     },
+     {
+      "front": "How did Hilbert’s 1900 list shape mathematics in the twentieth century?",
+      "back": "It set priorities for mathematical research"
+     }
+    ]
+   },
+   {
+    "id": "history-of-mathematics/altar-geometry",
+    "title": "Altar geometry",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Some of India’s oldest surviving mathematical records, the Sulba Sutras, give geometric rules for constructing ritual altars.",
+    "detail": "They include ways to lay out altars in several shapes, such as squares, rectangles, and parallelograms.",
+    "source": "https://en.wikipedia.org/wiki/History_of_mathematics",
+    "cards": [
+     {
+      "front": "Which early Indian texts preserve geometric rules for constructing ritual altars?",
+      "back": "The Sulba Sutras"
+     },
+     {
+      "front": "What were the geometric rules in the Sulba Sutras used to build?",
+      "back": "Ritual altars"
+     }
+    ]
+   }
+  ]
+ }
+]
