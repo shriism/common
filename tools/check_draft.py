@@ -52,7 +52,7 @@ for e in entries:
         text = " ".join([f["statement"], f["detail"]] + [c["back"] for c in f["cards"]])
         loose = sorted({n for n in re.findall(r"\d+", re.sub(r"\d+(st|nd|rd|th)\b|\b\d{3,4}0s\b", "", text.replace(",", ""))) if n not in backing and n not in plain(" ".join(quotes).replace(",", "")).split()})
         if loose: note(f["id"], f"numbers not in the quotes: {', '.join(loose)}")
-        for score, i, s in published.find(f["statement"], 1, .55): note(f["id"], f"like {i}: {s}")
+        for score, i, s in published.find(f["statement"], 1, .45): note(f["id"], f"like {i}: {s}")
         for c in f["cards"]:
             key = words(c["back"])
             if key and key <= words(c["front"]): note(c["front"], "gives the answer away")

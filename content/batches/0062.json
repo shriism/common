@@ -93,21 +93,6 @@
       "back": "The lungs"
      }
     ]
-   },
-   {
-    "id": "drug/most-widely-used",
-    "title": "Most widely used drugs",
-    "kind": "set",
-    "importance": 1,
-    "statement": "Caffeine, nicotine and alcohol are among the most widely used drugs in the world.",
-    "detail": "All three are considered recreational because people mostly use them for pleasure rather than as medicine.",
-    "source": "https://en.wikipedia.org/wiki/Drug",
-    "cards": [
-     {
-      "front": "Name three of the world’s most widely used drugs, all legal for adults in the United States.",
-      "back": "Caffeine, nicotine and alcohol"
-     }
-    ]
    }
   ]
  },
@@ -256,25 +241,6 @@
      {
       "front": "What is the term for paying a health care bill directly with your own money?",
       "back": "Out-of-pocket payment"
-     }
-    ]
-   },
-   {
-    "id": "health-care/levels-of-care",
-    "title": "Primary and secondary care",
-    "kind": "distinction",
-    "importance": 1,
-    "statement": "Primary care is usually a patient’s first point of contact, while secondary care comes from specialists and may need a referral.",
-    "detail": "Whether you need a referral to see a specialist depends on the health system and your insurance.",
-    "source": "https://en.wikipedia.org/wiki/Health_care",
-    "cards": [
-     {
-      "front": "What level of health care is usually a patient’s first point of contact?",
-      "back": "Primary care"
-     },
-     {
-      "front": "What level of health care comes from specialists, often after a referral?",
-      "back": "Secondary care"
      }
     ]
    },
