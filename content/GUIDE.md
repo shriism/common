@@ -2,7 +2,7 @@
 
 ## Each session
 
-Codex drafts and tests, using GPT-6.2 Sol at **medium** effort on the **Secondary** account (`codex_secondary`) only. Claude edits every batch and publishes it. Use the plan's included usage only, **never credits**.
+Codex works on the **Secondary** account (`codex_secondary`) only: GPT-6.2 Sol at **low** effort drafts, and at **medium** effort runs the blind test. In a trial on 2027-01-01, GPT-6.1 Terra missed essentials and padded its cards, and Sol at medium cost half as much again for slightly better facts. Claude edits every batch and publishes it. Use the plan's included usage only, **never credits**.
 
 Once per computer, save every topic's article: `tools/fetch_articles.py` (20-60 minutes, 1.2 GB kept). Articles date from May 2026, so check anything that may have changed since.
 
