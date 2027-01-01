@@ -441,6 +441,36 @@
       "back": "Chromosome 21"
      }
     ]
+   },
+   {
+    "id": "intellectual-disability/iq-range",
+    "title": "IQ testing",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Children with intellectual disability typically score below 70 on an IQ test.",
+    "detail": "Clinicians use an individually administered IQ test alongside a clinical evaluation.",
+    "source": "https://en.wikipedia.org/wiki/Intellectual_disability",
+    "cards": [
+     {
+      "front": "Children with intellectual disability usually score below what number on an IQ test?",
+      "back": "70"
+     }
+    ]
+   },
+   {
+    "id": "intellectual-disability/iodine-deficiency",
+    "title": "Iodine deficiency",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Severe iodine deficiency can cause intellectual disability.",
+    "detail": "Milder deficiency is more often associated with a smaller effect on intellectual ability.",
+    "source": "https://en.wikipedia.org/wiki/Intellectual_disability",
+    "cards": [
+     {
+      "front": "Lack of which nutrient, often added to table salt, can cause intellectual disability?",
+      "back": "Iodine"
+     }
+    ]
    }
   ]
  },
@@ -474,6 +504,10 @@
      {
       "front": "Which U.S. president was paralyzed from the waist down before he took office?",
       "back": "Franklin D. Roosevelt"
+     },
+     {
+      "front": "What illness did doctors originally diagnose when Franklin D. Roosevelt became paralyzed in 1921?",
+      "back": "Polio"
      }
     ]
    },
@@ -493,6 +527,25 @@
      {
       "front": "Which teacher taught Helen Keller language?",
       "back": "Anne Sullivan"
+     }
+    ]
+   },
+   {
+    "id": "physical-disability/braille",
+    "title": "Braille",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Braille, a writing system of raised dots read by touch, is named for its creator, Louis Braille.",
+    "detail": "He lost his sight as a child and was 15 when he developed it in 1824.",
+    "source": "https://en.wikipedia.org/wiki/Braille",
+    "cards": [
+     {
+      "front": "What writing system uses raised dots read with the fingertips?",
+      "back": "Braille"
+     },
+     {
+      "front": "Who created the raised-dot alphabet used by blind people?",
+      "back": "Louis Braille"
      }
     ]
    }
@@ -528,6 +581,10 @@
      {
       "front": "What is the very large brown seaweed that forms underwater forests called?",
       "back": "Kelp"
+     },
+     {
+      "front": "Kelp belongs to which color group of algae: red, green or brown?",
+      "back": "Brown"
      }
     ]
    },
@@ -543,6 +600,25 @@
      {
       "front": "What is a dense buildup of algae in a body of water called?",
       "back": "An algal bloom"
+     },
+     {
+      "front": "What tiny organisms are at the bottom of most ocean food chains?",
+      "back": "Microscopic algae (phytoplankton)"
+     }
+    ]
+   },
+   {
+    "id": "algae/marine-omega-3s",
+    "title": "Omega-3s in fish",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Algae are the original source of the omega-3 fats found in fish oil.",
+    "detail": "Small crustaceans such as copepods eat microalgae and pass these fats up the food chain.",
+    "source": "https://en.wikipedia.org/wiki/Algae",
+    "cards": [
+     {
+      "front": "Fish oil’s omega-3 fats are originally made by what organisms?",
+      "back": "Algae"
      }
     ]
    }
@@ -578,6 +654,10 @@
      {
       "front": "What process turns a gill-breathing tadpole into an adult frog?",
       "back": "Metamorphosis"
+     },
+     {
+      "front": "How do frogs and salamanders without lungs breathe?",
+      "back": "Through their skin"
      }
     ]
    },
@@ -593,6 +673,29 @@
      {
       "front": "Besides frogs, toads, and salamanders, what is the third living group of amphibians?",
       "back": "Caecilians"
+     },
+     {
+      "front": "Are most amphibian species frogs, salamanders or caecilians?",
+      "back": "Frogs"
+     }
+    ]
+   },
+   {
+    "id": "amphibian/fish-ancestors",
+    "title": "Fish ancestors",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The earliest amphibians evolved from lobe-finned fish during the Devonian Period.",
+    "detail": "The ancestral fish had jointed, leglike fins that let them crawl along the bottom.",
+    "source": "https://en.wikipedia.org/wiki/Amphibian",
+    "cards": [
+     {
+      "front": "What kind of fish gave rise to the earliest amphibians?",
+      "back": "Lobe-finned fish"
+     },
+     {
+      "front": "Amphibians evolved from what kind of animal?",
+      "back": "Fish"
      }
     ]
    }
@@ -613,6 +716,10 @@
      {
       "front": "Archaea are known for living in what kind of places?",
       "back": "Extreme ones, such as hot springs and salt lakes"
+     },
+     {
+      "front": "Archaea were long mistaken for which other kind of single-celled organism?",
+      "back": "Bacteria"
      }
     ]
    },
@@ -628,6 +735,40 @@
      {
       "front": "Which gas do archaea in the guts of cattle produce?",
       "back": "Methane"
+     }
+    ]
+   },
+   {
+    "id": "archaea/ancestry-of-eukaryotes",
+    "title": "Ancestry of eukaryotes",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The lineage that gave rise to eukaryotes emerged from within the archaea.",
+    "detail": "Despite often looking like bacteria, archaea have some enzymes involved in reading and using genes that are closer to those of eukaryotes.",
+    "source": "https://en.wikipedia.org/wiki/Archaea",
+    "cards": [
+     {
+      "front": "From which group of microorganisms did the lineage of eukaryotes emerge?",
+      "back": "Archaea"
+     },
+     {
+      "front": "Which are more closely related to plants and animals, bacteria or archaea?",
+      "back": "Archaea"
+     }
+    ]
+   },
+   {
+    "id": "archaea/square-cells",
+    "title": "Square cells",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "The archaeon Haloquadratum walsbyi has flat, square cells and lives in extremely salty pools.",
+    "detail": "Other archaea come in shapes ranging from spirals to needlelike filaments.",
+    "source": "https://en.wikipedia.org/wiki/Archaea",
+    "cards": [
+     {
+      "front": "Archaea come in odd shapes. One that lives in very salty pools is what shape?",
+      "back": "A flat square"
      }
     ]
    }
@@ -648,6 +789,10 @@
      {
       "front": "What animal group has both an exoskeleton and jointed appendages?",
       "back": "Arthropods"
+     },
+     {
+      "front": "What tough material is found in an arthropod's exoskeleton?",
+      "back": "Chitin"
      }
     ]
    },
@@ -678,6 +823,29 @@
      {
       "front": "Which animal phylum has the most species?",
       "back": "Arthropods"
+     },
+     {
+      "front": "About what share of all known animal species are arthropods?",
+      "back": "More than 80 percent"
+     }
+    ]
+   },
+   {
+    "id": "arthropod/open-circulation",
+    "title": "Open circulation",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Arthropods have an open circulatory system in which a bloodlike fluid called hemolymph flows through a body cavity around the organs.",
+    "detail": "That cavity is called the hemocoel.",
+    "source": "https://en.wikipedia.org/wiki/Arthropod",
+    "cards": [
+     {
+      "front": "What is the bloodlike fluid of most arthropods called?",
+      "back": "Hemolymph"
+     },
+     {
+      "front": "What kind of circulatory system lets fluid bathe an arthropod’s organs directly?",
+      "back": "An open circulatory system"
      }
     ]
    }
@@ -698,6 +866,10 @@
      {
       "front": "How many cells does a typical bacterium consist of?",
       "back": "One"
+     },
+     {
+      "front": "What structure, found in plant and animal cells, holds DNA but is missing in bacteria?",
+      "back": "A nucleus"
      }
     ]
    },
@@ -728,6 +900,25 @@
      {
       "front": "What kind of microorganism causes both cholera and tetanus?",
       "back": "Bacteria"
+     }
+    ]
+   },
+   {
+    "id": "bacteria/cell-shapes",
+    "title": "Cell shapes",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Round bacteria are called cocci, and rod-shaped bacteria are called bacilli.",
+    "detail": "There are curved rods, too. Vibrios can look like commas.",
+    "source": "https://en.wikipedia.org/wiki/Bacteria",
+    "cards": [
+     {
+      "front": "What are round bacterial cells called?",
+      "back": "Cocci"
+     },
+     {
+      "front": "What term describes bacteria shaped like rods?",
+      "back": "Bacilli"
      }
     ]
    }
@@ -784,6 +975,25 @@
       "back": "Common ostrich"
      }
     ]
+   },
+   {
+    "id": "bird/arctic-tern-migration",
+    "title": "Arctic tern migration",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Arctic terns breed in the far north and migrate to Antarctica for the northern winter, traveling about forty-four thousand miles a year on average in one study.",
+    "detail": "One bird in the study covered more than fifty thousand miles in a year.",
+    "source": "https://en.wikipedia.org/wiki/Bird",
+    "cards": [
+     {
+      "front": "Which bird flies from the Arctic to the Antarctic and back each year?",
+      "back": "The Arctic tern"
+     },
+     {
+      "front": "About how many miles a year can an Arctic tern fly on its migration?",
+      "back": "More than 40,000"
+     }
+    ]
    }
   ]
  },
@@ -817,6 +1027,44 @@
      {
       "front": "What book by Carl Linnaeus became a reference point for the scientific naming of plants?",
       "back": "Species Plantarum"
+     },
+     {
+      "front": "What does the first word in a two-part scientific plant name identify?",
+      "back": "The genus"
+     }
+    ]
+   },
+   {
+    "id": "botany/plant-cell-walls",
+    "title": "Plant cell walls",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cellulose is a structural component of the walls surrounding plant cells.",
+    "detail": "The walls also contain pectin and hemicellulose.",
+    "source": "https://en.wikipedia.org/wiki/Botany",
+    "cards": [
+     {
+      "front": "What structural carbohydrate is a major component of plant cell walls?",
+      "back": "Cellulose"
+     }
+    ]
+   },
+   {
+    "id": "botany/physic-gardens",
+    "title": "Physic gardens",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Early Italian university botanical gardens such as Padua grew out of the tradition of cultivating medicinal plants in physic gardens.",
+    "detail": "The Padua botanical garden was founded in 1545 and still occupies its original site.",
+    "source": "https://en.wikipedia.org/wiki/Botany",
+    "cards": [
+     {
+      "front": "Europe’s first botanical gardens grew what kind of plants?",
+      "back": "Medicinal plants"
+     },
+     {
+      "front": "Which Italian university city has had a botanical garden on the same site since 1545?",
+      "back": "Padua"
      }
     ]
    }
@@ -839,7 +1087,7 @@
       "back": "Cyprus"
      },
      {
-      "front": "On which island was an early tamed wildcat found near a human grave?",
+      "front": "On the island marked, people were keeping tamed cats by about 7500 BCE. Name it.",
       "back": "Cyprus",
       "map": {
        "latitude": 35,
@@ -861,6 +1109,10 @@
      {
       "front": "What does it mean that cats are obligate carnivores?",
       "back": "They need to eat meat"
+     },
+     {
+      "front": "Which part of a cat’s paws can it pull back in when not hunting or climbing?",
+      "back": "Its claws"
      }
     ]
    },
@@ -876,6 +1128,25 @@
      {
       "front": "What do cats use to sense the width of a nearby gap?",
       "back": "Whiskers"
+     }
+    ]
+   },
+   {
+    "id": "cat/night-vision",
+    "title": "Night vision",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cats can see with about one-sixth as much light as humans need, partly because a reflective layer sends light back through the retina.",
+    "detail": "The reflective layer is called the tapetum lucidum.",
+    "source": "https://en.wikipedia.org/wiki/Cat",
+    "cards": [
+     {
+      "front": "Why do cats’ eyes shine in the dark?",
+      "back": "A reflective layer behind the retina bounces light back"
+     },
+     {
+      "front": "About how much light does a cat need to see compared with a human?",
+      "back": "About one-sixth as much"
      }
     ]
    }
@@ -947,6 +1218,21 @@
       "back": "A steer has been castrated"
      }
     ]
+   },
+   {
+    "id": "cattle/cellulose-digestion",
+    "title": "Digesting grass",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Cattle can digest the cellulose in grass because microbes in their digestive system split it into sugars.",
+    "detail": "Changing what cattle eat also changes the mix of microbes in their gut.",
+    "source": "https://en.wikipedia.org/wiki/Cattle",
+    "cards": [
+     {
+      "front": "Why can cows live on grass when people cannot?",
+      "back": "Microbes in their gut break down its cellulose"
+     }
+    ]
    }
   ]
  },
@@ -959,7 +1245,7 @@
     "kind": "fact",
     "importance": 1,
     "statement": "Domestic chickens descend from red junglefowl originally native to Southeast Asia.",
-    "detail": "People first domesticated chickens roughly eight thousand years ago.",
+    "detail": "They may have been domesticated as early as 8,000 years ago, though estimates vary.",
     "source": "https://en.wikipedia.org/wiki/Chicken",
     "cards": [
      {
@@ -986,6 +1272,40 @@
       "back": "Hen and rooster"
      }
     ]
+   },
+   {
+    "id": "chicken/broilers-and-layers",
+    "title": "Broilers and layers",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "In poultry farming, broilers are raised for meat and layer hens are raised for eggs.",
+    "detail": "A hen bred to lay eggs can produce more than 300 in a year.",
+    "source": "https://en.wikipedia.org/wiki/Chicken",
+    "cards": [
+     {
+      "front": "What are chickens raised specifically for meat called?",
+      "back": "Broilers"
+     }
+    ]
+   },
+   {
+    "id": "chicken/comb-and-wattles",
+    "title": "Comb and wattles",
+    "kind": "set",
+    "importance": 2,
+    "statement": "A chicken's comb is the fleshy crest on top of its head, and its wattles are the flaps of skin under the beak.",
+    "detail": "Both are usually more prominent in males.",
+    "source": "https://en.wikipedia.org/wiki/Chicken",
+    "cards": [
+     {
+      "front": "What is the fleshy crest on a chicken's head called?",
+      "back": "The comb"
+     },
+     {
+      "front": "What are the flaps of skin hanging under a chicken's beak called?",
+      "back": "Wattles"
+     }
+    ]
    }
   ]
  },
@@ -1004,6 +1324,14 @@
      {
       "front": "What animal group includes barnacles as well as crabs and lobsters?",
       "back": "Crustaceans"
+     },
+     {
+      "front": "Which small land animals, also called pill bugs or roly-polies, are crustaceans, not insects?",
+      "back": "Woodlice"
+     },
+     {
+      "front": "Which crustaceans stay glued to rocks and ship hulls as adults?",
+      "back": "Barnacles"
      }
     ]
    },
@@ -1019,6 +1347,36 @@
      {
       "front": "What tiny crustaceans do blue whales mainly eat?",
       "back": "Krill"
+     }
+    ]
+   },
+   {
+    "id": "crustacean/antenna-pairs",
+    "title": "Two pairs of antennae",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Crustaceans typically have two pairs of antennae, with each antenna in the second pair usually branching in two.",
+    "detail": "The first pair is usually unbranched, though in some crustaceans it can branch two or even three ways.",
+    "source": "https://en.wikipedia.org/wiki/Crustacean",
+    "cards": [
+     {
+      "front": "How many pairs of antennae do crabs, lobsters and shrimp have?",
+      "back": "Two"
+     }
+    ]
+   },
+   {
+    "id": "crustacean/japanese-spider-crab",
+    "title": "Japanese spider crab",
+    "kind": "quantity",
+    "importance": 3,
+    "statement": "A Japanese spider crab can span about twelve feet from leg tip to leg tip.",
+    "detail": "It can weigh about 44 pounds.",
+    "source": "https://en.wikipedia.org/wiki/Crustacean",
+    "cards": [
+     {
+      "front": "Which animal has the widest leg span of any crab, about 12 feet?",
+      "back": "The Japanese spider crab"
      }
     ]
    }
@@ -1131,6 +1489,10 @@
      {
       "front": "Compared with humans, which two senses are sharper in dogs?",
       "back": "Smell and hearing"
+     },
+     {
+      "front": "Do dogs see detail better or worse than people?",
+      "back": "Worse"
      }
     ]
    },
@@ -1146,6 +1508,21 @@
      {
       "front": "What carbohydrate are domestic dogs better adapted to eat in large amounts than other canids?",
       "back": "Starch"
+     }
+    ]
+   },
+   {
+    "id": "dog/breed-size",
+    "title": "Breed size and bones",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Despite huge size differences from Chihuahuas to Great Danes, healthy dogs have the same number of bones outside the tail.",
+    "detail": "An adult Great Dane can weigh well over a hundred pounds, while a Chihuahua can weigh just a few.",
+    "source": "https://en.wikipedia.org/wiki/Dog",
+    "cards": [
+     {
+      "front": "Which part of a dog’s skeleton can vary in the number of bones from breed to breed?",
+      "back": "The tail"
      }
     ]
    }
