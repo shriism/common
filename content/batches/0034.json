@@ -1,0 +1,574 @@
+[
+ {
+  "topic": "Mansa Musa",
+  "facts": [
+   {
+    "id": "mansa-musa/reign",
+    "title": "King of Mali",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mansa Musa held the title of mansa, or king, when the West African empire of Mali reached its greatest territorial extent.",
+    "detail": "This was in the 1300s. The empire also remained at its territorial peak under Musa’s brother Sulayman.",
+    "source": "https://en.wikipedia.org/wiki/Mansa_Musa",
+    "cards": [
+     {
+      "front": "What did the title mansa mean in the Mali Empire?",
+      "back": "King"
+     },
+     {
+      "front": "What happened to the size of the Mali Empire under Mansa Musa?",
+      "back": "It reached its greatest extent"
+     }
+    ]
+   },
+   {
+    "id": "mansa-musa/pilgrimage",
+    "title": "Pilgrimage to Mecca",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mansa Musa set out for Mecca in 1324 on a pilgrimage that made him famous across North Africa and the Middle East.",
+    "detail": "Accounts agree on the caravan’s extraordinary scale, but their figures for how many people and how much gold it carried vary widely.",
+    "source": "https://en.wikipedia.org/wiki/Mansa_Musa",
+    "cards": [
+     {
+      "front": "Where was Mansa Musa headed on his famous pilgrimage?",
+      "back": "Mecca"
+     },
+     {
+      "front": "In what century did Mansa Musa make his famous pilgrimage?",
+      "back": "The 1300s"
+     }
+    ]
+   },
+   {
+    "id": "mansa-musa/cairo-gold",
+    "title": "Gold in Cairo",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Medieval writers reported that Mansa Musa gave away and spent so much gold in Cairo that its value fell there.",
+    "detail": "The historian Warren Schultz argued that the reported drop was within the normal range of gold-price swings in Egypt at the time.",
+    "source": "https://en.wikipedia.org/wiki/Mansa_Musa",
+    "cards": [
+     {
+      "front": "In which city did Mansa Musa’s lavish spending reportedly lower the value of gold?",
+      "back": "Cairo"
+     }
+    ]
+   },
+   {
+    "id": "mansa-musa/wealth",
+    "title": "A fortune beyond counting",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mansa Musa was famously rich, but historians cannot reliably calculate his fortune or rank it against the wealthiest people of other eras.",
+    "detail": "It is difficult to distinguish Musa’s personal wealth from the resources of the entire Mali Empire.",
+    "source": "https://en.wikipedia.org/wiki/Mansa_Musa",
+    "cards": [
+     {
+      "front": "Why can’t historians verify claims that Mansa Musa was the richest person ever?",
+      "back": "His wealth can’t be reliably calculated"
+     }
+    ]
+   },
+   {
+    "id": "mansa-musa/european-maps",
+    "title": "Fame on European maps",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mansa Musa’s pilgrimage inspired medieval European mapmakers to depict a wealthy West African king, including in the Catalan Atlas of 1375.",
+    "detail": "The tradition lasted for generations. A Sicilian mapmaker made another map honoring Musa in 1525.",
+    "source": "https://en.wikipedia.org/wiki/Mansa_Musa",
+    "cards": [
+     {
+      "front": "Which West African ruler’s pilgrimage inspired the image of a wealthy king in the 1375 Catalan Atlas?",
+      "back": "Mansa Musa"
+     },
+     {
+      "front": "Which 1375 atlas depicts a wealthy West African king inspired by Mansa Musa?",
+      "back": "The Catalan Atlas"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mao Zedong",
+  "facts": [
+   {
+    "id": "mao-zedong/long-march",
+    "title": "The Long March",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mao Zedong rose to leadership of the Chinese Communist Party during the Long March, the Red Army’s retreat from Nationalist forces.",
+    "detail": "Mao gained a leadership position at a party conference in Zunyi during a pause in the retreat.",
+    "source": "https://en.wikipedia.org/wiki/Mao_Zedong",
+    "cards": [
+     {
+      "front": "During what military retreat did Mao rise to leadership of the Chinese Communist Party?",
+      "back": "The Long March"
+     },
+     {
+      "front": "Whose forces was China’s Red Army escaping during the Long March?",
+      "back": "The Chinese Nationalists’ forces"
+     }
+    ]
+   },
+   {
+    "id": "mao-zedong/party-chairman",
+    "title": "Chairman of the party",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mao held most of his political power in the People’s Republic of China through his position as chairman of the Chinese Communist Party.",
+    "detail": "Mao gave up the state presidency in 1959 but remained China’s leading political figure until his death in 1976.",
+    "source": "https://en.wikipedia.org/wiki/Mao_Zedong",
+    "cards": [
+     {
+      "front": "What party office gave Mao most of his political power in China?",
+      "back": "Chairman of the Chinese Communist Party"
+     }
+    ]
+   },
+   {
+    "id": "mao-zedong/great-leap-forward",
+    "title": "Great Leap Forward",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mao’s Great Leap Forward pushed rapid industrialization and put farming under large communes, contributing to a famine that killed millions.",
+    "detail": "Local officials inflated harvest reports. The government then took grain based on those reports, leaving many rural families with too little to eat.",
+    "source": "https://en.wikipedia.org/wiki/Mao_Zedong",
+    "cards": [
+     {
+      "front": "What campaign under Mao combined rapid industrialization with the creation of large farming communes?",
+      "back": "The Great Leap Forward"
+     },
+     {
+      "front": "What disaster killed millions during Mao’s Great Leap Forward?",
+      "back": "The Great Chinese Famine"
+     }
+    ]
+   },
+   {
+    "id": "mao-zedong/cultural-revolution",
+    "title": "Cultural Revolution",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mao launched the Cultural Revolution in 1966, a campaign that led to mass imprisonment and destruction of traditional Chinese cultural heritage.",
+    "detail": "Historians generally place its end in 1976, after Mao’s death and the arrest of the Gang of Four.",
+    "source": "https://en.wikipedia.org/wiki/Mao_Zedong",
+    "cards": [
+     {
+      "front": "What campaign did Mao launch in 1966 that devastated much of China’s traditional cultural heritage?",
+      "back": "The Cultural Revolution"
+     },
+     {
+      "front": "In what year did Mao launch the Cultural Revolution?",
+      "back": "1966"
+     }
+    ]
+   },
+   {
+    "id": "mao-zedong/maoism",
+    "title": "Maoism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Maoism, also called Mao Zedong Thought, is Mao’s adaptation of Marxism–Leninism, which influenced communist movements around the world.",
+    "detail": "Mao came to see peasants as a revolutionary force after observing their land seizures and organizing in rural China.",
+    "source": "https://en.wikipedia.org/wiki/Mao_Zedong",
+    "cards": [
+     {
+      "front": "Which group, rather than city workers, did Mao come to see as the force for revolution in China?",
+      "back": "Peasants"
+     },
+     {
+      "front": "What political doctrine did Mao adapt into Maoism?",
+      "back": "Marxism–Leninism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Napoleon",
+  "facts": [
+   {
+    "id": "napoleon/coronation",
+    "title": "Imperial coronation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Napoleon Bonaparte rose to prominence as a general during the French Revolution and crowned himself Emperor of the French in 1804.",
+    "detail": "Pope Pius VII anointed Napoleon at Notre-Dame in Paris. Napoleon crowned Joséphine during the same ceremony.",
+    "source": "https://en.wikipedia.org/wiki/Napoleon",
+    "cards": [
+     {
+      "front": "What title did Napoleon assume in 1804?",
+      "back": "Emperor of the French"
+     },
+     {
+      "front": "Who placed the crown on Napoleon’s head at his coronation in Paris?",
+      "back": "Napoleon himself"
+     }
+    ]
+   },
+   {
+    "id": "napoleon/civil-code",
+    "title": "Civil code",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Napoleonic Code replaced France’s patchwork of local civil laws with a national code that influenced legal systems worldwide.",
+    "detail": "It protected property and religious tolerance while curtailing women’s rights and restricting divorce.",
+    "source": "https://en.wikipedia.org/wiki/Napoleon",
+    "cards": [
+     {
+      "front": "What civil code introduced a single set of laws across France under Napoleon?",
+      "back": "The Napoleonic Code"
+     },
+     {
+      "front": "What did the Napoleonic Code replace within France?",
+      "back": "Local and customary civil laws"
+     }
+    ]
+   },
+   {
+    "id": "napoleon/austerlitz",
+    "title": "Victory at Austerlitz",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Napoleon’s defeat of Austrian and Russian forces at Austerlitz in 1805 helped bring about the end of the Holy Roman Empire.",
+    "detail": "In 1806 he formed the Confederation of the Rhine out of German states to serve as a buffer between France and Central Europe.",
+    "source": "https://en.wikipedia.org/wiki/Napoleon",
+    "cards": [
+     {
+      "front": "At what battle in 1805 did Napoleon decisively defeat Austria and Russia?",
+      "back": "The Battle of Austerlitz"
+     },
+     {
+      "front": "Which empire dissolved the year after Napoleon’s victory at Austerlitz?",
+      "back": "The Holy Roman Empire"
+     }
+    ]
+   },
+   {
+    "id": "napoleon/russian-invasion",
+    "title": "Invasion of Russia",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Napoleon reached Moscow in his 1812 invasion of Russia, but his army suffered ruinous losses on the retreat.",
+    "detail": "The Russian emperor refused to negotiate. Napoleon’s troops faced attacks, severe cold, disease, and shortages of food and water as they withdrew.",
+    "source": "https://en.wikipedia.org/wiki/Napoleon",
+    "cards": [
+     {
+      "front": "Which city did Napoleon occupy before the disastrous retreat from Russia in 1812?",
+      "back": "Moscow"
+     }
+    ]
+   },
+   {
+    "id": "napoleon/exiles",
+    "title": "Two island exiles",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Napoleon escaped his first exile on Elba and spent his final years in British custody on Saint Helena.",
+    "detail": "Elba lies just off the Italian coast. Saint Helena is deep in the Atlantic, far from the west coast of Africa.",
+    "source": "https://en.wikipedia.org/wiki/Napoleon",
+    "cards": [
+     {
+      "front": "Which island did Napoleon escape from in 1815 to return to France?",
+      "back": "Elba"
+     },
+     {
+      "front": "On which Atlantic island did Napoleon spend his final exile?",
+      "back": "Saint Helena"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Nelson Mandela",
+  "facts": [
+   {
+    "id": "nelson-mandela/anc",
+    "title": "Anti-apartheid organizing",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Nelson Mandela helped found the African National Congress Youth League and joined the ANC’s campaign to end apartheid in South Africa.",
+    "detail": "Apartheid was a system of enforced racial segregation that gave white South Africans privileges denied to other groups.",
+    "source": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "cards": [
+     {
+      "front": "Which South African political organization’s Youth League did Nelson Mandela help found?",
+      "back": "The African National Congress"
+     },
+     {
+      "front": "What system did Nelson Mandela and the African National Congress campaign to end?",
+      "back": "Apartheid"
+     }
+    ]
+   },
+   {
+    "id": "nelson-mandela/imprisonment",
+    "title": "Years in prison",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Nelson Mandela spent 27 years in prison, including 18 on Robben Island, before his release in 1990.",
+    "detail": "For part of his time on Robben Island, he was made to work in a lime quarry.",
+    "source": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "cards": [
+     {
+      "front": "How long was Nelson Mandela imprisoned before his release in 1990?",
+      "back": "27 years"
+     },
+     {
+      "front": "On which island did Mandela spend most of his imprisonment?",
+      "back": "Robben Island"
+     }
+    ]
+   },
+   {
+    "id": "nelson-mandela/negotiations",
+    "title": "Negotiating apartheid’s end",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Nelson Mandela and South African president F. W. de Klerk negotiated an end to apartheid and shared the 1993 Nobel Peace Prize.",
+    "detail": "The negotiations also produced an interim constitution with a bill of rights and a constitutional court.",
+    "source": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "cards": [
+     {
+      "front": "Which South African president negotiated apartheid’s end with Nelson Mandela?",
+      "back": "F. W. de Klerk"
+     },
+     {
+      "front": "What prize did Mandela and de Klerk share in 1993?",
+      "back": "The Nobel Peace Prize"
+     }
+    ]
+   },
+   {
+    "id": "nelson-mandela/presidency",
+    "title": "First Black president",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Nelson Mandela became South Africa’s first Black president after the African National Congress won the country’s first multiracial general election in 1994.",
+    "detail": "The newly elected National Assembly formally chose Mandela as president. He led a coalition that included the outgoing National Party.",
+    "source": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "cards": [
+     {
+      "front": "Who became South Africa’s first Black president in 1994?",
+      "back": "Nelson Mandela"
+     },
+     {
+      "front": "Which party won South Africa’s first multiracial general election?",
+      "back": "The African National Congress"
+     }
+    ]
+   },
+   {
+    "id": "nelson-mandela/reconciliation",
+    "title": "Truth and reconciliation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mandela’s government created the Truth and Reconciliation Commission to investigate human rights abuses committed during apartheid.",
+    "detail": "Desmond Tutu chaired the commission, which could grant individuals amnesty in exchange for testimony about their crimes.",
+    "source": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "cards": [
+     {
+      "front": "Which commission did Mandela’s government set up to investigate abuses from the apartheid era?",
+      "back": "The Truth and Reconciliation Commission"
+     },
+     {
+      "front": "What did South Africa’s Truth and Reconciliation Commission investigate?",
+      "back": "Human rights abuses during apartheid"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Qin Shi Huang",
+  "facts": [
+   {
+    "id": "qin-shi-huang/first-emperor",
+    "title": "First Chinese emperor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Qin Shi Huang became China’s first emperor in 221 BCE and introduced an imperial title that Chinese monarchs used for about two millennia.",
+    "detail": "He had previously ruled the state of Qin as King Zheng.",
+    "source": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+    "cards": [
+     {
+      "front": "Who became China’s first emperor in 221 BCE?",
+      "back": "Qin Shi Huang"
+     }
+    ]
+   },
+   {
+    "id": "qin-shi-huang/writing",
+    "title": "Unified writing",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Qin Shi Huang’s government replaced regional forms of writing with a single written standard based on the Qin state’s seal script.",
+    "detail": "The reform gave people a common way to write Chinese even when their spoken dialects differed.",
+    "source": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+    "cards": [
+     {
+      "front": "Which script became the official writing standard under Qin Shi Huang?",
+      "back": "Qin seal script"
+     },
+     {
+      "front": "What did Qin Shi Huang’s single writing standard replace?",
+      "back": "Regional forms of writing"
+     }
+    ]
+   },
+   {
+    "id": "qin-shi-huang/frontier-walls",
+    "title": "Northern frontier walls",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Qin Shi Huang ordered existing northern fortifications joined into a predecessor of the Great Wall of China to defend against the Xiongnu.",
+    "detail": "Workers used materials they could find nearby, such as stone in the mountains and packed earth on the plains. Most Qin-era walls have since eroded.",
+    "source": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+    "cards": [
+     {
+      "front": "Qin Shi Huang’s linked northern fortifications were a forerunner of what landmark?",
+      "back": "The Great Wall of China"
+     },
+     {
+      "front": "Which people were Qin Shi Huang’s northern walls meant to keep out?",
+      "back": "The Xiongnu"
+     }
+    ]
+   },
+   {
+    "id": "qin-shi-huang/terracotta-army",
+    "title": "Terracotta Army",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The life-size clay soldiers of the Terracotta Army were made to guard Qin Shi Huang in the afterlife.",
+    "detail": "Farmers digging a well found the statues in 1974. The burial complex also contained real bronze weapons.",
+    "source": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+    "cards": [
+     {
+      "front": "Which emperor was the Terracotta Army made to guard?",
+      "back": "Qin Shi Huang"
+     },
+     {
+      "front": "What material were the life-size soldiers guarding Qin Shi Huang made from?",
+      "back": "Clay"
+     }
+    ]
+   },
+   {
+    "id": "qin-shi-huang/book-burning",
+    "title": "Book burning",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Qin Shi Huang ordered books burned, while the later story that he buried Confucian scholars alive is disputed.",
+    "detail": "Practical works on subjects including farming and medicine were exempt. One interpretation is that the people he ordered executed were alchemists.",
+    "source": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+    "cards": [
+     {
+      "front": "Which Chinese emperor ordered book burning and was later said to have buried Confucian scholars alive?",
+      "back": "Qin Shi Huang"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ramesses II",
+  "facts": [
+   {
+    "id": "ramesses-ii/reign",
+    "title": "New Kingdom pharaoh",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ramesses II was a New Kingdom pharaoh who ruled Egypt for about 66 years in the 1200s BCE.",
+    "detail": "Percy Bysshe Shelley took the title of his poem Ozymandias from the ancient Greek name for Ramesses II.",
+    "source": "https://en.wikipedia.org/wiki/Ramesses_II",
+    "cards": [
+     {
+      "front": "About how long did Ramesses II rule Egypt?",
+      "back": "66 years"
+     },
+     {
+      "front": "Which period of ancient Egyptian history did Ramesses II rule in?",
+      "back": "The New Kingdom"
+     }
+    ]
+   },
+   {
+    "id": "ramesses-ii/kadesh",
+    "title": "Battle of Kadesh",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ramesses II fought the Hittites at Kadesh and claimed a victory, but his army withdrew without taking the city.",
+    "detail": "The Egyptians recovered from a Hittite ambush on the battlefield, but they could not sustain a siege.",
+    "source": "https://en.wikipedia.org/wiki/Ramesses_II",
+    "cards": [
+     {
+      "front": "At which battle did Ramesses II claim victory without taking the city he came to capture?",
+      "back": "The Battle of Kadesh"
+     },
+     {
+      "front": "Which empire fought Ramesses II at the Battle of Kadesh?",
+      "back": "The Hittite Empire"
+     }
+    ]
+   },
+   {
+    "id": "ramesses-ii/peace-treaty",
+    "title": "Treaty of Kadesh",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ramesses II’s peace treaty with the Hittite king, the Treaty of Kadesh, survives in Egyptian hieroglyphs and in cuneiform.",
+    "detail": "The treaty dates to around 1259 BCE. Each side’s version says the other side asked for peace.",
+    "source": "https://en.wikipedia.org/wiki/Ramesses_II",
+    "cards": [
+     {
+      "front": "What peace agreement did Ramesses II conclude with the Hittites?",
+      "back": "The Treaty of Kadesh"
+     },
+     {
+      "front": "Besides Egyptian hieroglyphs, which writing system records the Treaty of Kadesh?",
+      "back": "Cuneiform"
+     }
+    ]
+   },
+   {
+    "id": "ramesses-ii/abu-simbel",
+    "title": "Abu Simbel temples",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ramesses II built the temple complex at Abu Simbel in Nubia, where colossal statues stand at the entrance to the main temple.",
+    "detail": "Ramesses and his queen Nefertari traveled there to inaugurate the temple. Centuries later, sand buried much of the facade and blocked the entrance.",
+    "source": "https://en.wikipedia.org/wiki/Ramesses_II",
+    "cards": [
+     {
+      "front": "Which temple complex did Ramesses II build in Nubia with colossal statues at its main entrance?",
+      "back": "Abu Simbel"
+     }
+    ]
+   },
+   {
+    "id": "ramesses-ii/exodus",
+    "title": "The Exodus portrayal",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Films often cast Ramesses II as the pharaoh of the biblical Exodus, an identification that lacks firm historical evidence.",
+    "detail": "Yul Brynner played him in The Ten Commandments, and the animated film The Prince of Egypt also gives him the role.",
+    "source": "https://en.wikipedia.org/wiki/Ramesses_II",
+    "cards": [
+     {
+      "front": "Which historical pharaoh is often cast as the ruler in the Exodus story?",
+      "back": "Ramesses II"
+     },
+     {
+      "front": "How certain is the identification of Ramesses II as the pharaoh of the Exodus?",
+      "back": "It lacks firm historical evidence"
+     }
+    ]
+   }
+  ]
+ }
+]
