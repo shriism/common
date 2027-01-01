@@ -1,0 +1,805 @@
+[
+ {
+  "topic": "Nuclear power",
+  "facts": [
+   {
+    "id": "nuclear-power/fission-heat",
+    "title": "Heat from fission",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In a commercial nuclear power plant, splitting atomic nuclei releases heat that makes steam to spin a turbine.",
+    "detail": "Each split can release neutrons that split more nuclei, keeping the reaction going.",
+    "source": "https://en.wikipedia.org/wiki/Nuclear_power",
+    "cards": [
+     {
+      "front": "What process heats the water in commercial nuclear power plants?",
+      "back": "Nuclear fission"
+     },
+     {
+      "front": "How does heat from nuclear fission get a power plant's turbine spinning?",
+      "back": "It makes steam that drives the turbine."
+     }
+    ]
+   },
+   {
+    "id": "nuclear-power/chernobyl",
+    "title": "Chernobyl and safety",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The 1986 Chernobyl disaster led the nuclear power industry to put more emphasis on meeting international safety standards.",
+    "detail": "The World Association of Nuclear Operators was created in response to the accident.",
+    "source": "https://en.wikipedia.org/wiki/Nuclear_power",
+    "cards": [
+     {
+      "front": "Which 1986 nuclear disaster prompted a greater focus on international reactor safety standards?",
+      "back": "Chernobyl"
+     }
+    ]
+   },
+   {
+    "id": "nuclear-power/lifecycle-emissions",
+    "title": "Low carbon emissions",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Over its full life cycle, nuclear electricity produces much less greenhouse gas per kilowatt-hour than electricity from coal or natural gas.",
+    "detail": "This is one reason new reactors have been considered as a way to cut carbon emissions.",
+    "source": "https://en.wikipedia.org/wiki/Nuclear_power",
+    "cards": [
+     {
+      "front": "How do nuclear power's life-cycle greenhouse gas emissions per kilowatt-hour compare with coal's?",
+      "back": "They are much lower."
+     }
+    ]
+   },
+   {
+    "id": "nuclear-power/spent-fuel",
+    "title": "Spent fuel pools",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Spent nuclear fuel is first kept in pools of water that cool it and shield workers from radiation.",
+    "detail": "Once the fuel has cooled enough, it can be transferred to dry storage casks.",
+    "source": "https://en.wikipedia.org/wiki/Nuclear_power",
+    "cards": [
+     {
+      "front": "Where does spent nuclear fuel go when it first comes out of a power reactor?",
+      "back": "A pool of water"
+     },
+     {
+      "front": "What two jobs does the water in a spent nuclear fuel pool do?",
+      "back": "It cools the fuel and shields against radiation."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Petroleum",
+  "facts": [
+   {
+    "id": "petroleum/oil-traps",
+    "title": "Underground oil traps",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In a typical underground oil trap, petroleum collects in the pores of reservoir rock beneath a layer it cannot pass through.",
+    "detail": "When oil concentrates in such a trap, it can be reached by drilling into the reservoir.",
+    "source": "https://en.wikipedia.org/wiki/Petroleum",
+    "cards": [
+     {
+      "front": "Where in reservoir rock does crude oil collect?",
+      "back": "In the pores"
+     },
+     {
+      "front": "What keeps oil from migrating upward out of a typical underground oil trap?",
+      "back": "An impermeable layer of rock"
+     }
+    ]
+   },
+   {
+    "id": "petroleum/drake-well",
+    "title": "Pennsylvania oil boom",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Edwin Drake's 1859 well in Pennsylvania set off an oil boom and helped the petroleum industry expand.",
+    "detail": "One reason demand for petroleum was rising at the time was its use as a fuel for lighting.",
+    "source": "https://en.wikipedia.org/wiki/Petroleum",
+    "cards": [
+     {
+      "front": "Whose 1859 well in Pennsylvania helped set off an oil boom?",
+      "back": "Edwin Drake's"
+     },
+     {
+      "front": "In which state did Edwin Drake drill his oil well in 1859?",
+      "back": "Pennsylvania"
+     }
+    ]
+   },
+   {
+    "id": "petroleum/oil-embargo",
+    "title": "The 1973 embargo",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1973, Saudi Arabia and other Arab oil producers imposed an oil embargo on the United States and other countries that backed Israel in the Yom Kippur War.",
+    "detail": "The oil shocks of the 1970s encouraged more efficient energy use and a shift toward other fuels.",
+    "source": "https://en.wikipedia.org/wiki/Petroleum",
+    "cards": [
+     {
+      "front": "What action did Arab oil producers take against the U.S. during the 1973 oil crisis?",
+      "back": "They imposed an oil embargo."
+     },
+     {
+      "front": "What war prompted the 1973 Arab oil embargo?",
+      "back": "The Yom Kippur War"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Renewable energy",
+  "facts": [
+   {
+    "id": "renewable-energy/geothermal-heat",
+    "title": "Heat from underground",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Geothermal energy taps heat inside Earth to warm homes directly or make electricity with steam-driven turbines.",
+    "detail": "Geothermal home heating is common in Iceland. Ancient Romans used hot springs to heat indoor spaces.",
+    "source": "https://en.wikipedia.org/wiki/Renewable_energy",
+    "cards": [
+     {
+      "front": "What renewable energy source uses underground heat to warm homes in Iceland?",
+      "back": "Geothermal energy"
+     }
+    ]
+   },
+   {
+    "id": "renewable-energy/variable-output",
+    "title": "Variable output",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Wind and solar generation vary with the weather and time of day, while a dam with stored water can release it to make power on demand.",
+    "detail": "Grid batteries can help cover gaps by delivering electricity when wind and solar output drops.",
+    "source": "https://en.wikipedia.org/wiki/Renewable_energy",
+    "cards": [
+     {
+      "front": "Why can't a grid operator count on a solar farm to produce the same amount of power all day?",
+      "back": "Its output depends on available sunlight."
+     },
+     {
+      "front": "Why can a reservoir dam respond to spikes in power demand when a wind farm can't?",
+      "back": "The dam can release stored water on demand."
+     }
+    ]
+   },
+   {
+    "id": "renewable-energy/ethanol-fermentation",
+    "title": "Fuel from fermentation",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Fuel producers make bioethanol by fermenting sugars from crops such as corn and sugarcane.",
+    "detail": "Biofuels are used mainly in transportation. Corn is the main crop used to make bioethanol in the United States.",
+    "source": "https://en.wikipedia.org/wiki/Renewable_energy",
+    "cards": [
+     {
+      "front": "What process turns crop sugars into bioethanol?",
+      "back": "Fermentation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Solar energy",
+  "facts": [
+   {
+    "id": "solar-energy/molten-salt",
+    "title": "Heat after sunset",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Some concentrating solar plants store heat collected during the day in molten salt so they can generate electricity after sunset.",
+    "detail": "At Chile's Cerro Dominador plant, the hot salt transfers its heat to water to make steam for a turbine.",
+    "source": "https://en.wikipedia.org/wiki/Solar_energy",
+    "cards": [
+     {
+      "front": "What material do some concentrating solar plants heat by day to use as a heat reserve at night?",
+      "back": "Molten salt"
+     },
+     {
+      "front": "Why store daytime heat in molten salt at a solar power plant?",
+      "back": "To generate electricity after sunset"
+     }
+    ]
+   },
+   {
+    "id": "solar-energy/nile-irrigation",
+    "title": "Egypt's solar pumps",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "An early solar thermal station built by Frank Shuman in Egypt used sunlight to run a pump that moved Nile water to cotton fields.",
+    "detail": "The plant was built in the early 1910s and used curved reflectors to collect sunlight.",
+    "source": "https://en.wikipedia.org/wiki/Solar_energy",
+    "cards": [
+     {
+      "front": "What job did Frank Shuman's early solar thermal station in Egypt do?",
+      "back": "It pumped Nile water to cotton fields."
+     }
+    ]
+   },
+   {
+    "id": "solar-energy/passive-shade",
+    "title": "Passive solar design",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Passive solar design uses features such as overhangs or deciduous trees to manage sunlight and help keep a building comfortable.",
+    "detail": "Ancient Greek and Chinese builders oriented buildings south for light and warmth. A deciduous tree on the south side can provide summer shade and let winter sunlight through.",
+    "source": "https://en.wikipedia.org/wiki/Solar_energy",
+    "cards": [
+     {
+      "front": "What design approach uses a house's orientation and overhangs to manage sunlight?",
+      "back": "Passive solar design"
+     },
+     {
+      "front": "Why plant a deciduous tree on the sunny side of a house for passive solar design?",
+      "back": "For summer shade and winter sunlight"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Wind power",
+  "facts": [
+   {
+    "id": "wind-power/turbine-rotation",
+    "title": "From wind to rotation",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Moving air spins a wind turbine's bladed rotor, which drives a generator to produce electricity.",
+    "detail": "Small turbines can charge batteries, while groups of large turbines can supply the electric grid.",
+    "source": "https://en.wikipedia.org/wiki/Wind_power",
+    "cards": [
+     {
+      "front": "In a wind turbine, what captures energy from the moving air?",
+      "back": "The blades"
+     },
+     {
+      "front": "What does the rotation of a wind turbine's rotor drive?",
+      "back": "An electric generator"
+     }
+    ]
+   },
+   {
+    "id": "wind-power/blyth-cottage",
+    "title": "First wind-powered home",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1887, James Blyth used a wind turbine to supply electricity to his cottage in Scotland, the first home powered by wind-generated electricity.",
+    "detail": "His turbine had cloth sails and charged batteries for the cottage lights.",
+    "source": "https://en.wikipedia.org/wiki/Wind_power",
+    "cards": [
+     {
+      "front": "Who used a wind turbine to power his Scottish cottage in 1887?",
+      "back": "James Blyth"
+     },
+     {
+      "front": "Which country had the first home supplied with wind-generated electricity?",
+      "back": "Scotland"
+     }
+    ]
+   },
+   {
+    "id": "wind-power/offshore-tradeoff",
+    "title": "Offshore wind farms",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Offshore wind farms can tap stronger, more frequent winds than land-based farms, but they generally cost more to build and maintain.",
+    "detail": "Siting turbines at sea can also reduce their visual impact on the landscape.",
+    "source": "https://en.wikipedia.org/wiki/Wind_power",
+    "cards": [
+     {
+      "front": "What advantage do offshore wind farms have over many land-based sites when it comes to wind?",
+      "back": "Stronger, more frequent winds"
+     },
+     {
+      "front": "How do offshore wind farms generally compare with land-based farms in construction and maintenance costs?",
+      "back": "They cost more."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Concrete",
+  "facts": [
+   {
+    "id": "concrete/cement-and-aggregate",
+    "title": "Cement and aggregate",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In ordinary concrete, cement reacts with water and binds the aggregate, typically sand and gravel, into a solid mass.",
+    "detail": "The reaction is called hydration. The mix can be poured into a form before it hardens.",
+    "source": "https://en.wikipedia.org/wiki/Concrete",
+    "cards": [
+     {
+      "front": "What role does cement play in ordinary concrete?",
+      "back": "It binds the sand and gravel together."
+     },
+     {
+      "front": "What do builders call the sand and gravel in a concrete mix?",
+      "back": "Aggregate"
+     }
+    ]
+   },
+   {
+    "id": "concrete/portland-cement",
+    "title": "Portland cement patent",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Joseph Aspdin patented a method for making Portland cement in England in 1824, and it became the standard binder in most concrete.",
+    "detail": "Aspdin named it for its resemblance to a building stone quarried on England's Isle of Portland. His son William continued to develop the cement.",
+    "source": "https://en.wikipedia.org/wiki/Concrete",
+    "cards": [
+     {
+      "front": "What cement, now the usual binder in concrete, did Joseph Aspdin patent a method for making?",
+      "back": "Portland cement"
+     },
+     {
+      "front": "Who patented a method for making Portland cement in 1824?",
+      "back": "Joseph Aspdin"
+     }
+    ]
+   },
+   {
+    "id": "concrete/rebar",
+    "title": "Steel reinforcement",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Steel rebar helps concrete resist being pulled apart, a type of stress that concrete handles poorly on its own.",
+    "detail": "Concrete can handle strong squeezing forces by itself, which is why steel and concrete complement each other.",
+    "source": "https://en.wikipedia.org/wiki/Concrete",
+    "cards": [
+     {
+      "front": "What kind of stress is steel rebar added to concrete to resist?",
+      "back": "Tension"
+     }
+    ]
+   },
+   {
+    "id": "concrete/cement-emissions",
+    "title": "Cement kiln emissions",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Cement making releases carbon dioxide both when limestone breaks down in the kiln and when fossil fuels are burned to heat it.",
+    "detail": "Ground slag from blast furnaces can replace some of the Portland cement in a concrete mix.",
+    "source": "https://en.wikipedia.org/wiki/Concrete",
+    "cards": [
+     {
+      "front": "What raw material releases carbon dioxide as it breaks down in a cement kiln?",
+      "back": "Limestone"
+     },
+     {
+      "front": "Besides the breakdown of limestone, what is the other major source of carbon dioxide in conventional cement making?",
+      "back": "Burning fuel to heat the kiln"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cotton",
+  "facts": [
+   {
+    "id": "cotton/fibers-and-seeds",
+    "title": "Fiber around the seeds",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Cotton plants grow fluffy fibers around their seeds inside a case called a boll.",
+    "detail": "The bolls help the seeds spread. The fibers can be spun into yarn to make fabrics such as denim for jeans and terrycloth for towels.",
+    "source": "https://en.wikipedia.org/wiki/Cotton",
+    "cards": [
+     {
+      "front": "What part of a cotton plant is surrounded by the fibers used to make cloth?",
+      "back": "The seeds"
+     },
+     {
+      "front": "What is the seed case that holds a cotton plant's fibers called?",
+      "back": "A boll"
+     }
+    ]
+   },
+   {
+    "id": "cotton/whitney-gin",
+    "title": "The cotton gin",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Eli Whitney developed a cotton gin in 1793 that mechanized the work of separating fibers from seeds.",
+    "detail": "Earlier versions of the gin had been used in India for centuries. By the mid-1800s, cotton grown by enslaved people had become central to the economy of the U.S. South.",
+    "source": "https://en.wikipedia.org/wiki/Cotton",
+    "cards": [
+     {
+      "front": "What job does a cotton gin do?",
+      "back": "Separates cotton fibers from seeds"
+     },
+     {
+      "front": "Who developed a cotton gin in the United States in 1793?",
+      "back": "Eli Whitney"
+     },
+     {
+      "front": "Whose forced labor grew most of the cotton that powered the U.S. South before the Civil War?",
+      "back": "Enslaved people"
+     }
+    ]
+   },
+   {
+    "id": "cotton/seed-oil",
+    "title": "Oil from the seeds",
+    "kind": "process",
+    "importance": 2,
+    "statement": "After cotton is ginned, the leftover seeds can be processed into an edible vegetable oil.",
+    "detail": "The solid meal remaining after oil extraction is generally fed to livestock such as cattle.",
+    "source": "https://en.wikipedia.org/wiki/Cotton",
+    "cards": [
+     {
+      "front": "What food ingredient can be made from the seeds left over after cotton is ginned?",
+      "back": "Cottonseed oil"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Glass",
+  "facts": [
+   {
+    "id": "glass/frozen-disorder",
+    "title": "Cooling without crystals",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Molten glass can be cooled fast enough that its atoms cannot arrange into crystals, leaving a solid without a repeating crystal structure.",
+    "detail": "It also happens in nature when some types of lava cool quickly, forming volcanic glass.",
+    "source": "https://en.wikipedia.org/wiki/Glass",
+    "cards": [
+     {
+      "front": "What does rapid cooling prevent the atoms in molten glass from forming?",
+      "back": "Crystals"
+     },
+     {
+      "front": "What is unusual about the atomic arrangement in solid glass compared with a crystal?",
+      "back": "It has no repeating pattern over long distances."
+     }
+    ]
+   },
+   {
+    "id": "glass/obsidian-tools",
+    "title": "Stone Age cutting tools",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Stone Age toolmakers used obsidian because this volcanic glass breaks into sharp edges.",
+    "detail": "Obsidian was shaped into objects such as knives and arrowheads.",
+    "source": "https://en.wikipedia.org/wiki/Glass",
+    "cards": [
+     {
+      "front": "What naturally occurring glass did Stone Age toolmakers use for blades?",
+      "back": "Obsidian"
+     },
+     {
+      "front": "Why was obsidian useful for Stone Age cutting tools?",
+      "back": "It breaks into sharp edges."
+     }
+    ]
+   },
+   {
+    "id": "glass/float-process",
+    "title": "Flat window glass",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The float glass process makes flat window glass by letting molten glass spread out on a bath of liquid tin.",
+    "detail": "The process was developed at Pilkington Brothers in Britain in the 1950s and became widespread in the 1960s.",
+    "source": "https://en.wikipedia.org/wiki/Glass",
+    "cards": [
+     {
+      "front": "What liquid metal supports molten glass in the float glass process?",
+      "back": "Tin"
+     },
+     {
+      "front": "Why do window glass manufacturers float molten glass on a bath of liquid tin?",
+      "back": "To make flat, distortion-free sheets"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Masonry",
+  "facts": [
+   {
+    "id": "masonry/dry-stack",
+    "title": "Walls without mortar",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In dry-set masonry, friction and interlocking between the units can hold a wall together without mortar.",
+    "detail": "Some blocks have grooves that help them interlock.",
+    "source": "https://en.wikipedia.org/wiki/Masonry",
+    "cards": [
+     {
+      "front": "How can a dry-set masonry wall stay together without mortar?",
+      "back": "Friction and interlocking between the units"
+     }
+    ]
+   },
+   {
+    "id": "masonry/early-monuments",
+    "title": "Ancient masonry",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ancient builders used masonry for monuments such as the Egyptian pyramids, relying on the weight of the assembled units for stability.",
+    "detail": "Roman aqueducts and many medieval cathedrals also illustrate the long history of this building technique.",
+    "source": "https://en.wikipedia.org/wiki/Masonry",
+    "cards": [
+     {
+      "front": "What kept early heavy masonry structures stable against sideways movement?",
+      "back": "The weight of the masonry"
+     }
+    ]
+   },
+   {
+    "id": "masonry/veneer",
+    "title": "Brick facing",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A brick veneer gives a wall a masonry face while a separate wall behind it provides structural support.",
+    "detail": "Metal ties usually attach the brick to the backing wall. Small holes at the base can let trapped moisture drain out.",
+    "source": "https://en.wikipedia.org/wiki/Masonry",
+    "cards": [
+     {
+      "front": "What do builders call a brick facing installed over an independent structural wall?",
+      "back": "Brick veneer"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Metallurgy",
+  "facts": [
+   {
+    "id": "metallurgy/smelting",
+    "title": "Metal from ore",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Smelting uses heat to extract metal from ore, as early metalworkers did with copper.",
+    "detail": "Before smelting, some communities worked pieces of naturally occurring metallic copper without extracting it from ore.",
+    "source": "https://en.wikipedia.org/wiki/Metallurgy",
+    "cards": [
+     {
+      "front": "What is the process of extracting copper from ore with heat called?",
+      "back": "Smelting"
+     }
+    ]
+   },
+   {
+    "id": "metallurgy/wootz-steel",
+    "title": "Early Indian steel",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Metalworkers in southern India were making high-quality wootz steel in crucibles by about 200 BCE.",
+    "detail": "Wootz is a steel with a very high carbon content.",
+    "source": "https://en.wikipedia.org/wiki/Metallurgy",
+    "cards": [
+     {
+      "front": "What steel were southern Indian metalworkers making in crucibles by about 200 BCE?",
+      "back": "Wootz steel"
+     }
+    ]
+   },
+   {
+    "id": "metallurgy/quench-and-temper",
+    "title": "Quenching and tempering",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Quenching steel by cooling it rapidly can make it harder, while tempering after hardening helps it take impacts without breaking.",
+    "detail": "Tempering relieves stresses left by hardening, at the cost of some hardness.",
+    "source": "https://en.wikipedia.org/wiki/Metallurgy",
+    "cards": [
+     {
+      "front": "What is rapid cooling after heating called when it's used to harden steel?",
+      "back": "Quenching"
+     },
+     {
+      "front": "Why temper hardened steel if doing so makes it less hard?",
+      "back": "To make it less likely to break on impact."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Natural rubber",
+  "facts": [
+   {
+    "id": "natural-rubber/tapping",
+    "title": "Tapping rubber trees",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Most natural rubber comes from the milky latex collected by cutting into the bark of the Pará rubber tree.",
+    "detail": "The tree is native to Brazil but is grown across the tropics.",
+    "source": "https://en.wikipedia.org/wiki/Natural_rubber",
+    "cards": [
+     {
+      "front": "What liquid is collected from rubber trees to make natural rubber?",
+      "back": "Latex"
+     },
+     {
+      "front": "How do workers tap a Pará rubber tree to collect latex?",
+      "back": "They make cuts in the bark."
+     }
+    ]
+   },
+   {
+    "id": "natural-rubber/brazil-to-asia",
+    "title": "From Brazil to Asia",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1876, rubber tree seeds sent from Brazil to England's Kew Gardens yielded seedlings that were later sent to South and Southeast Asia.",
+    "detail": "Peninsular Malaysia, then known as Malaya, went on to become a major rubber producer.",
+    "source": "https://en.wikipedia.org/wiki/Natural_rubber",
+    "cards": [
+     {
+      "front": "Which country supplied the rubber tree seeds that Kew Gardens used to grow seedlings for Asian plantations in the 1800s?",
+      "back": "Brazil"
+     },
+     {
+      "front": "Which English botanical garden raised the rubber seedlings that were sent on to South and Southeast Asia?",
+      "back": "Kew Gardens"
+     }
+    ]
+   },
+   {
+    "id": "natural-rubber/vulcanization",
+    "title": "Making rubber tougher",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Vulcanization can make natural rubber tougher while keeping it elastic by using sulfur to link its molecular chains.",
+    "detail": "Vulcanized rubber resists wear, which is useful in tire treads and conveyor belts.",
+    "source": "https://en.wikipedia.org/wiki/Natural_rubber",
+    "cards": [
+     {
+      "front": "What process toughens natural rubber by linking its molecular chains?",
+      "back": "Vulcanization"
+     },
+     {
+      "front": "What element is commonly used to link rubber's molecular chains during vulcanization?",
+      "back": "Sulfur"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Paper",
+  "facts": [
+   {
+    "id": "paper/pulp-to-sheet",
+    "title": "From pulp to sheet",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Papermaking turns wet pulp into a sheet by forming a thin layer of fibers and removing water through pressing and drying.",
+    "detail": "Early papermakers hung sheets up to dry. Modern mills often dry them on steam-heated cylinders.",
+    "source": "https://en.wikipedia.org/wiki/Paper",
+    "cards": [
+     {
+      "front": "What wet mixture of fibers is formed into a sheet to make paper?",
+      "back": "Pulp"
+     }
+    ]
+   },
+   {
+    "id": "paper/rags-to-wood",
+    "title": "From rags to wood",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the 1800s, wood pulp displaced discarded cloth as the main raw material for paper.",
+    "detail": "Before mills could pulp wood on an industrial scale, ragpickers collected worn-out textiles for papermakers.",
+    "source": "https://en.wikipedia.org/wiki/Paper",
+    "cards": [
+     {
+      "front": "What raw material took over from rags in industrial papermaking in the 1800s?",
+      "back": "Wood pulp"
+     },
+     {
+      "front": "What did papermakers commonly use as a source of fiber before wood pulp became dominant?",
+      "back": "Discarded cloth"
+     }
+    ]
+   },
+   {
+    "id": "paper/recovered-fibers",
+    "title": "Repulping used paper",
+    "kind": "process",
+    "importance": 2,
+    "statement": "To recycle used paper, mills mix it with water and mechanically break the sheet apart so its fibers can be used again.",
+    "detail": "Printed paper can go through a separate ink-removal step before the fibers are made into new paper.",
+    "source": "https://en.wikipedia.org/wiki/Paper",
+    "cards": [
+     {
+      "front": "Why is used paper mixed with water and agitated at a recycling mill?",
+      "back": "To separate the fibers for reuse."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Plastic",
+  "facts": [
+   {
+    "id": "plastic/injection-molding",
+    "title": "Injection molding",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Injection molding forces melted plastic into a mold under pressure and lets it solidify in the shape of the mold.",
+    "detail": "A related method, blow molding, inflates a heated plastic tube inside a mold to make hollow products such as bottles.",
+    "source": "https://en.wikipedia.org/wiki/Plastic",
+    "cards": [
+     {
+      "front": "What process makes plastic parts by forcing melted plastic into a mold under pressure?",
+      "back": "Injection molding"
+     }
+    ]
+   },
+   {
+    "id": "plastic/bakelite",
+    "title": "First fully synthetic plastic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Leo Baekeland invented Bakelite, the first fully synthetic plastic, in 1907.",
+    "detail": "Bakelite is a thermoset, meaning it keeps its shape after curing and cannot be melted down and molded again.",
+    "source": "https://en.wikipedia.org/wiki/Plastic",
+    "cards": [
+     {
+      "front": "What was the first fully synthetic plastic?",
+      "back": "Bakelite"
+     },
+     {
+      "front": "Who invented Bakelite in 1907?",
+      "back": "Leo Baekeland"
+     }
+    ]
+   },
+   {
+    "id": "plastic/reheating",
+    "title": "What can be remolded",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Thermoplastics can be softened and reshaped by heating, while cured thermosetting plastics cannot be reshaped this way.",
+    "detail": "Polyethylene is a thermoplastic used in packaging. Epoxy resin is a familiar thermoset.",
+    "source": "https://en.wikipedia.org/wiki/Plastic",
+    "cards": [
+     {
+      "front": "What type of plastic can be softened by heating and molded again?",
+      "back": "Thermoplastic"
+     },
+     {
+      "front": "Why can't cured epoxy be remolded by heating it like polyethylene?",
+      "back": "A cured thermoset won't melt."
+     }
+    ]
+   },
+   {
+    "id": "plastic/fragments",
+    "title": "Microplastic pollution",
+    "kind": "process",
+    "importance": 2,
+    "statement": "As discarded plastic breaks into smaller pieces, it can leave tiny particles called microplastics in the environment.",
+    "detail": "Microplastics had already been found in the guts of seabirds by the 1960s.",
+    "source": "https://en.wikipedia.org/wiki/Plastic",
+    "cards": [
+     {
+      "front": "What are the tiny particles formed when discarded plastic fragments in the environment called?",
+      "back": "Microplastics"
+     }
+    ]
+   }
+  ]
+ }
+]
