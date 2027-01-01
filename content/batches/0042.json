@@ -1,0 +1,741 @@
+[
+ {
+  "topic": "Animal husbandry",
+  "facts": [
+   {
+    "id": "animal-husbandry/bakewell-breeding",
+    "title": "Robert Bakewell",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Robert Bakewell made selective breeding a systematic practice in eighteenth-century Britain.",
+    "detail": "He selected sheep for large bodies, fine bones, and long, glossy wool. His breeding work helped produce the Dishley Leicester.",
+    "source": "https://en.wikipedia.org/wiki/Animal_husbandry",
+    "cards": [
+     {
+      "front": "Which British farmer helped make selective breeding systematic in the 1700s?",
+      "back": "Robert Bakewell"
+     },
+     {
+      "front": "How did Robert Bakewell improve English sheep breeds?",
+      "back": "He chose parents with desirable traits"
+     }
+    ]
+   },
+   {
+    "id": "animal-husbandry/transhumance",
+    "title": "Seasonal herding",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In mountain transhumance, herders move livestock between fixed highland summer pastures and lowland winter pastures.",
+    "detail": "In the British uplands, for example, sheep graze on the hills during the warmer months and return to lower ground for winter.",
+    "source": "https://en.wikipedia.org/wiki/Animal_husbandry",
+    "cards": [
+     {
+      "front": "What is the practice of moving herds between established summer and winter pastures called?",
+      "back": "Transhumance"
+     },
+     {
+      "front": "In mountain transhumance, in which season do herds graze at higher elevations?",
+      "back": "Summer"
+     }
+    ]
+   },
+   {
+    "id": "animal-husbandry/holstein-dairy",
+    "title": "Holstein Friesians",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Holstein Friesian cattle have been bred to produce large amounts of milk.",
+    "detail": "Cattle once commonly served several purposes on a farm. Specialized dairy breeds were developed for efficient milk production.",
+    "source": "https://en.wikipedia.org/wiki/Animal_husbandry",
+    "cards": [
+     {
+      "front": "What are Holstein Friesian cattle bred to produce in large quantities?",
+      "back": "Milk"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Biotechnology",
+  "facts": [
+   {
+    "id": "biotechnology/bacterial-insulin",
+    "title": "Insulin from bacteria",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Genentech showed in 1978 that genetically engineered E. coli bacteria could produce human insulin.",
+    "detail": "Insulin for treating diabetes had previously been extracted from cattle or pig pancreases. Bacteria made it possible to produce human insulin in large quantities.",
+    "source": "https://en.wikipedia.org/wiki/Biotechnology",
+    "cards": [
+     {
+      "front": "Which bacterium did Genentech engineer to make human insulin in 1978?",
+      "back": "E. coli"
+     },
+     {
+      "front": "What diabetes medicine did Genentech use engineered bacteria to make in 1978?",
+      "back": "Human insulin"
+     }
+    ]
+   },
+   {
+    "id": "biotechnology/flavr-savr",
+    "title": "Flavr Savr tomato",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Commercial sales of genetically modified food began in 1994 with Calgene's Flavr Savr tomato, which was engineered to ripen more slowly.",
+    "detail": "Slowing spoilage is one goal of crop engineering. Other projects have focused on traits such as pest resistance or nutritional content.",
+    "source": "https://en.wikipedia.org/wiki/Biotechnology",
+    "cards": [
+     {
+      "front": "Which genetically modified food first went on sale commercially in 1994?",
+      "back": "The Flavr Savr tomato"
+     },
+     {
+      "front": "What process was genetic engineering intended to slow in the Flavr Savr tomato?",
+      "back": "Ripening"
+     }
+    ]
+   },
+   {
+    "id": "biotechnology/bioremediation",
+    "title": "Bioremediation",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Bioremediation uses living organisms to help clean up pollution such as oil spills or industrial chemical leaks.",
+    "detail": "Environmental biotechnology can also use biological processes to treat waste before it reaches the environment.",
+    "source": "https://en.wikipedia.org/wiki/Biotechnology",
+    "cards": [
+     {
+      "front": "What is it called when living organisms are used to clean up an oil spill?",
+      "back": "Bioremediation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Domestication",
+  "facts": [
+   {
+    "id": "domestication/cat-origins",
+    "title": "Origins of house cats",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the Fertile Crescent, people domesticated cats descended from African wildcats.",
+    "detail": "Cats may have been useful near early settlements because rodents were damaging stored food.",
+    "source": "https://en.wikipedia.org/wiki/Domestication",
+    "cards": [
+     {
+      "front": "What wild animal did domestic cats descend from?",
+      "back": "The African wildcat"
+     },
+     {
+      "front": "In which region of Southwest Asia were cats domesticated?",
+      "back": "The Fertile Crescent"
+     }
+    ]
+   },
+   {
+    "id": "domestication/wheat-shattering",
+    "title": "Wheat that holds grain",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Domesticated wheat holds its ripe grain on the stalk, a trait early farmers unintentionally favored when saving harvested seed.",
+    "detail": "Wild wheat heads break apart when ripe, dropping their seeds to the ground. A naturally occurring mutation allowed some plants to hold on to their grain.",
+    "source": "https://en.wikipedia.org/wiki/Domestication",
+    "cards": [
+     {
+      "front": "What happens to ripe grain on domesticated wheat stalks that makes it easier to harvest?",
+      "back": "It stays attached"
+     },
+     {
+      "front": "Why did early farmers unintentionally favor wheat that held its grain?",
+      "back": "That grain was easier to harvest for seed"
+     }
+    ]
+   },
+   {
+    "id": "domestication/independent-pigs",
+    "title": "Two origins of pigs",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Pigs were domesticated separately in East Asia and the Fertile Crescent, from different populations of wild boar.",
+    "detail": "The early livestock of the Fertile Crescent also included sheep, goats, and taurine cattle.",
+    "source": "https://en.wikipedia.org/wiki/Domestication",
+    "cards": [
+     {
+      "front": "Which farm animal was domesticated independently in East Asia and the Fertile Crescent?",
+      "back": "The pig"
+     },
+     {
+      "front": "What wild ancestor gave rise to domestic pigs in both East Asia and the Fertile Crescent?",
+      "back": "Wild boar"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Fertilizer",
+  "facts": [
+   {
+    "id": "fertilizer/npk",
+    "title": "The three main nutrients",
+    "kind": "set",
+    "importance": 1,
+    "statement": "N, P, and K stand for nitrogen, phosphorus, and potassium, the three main nutrients supplied by most modern fertilization programs.",
+    "detail": "Nitrogen supports leaf and stem growth. Phosphorus helps plants develop roots, flowers, seeds, and fruit.",
+    "source": "https://en.wikipedia.org/wiki/Fertilizer",
+    "cards": [
+     {
+      "front": "What three plant nutrients does NPK stand for on fertilizer labels?",
+      "back": "Nitrogen, phosphorus, and potassium"
+     }
+    ]
+   },
+   {
+    "id": "fertilizer/haber-bosch",
+    "title": "Haber–Bosch process",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The Haber–Bosch process turns nitrogen from the air into ammonia for making nitrogen fertilizers.",
+    "detail": "Industrial ammonia production expanded in the twentieth century and helped make nitrogen fertilizer widely available.",
+    "source": "https://en.wikipedia.org/wiki/Fertilizer",
+    "cards": [
+     {
+      "front": "What does the Haber–Bosch process make from nitrogen in the air?",
+      "back": "Ammonia"
+     },
+     {
+      "front": "What major farm input became widely available thanks to the Haber–Bosch process?",
+      "back": "Synthetic nitrogen fertilizer"
+     }
+    ]
+   },
+   {
+    "id": "fertilizer/runoff-blooms",
+    "title": "Runoff and algal blooms",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Fertilizer runoff can feed algal blooms that deplete oxygen in the water as they decay.",
+    "detail": "Rain and snowmelt can move fertilizer from fields into waterways. Some blooms also produce harmful toxins.",
+    "source": "https://en.wikipedia.org/wiki/Fertilizer",
+    "cards": [
+     {
+      "front": "What kind of growth can fertilizer runoff trigger in a lake?",
+      "back": "An algal bloom"
+     },
+     {
+      "front": "What happens to a lake's dissolved oxygen when a large algal bloom decays?",
+      "back": "It falls"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Garden",
+  "facts": [
+   {
+    "id": "garden/tuileries",
+    "title": "The Tuileries",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Tuileries gardens in Paris were redesigned in the symmetrical French formal style for Louis XIV.",
+    "detail": "The design features long rows of trees, clipped hedges, and geometric planting beds.",
+    "source": "https://en.wikipedia.org/wiki/Garden",
+    "cards": [
+     {
+      "front": "Which Paris gardens were redesigned in the French formal style for Louis XIV?",
+      "back": "The Tuileries"
+     },
+     {
+      "front": "Which design principle governs the layout of the French formal gardens at the Tuileries?",
+      "back": "Symmetry"
+     }
+    ]
+   },
+   {
+    "id": "garden/shang-parks",
+    "title": "Shang royal parks",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "China's earliest recorded gardens were large enclosed parks in the Yellow River valley, where Shang rulers and nobles could hunt.",
+    "detail": "Enclosed gardens in this period also served as places to grow fruits and vegetables.",
+    "source": "https://en.wikipedia.org/wiki/Garden",
+    "cards": [
+     {
+      "front": "In which river valley were China's earliest recorded gardens?",
+      "back": "The Yellow River valley"
+     },
+     {
+      "front": "What pastime did Shang kings and nobles pursue in large enclosed parks?",
+      "back": "Hunting"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Irrigation",
+  "facts": [
+   {
+    "id": "irrigation/drip",
+    "title": "Drip irrigation",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Drip irrigation delivers small amounts of water directly to the root zone, reducing evaporation and runoff when managed well.",
+    "detail": "Some farms add fertilizer to water delivered through drip lines, a practice called fertigation.",
+    "source": "https://en.wikipedia.org/wiki/Irrigation",
+    "cards": [
+     {
+      "front": "Where does drip irrigation deliver water to a plant?",
+      "back": "At or near its roots"
+     },
+     {
+      "front": "Which two routes of water loss can a well-managed drip system reduce?",
+      "back": "Evaporation and runoff"
+     }
+    ]
+   },
+   {
+    "id": "irrigation/center-pivot",
+    "title": "Center-pivot sprinklers",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A center-pivot sprinkler waters a circular area by rotating a long pipe around a fixed water supply.",
+    "detail": "Wheeled towers support the pipe as it travels. Sprinkler heads are spaced along its length.",
+    "source": "https://en.wikipedia.org/wiki/Irrigation",
+    "cards": [
+     {
+      "front": "What irrigation system creates circular crop patterns by sweeping a pipe around a fixed point?",
+      "back": "Center-pivot irrigation"
+     }
+    ]
+   },
+   {
+    "id": "irrigation/aral-sea",
+    "title": "Shrinking of the Aral Sea",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Aral Sea shrank after the Soviet Union began diverting its two feeder rivers for irrigation.",
+    "detail": "The diversions began in the 1950s and cut inflow from the Syr Darya and Amu Darya. Salt carried through the air harmed nearby crops.",
+    "source": "https://en.wikipedia.org/wiki/Irrigation",
+    "cards": [
+     {
+      "front": "Which inland sea shrank after Soviet irrigation diverted the rivers feeding it?",
+      "back": "The Aral Sea"
+     },
+     {
+      "front": "What was the diverted river water that once fed the Aral Sea used for?",
+      "back": "Irrigating crops"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Oven",
+  "facts": [
+   {
+    "id": "oven/convection-fan",
+    "title": "Convection fan",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A convection oven uses a fan to circulate hot air inside its cooking chamber.",
+    "detail": "Ovens can also use forced convection in industrial settings, where moving gases can help change the material being heated.",
+    "source": "https://en.wikipedia.org/wiki/Oven",
+    "cards": [
+     {
+      "front": "What moves the hot air in a convection oven?",
+      "back": "A fan"
+     }
+    ]
+   },
+   {
+    "id": "oven/broiling",
+    "title": "Heat from above",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In a typical oven, broiling applies heat from above, while baking often uses heat from below.",
+    "detail": "What Americans call broiling is commonly called grilling in Britain.",
+    "source": "https://en.wikipedia.org/wiki/Oven",
+    "cards": [
+     {
+      "front": "When you switch an oven to broil, which direction does the heat come from?",
+      "back": "Above the food"
+     },
+     {
+      "front": "In a typical oven, which mode commonly heats from below to cook cakes and bread?",
+      "back": "Bake"
+     }
+    ]
+   },
+   {
+    "id": "oven/tandoor-flatbread",
+    "title": "Flatbread on the wall",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A traditional way to bake flatbread in a tandoor is to stick the dough onto the hot inner wall of the cylindrical oven.",
+    "detail": "Clay ovens of this kind were used in South Asia as far back as the Indus Valley civilization. The related tandır was used to bake unleavened flatbread in Anatolia.",
+    "source": "https://en.wikipedia.org/wiki/Oven",
+    "cards": [
+     {
+      "front": "In which cylindrical clay oven is flatbread traditionally baked against a hot wall?",
+      "back": "A tandoor"
+     },
+     {
+      "front": "Where is flatbread dough placed inside a traditional tandoor?",
+      "back": "Against the hot inner wall"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Association football",
+  "facts": [
+   {
+    "id": "association-football/london-rules",
+    "title": "London rules of 1863",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Football Association met in London in 1863 and drew up the rules that established modern association football.",
+    "detail": "The rules banned running with the ball in hand and kicking opponents in the shins. Blackheath withdrew after opposing the ban on shin-kicking.",
+    "source": "https://en.wikipedia.org/wiki/Association_football",
+    "cards": [
+     {
+      "front": "Which English governing body issued the 1863 rules that established modern soccer?",
+      "back": "The Football Association"
+     },
+     {
+      "front": "What rough tactic did soccer’s 1863 rules ban, leading the Blackheath club to walk out?",
+      "back": "Kicking opponents in the shins"
+     }
+    ]
+   },
+   {
+    "id": "association-football/fa-cup",
+    "title": "FA Cup",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The FA Cup, founded by Charles W. Alcock, is the world's oldest football competition.",
+    "detail": "Alcock also helped arrange the first official international match, between Scotland and England in 1872.",
+    "source": "https://en.wikipedia.org/wiki/Association_football",
+    "cards": [
+     {
+      "front": "What is the world's oldest soccer competition?",
+      "back": "The FA Cup"
+     },
+     {
+      "front": "Who founded the FA Cup?",
+      "back": "Charles W. Alcock"
+     }
+    ]
+   },
+   {
+    "id": "association-football/penalty-area",
+    "title": "The penalty area",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A defending player's foul that would normally earn a direct free kick instead gives the other team a penalty kick when committed inside the defender's own penalty area.",
+    "detail": "This marked area also limits where the goalkeeper may handle the ball during normal play.",
+    "source": "https://en.wikipedia.org/wiki/Association_football",
+    "cards": [
+     {
+      "front": "What restart follows a defender tripping an opponent inside the defender's own penalty area?",
+      "back": "A penalty kick"
+     },
+     {
+      "front": "Where must a direct-free-kick foul by a defender occur for it to become a penalty kick?",
+      "back": "Inside the defender's own penalty area"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Board game",
+  "facts": [
+   {
+    "id": "board-game/royal-game-of-ur",
+    "title": "Royal Game of Ur",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Royal Game of Ur is a board game from ancient Mesopotamia whose rules survive in cuneiform on a Babylonian tablet.",
+    "detail": "Game boards were found in royal tombs. The tablet was written long after the earliest known boards were made.",
+    "source": "https://en.wikipedia.org/wiki/Board_game",
+    "cards": [
+     {
+      "front": "Which ancient Mesopotamian board game's rules survive on a Babylonian tablet?",
+      "back": "The Royal Game of Ur"
+     },
+     {
+      "front": "In what writing system were the surviving rules for the Royal Game of Ur recorded?",
+      "back": "Cuneiform"
+     }
+    ]
+   },
+   {
+    "id": "board-game/senet",
+    "title": "Egyptian senet",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Senet was played in Egypt for thousands of years into the Roman period, but its original rules are uncertain because no written rules survive.",
+    "detail": "Early depictions of the game have been found in Egyptian burials.",
+    "source": "https://en.wikipedia.org/wiki/Board_game",
+    "cards": [
+     {
+      "front": "Which ancient Egyptian board game remained in use into the Roman period?",
+      "back": "Senet"
+     },
+     {
+      "front": "Why are the original rules of senet uncertain despite surviving boards and images?",
+      "back": "No written rules survive"
+     }
+    ]
+   },
+   {
+    "id": "board-game/catan-rise",
+    "title": "Catan's wider audience",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Settlers of Catan helped popularize German-style board games outside Europe after its release in 1995.",
+    "detail": "Trading with other players is an important part of Catan. Players may try to persuade opponents to deal with them instead of a rival.",
+    "source": "https://en.wikipedia.org/wiki/Board_game",
+    "cards": [
+     {
+      "front": "Which 1995 release helped bring German-style board games to a wider audience outside Europe?",
+      "back": "The Settlers of Catan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Card game",
+  "facts": [
+   {
+    "id": "card-game/tarot-trumps",
+    "title": "Tarot trumps",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Early tarot decks were made in Italy for card games and added illustrated trump cards that could beat the ordinary suits.",
+    "detail": "One early deck commissioned by the Duke of Milan depicted Greek and Roman gods on its trumps.",
+    "source": "https://en.wikipedia.org/wiki/Card_game",
+    "cards": [
+     {
+      "front": "Which country introduced tarot decks in the fifteenth century?",
+      "back": "Italy"
+     },
+     {
+      "front": "In early tarot card games, what role did the extra illustrated cards play?",
+      "back": "They served as trumps"
+     }
+    ]
+   },
+   {
+    "id": "card-game/french-suit-printing",
+    "title": "French suit symbols",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The symbols for the French suits of spades, hearts, diamonds, and clubs were simple enough to stamp in a single color, making decks easier to produce.",
+    "detail": "English decks adopted the French suits, and they spread with English playing cards to North America.",
+    "source": "https://en.wikipedia.org/wiki/Card_game",
+    "cards": [
+     {
+      "front": "What are the four French suits on the standard American playing-card deck?",
+      "back": "Spades, hearts, diamonds, and clubs"
+     },
+     {
+      "front": "Why were decks with French suit symbols easier to produce than decks with full-color art on every card?",
+      "back": "The simple symbols could be stamped"
+     }
+    ]
+   },
+   {
+    "id": "card-game/tricks",
+    "title": "Taking a trick",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In trick-taking games such as bridge and spades, each player contributes one card to a trick, and the rules decide who wins it.",
+    "detail": "Some games score the number of tricks won, while others score points from the cards captured.",
+    "source": "https://en.wikipedia.org/wiki/Card_game",
+    "cards": [
+     {
+      "front": "In bridge, what is the group of cards called after each player has contributed one to the table?",
+      "back": "A trick"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Gambling",
+  "facts": [
+   {
+    "id": "gambling/ridotto",
+    "title": "Venice's Ridotto",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first known casino, the Ridotto, opened in Venice in 1638.",
+    "detail": "Gambling houses were around long before the Ridotto. They were widespread in China in the first millennium BCE.",
+    "source": "https://en.wikipedia.org/wiki/Gambling",
+    "cards": [
+     {
+      "front": "What was the first known casino called?",
+      "back": "The Ridotto"
+     },
+     {
+      "front": "In which city did the Ridotto casino open in 1638?",
+      "back": "Venice"
+     }
+    ]
+   },
+   {
+    "id": "gambling/pooled-odds",
+    "title": "Parimutuel betting",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In parimutuel betting, payouts depend on how bets are distributed in the pool, while fixed odds can be agreed when the bet is placed.",
+    "detail": "Both approaches are used at racetracks, including for horse and greyhound racing.",
+    "source": "https://en.wikipedia.org/wiki/Gambling",
+    "cards": [
+     {
+      "front": "What is the racetrack betting system in which the payout depends on the pool of bets?",
+      "back": "Parimutuel betting"
+     }
+    ]
+   },
+   {
+    "id": "gambling/elizabethan-lottery",
+    "title": "Elizabethan lottery",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Elizabeth I chartered a lottery whose drawing was held in 1569.",
+    "detail": "Horse-race betting also became a long-running and heavily regulated part of British gambling.",
+    "source": "https://en.wikipedia.org/wiki/Gambling",
+    "cards": [
+     {
+      "front": "Which English monarch chartered the lottery drawn in 1569?",
+      "back": "Elizabeth I"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Martial arts",
+  "facts": [
+   {
+    "id": "martial-arts/kano-judo",
+    "title": "Kanō and judo",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Kanō Jigorō founded the Kodokan school of judo in Japan in 1882 after studying older forms of jujutsu.",
+    "detail": "Judo entered the Summer Olympics in 1964.",
+    "source": "https://en.wikipedia.org/wiki/Martial_arts",
+    "cards": [
+     {
+      "front": "Who founded the Kodokan school of judo in 1882?",
+      "back": "Kanō Jigorō"
+     },
+     {
+      "front": "Which older Japanese martial art did Kanō Jigorō study before founding judo?",
+      "back": "Jujutsu"
+     }
+    ]
+   },
+   {
+    "id": "martial-arts/bruce-lee",
+    "title": "Bruce Lee's influence",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bruce Lee helped bring Chinese martial arts to wider media attention in the late 1960s and 1970s.",
+    "detail": "He was also among the early instructors to teach Chinese martial arts openly to Western students.",
+    "source": "https://en.wikipedia.org/wiki/Martial_arts",
+    "cards": [
+     {
+      "front": "Which martial artist helped popularize Chinese martial arts in the media in the late 1960s and 1970s?",
+      "back": "Bruce Lee"
+     }
+    ]
+   },
+   {
+    "id": "martial-arts/kata",
+    "title": "Kata routines",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A martial arts contest can judge a choreographed routine such as kata instead of a sparring match between opponents.",
+    "detail": "Other competition formats include breaking and routines that incorporate dance-like movement.",
+    "source": "https://en.wikipedia.org/wiki/Martial_arts",
+    "cards": [
+     {
+      "front": "When contestants perform kata in a tournament, what kind of performance is judged?",
+      "back": "A choreographed routine"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Play (activity)",
+  "facts": [
+   {
+    "id": "play-activity/practice-in-animals",
+    "title": "Practice through play",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The play-as-preparation theory suggests that playful pouncing helps predators practice catching prey, while playful running and leaping help prey animals build speed and agility.",
+    "detail": "Lions and bears pounce and chase in play. Zebras and deer run and leap.",
+    "source": "https://en.wikipedia.org/wiki/Play_(activity)",
+    "cards": [
+     {
+      "front": "What does the play-as-preparation theory suggest lion cubs learn by pouncing in play?",
+      "back": "Skills for catching prey"
+     },
+     {
+      "front": "Under the play-as-preparation theory, what abilities might young zebras develop by running and leaping?",
+      "back": "Speed and agility"
+     }
+    ]
+   },
+   {
+    "id": "play-activity/wpa-playgrounds",
+    "title": "New Deal playgrounds",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Works Progress Administration helped open thousands of playgrounds and ball fields during the New Deal.",
+    "detail": "Softball was among the sports promoted at these public recreation sites.",
+    "source": "https://en.wikipedia.org/wiki/Play_(activity)",
+    "cards": [
+     {
+      "front": "Which New Deal agency helped open thousands of playgrounds and ball fields?",
+      "back": "The Works Progress Administration"
+     }
+    ]
+   },
+   {
+    "id": "play-activity/anji-play",
+    "title": "Anji play",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cheng Xueqin developed Anji play, a teaching approach in which children direct their own outdoor play while adults observe and document it.",
+    "detail": "Children choose materials and build structures. Afterward, they may draw or describe what they did and discuss videos of their play.",
+    "source": "https://en.wikipedia.org/wiki/Play_(activity)",
+    "cards": [
+     {
+      "front": "What is Cheng Xueqin's approach to learning through self-directed outdoor play called?",
+      "back": "Anji play"
+     },
+     {
+      "front": "What do teachers do while children build and play in an Anji play session?",
+      "back": "Observe and document the play"
+     }
+    ]
+   }
+  ]
+ }
+]
