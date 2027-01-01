@@ -123,6 +123,25 @@
       "back": "Gerontology"
      }
     ]
+   },
+   {
+    "id": "old-age/bismarck-pensions",
+    "title": "Early public pensions",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "German chancellor Otto von Bismarck introduced old-age pensions in the 1880s as part of an early government safety net.",
+    "detail": "The program was part of a conservative effort to weaken the appeal of the socialist movement.",
+    "source": "https://en.wikipedia.org/wiki/Old_age",
+    "cards": [
+     {
+      "front": "Which German chancellor introduced old-age pensions in the 1880s?",
+      "back": "Otto von Bismarck"
+     },
+     {
+      "front": "What did Germany introduce for older people in the 1880s, ahead of most countries?",
+      "back": "Public pensions"
+     }
+    ]
    }
   ]
  },
@@ -237,6 +256,21 @@
      {
       "front": "Which ancient Indian collection contains some of the earliest written references to meditation?",
       "back": "The Upanishads"
+     }
+    ]
+   },
+   {
+    "id": "meditation/walking-and-tasks",
+    "title": "Walking meditation",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Meditation can happen during movement, as in walking meditation called kinhin or mindful work on a simple task called samu.",
+    "detail": "Some meditation traditions also use lying-down postures.",
+    "source": "https://en.wikipedia.org/wiki/Meditation",
+    "cards": [
+     {
+      "front": "What everyday movement is a form of meditation, called kinhin in Zen?",
+      "back": "Walking"
      }
     ]
    }
@@ -469,6 +503,10 @@
      {
       "front": "What is the Jewish book of daily prayers called?",
       "back": "The siddur"
+     },
+     {
+      "front": "How many times a day do observant Jews traditionally pray?",
+      "back": "Three"
      }
     ]
    },
@@ -484,6 +522,25 @@
      {
       "front": "What do Catholics mean by asking for a saint’s intercession?",
       "back": "Asking the saint to pray on their behalf"
+     }
+    ]
+   },
+   {
+    "id": "prayer/salah-and-adhan",
+    "title": "Muslim ritual prayer",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "During salah, Muslims face the Kaaba in Mecca, and the adhan calls worshippers to prayer.",
+    "detail": "The ritual includes standing to praise God as well as bowing and prostrating.",
+    "source": "https://en.wikipedia.org/wiki/Prayer",
+    "cards": [
+     {
+      "front": "What is the Muslim call to prayer called?",
+      "back": "The adhan"
+     },
+     {
+      "front": "What is the Arabic name for the prayers Muslims perform daily?",
+      "back": "Salah"
      }
     ]
    }

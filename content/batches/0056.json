@@ -275,6 +275,36 @@
       "back": "You lacked dishonest intent"
      }
     ]
+   },
+   {
+    "id": "theft/robbery-distinction",
+    "title": "Theft and robbery",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Robbery differs from ordinary theft by the use of violence, or the threat of it, to take property.",
+    "detail": "Dutch law, for example, draws the line this way and punishes robbery by a group more severely.",
+    "source": "https://en.wikipedia.org/wiki/Theft",
+    "cards": [
+     {
+      "front": "What turns a theft into a robbery?",
+      "back": "Violence or the threat of it"
+     }
+    ]
+   },
+   {
+    "id": "theft/electricity",
+    "title": "Taking electricity",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "In England and Wales, taking electricity without authorization is treated as a separate offense because electricity falls outside the Theft Act’s definition of property.",
+    "detail": "The separate offense is called abstracting electricity.",
+    "source": "https://en.wikipedia.org/wiki/Theft",
+    "cards": [
+     {
+      "front": "In England, why is secretly tapping a power line not legally “theft”?",
+      "back": "Electricity doesn’t count as property"
+     }
+    ]
    }
   ]
  },
@@ -293,6 +323,10 @@
      {
       "front": "What name did sensational reporting with oversized headlines acquire in the era of Hearst and Pulitzer?",
       "back": "Yellow journalism"
+     },
+     {
+      "front": "Which two rival newspaper owners are linked with yellow journalism?",
+      "back": "William Randolph Hearst and Joseph Pulitzer"
      }
     ]
    },
@@ -323,6 +357,25 @@
      {
       "front": "Which university opened the first school of journalism in 1908?",
       "back": "The University of Missouri"
+     }
+    ]
+   },
+   {
+    "id": "journalism/government-bulletins",
+    "title": "Early news bulletins",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Governments in Han China and later in the Republic of Venice issued news bulletins intended for officials.",
+    "detail": "Regular news publications aimed at the general public began appearing in the 1600s.",
+    "source": "https://en.wikipedia.org/wiki/Journalism",
+    "cards": [
+     {
+      "front": "In what century did regular news publications for the public begin to appear?",
+      "back": "The 1600s"
+     },
+     {
+      "front": "Long before newspapers, Han China issued news bulletins for what readers?",
+      "back": "Government officials"
      }
     ]
    }
@@ -360,6 +413,40 @@
       "back": "An advance"
      }
     ]
+   },
+   {
+    "id": "publishing/self-publishing",
+    "title": "Self-publishing",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In self-publishing, the author keeps the rights to the book and takes responsibility for preparing, publishing and distributing it.",
+    "detail": "The author can still hire an editor or cover designer.",
+    "source": "https://en.wikipedia.org/wiki/Publishing",
+    "cards": [
+     {
+      "front": "What is it called when an author publishes a book without a publishing company?",
+      "back": "Self-publishing"
+     }
+    ]
+   },
+   {
+    "id": "publishing/print-on-demand",
+    "title": "Print on demand",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Print on demand makes books as they are needed and can reduce shipping by printing them near the customer.",
+    "detail": "Digital printing lets self-publishing authors produce small print runs.",
+    "source": "https://en.wikipedia.org/wiki/Publishing",
+    "cards": [
+     {
+      "front": "What system prints a book only after someone orders it?",
+      "back": "Print on demand"
+     },
+     {
+      "front": "What kind of printing makes very small print runs affordable?",
+      "back": "Digital printing"
+     }
+    ]
    }
   ]
  },
@@ -376,8 +463,12 @@
     "source": "https://en.wikipedia.org/wiki/Sculpture",
     "cards": [
      {
-      "front": "Who sculpted the Gates of Paradise for the Florence Baptistry?",
+      "front": "Who sculpted the doors known as the Gates of Paradise?",
       "back": "Lorenzo Ghiberti"
+     },
+     {
+      "front": "For which Italian city’s baptistry did Ghiberti make the golden doors called the Gates of Paradise?",
+      "back": "Florence"
      }
     ]
    },
@@ -412,6 +503,25 @@
      {
       "front": "Who created the Bird in Space series of sculptures?",
       "back": "Constantin Brâncuși"
+     }
+    ]
+   },
+   {
+    "id": "sculpture/relief-and-round",
+    "title": "Relief and freestanding sculpture",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In relief sculpture, figures remain attached to a background, while sculpture in the round stands free except for a possible attachment at the base.",
+    "detail": "Relief is often used for storytelling scenes that would be difficult to make as freestanding groups of figures.",
+    "source": "https://en.wikipedia.org/wiki/Sculpture",
+    "cards": [
+     {
+      "front": "What kind of sculpture has figures that remain attached to a background?",
+      "back": "Relief sculpture"
+     },
+     {
+      "front": "A statue you can walk all the way around is called sculpture in the what?",
+      "back": "In the round"
      }
     ]
    }
@@ -464,8 +574,31 @@
     "source": "https://en.wikipedia.org/wiki/Telecommunications",
     "cards": [
      {
-      "front": "How did Paul Julius Reuter send stock prices between Aachen and Brussels before the telegraph link was complete?",
+      "front": "With a gap in the telegraph line, how did Paul Julius Reuter send stock prices in 1849?",
       "back": "By homing pigeon"
+     },
+     {
+      "front": "Which news agency’s founder once sent stock prices by pigeon?",
+      "back": "Reuters"
+     }
+    ]
+   },
+   {
+    "id": "telecommunications/fiber-capacity",
+    "title": "Fiber-optic capacity",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The fiber-optic cable TAT-8, which went into service in 1988, could carry ten times as many phone calls as the last copper cable laid before it.",
+    "detail": "Optical fibers are physically smaller than competing transmission media.",
+    "source": "https://en.wikipedia.org/wiki/Telecommunications",
+    "cards": [
+     {
+      "front": "What replaced copper in undersea phone cables in the 1980s?",
+      "back": "Optical fiber"
+     },
+     {
+      "front": "About how many times more calls could an early fiber-optic sea cable carry than a copper one?",
+      "back": "Ten times"
      }
     ]
    }
@@ -501,6 +634,10 @@
      {
       "front": "What powers the signal on a wired telephone that needs no external electricity?",
       "back": "The speaker’s voice"
+     },
+     {
+      "front": "What kind of phone still works on a ship that has lost all power?",
+      "back": "A sound-powered phone"
      }
     ]
    },
@@ -520,6 +657,21 @@
      {
       "front": "What does VoIP stand for in internet calling?",
       "back": "Voice over Internet Protocol"
+     }
+    ]
+   },
+   {
+    "id": "telephone/early-switchboards",
+    "title": "Early switchboards",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Manually operated switchboards took over from direct links between pairs of early telephone subscribers because those links worked for only a handful of customers.",
+    "detail": "Connecting the local exchanges eventually produced a worldwide automated telephone network.",
+    "source": "https://en.wikipedia.org/wiki/Telephone",
+    "cards": [
+     {
+      "front": "What did early telephone operators do at a switchboard?",
+      "back": "Connect callers to one another"
      }
     ]
    }
@@ -559,6 +711,10 @@
      {
       "front": "What watch brand ran the first official paid U.S. television commercial in 1941?",
       "back": "Bulova"
+     },
+     {
+      "front": "Which sport was about to be televised when the first official paid U.S. TV commercial aired?",
+      "back": "Baseball"
      }
     ]
    },
@@ -574,6 +730,25 @@
      {
       "front": "What audience ratings are used to set U.S. television advertising rates?",
       "back": "Nielsen ratings"
+     }
+    ]
+   },
+   {
+    "id": "television/crt-to-flat-screen",
+    "title": "From tubes to flat screens",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Bulky cathode-ray tubes gave way to smaller, more energy-efficient flat-panel TV displays such as LCDs.",
+    "detail": "The transition began with computer monitors in the late 1990s.",
+    "source": "https://en.wikipedia.org/wiki/Television",
+    "cards": [
+     {
+      "front": "What does CRT stand for in older television displays?",
+      "back": "Cathode-ray tube"
+     },
+     {
+      "front": "What two practical advantages did flat-panel TV displays have over CRTs?",
+      "back": "Smaller size and lower energy use"
      }
     ]
    }

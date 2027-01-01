@@ -460,8 +460,31 @@
     "source": "https://en.wikipedia.org/wiki/Globalization",
     "cards": [
      {
-      "front": "Which organization’s meeting drew major anti-globalization protests in Seattle in 1999?",
+      "front": "The 1999 protests against globalization in Seattle targeted which organization?",
       "back": "The World Trade Organization"
+     },
+     {
+      "front": "In which U.S. city did huge protests disrupt a 1999 World Trade Organization meeting?",
+      "back": "Seattle"
+     }
+    ]
+   },
+   {
+    "id": "globalization/steam-transport",
+    "title": "Steamships and railroads",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In the 1800s, steamships made international transport cheaper, while railroads cut the cost of moving goods inland.",
+    "detail": "The article dates this shift in transportation to the second quarter of the century.",
+    "source": "https://en.wikipedia.org/wiki/Globalization",
+    "cards": [
+     {
+      "front": "What kind of ship brought down the cost of international shipping in the 1800s?",
+      "back": "Steamships"
+     },
+     {
+      "front": "What made moving goods across land much cheaper in the 1800s?",
+      "back": "Railroads"
      }
     ]
    }

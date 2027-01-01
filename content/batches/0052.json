@@ -214,6 +214,29 @@
      {
       "front": "What form of oxygen found in smog can damage lung tissue?",
       "back": "Ozone"
+     },
+     {
+      "front": "Exhaust from what source can contribute to ground-level ozone?",
+      "back": "Vehicles"
+     }
+    ]
+   },
+   {
+    "id": "oxygen/in-air",
+    "title": "Oxygen in the air",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "About one-fifth of Earth’s atmosphere is oxygen gas, whose molecules each contain two oxygen atoms.",
+    "detail": "At ordinary temperature and pressure, the gas has no color or smell.",
+    "source": "https://en.wikipedia.org/wiki/Oxygen",
+    "cards": [
+     {
+      "front": "Roughly what fraction of Earth’s atmosphere is oxygen?",
+      "back": "About one-fifth"
+     },
+     {
+      "front": "How many atoms are in a molecule of ordinary oxygen gas?",
+      "back": "Two"
      }
     ]
    }
@@ -253,6 +276,10 @@
      {
       "front": "Which physicist used X-rays to show that nuclear charge explains the periodic table's order?",
       "back": "Henry Moseley"
+     },
+     {
+      "front": "Elements in the periodic table are ordered by what, not by their weight?",
+      "back": "The charge of the nucleus (number of protons)"
      }
     ]
    },
@@ -268,6 +295,25 @@
      {
       "front": "Which element was the first discovered by making it artificially?",
       "back": "Technetium"
+     }
+    ]
+   },
+   {
+    "id": "periodic-table/metallic-trend",
+    "title": "Where the metals are",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Elements tend to become more metallic as you go down a column or from right to left across a row of the periodic table.",
+    "detail": "The strongest nonmetallic character is toward the upper right.",
+    "source": "https://en.wikipedia.org/wiki/Periodic_table",
+    "cards": [
+     {
+      "front": "On which side of the periodic table are most metals, left or right?",
+      "back": "Left"
+     },
+     {
+      "front": "In which corner of the periodic table are the strongest nonmetals?",
+      "back": "The upper right"
      }
     ]
    }
@@ -301,7 +347,7 @@
     "source": "https://en.wikipedia.org/wiki/Physical_chemistry",
     "cards": [
      {
-      "front": "Which scientist laid foundations for chemical thermodynamics in the 1876 paper On the Equilibrium of Heterogeneous Substances?",
+      "front": "Which American scientist laid the foundations of chemical thermodynamics in 1876?",
       "back": "Josiah Willard Gibbs"
      }
     ]
@@ -322,6 +368,25 @@
      {
       "front": "When an engineer asks whether a reaction can proceed on its own, which field answers that question?",
       "back": "Chemical thermodynamics"
+     }
+    ]
+   },
+   {
+    "id": "physical-chemistry/spectroscopy",
+    "title": "Spectroscopy",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Spectroscopy studies how matter interacts with electromagnetic radiation, including how compounds absorb or emit light.",
+    "detail": "Quantum chemistry helps explain these interactions and can also predict the shapes and strengths of chemical bonds.",
+    "source": "https://en.wikipedia.org/wiki/Physical_chemistry",
+    "cards": [
+     {
+      "front": "What technique studies the light a chemical compound absorbs or emits?",
+      "back": "Spectroscopy"
+     },
+     {
+      "front": "What does a spectroscope reveal a substance by?",
+      "back": "The light it absorbs or gives off"
      }
     ]
    }
@@ -374,8 +439,27 @@
     "source": "https://en.wikipedia.org/wiki/Constitution",
     "cards": [
      {
-      "front": "What British law ended Westminster's power to amend Canada's constitution?",
-      "back": "The Canada Act 1982"
+      "front": "Until 1982, which country’s parliament had to approve changes to Canada’s constitution?",
+      "back": "The United Kingdom"
+     },
+     {
+      "front": "Which rights document was added to Canada’s constitution in 1982?",
+      "back": "The Canadian Charter of Rights and Freedoms"
+     }
+    ]
+   },
+   {
+    "id": "constitution/constitutional-courts",
+    "title": "Constitutional courts",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Germany has a dedicated constitutional court to review whether government acts violate the constitution, while Ireland gives that role to its ordinary courts.",
+    "detail": "Constitutional review can invalidate actions by the executive as well as laws passed by the legislature.",
+    "source": "https://en.wikipedia.org/wiki/Constitution",
+    "cards": [
+     {
+      "front": "Some countries, such as Germany, have a special court just to judge what?",
+      "back": "Whether government acts violate the constitution"
      }
     ]
    }
@@ -430,6 +514,29 @@
      {
       "front": "Which English king sent traveling judges to try criminal cases using precedent?",
       "back": "Henry II"
+     },
+     {
+      "front": "What legal tradition did Henry II’s traveling judges help develop by deciding cases using precedents?",
+      "back": "English common law"
+     }
+    ]
+   },
+   {
+    "id": "crime/strict-liability",
+    "title": "Strict liability",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "For a strict liability crime, prosecutors must prove the prohibited act occurred but need no proof of a guilty state of mind for at least one element of the offense.",
+    "detail": "The traditional Latin terms are actus reus for the criminal act and mens rea for the guilty state of mind.",
+    "source": "https://en.wikipedia.org/wiki/Crime",
+    "cards": [
+     {
+      "front": "What is a crime called if you can be guilty without having meant to do wrong?",
+      "back": "A strict liability offense"
+     },
+     {
+      "front": "The legal term mens rea refers to what?",
+      "back": "A guilty state of mind"
      }
     ]
    }
@@ -484,6 +591,25 @@
      {
       "front": "What term describes a killing carried out by state actors outside any judicial proceedings?",
       "back": "Extrajudicial killing"
+     }
+    ]
+   },
+   {
+    "id": "homicide/justifiable-homicide",
+    "title": "Justifiable homicide",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Homicide can be lawful, as when a combatant kills lawfully on a battlefield or when someone uses legally justified deadly force in self-defense.",
+    "detail": "The right of self-defense often extends to defending another person.",
+    "source": "https://en.wikipedia.org/wiki/Homicide",
+    "cards": [
+     {
+      "front": "What legal term describes a killing that the circumstances make lawful?",
+      "back": "Justifiable homicide"
+     },
+     {
+      "front": "What can make it lawful for a civilian to kill someone?",
+      "back": "Self-defense"
      }
     ]
    }
@@ -641,8 +767,12 @@
     "source": "https://en.wikipedia.org/wiki/Property",
     "cards": [
      {
-      "front": "What kind of property rights can entitle someone to extract minerals from land they do not own?",
-      "back": "Mineral rights"
+      "front": "You own your land, but a company may drill for oil under it. What does the company own?",
+      "back": "The mineral rights"
+     },
+     {
+      "front": "In crowded cities, owners can sell the right to build in the space above a building. What is it called?",
+      "back": "Air rights"
      }
     ]
    },
@@ -658,6 +788,25 @@
      {
       "front": "What is the term for the body of works that anyone can use once their copyrights expire?",
       "back": "The public domain"
+     }
+    ]
+   },
+   {
+    "id": "property/real-and-personal",
+    "title": "Real and personal property",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In common law, real property covers land and permanent improvements to it, while personal property covers movable possessions.",
+    "detail": "Owning land includes rights to its use, and an owner can grant rights to others through leases or licenses.",
+    "source": "https://en.wikipedia.org/wiki/Property",
+    "cards": [
+     {
+      "front": "What kind of property includes a lot and the building permanently attached to it?",
+      "back": "Real property"
+     },
+     {
+      "front": "How does common law classify movable possessions such as furniture?",
+      "back": "Personal property"
      }
     ]
    }

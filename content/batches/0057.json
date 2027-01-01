@@ -525,7 +525,7 @@
     "source": "https://en.wikipedia.org/wiki/Anarchism",
     "cards": [
      {
-      "front": "Which political philosopher first used “anarchist” as a positive label for himself?",
+      "front": "Who was the first philosopher to proudly call himself an anarchist?",
       "back": "Pierre-Joseph Proudhon"
      }
     ]
@@ -546,6 +546,21 @@
      {
       "front": "How did anarchist-inspired workers and peasants reorganize farmland in parts of Spain in 1936?",
       "back": "They collectivized it"
+     }
+    ]
+   },
+   {
+    "id": "anarchism/anarcho-syndicalism",
+    "title": "Anarcho-syndicalism",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Anarcho-syndicalism looks to labor unions as a means of building a society democratically run by workers.",
+    "detail": "Argentina was a stronghold of this movement in Latin America.",
+    "source": "https://en.wikipedia.org/wiki/Anarchism",
+    "cards": [
+     {
+      "front": "Anarcho-syndicalists hoped to build a worker-run society through what organizations?",
+      "back": "Labor unions"
      }
     ]
    }
@@ -581,6 +596,10 @@
      {
       "front": "What is the gradual erosion of democracy under an elected government called?",
       "back": "Democratic backsliding"
+     },
+     {
+      "front": "What can an elected executive weaken to extend their own power during democratic backsliding?",
+      "back": "Checks on their authority"
      }
     ]
    },
@@ -596,6 +615,29 @@
      {
       "front": "What term describes a form of authoritarian rule that seeks near-total control of public and private life?",
       "back": "Totalitarianism"
+     },
+     {
+      "front": "What sets a totalitarian state apart from other dictatorships?",
+      "back": "It tries to control private life too"
+     }
+    ]
+   },
+   {
+    "id": "authoritarianism/military-party-rule",
+    "title": "Military and party rule",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A military junta concentrates power in a group of officers, while a single-party dictatorship bases its authority on one political party.",
+    "detail": "Authoritarian rule can also center on a single individual.",
+    "source": "https://en.wikipedia.org/wiki/Authoritarianism",
+    "cards": [
+     {
+      "front": "What term describes a government controlled by a group of military officers?",
+      "back": "A military junta"
+     },
+     {
+      "front": "What is a dictatorship called when only one political party may rule?",
+      "back": "A single-party state"
      }
     ]
    }

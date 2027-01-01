@@ -376,8 +376,42 @@
     "source": "https://en.wikipedia.org/wiki/Volume",
     "cards": [
      {
-      "front": "What kind of rate is measured when water flows through a pipe at a given number of gallons per minute?",
-      "back": "Volumetric flow rate"
+      "front": "What do “gallons per minute” measure?",
+      "back": "Flow rate"
+     }
+    ]
+   },
+   {
+    "id": "volume/capacity",
+    "title": "Capacity and contents",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A container’s capacity is the maximum amount it can hold, while its contents may occupy less than that volume.",
+    "detail": "The amount a tank can hold may also be specified by weight, which can vary with the substance stored.",
+    "source": "https://en.wikipedia.org/wiki/Volume",
+    "cards": [
+     {
+      "front": "A half-full gallon jug holds half a gallon. What is the full gallon called?",
+      "back": "Its capacity"
+     }
+    ]
+   },
+   {
+    "id": "volume/lab-measurement",
+    "title": "Measuring liquids in labs",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Laboratories use instruments such as graduated cylinders and pipettes to measure liquid volumes more precisely than kitchen measures can.",
+    "detail": "Even much larger calibrated containers exist, including tanks for storing petroleum.",
+    "source": "https://en.wikipedia.org/wiki/Volume",
+    "cards": [
+     {
+      "front": "What tall, marked glass tube do chemists use to measure liquids?",
+      "back": "A graduated cylinder"
+     },
+     {
+      "front": "What slim lab tool draws up and releases exact amounts of liquid?",
+      "back": "A pipette"
      }
     ]
    }

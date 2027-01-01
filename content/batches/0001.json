@@ -218,6 +218,21 @@
       "back": "Payment history"
      }
     ]
+   },
+   {
+    "id": "credit-score/fico-score-range",
+    "title": "FICO score range",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "General-purpose FICO scores range from 300 to 850, while industry-specific FICO scores range from 250 to 900.",
+    "detail": "FICO makes versions tailored to markets such as auto lending and credit card lending.",
+    "source": "https://en.wikipedia.org/wiki/Credit_score",
+    "cards": [
+     {
+      "front": "What are the lowest and highest possible scores on a standard FICO credit score?",
+      "back": "300 and 850"
+     }
+    ]
    }
   ]
  },
