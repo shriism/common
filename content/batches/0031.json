@@ -1,0 +1,943 @@
+[
+ {
+  "topic": "Shia Islam",
+  "facts": [
+   {
+    "id": "shia-islam/twelve-imams",
+    "title": "Twelve Imams",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Twelver Shia Muslims believe in a line of twelve divinely appointed Imams.",
+    "detail": "Twelvers form the largest branch of Shia Islam and make up most of Iran's population.",
+    "source": "https://en.wikipedia.org/wiki/Shia_Islam",
+    "cards": [
+     {
+      "front": "How many divinely appointed Imams do Twelver Shia Muslims recognize?",
+      "back": "Twelve"
+     }
+    ]
+   },
+   {
+    "id": "shia-islam/ashura",
+    "title": "Ashura",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "On Ashura, Shia Muslims mourn the killing of Husayn, Muhammad's grandson, at Karbala.",
+    "detail": "His shrine in Karbala, Iraq, is one of the most revered Shia holy sites.",
+    "source": "https://en.wikipedia.org/wiki/Shia_Islam",
+    "cards": [
+     {
+      "front": "Whose death do Shia Muslims mourn on Ashura?",
+      "back": "Husayn, Muhammad's grandson"
+     },
+     {
+      "front": "Where was Husayn killed in the battle commemorated on Ashura?",
+      "back": "Karbala"
+     }
+    ]
+   },
+   {
+    "id": "shia-islam/four-books",
+    "title": "Four Books",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Four Books are major Shia hadith collections that include reports attributed to the Twelve Imams and to Muhammad.",
+    "detail": "Al-Kafi is one of the four collections, which were compiled in the 10th and 11th centuries.",
+    "source": "https://en.wikipedia.org/wiki/Shia_Islam",
+    "cards": [
+     {
+      "front": "What kind of texts are collected in the Shia Four Books?",
+      "back": "Hadith"
+     },
+     {
+      "front": "Besides Muhammad, whose teachings do the Shia Four Books preserve?",
+      "back": "The Twelve Imams"
+     }
+    ]
+   },
+   {
+    "id": "shia-islam/combined-prayers",
+    "title": "Combined prayers",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Shia Muslims may perform the midday and afternoon prayers together and combine the sunset and night prayers.",
+    "detail": "The morning prayer is separate, so the five daily prayers can be performed on three occasions.",
+    "source": "https://en.wikipedia.org/wiki/Shia_Islam",
+    "cards": [
+     {
+      "front": "Which daily prayer may Shia Muslims combine with the midday prayer?",
+      "back": "The afternoon prayer"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sunni Islam",
+  "facts": [
+   {
+    "id": "sunni-islam/tawhid",
+    "title": "Oneness of God",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Tawhid, the belief that God is one and has no partners, is central to the Sunni creed.",
+    "detail": "In Sunni teaching, God created everything and has no beginning or end.",
+    "source": "https://en.wikipedia.org/wiki/Sunni_Islam",
+    "cards": [
+     {
+      "front": "What does tawhid mean in the Sunni creed?",
+      "back": "The oneness of God"
+     },
+     {
+      "front": "What term describes the Islamic belief that God is one and has no partners?",
+      "back": "Tawhid"
+     }
+    ]
+   },
+   {
+    "id": "sunni-islam/rashidun",
+    "title": "Rightly guided caliphs",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sunni Muslims honor Abu Bakr, Umar, Uthman, and Ali as the four rightly guided caliphs, known as the Rashidun.",
+    "detail": "The title recognizes their special standing in Sunni tradition.",
+    "source": "https://en.wikipedia.org/wiki/Sunni_Islam",
+    "cards": [
+     {
+      "front": "What collective name do Sunni Muslims give the first four caliphs?",
+      "back": "The Rashidun, or rightly guided caliphs"
+     },
+     {
+      "front": "Who was the fourth of the four rightly guided caliphs in Sunni tradition?",
+      "back": "Ali"
+     }
+    ]
+   },
+   {
+    "id": "sunni-islam/six-books",
+    "title": "Six hadith collections",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Of the six hadith collections especially valued in Sunni Islam, those compiled by al-Bukhari and Muslim are regarded as the most authentic.",
+    "detail": "The collections are known individually as Sahih al-Bukhari and Sahih Muslim.",
+    "source": "https://en.wikipedia.org/wiki/Sunni_Islam",
+    "cards": [
+     {
+      "front": "Which two compilers produced the hadith collections Sunni Muslims consider most authentic?",
+      "back": "Al-Bukhari and Muslim"
+     },
+     {
+      "front": "How many collections make up the group of Sunni hadith texts that includes Sahih al-Bukhari and Sahih Muslim?",
+      "back": "Six"
+     }
+    ]
+   },
+   {
+    "id": "sunni-islam/legal-schools",
+    "title": "Schools of law",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Sunni Islam has four traditional schools of religious law called Hanafi, Maliki, Shafi'i, and Hanbali.",
+    "detail": "Sunni scholars draw on the Quran, hadith, and scholarly consensus when making legal judgments.",
+    "source": "https://en.wikipedia.org/wiki/Sunni_Islam",
+    "cards": [
+     {
+      "front": "Name the four traditional schools of Sunni Islamic law.",
+      "back": "Hanafi, Maliki, Shafi'i, and Hanbali"
+     }
+    ]
+   },
+   {
+    "id": "sunni-islam/barelvi-movement",
+    "title": "Barelvi movement",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Barelvi movement is a Sunni tradition rooted in South Asia that follows Hanafi law and embraces Sufi practices such as honoring saints.",
+    "detail": "Barelvi mosques and organizations are found in India, Pakistan, and Bangladesh, as well as in diaspora communities.",
+    "source": "https://en.wikipedia.org/wiki/Sunni_Islam",
+    "cards": [
+     {
+      "front": "Which South Asian Sunni movement follows Hanafi law and embraces Sufi practices such as honoring saints?",
+      "back": "The Barelvi movement"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Chinese folk religion",
+  "facts": [
+   {
+    "id": "chinese-folk-religion/ancestors",
+    "title": "Honoring ancestors",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In Chinese folk religion, families often honor their ancestors at home altars, while extended lineages may gather at ancestral shrines.",
+    "detail": "Members of the Chen lineage gather each year at their ancestral shrine in Chenjiabao, Zhejiang, to honor the dead.",
+    "source": "https://en.wikipedia.org/wiki/Chinese_folk_religion",
+    "cards": [
+     {
+      "front": "In Chinese folk religion, where at home might a family honor its ancestors?",
+      "back": "At a household altar"
+     },
+     {
+      "front": "Where might an extended Chinese lineage gather to honor its shared ancestors?",
+      "back": "At an ancestral shrine"
+     }
+    ]
+   },
+   {
+    "id": "chinese-folk-religion/mazu",
+    "title": "Goddess of the sea",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Worshippers in Chinese folk religion honor Mazu as a goddess of the sea, especially along China's eastern coast and in Taiwan.",
+    "detail": "Her ancestral temple on Meizhou Island in Fujian draws pilgrims from China and overseas.",
+    "source": "https://en.wikipedia.org/wiki/Chinese_folk_religion",
+    "cards": [
+     {
+      "front": "Which goddess of the sea is widely worshipped along China's eastern coast and in Taiwan?",
+      "back": "Mazu"
+     },
+     {
+      "front": "What is Mazu the goddess of in Chinese folk religion?",
+      "back": "The sea"
+     }
+    ]
+   },
+   {
+    "id": "chinese-folk-religion/temple-fairs",
+    "title": "Temple festivals",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In Chinese folk religion, temple festivals called miaohui may mark the Chinese New Year or the birthday of the temple's deity.",
+    "detail": "In some processions, worshippers carry images of gods through the streets. Festivals can also feature lion dancers and musicians.",
+    "source": "https://en.wikipedia.org/wiki/Chinese_folk_religion",
+    "cards": [
+     {
+      "front": "What are Chinese folk religion's public temple festivals called?",
+      "back": "Miaohui"
+     },
+     {
+      "front": "Besides Chinese New Year, what occasion involving a temple's deity might a miaohui mark?",
+      "back": "The deity's birthday"
+     }
+    ]
+   },
+   {
+    "id": "chinese-folk-religion/morality-books",
+    "title": "Morality books",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Some Chinese folk religious traditions use morality books and ledgers that spell out which deeds earn merit or count against a person.",
+    "detail": "Helping to run a community temple is one way worshippers may earn merit.",
+    "source": "https://en.wikipedia.org/wiki/Chinese_folk_religion",
+    "cards": [
+     {
+      "front": "What sort of books spell out which deeds earn merit or count against you in some Chinese folk traditions?",
+      "back": "Morality books"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Shinto",
+  "facts": [
+   {
+    "id": "shinto/kami",
+    "title": "Kami",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Shinto practitioners, found mainly in Japan, venerate kami, sacred beings they believe can inhabit places and forces in nature.",
+    "detail": "The sun kami Amaterasu appears in Japanese accounts of the origins of the kami.",
+    "source": "https://en.wikipedia.org/wiki/Shinto",
+    "cards": [
+     {
+      "front": "What are the sacred beings worshipped in Shinto called?",
+      "back": "Kami"
+     },
+     {
+      "front": "In which country is the worship of kami in Shinto most widespread?",
+      "back": "Japan"
+     }
+    ]
+   },
+   {
+    "id": "shinto/torii",
+    "title": "Shrine gateways",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A torii is a two-post gateway that marks the entrance to a Shinto shrine.",
+    "detail": "Passing under it is often regarded as an act of purification.",
+    "source": "https://en.wikipedia.org/wiki/Shinto",
+    "cards": [
+     {
+      "front": "What is the two-post gateway at a Shinto shrine called?",
+      "back": "A torii"
+     },
+     {
+      "front": "What does a torii mark at a Shinto shrine?",
+      "back": "The entrance to the shrine"
+     }
+    ]
+   },
+   {
+    "id": "shinto/purification",
+    "title": "Ritual washing",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "At Shinto shrines, worshippers may use water to purify themselves before worship.",
+    "detail": "A priest can also perform purification by waving a wand fitted with white paper streamers.",
+    "source": "https://en.wikipedia.org/wiki/Shinto",
+    "cards": [
+     {
+      "front": "Why might visitors wash with water before worship at a Shinto shrine?",
+      "back": "For ritual purification"
+     }
+    ]
+   },
+   {
+    "id": "shinto/hatsumode",
+    "title": "First shrine visit",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hatsumode is the customary first visit to a shrine at the Japanese New Year.",
+    "detail": "At the shrine, visitors may buy amulets for good fortune in the coming year.",
+    "source": "https://en.wikipedia.org/wiki/Shinto",
+    "cards": [
+     {
+      "front": "What does hatsumode refer to at the Japanese New Year?",
+      "back": "The year's first shrine visit"
+     }
+    ]
+   },
+   {
+    "id": "shinto/early-chronicles",
+    "title": "Early chronicles",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Two eighth-century Japanese chronicles, the Kojiki and Nihon Shoki, record early accounts of how Japan and the kami came to be.",
+    "detail": "Japan's rulers commissioned the chronicles, and the accounts differ in some details.",
+    "source": "https://en.wikipedia.org/wiki/Shinto",
+    "cards": [
+     {
+      "front": "Which two early Japanese chronicles tell how Japan and the kami came to be?",
+      "back": "The Kojiki and Nihon Shoki"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Taoism",
+  "facts": [
+   {
+    "id": "taoism/the-way",
+    "title": "The Way",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Taoism teaches that people can live in harmony with the Tao, the underlying way in which nature and reality unfold.",
+    "detail": "Taoism arose in China and remains a major religious tradition in Taiwan.",
+    "source": "https://en.wikipedia.org/wiki/Taoism",
+    "cards": [
+     {
+      "front": "What underlying way of nature does Taoism teach people to live in harmony with?",
+      "back": "The Tao"
+     },
+     {
+      "front": "In Taoist thought, what does the Tao describe?",
+      "back": "The underlying way reality unfolds"
+     }
+    ]
+   },
+   {
+    "id": "taoism/wu-wei",
+    "title": "Acting without forcing",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In Taoist teaching, wu wei means acting in a way that lets events unfold naturally without forcing an outcome.",
+    "detail": "Early Taoist texts liken it to water, which yields and flows around obstacles.",
+    "source": "https://en.wikipedia.org/wiki/Taoism",
+    "cards": [
+     {
+      "front": "What Taoist principle is illustrated by water flowing around an obstacle?",
+      "back": "Wu wei"
+     },
+     {
+      "front": "How does someone practicing wu wei approach a situation?",
+      "back": "They act without forcing the outcome"
+     }
+    ]
+   },
+   {
+    "id": "taoism/tao-te-ching",
+    "title": "Tao Te Ching",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Tao Te Ching is a foundational Taoist text traditionally attributed to Laozi.",
+    "detail": "The text is a collection of short sayings, and scholars debate who wrote it.",
+    "source": "https://en.wikipedia.org/wiki/Taoism",
+    "cards": [
+     {
+      "front": "Which foundational Taoist text is traditionally attributed to Laozi?",
+      "back": "Tao Te Ching"
+     },
+     {
+      "front": "To whom is the Tao Te Ching traditionally attributed?",
+      "back": "Laozi"
+     }
+    ]
+   },
+   {
+    "id": "taoism/health-practices",
+    "title": "Practices for longevity",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Some Taoists practice qigong and internal martial arts such as tai chi to cultivate health and longevity.",
+    "detail": "Both practices have spread around the world, including through Chinese emigration.",
+    "source": "https://en.wikipedia.org/wiki/Taoism",
+    "cards": [
+     {
+      "front": "What physical benefits do some Taoists seek through qigong and tai chi?",
+      "back": "Health and longevity"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Hinduism",
+  "facts": [
+   {
+    "id": "hinduism/moksha",
+    "title": "Liberation from rebirth",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Many Hindus understand moksha as liberation from samsara, the cycle of death and rebirth.",
+    "detail": "Many Hindu teachings link this cycle to karma, the consequences of actions and intentions.",
+    "source": "https://en.wikipedia.org/wiki/Hinduism",
+    "cards": [
+     {
+      "front": "What is liberation from the cycle of death and rebirth called in Hinduism?",
+      "back": "Moksha"
+     },
+     {
+      "front": "In Hindu teachings, what does attaining moksha free a person from?",
+      "back": "The cycle of death and rebirth"
+     }
+    ]
+   },
+   {
+    "id": "hinduism/gita",
+    "title": "Bhagavad Gita",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Bhagavad Gita, a widely known Hindu scripture, is part of the epic Mahabharata.",
+    "detail": "It is among the Hindu texts that discuss yoga as a spiritual discipline.",
+    "source": "https://en.wikipedia.org/wiki/Hinduism",
+    "cards": [
+     {
+      "front": "Which Hindu epic contains the Bhagavad Gita?",
+      "back": "The Mahabharata"
+     },
+     {
+      "front": "Which widely read Hindu scripture appears within the Mahabharata?",
+      "back": "The Bhagavad Gita"
+     }
+    ]
+   },
+   {
+    "id": "hinduism/bhakti",
+    "title": "Devotion",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bhakti is loving devotion to a deity and is one of the Hindu paths to liberation.",
+    "detail": "Vaishnavism centers on devotion to Vishnu and his avatars, including Krishna and Rama.",
+    "source": "https://en.wikipedia.org/wiki/Hinduism",
+    "cards": [
+     {
+      "front": "What does bhakti mean in Hindu worship?",
+      "back": "Loving devotion to a deity"
+     },
+     {
+      "front": "What spiritual goal can Hindus pursue through the path of bhakti?",
+      "back": "Liberation, or moksha"
+     }
+    ]
+   },
+   {
+    "id": "hinduism/diwali-holi",
+    "title": "Diwali and Holi",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Two widely observed Hindu festivals fall at different lunar phases, with Diwali at the new moon and Holi at the full moon.",
+    "detail": "Communities can celebrate the same festival with different stories and local traditions.",
+    "source": "https://en.wikipedia.org/wiki/Hinduism",
+    "cards": [
+     {
+      "front": "What lunar phase marks Diwali in the Hindu calendar?",
+      "back": "The new moon"
+     },
+     {
+      "front": "What lunar phase marks Holi in the Hindu calendar?",
+      "back": "The full moon"
+     }
+    ]
+   },
+   {
+    "id": "hinduism/india-and-bali",
+    "title": "India and Bali",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Most Hindus live in India, and Hinduism also has a strong presence on the Indonesian island of Bali.",
+    "detail": "There are also large Hindu populations in Nepal and Bangladesh.",
+    "source": "https://en.wikipedia.org/wiki/Hinduism",
+    "cards": [
+     {
+      "front": "Which country is home to most of the world's Hindus?",
+      "back": "India"
+     },
+     {
+      "front": "Which Indonesian island is especially associated with Hinduism?",
+      "back": "Bali"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Jainism",
+  "facts": [
+   {
+    "id": "jainism/ahimsa",
+    "title": "Nonviolence",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Jains practice ahimsa, or nonviolence toward living beings, and this principle shapes the Jain tradition of vegetarianism.",
+    "detail": "Some Jains avoid root vegetables because harvesting them can harm tiny organisms.",
+    "source": "https://en.wikipedia.org/wiki/Jainism",
+    "cards": [
+     {
+      "front": "What Jain principle is behind the tradition of vegetarianism?",
+      "back": "Ahimsa, or nonviolence"
+     },
+     {
+      "front": "In Jain teaching, who or what is protected by ahimsa?",
+      "back": "All living beings"
+     }
+    ]
+   },
+   {
+    "id": "jainism/mahavira",
+    "title": "Mahavira",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Jains revere Mahavira as the 24th and final tirthankara, or spiritual teacher, of the present cosmic cycle.",
+    "detail": "Jains mark his birth at Mahavir Janma Kalyanak, which can include temple visits and processions.",
+    "source": "https://en.wikipedia.org/wiki/Jainism",
+    "cards": [
+     {
+      "front": "Who is the 24th tirthankara in Jain tradition?",
+      "back": "Mahavira"
+     },
+     {
+      "front": "What title do Jains give the series of 24 spiritual teachers that ends with Mahavira?",
+      "back": "Tirthankara"
+     }
+    ]
+   },
+   {
+    "id": "jainism/paryushana",
+    "title": "Paryushana",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "During Paryushana, a major annual Jain festival, many participants fast and pray.",
+    "detail": "In the Svetambara tradition, the observance ends with Samvatsari, a day for seeking and granting forgiveness.",
+    "source": "https://en.wikipedia.org/wiki/Jainism",
+    "cards": [
+     {
+      "front": "Which major Jain festival is a time of fasting and prayer and ends with Samvatsari for Svetambaras?",
+      "back": "Paryushana"
+     }
+    ]
+   },
+   {
+    "id": "jainism/agamas",
+    "title": "Agamas",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Jain scriptures known as Agamas are traditionally traced to the sermons of the tirthankaras.",
+    "detail": "Svetambara Jains believe their monastic tradition preserved much of the original canon. Digambara Jains hold that the original texts were lost.",
+    "source": "https://en.wikipedia.org/wiki/Jainism",
+    "cards": [
+     {
+      "front": "What are the canonical Jain scriptures traditionally called?",
+      "back": "Agamas"
+     },
+     {
+      "front": "Whose sermons are regarded as the source of the Jain Agamas?",
+      "back": "The tirthankaras"
+     }
+    ]
+   },
+   {
+    "id": "jainism/communities",
+    "title": "Communities in India",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Most Jains live in India, with diaspora communities in places including North America and Europe.",
+    "detail": "Temple and library networks were among the institutions Jain communities supported in India.",
+    "source": "https://en.wikipedia.org/wiki/Jainism",
+    "cards": [
+     {
+      "front": "Which country is home to most Jains?",
+      "back": "India"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mahayana",
+  "facts": [
+   {
+    "id": "mahayana/bodhisattva",
+    "title": "Bodhisattva ideal",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Mahayana Buddhism, a bodhisattva aspires to become a buddha for the benefit of all living beings.",
+    "detail": "Taking vows to follow this path is a formal practice in Mahayana traditions.",
+    "source": "https://en.wikipedia.org/wiki/Mahayana",
+    "cards": [
+     {
+      "front": "What does Mahayana Buddhism call someone who seeks buddhahood for the benefit of all living beings?",
+      "back": "A bodhisattva"
+     }
+    ]
+   },
+   {
+    "id": "mahayana/lotus-sutra",
+    "title": "Lotus Sutra",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Lotus Sutra is an influential Mahayana scripture that teaches the use of skillful means, or methods suited to helping people awaken.",
+    "detail": "Mahayana Buddhists have long practiced reciting, studying, and copying sutras.",
+    "source": "https://en.wikipedia.org/wiki/Mahayana",
+    "cards": [
+     {
+      "front": "Which Mahayana sutra named after a flower is known for teaching skillful means?",
+      "back": "The Lotus Sutra"
+     },
+     {
+      "front": "What does the Lotus Sutra mean by skillful means?",
+      "back": "Methods that help people move toward awakening"
+     }
+    ]
+   },
+   {
+    "id": "mahayana/pure-land",
+    "title": "Pure Land devotion",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In East Asian Pure Land Buddhism, devotees often recite Amitabha's name in the belief that it can help them be reborn in his Pure Land.",
+    "detail": "The practice is called nianfo in Chinese and nembutsu in Japanese.",
+    "source": "https://en.wikipedia.org/wiki/Mahayana",
+    "cards": [
+     {
+      "front": "Whose name do East Asian Pure Land Buddhists often recite?",
+      "back": "Amitabha's"
+     },
+     {
+      "front": "What rebirth do East Asian Pure Land Buddhists seek by reciting Amitabha's name?",
+      "back": "Rebirth in his Pure Land"
+     }
+    ]
+   },
+   {
+    "id": "mahayana/east-asia",
+    "title": "East Asian traditions",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mahayana is the predominant branch of Buddhism in China, Korea, and Japan, with traditions including Zen and Pure Land.",
+    "detail": "These traditions also have followers in Vietnam and other parts of Southeast Asia.",
+    "source": "https://en.wikipedia.org/wiki/Mahayana",
+    "cards": [
+     {
+      "front": "Which branch of Buddhism predominates in China, Korea, and Japan?",
+      "back": "Mahayana"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sikhism",
+  "facts": [
+   {
+    "id": "sikhism/ik-onkar",
+    "title": "One Creator",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Sikh expression Ik Onkar affirms belief in one Creator.",
+    "detail": "The phrase opens the Guru Granth Sahib and appears at the beginning of each of its musical sections.",
+    "source": "https://en.wikipedia.org/wiki/Sikhism",
+    "cards": [
+     {
+      "front": "What belief does the Sikh phrase Ik Onkar express?",
+      "back": "There is one Creator"
+     },
+     {
+      "front": "Which Sikh expression affirms the oneness of God?",
+      "back": "Ik Onkar"
+     }
+    ]
+   },
+   {
+    "id": "sikhism/guru-granth-sahib",
+    "title": "The eternal guru",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sikhs regard their central scripture, the Guru Granth Sahib, as their enduring guru after Guru Gobind Singh named it his successor.",
+    "detail": "At a gurdwara, or Sikh place of worship, singing passages from the scripture is a central part of the service.",
+    "source": "https://en.wikipedia.org/wiki/Sikhism",
+    "cards": [
+     {
+      "front": "Which scripture do Sikhs honor as their enduring guru?",
+      "back": "The Guru Granth Sahib"
+     },
+     {
+      "front": "Which Sikh guru named the Guru Granth Sahib as his successor?",
+      "back": "Guru Gobind Singh"
+     }
+    ]
+   },
+   {
+    "id": "sikhism/langar",
+    "title": "Community meal",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Langar is the Sikh practice of serving a free vegetarian meal at a gurdwara to people of any faith.",
+    "detail": "Volunteers run the kitchen, and people sit and eat together.",
+    "source": "https://en.wikipedia.org/wiki/Sikhism",
+    "cards": [
+     {
+      "front": "What is the free community meal at a Sikh gurdwara called?",
+      "back": "Langar"
+     },
+     {
+      "front": "Who is welcome to eat langar at a Sikh gurdwara?",
+      "back": "Anyone, regardless of faith"
+     }
+    ]
+   },
+   {
+    "id": "sikhism/vaisakhi",
+    "title": "Vaisakhi",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "On Vaisakhi in 1699, Guru Gobind Singh initiated the first members of the Khalsa, the community of initiated Sikhs.",
+    "detail": "In the initiation ceremony, sweetened water is stirred with a double-edged sword while prayers are sung.",
+    "source": "https://en.wikipedia.org/wiki/Sikhism",
+    "cards": [
+     {
+      "front": "On which Sikh festival did Guru Gobind Singh initiate the first Khalsa members?",
+      "back": "Vaisakhi"
+     },
+     {
+      "front": "What Sikh community began with initiations led by Guru Gobind Singh on Vaisakhi in 1699?",
+      "back": "The Khalsa"
+     }
+    ]
+   },
+   {
+    "id": "sikhism/punjab-and-diaspora",
+    "title": "Punjab and the diaspora",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Most Sikhs live in India, with a large concentration in Punjab and sizeable communities abroad in Canada and the United Kingdom.",
+    "detail": "British Columbia stands out for its large Sikh population relative to the province as a whole.",
+    "source": "https://en.wikipedia.org/wiki/Sikhism",
+    "cards": [
+     {
+      "front": "In which Indian state is the Sikh population concentrated?",
+      "back": "Punjab"
+     },
+     {
+      "front": "What country is home to most of the world's Sikhs?",
+      "back": "India"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Theravada",
+  "facts": [
+   {
+    "id": "theravada/pali-canon",
+    "title": "Pali Canon",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Theravada Buddhists look to the Pali Canon, also called the Tipitaka, as their main collection of scriptures.",
+    "detail": "It includes teachings of the Buddha, rules for monks and nuns, and systematic analyses of Buddhist teachings.",
+    "source": "https://en.wikipedia.org/wiki/Theravada",
+    "cards": [
+     {
+      "front": "What collection of scriptures is the main authority in Theravada Buddhism?",
+      "back": "The Pali Canon, or Tipitaka"
+     },
+     {
+      "front": "What is the language of the Theravada Tipitaka?",
+      "back": "Pali"
+     }
+    ]
+   },
+   {
+    "id": "theravada/arahant",
+    "title": "Arahants",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Theravada teaching, an arahant is someone who has attained awakening and overcome ignorance and craving.",
+    "detail": "Theravada Buddhists traditionally hold that an arahant cannot fall back from this state.",
+    "source": "https://en.wikipedia.org/wiki/Theravada",
+    "cards": [
+     {
+      "front": "In Theravada Buddhism, what is a person who has attained awakening called?",
+      "back": "An arahant"
+     },
+     {
+      "front": "What mental obstacles has a Theravada arahant overcome?",
+      "back": "Ignorance and craving"
+     }
+    ]
+   },
+   {
+    "id": "theravada/sri-lanka-and-southeast-asia",
+    "title": "Main centers",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Theravada is the predominant form of Buddhism in Sri Lanka and in mainland Southeast Asian countries such as Thailand and Myanmar.",
+    "detail": "Sri Lanka was an early center of Theravada learning and helped preserve its scriptures.",
+    "source": "https://en.wikipedia.org/wiki/Theravada",
+    "cards": [
+     {
+      "front": "Which Buddhist tradition predominates in Sri Lanka, Thailand, and Myanmar?",
+      "back": "Theravada"
+     },
+     {
+      "front": "Which island country south of India is a major center of Theravada Buddhism?",
+      "back": "Sri Lanka"
+     }
+    ]
+   },
+   {
+    "id": "theravada/giving-to-monks",
+    "title": "Giving to monks",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In Theravada communities, lay Buddhists traditionally offer food and other necessities to monks as a way of making merit.",
+    "detail": "In some forest monasteries, monks collect food from nearby villages at dawn and eat before noon.",
+    "source": "https://en.wikipedia.org/wiki/Theravada",
+    "cards": [
+     {
+      "front": "Why do lay Theravada Buddhists traditionally offer food to monks?",
+      "back": "To make merit"
+     },
+     {
+      "front": "What do Theravada monks traditionally collect in their bowls on morning alms rounds?",
+      "back": "Food"
+     }
+    ]
+   },
+   {
+    "id": "theravada/vassa",
+    "title": "Rains retreat",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Vassa is a three-month monastic retreat during the rainy season in Theravada Buddhism.",
+    "detail": "In Thailand and Myanmar, some young men are ordained temporarily during this retreat.",
+    "source": "https://en.wikipedia.org/wiki/Theravada",
+    "cards": [
+     {
+      "front": "What is the Theravada monastic retreat during the rainy season called?",
+      "back": "Vassa"
+     },
+     {
+      "front": "How long does the Theravada retreat called Vassa last?",
+      "back": "Three months"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Vedas",
+  "facts": [
+   {
+    "id": "vedas/rigveda",
+    "title": "Rigveda",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Rigveda is the oldest of the four Vedas and contains about a thousand hymns in Vedic Sanskrit.",
+    "detail": "The hymns are arranged in ten books, with hymns addressed to deities including Agni and Indra.",
+    "source": "https://en.wikipedia.org/wiki/Vedas",
+    "cards": [
+     {
+      "front": "Which of the four Vedas is the oldest?",
+      "back": "The Rigveda"
+     },
+     {
+      "front": "What kind of compositions does the Rigveda collect?",
+      "back": "Hymns"
+     }
+    ]
+   },
+   {
+    "id": "vedas/oral-transmission",
+    "title": "Oral transmission",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Teachers passed the Vedas down orally for centuries, training students to memorize the texts and reproduce their pronunciation.",
+    "detail": "Some methods paired sounds with gestures or taught students to recite passages in more than one order.",
+    "source": "https://en.wikipedia.org/wiki/Vedas",
+    "cards": [
+     {
+      "front": "How were the Vedas passed down for centuries before being written down?",
+      "back": "Through memorization and oral recitation"
+     }
+    ]
+   },
+   {
+    "id": "vedas/samaveda",
+    "title": "Samaveda melodies",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Samaveda sets verses drawn mainly from the Rigveda to melodies used in ritual singing.",
+    "detail": "Its collection includes separate books for the melodies and for the verses.",
+    "source": "https://en.wikipedia.org/wiki/Vedas",
+    "cards": [
+     {
+      "front": "Which Veda sets verses largely drawn from the Rigveda to melodies?",
+      "back": "The Samaveda"
+     }
+    ]
+   },
+   {
+    "id": "vedas/upanishads",
+    "title": "Upanishads",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Upanishads form a later layer of Vedic literature and explore philosophical questions about the self and the nature of reality.",
+    "detail": "Some of the early Upanishads present their ideas as dialogues and have deeply influenced Hindu philosophy.",
+    "source": "https://en.wikipedia.org/wiki/Vedas",
+    "cards": [
+     {
+      "front": "What later Vedic texts explore philosophical questions about the self and reality?",
+      "back": "The Upanishads"
+     }
+    ]
+   }
+  ]
+ }
+]
