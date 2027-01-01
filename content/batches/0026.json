@@ -1,0 +1,813 @@
+[
+ {
+  "topic": "Abraham Lincoln",
+  "facts": [
+   {
+    "id": "abraham-lincoln/civil-war-presidency",
+    "title": "Civil War presidency",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "As the 16th U.S. president, Abraham Lincoln led the Union to victory over the Confederacy in the Civil War.",
+    "detail": "Lincoln took office in 1861, about a month before Confederate forces attacked Fort Sumter.",
+    "source": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+    "cards": [
+     {
+      "front": "Who led the United States as president when the Civil War began?",
+      "back": "Abraham Lincoln"
+     },
+     {
+      "front": "Which side did Lincoln lead in the Civil War?",
+      "back": "The Union"
+     }
+    ]
+   },
+   {
+    "id": "abraham-lincoln/emancipation-proclamation",
+    "title": "Emancipation Proclamation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Lincoln’s Emancipation Proclamation declared enslaved people free in areas still in rebellion against the United States.",
+    "detail": "As Union armies advanced, thousands of people were able to escape slavery.",
+    "source": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+    "cards": [
+     {
+      "front": "What wartime order did Lincoln issue to free enslaved people in areas still in rebellion?",
+      "back": "The Emancipation Proclamation"
+     },
+     {
+      "front": "Which areas did Lincoln’s Emancipation Proclamation apply to?",
+      "back": "Areas still in rebellion against the Union"
+     }
+    ]
+   },
+   {
+    "id": "abraham-lincoln/thirteenth-amendment",
+    "title": "Thirteenth Amendment",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Lincoln pushed Congress to pass the Thirteenth Amendment, which abolished slavery nationwide while allowing involuntary servitude as punishment for a crime.",
+    "detail": "The House rejected the amendment on its first vote. The states ratified it in December 1865, after Lincoln’s death.",
+    "source": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+    "cards": [
+     {
+      "front": "Which constitutional amendment did Lincoln champion to abolish slavery nationwide?",
+      "back": "The Thirteenth Amendment"
+     },
+     {
+      "front": "What exception does the Thirteenth Amendment allow for involuntary servitude?",
+      "back": "Punishment for a crime"
+     }
+    ]
+   },
+   {
+    "id": "abraham-lincoln/gettysburg-address",
+    "title": "Gettysburg Address",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Lincoln used the Gettysburg Address, delivered at the dedication of a soldiers’ cemetery, to reaffirm the nation’s founding commitment to equality.",
+    "detail": "Lincoln called on the living to carry on the work of the soldiers who had died.",
+    "source": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+    "cards": [
+     {
+      "front": "What speech did Lincoln give at the dedication of a Civil War battlefield cemetery in 1863?",
+      "back": "The Gettysburg Address"
+     },
+     {
+      "front": "What founding ideal did Lincoln restate in the Gettysburg Address?",
+      "back": "Human equality"
+     }
+    ]
+   },
+   {
+    "id": "abraham-lincoln/assassination",
+    "title": "Assassination",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "John Wilkes Booth fatally shot Lincoln at Ford’s Theatre in Washington, D.C., in April 1865.",
+    "detail": "The shooting came five days after Robert E. Lee’s surrender at Appomattox. Lincoln was the first U.S. president to be assassinated.",
+    "source": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+    "cards": [
+     {
+      "front": "Who assassinated Abraham Lincoln?",
+      "back": "John Wilkes Booth"
+     },
+     {
+      "front": "At which theater was Lincoln fatally shot?",
+      "back": "Ford’s Theatre"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Adolf Hitler",
+  "facts": [
+   {
+    "id": "adolf-hitler/rise-to-power",
+    "title": "Rise to power",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Adolf Hitler led the Nazi Party and became Germany’s chancellor in 1933, beginning a dictatorship that ended with his death in 1945.",
+    "detail": "President Paul von Hindenburg appointed him after conservative politicians backed the move. The Nazi Party held the largest bloc in parliament, with fewer than half the seats.",
+    "source": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+    "cards": [
+     {
+      "front": "Who led the Nazi Party and became German chancellor in 1933?",
+      "back": "Adolf Hitler"
+     },
+     {
+      "front": "What office did Hindenburg appoint Hitler to in 1933?",
+      "back": "Chancellor of Germany"
+     }
+    ]
+   },
+   {
+    "id": "adolf-hitler/enabling-act",
+    "title": "Enabling Act",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Enabling Act of 1933 gave Hitler’s cabinet the power to make laws without parliament’s consent, helping turn Germany into a dictatorship.",
+    "detail": "The Nazis barred Communist deputies and several Social Democrats from attending the vote.",
+    "source": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+    "cards": [
+     {
+      "front": "Which 1933 law let Hitler’s cabinet make laws without parliament’s consent?",
+      "back": "The Enabling Act"
+     },
+     {
+      "front": "What power did the Enabling Act give Hitler’s cabinet?",
+      "back": "To make laws without parliament’s consent"
+     }
+    ]
+   },
+   {
+    "id": "adolf-hitler/nuremberg-laws",
+    "title": "Nuremberg Laws",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Nuremberg Laws of 1935 stripped German Jews of full citizenship and banned marriages between Jews and people the Nazis classified as having German or related ancestry.",
+    "detail": "The regime also banned sexual relations between the two groups.",
+    "source": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+    "cards": [
+     {
+      "front": "Which 1935 Nazi laws stripped German Jews of full citizenship?",
+      "back": "The Nuremberg Laws"
+     },
+     {
+      "front": "Under the Nuremberg Laws, whom were Jews barred from marrying?",
+      "back": "People classified as having German or related ancestry"
+     }
+    ]
+   },
+   {
+    "id": "adolf-hitler/munich-agreement",
+    "title": "Munich Agreement",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The 1938 Munich Agreement gave Hitler the Sudetenland, a region of Czechoslovakia with a large ethnic German population.",
+    "detail": "The following March, Hitler sent troops into the remaining Czech lands in violation of the agreement.",
+    "source": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+    "cards": [
+     {
+      "front": "Which part of Czechoslovakia did Hitler gain through the Munich Agreement?",
+      "back": "The Sudetenland"
+     },
+     {
+      "front": "Which country lost the Sudetenland under the 1938 Munich Agreement?",
+      "back": "Czechoslovakia"
+     }
+    ]
+   },
+   {
+    "id": "adolf-hitler/holocaust",
+    "title": "Holocaust",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "During the Holocaust, Nazi Germany and its collaborators systematically murdered about six million Jews under Hitler’s rule.",
+    "detail": "The dead made up roughly two-thirds of Europe’s prewar Jewish population. The Nazi regime also murdered hundreds of thousands of Roma.",
+    "source": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+    "cards": [
+     {
+      "front": "About how many Jews were murdered in the Holocaust?",
+      "back": "About six million"
+     },
+     {
+      "front": "What is the name for the Nazi genocide of Europe’s Jews?",
+      "back": "The Holocaust"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Akbar",
+  "facts": [
+   {
+    "id": "akbar/mughal-reign",
+    "title": "Mughal reign",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Akbar was the third Mughal emperor and extended his rule across much of the Indian subcontinent between 1556 and 1605.",
+    "detail": "He succeeded his father, Humayun. Bairam Khan governed as regent while Akbar was still a boy.",
+    "source": "https://en.wikipedia.org/wiki/Akbar",
+    "cards": [
+     {
+      "front": "Which 16th-century ruler was the third Mughal emperor?",
+      "back": "Akbar"
+     }
+    ]
+   },
+   {
+    "id": "akbar/gujarat-ports",
+    "title": "Gujarat’s ports",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Akbar’s conquest of Gujarat gave the Mughal Empire its first access to the sea and brought busy Arabian Sea ports under Mughal rule.",
+    "detail": "Gujarat also produced textiles and brought in substantial revenue for the empire.",
+    "source": "https://en.wikipedia.org/wiki/Akbar",
+    "cards": [
+     {
+      "front": "Which coastal region did Akbar conquer to gain the Mughal Empire’s first access to the sea?",
+      "back": "Gujarat"
+     },
+     {
+      "front": "Which sea did the Mughals gain access to by conquering Gujarat?",
+      "back": "The Arabian Sea"
+     }
+    ]
+   },
+   {
+    "id": "akbar/chittor",
+    "title": "Siege of Chittor",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "After capturing Chittor Fort in 1568, Akbar ordered the killing of its surviving defenders and thousands of civilians.",
+    "detail": "The fort was the capital of Mewar and stood on the shortest route from Agra to Gujarat.",
+    "source": "https://en.wikipedia.org/wiki/Akbar",
+    "cards": [
+     {
+      "front": "At which fort did Akbar order a massacre after a four-month siege in 1567–68?",
+      "back": "Chittor Fort (Chittorgarh)"
+     },
+     {
+      "front": "Who was killed on Akbar’s orders after Chittor Fort fell?",
+      "back": "Surviving defenders and thousands of civilians"
+     }
+    ]
+   },
+   {
+    "id": "akbar/religious-inclusion",
+    "title": "Religious inclusion",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Akbar sought the support of non-Muslim subjects by abolishing a tax on them and appointing non-Muslims to senior government and military positions.",
+    "detail": "Marriage alliances brought Hindu Rajput families into the Mughal nobility, and Rajput generals led Mughal troops on campaign.",
+    "source": "https://en.wikipedia.org/wiki/Akbar",
+    "cards": [
+     {
+      "front": "What religion-based tax did Akbar abolish to win support from his subjects?",
+      "back": "A tax on non-Muslims"
+     },
+     {
+      "front": "How did Akbar include non-Muslims in running his empire?",
+      "back": "He appointed them to senior civilian and military posts."
+     }
+    ]
+   },
+   {
+    "id": "akbar/fatehpur-sikri",
+    "title": "Fatehpur Sikri",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Akbar built Fatehpur Sikri as a new Mughal capital and there hosted religious debates that he opened to people of all faiths and to atheists.",
+    "detail": "He opened the discussion hall to a wider group after the early debates among Muslims became heated.",
+    "source": "https://en.wikipedia.org/wiki/Akbar",
+    "cards": [
+     {
+      "front": "What Mughal capital did Akbar build west of Agra?",
+      "back": "Fatehpur Sikri"
+     },
+     {
+      "front": "Who could take part once Akbar broadened his religious debates at Fatehpur Sikri?",
+      "back": "People of all faiths and atheists"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Catherine the Great",
+  "facts": [
+   {
+    "id": "catherine-the-great/seizing-the-throne",
+    "title": "Seizing the throne",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Catherine the Great ruled Russia as Catherine II after overthrowing her husband, Emperor Peter III, in 1762.",
+    "detail": "Born a German princess, she took power with the backing of imperial guards and ruled for more than three decades.",
+    "source": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+    "cards": [
+     {
+      "front": "Which Russian empress took power in a coup in 1762?",
+      "back": "Catherine the Great (Catherine II)"
+     },
+     {
+      "front": "Whom did Catherine the Great overthrow to take the Russian throne?",
+      "back": "Her husband, Peter III"
+     }
+    ]
+   },
+   {
+    "id": "catherine-the-great/crimea",
+    "title": "Annexation of Crimea",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Catherine the Great annexed the Crimean Khanate in 1783, extending Russian rule along the Black Sea.",
+    "detail": "After a Russian victory over the Ottoman Empire, Crimea became a Russian protectorate before Catherine annexed it outright.",
+    "source": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+    "cards": [
+     {
+      "front": "Which Black Sea peninsula did Catherine the Great annex in 1783?",
+      "back": "Crimea"
+     }
+    ]
+   },
+   {
+    "id": "catherine-the-great/partitions-of-poland",
+    "title": "Partitions of Poland",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1795, Catherine the Great’s Russia joined Prussia and Austria in the final partition of the Polish–Lithuanian Commonwealth, dividing what was left of the state.",
+    "detail": "Poland regained its independence after World War I.",
+    "source": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+    "cards": [
+     {
+      "front": "Which state was broken up in a series of partitions under Catherine the Great?",
+      "back": "The Polish–Lithuanian Commonwealth"
+     },
+     {
+      "front": "Which two powers shared the final partition of Poland with Catherine’s Russia?",
+      "back": "Prussia and Austria"
+     }
+    ]
+   },
+   {
+    "id": "catherine-the-great/pugachev-rebellion",
+    "title": "Pugachev’s Rebellion",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Harsher treatment by landowners helped drive Russian serfs to join Pugachev’s Rebellion against Catherine the Great.",
+    "detail": "Crop failures and disease added to rural discontent. The uprising failed.",
+    "source": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+    "cards": [
+     {
+      "front": "What major uprising drew discontented serfs under Catherine the Great?",
+      "back": "Pugachev’s Rebellion"
+     },
+     {
+      "front": "What grievance helped draw serfs into Pugachev’s Rebellion?",
+      "back": "Harsher treatment by landowners"
+     }
+    ]
+   },
+   {
+    "id": "catherine-the-great/hermitage",
+    "title": "Hermitage collection",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Hermitage Museum in Saint Petersburg grew out of Catherine the Great’s personal collection.",
+    "detail": "Catherine had space built for her expanding holdings of paintings, sculptures, and books.",
+    "source": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+    "cards": [
+     {
+      "front": "Which museum grew out of Catherine the Great’s personal collection?",
+      "back": "The Hermitage Museum"
+     },
+     {
+      "front": "In which city is the Hermitage Museum that grew from Catherine’s collection?",
+      "back": "Saint Petersburg"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Elizabeth I",
+  "facts": [
+   {
+    "id": "elizabeth-i/last-tudor",
+    "title": "Last Tudor monarch",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Elizabeth I was the last Tudor monarch, ruling England and Ireland from 1558 to 1603.",
+    "detail": "Her parents were Henry VIII and Anne Boleyn. Henry restored Elizabeth to the line of succession after she had been declared illegitimate.",
+    "source": "https://en.wikipedia.org/wiki/Elizabeth_I",
+    "cards": [
+     {
+      "front": "Who was the last Tudor monarch?",
+      "back": "Elizabeth I"
+     },
+     {
+      "front": "Which two kingdoms did Elizabeth I rule as the last Tudor monarch?",
+      "back": "England and Ireland"
+     }
+    ]
+   },
+   {
+    "id": "elizabeth-i/religious-settlement",
+    "title": "Religious settlement",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Elizabeth I’s religious settlement established a Protestant Church of England and gave the monarch the title Supreme Governor.",
+    "detail": "The settlement retained some elements of Catholic worship, such as clerical vestments.",
+    "source": "https://en.wikipedia.org/wiki/Elizabeth_I",
+    "cards": [
+     {
+      "front": "What title did the religious settlement give Elizabeth I in the Church of England?",
+      "back": "Supreme Governor"
+     },
+     {
+      "front": "What religious tradition formed the basis of Elizabeth I’s settlement?",
+      "back": "Protestantism"
+     }
+    ]
+   },
+   {
+    "id": "elizabeth-i/mary-queen-of-scots",
+    "title": "Mary’s execution",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Elizabeth I signed the death warrant for Mary, Queen of Scots, after letters linked Mary to the Babington Plot against Elizabeth.",
+    "detail": "Mary had fled to England after losing power in Scotland and spent about nineteen years in English custody.",
+    "source": "https://en.wikipedia.org/wiki/Elizabeth_I",
+    "cards": [
+     {
+      "front": "Which former Scottish monarch was executed during Elizabeth I’s reign?",
+      "back": "Mary, Queen of Scots"
+     },
+     {
+      "front": "Which plot led to Mary, Queen of Scots, being sentenced to death?",
+      "back": "The Babington Plot"
+     }
+    ]
+   },
+   {
+    "id": "elizabeth-i/spanish-armada",
+    "title": "Spanish Armada",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Elizabeth I’s navy helped defeat the Spanish Armada in 1588, foiling Spain’s attempt to invade England.",
+    "detail": "Some of the ships that escaped the English fleet were wrecked off Ireland on their way home.",
+    "source": "https://en.wikipedia.org/wiki/Elizabeth_I",
+    "cards": [
+     {
+      "front": "What invasion fleet did England defeat in 1588 under Elizabeth I?",
+      "back": "The Spanish Armada"
+     },
+     {
+      "front": "What was the Spanish Armada sent to do in 1588?",
+      "back": "Support an invasion of England"
+     }
+    ]
+   },
+   {
+    "id": "elizabeth-i/scottish-successor",
+    "title": "Scottish successor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Elizabeth I never married and was succeeded on the English throne by James VI, the reigning king of Scotland.",
+    "detail": "Elizabeth’s adviser Robert Cecil prepared for the succession through secret talks with James.",
+    "source": "https://en.wikipedia.org/wiki/Elizabeth_I",
+    "cards": [
+     {
+      "front": "Which Scottish king succeeded Elizabeth I in England?",
+      "back": "James VI of Scotland"
+     },
+     {
+      "front": "Why was Elizabeth I known as the Virgin Queen?",
+      "back": "She never married"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "George Washington",
+  "facts": [
+   {
+    "id": "george-washington/continental-army",
+    "title": "Continental Army",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "George Washington commanded the Continental Army, which fought British forces in the American Revolutionary War.",
+    "detail": "He took command in 1775 and found a force badly in need of training and discipline.",
+    "source": "https://en.wikipedia.org/wiki/George_Washington",
+    "cards": [
+     {
+      "front": "Which army did George Washington command during the American Revolution?",
+      "back": "The Continental Army"
+     },
+     {
+      "front": "Who commanded the Continental Army against Britain during the American Revolution?",
+      "back": "George Washington"
+     }
+    ]
+   },
+   {
+    "id": "george-washington/yorktown",
+    "title": "Victory at Yorktown",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1781, Washington led a combined American and French force to a decisive victory over the British at Yorktown.",
+    "detail": "Britain recognized U.S. independence two years later in the Treaty of Paris.",
+    "source": "https://en.wikipedia.org/wiki/George_Washington",
+    "cards": [
+     {
+      "front": "Where did Washington win a decisive victory over the British in 1781?",
+      "back": "Yorktown"
+     },
+     {
+      "front": "Which country supplied troops who fought beside Washington’s Americans at Yorktown?",
+      "back": "France"
+     }
+    ]
+   },
+   {
+    "id": "george-washington/constitutional-convention",
+    "title": "Constitutional Convention",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Washington presided over the Constitutional Convention of 1787, where delegates drafted the U.S. Constitution.",
+    "detail": "The delegates met in Philadelphia, and Washington was unanimously elected to preside.",
+    "source": "https://en.wikipedia.org/wiki/George_Washington",
+    "cards": [
+     {
+      "front": "Which 1787 convention did Washington preside over?",
+      "back": "The Constitutional Convention"
+     },
+     {
+      "front": "What document did delegates draft at the 1787 convention Washington presided over?",
+      "back": "The U.S. Constitution"
+     }
+    ]
+   },
+   {
+    "id": "george-washington/presidential-precedent",
+    "title": "Two-term precedent",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "George Washington took office as the first U.S. president in 1789 and set a precedent by leaving office voluntarily after two terms.",
+    "detail": "The Electoral College elected him unanimously in both presidential elections he entered.",
+    "source": "https://en.wikipedia.org/wiki/George_Washington",
+    "cards": [
+     {
+      "front": "Who took office as the first U.S. president in 1789?",
+      "back": "George Washington"
+     },
+     {
+      "front": "What precedent did Washington set by choosing to retire from the presidency?",
+      "back": "Stepping down after two terms"
+     }
+    ]
+   },
+   {
+    "id": "george-washington/slavery-at-mount-vernon",
+    "title": "Slavery at Mount Vernon",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "George Washington enslaved people at Mount Vernon and directed in his will that those he personally owned be freed.",
+    "detail": "His will freed his valet Billy Lee outright and provided for the others he owned to be freed after Martha Washington’s death. She freed them about a year after George died.",
+    "source": "https://en.wikipedia.org/wiki/George_Washington",
+    "cards": [
+     {
+      "front": "At which plantation did George Washington enslave people?",
+      "back": "Mount Vernon"
+     },
+     {
+      "front": "What did Washington’s will direct for the people he personally enslaved?",
+      "back": "That they be freed"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Joseph Stalin",
+  "facts": [
+   {
+    "id": "joseph-stalin/consolidating-power",
+    "title": "Consolidating power",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Joseph Stalin used his position as Communist Party general secretary to outmaneuver rivals after Lenin’s death and ruled the Soviet Union from the late 1920s until 1953.",
+    "detail": "He began as part of a collective leadership and consolidated personal control by the 1930s.",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+    "cards": [
+     {
+      "front": "Who led the Soviet Union from the late 1920s until his death in 1953?",
+      "back": "Joseph Stalin"
+     },
+     {
+      "front": "What Communist Party post did Stalin use to outmaneuver his rivals after Lenin’s death?",
+      "back": "General secretary"
+     }
+    ]
+   },
+   {
+    "id": "joseph-stalin/five-year-plans",
+    "title": "Five-year plans",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Stalin began a series of five-year plans in 1928, using the first to build up Soviet heavy industry.",
+    "detail": "New mines opened, and millions of people moved from the countryside to cities.",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+    "cards": [
+     {
+      "front": "What were Stalin’s multiyear programs for the Soviet economy called?",
+      "back": "Five-year plans"
+     },
+     {
+      "front": "Which sector did Stalin prioritize in his first five-year plan?",
+      "back": "Heavy industry"
+     }
+    ]
+   },
+   {
+    "id": "joseph-stalin/holodomor",
+    "title": "Holodomor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Stalin’s forced collectivization of farms and rush to industrialize contributed to the Soviet famine of 1932–33, known in Ukraine as the Holodomor.",
+    "detail": "The famine killed millions across the Soviet Union, and Kazakhstan was also among the hardest-hit areas.",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+    "cards": [
+     {
+      "front": "What is the name for the 1932–33 famine in Soviet Ukraine?",
+      "back": "The Holodomor"
+     },
+     {
+      "front": "What did Stalin force on Soviet farmers that helped bring on the famine of 1932–33?",
+      "back": "Collectivization of their farms"
+     }
+    ]
+   },
+   {
+    "id": "joseph-stalin/great-purge",
+    "title": "Great Purge",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Stalin’s Great Purge of the late 1930s led to the execution of at least 700,000 people and the imprisonment of more than a million in the Gulag camp system.",
+    "detail": "The arrests reached far beyond Stalin’s political rivals and included clergy and members of ethnic minorities.",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+    "cards": [
+     {
+      "front": "About how many people were executed in Stalin’s Great Purge?",
+      "back": "At least 700,000"
+     },
+     {
+      "front": "What was the Soviet camp system that imprisoned over a million during Stalin’s Great Purge?",
+      "back": "The Gulag"
+     }
+    ]
+   },
+   {
+    "id": "joseph-stalin/nazi-soviet-pact",
+    "title": "Pact with Nazi Germany",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Stalin’s Soviet Union signed the Molotov–Ribbentrop Pact with Nazi Germany in 1939, agreeing to a secret protocol that divided Eastern Europe into spheres of influence.",
+    "detail": "Germany broke the pact by invading the Soviet Union in 1941.",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+    "cards": [
+     {
+      "front": "What was the 1939 nonaggression pact between Stalin’s Soviet Union and Nazi Germany called?",
+      "back": "The Molotov–Ribbentrop Pact"
+     },
+     {
+      "front": "What did the secret protocol of the Molotov–Ribbentrop Pact divide?",
+      "back": "Eastern Europe into spheres of influence"
+     }
+    ]
+   },
+   {
+    "id": "joseph-stalin/berlin-blockade",
+    "title": "Berlin Blockade",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In an early Cold War confrontation, Stalin imposed the 1948 blockade of Berlin, and Western powers kept West Berlin supplied by air.",
+    "detail": "Stalin lifted the blockade in May 1949. Later that year, Germany split into two states.",
+    "source": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+    "cards": [
+     {
+      "front": "Which city did Stalin blockade in 1948 to pressure the Western powers?",
+      "back": "Berlin"
+     },
+     {
+      "front": "How did the Western powers keep West Berlin supplied during Stalin’s blockade?",
+      "back": "By airlifting supplies"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mahatma Gandhi",
+  "facts": [
+   {
+    "id": "mahatma-gandhi/independence-leadership",
+    "title": "Independence leadership",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mahatma Gandhi began leading the Indian National Congress in 1921 and used nonviolent resistance to help win India’s independence from Britain.",
+    "detail": "His campaigns also addressed poverty, discrimination based on caste, and women’s rights. His example later inspired civil rights movements around the world.",
+    "source": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+    "cards": [
+     {
+      "front": "Which organization did Gandhi begin leading in 1921 during India’s independence struggle?",
+      "back": "The Indian National Congress"
+     },
+     {
+      "front": "What approach did Gandhi use to resist British rule in India?",
+      "back": "Nonviolent resistance"
+     }
+    ]
+   },
+   {
+    "id": "mahatma-gandhi/satyagraha",
+    "title": "Satyagraha",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Gandhi first practiced satyagraha, his method of nonviolent resistance, in South Africa in a campaign against compulsory registration.",
+    "detail": "The Transvaal law required Indian and Chinese residents to submit fingerprints and carry identity papers.",
+    "source": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+    "cards": [
+     {
+      "front": "In which country did Gandhi first practice satyagraha?",
+      "back": "South Africa"
+     },
+     {
+      "front": "What policy prompted Gandhi’s first satyagraha campaign in the Transvaal?",
+      "back": "Compulsory registration of Indian and Chinese residents"
+     }
+    ]
+   },
+   {
+    "id": "mahatma-gandhi/salt-march",
+    "title": "Salt March",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the 1930 Salt March, Gandhi walked with volunteers to the coast to make salt in defiance of British salt laws.",
+    "detail": "The march covered about 240 miles. The authorities later jailed Gandhi and tens of thousands of others during the campaign.",
+    "source": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+    "cards": [
+     {
+      "front": "What 1930 protest took Gandhi and his followers to the coast at Dandi?",
+      "back": "The Salt March"
+     },
+     {
+      "front": "What did Gandhi set out to do at Dandi in defiance of British law?",
+      "back": "Make his own salt"
+     }
+    ]
+   },
+   {
+    "id": "mahatma-gandhi/partition",
+    "title": "Opposition to partition",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Gandhi opposed dividing British India along religious lines, but independence in 1947 brought two new dominions, India and Pakistan.",
+    "detail": "Violence followed as Hindus, Muslims, and Sikhs moved across the new borders. Gandhi went on hunger strikes to try to stop the violence.",
+    "source": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+    "cards": [
+     {
+      "front": "Which two dominions did British India become in 1947?",
+      "back": "India and Pakistan"
+     },
+     {
+      "front": "What plan for British India did Gandhi oppose at independence?",
+      "back": "Partition along religious lines"
+     }
+    ]
+   },
+   {
+    "id": "mahatma-gandhi/assassination",
+    "title": "Assassination",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Nathuram Godse, a Hindu nationalist, assassinated Gandhi in 1948 as Gandhi was going to a prayer meeting in Delhi.",
+    "detail": "Gandhi had angered some Hindu nationalists by advocating nonviolence and friendship with Indian Muslims.",
+    "source": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+    "cards": [
+     {
+      "front": "Who assassinated Mahatma Gandhi?",
+      "back": "Nathuram Godse"
+     },
+     {
+      "front": "In which city was Gandhi assassinated in 1948?",
+      "back": "Delhi"
+     }
+    ]
+   }
+  ]
+ }
+]
