@@ -18,6 +18,13 @@ DATABASE = ROOT / ".build/articles.sqlite"
 WORKERS = 4
 SKIPPED = {"references", "external links", "see also", "further reading", "notes", "bibliography",
            "citations", "sources", "footnotes", "notes and references", "works cited"}
+# Topics whose title is a list of meanings on Wikipedia, and the article meant by their place in the topic list.
+PAGES = {
+    "Cant": "Cant (language)", "Cheddar": "Cheddar cheese", "Eridanus": "Eridanus (constellation)",
+    "Jamestown": "Jamestown, Virginia", "John Hughes": "John Hughes (filmmaker)", "Olaf Haraldsson": "Olaf II of Norway",
+    "Paradiso": "Paradiso (Dante)", "Sublimation": "Sublimation (phase transition)", "Surprise": "Surprise (emotion)",
+    "The Prime of Miss Jean Brodie": "The Prime of Miss Jean Brodie (novel)", "Thomas Peters": "Thomas Peters (revolutionary)",
+}
 
 def prose(part, depth=1):
     """Plain text of a section and everything inside it, with headings."""
@@ -92,9 +99,10 @@ def main():
 
 def fill(store, titles):
     """Topics renamed since the dataset was made come from Wikipedia itself, which follows redirects."""
+    with store: store.execute("delete from articles where description = 'Topics referred to by the same term'")
     saved = {t for t, in store.execute("select title from articles")}
     for title in (t for t in titles if t not in saved):
-        body, url = article(title)
+        body, url = article(PAGES.get(title, title))
         if not body:
             print(f"no article: {title}", flush=True)
             continue
