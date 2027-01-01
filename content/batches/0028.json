@@ -1,0 +1,859 @@
+[
+ {
+  "topic": "History of Africa",
+  "facts": [
+   {
+    "id": "history-of-africa/bantu-expansion",
+    "title": "Bantu expansion",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bantu-speaking farmers spread from what is now northwestern Cameroon into much of central, eastern, and southern Africa.",
+    "detail": "One stream of migration reached the area west of Lake Victoria. A later wave spread south along the East African coast.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Africa",
+    "cards": [
+     {
+      "front": "In what modern country did the Bantu expansion begin?",
+      "back": "Cameroon"
+     }
+    ]
+   },
+   {
+    "id": "history-of-africa/kushite-egypt",
+    "title": "Kushite rule in Egypt",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Nubian Kingdom of Kush conquered Egypt in the eighth century BCE and ruled it for about a century.",
+    "detail": "Pyramid building revived under Kushite rule, which ended in Egypt when the Assyrians drove the Kushites out.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Africa",
+    "cards": [
+     {
+      "front": "Which Nubian kingdom conquered Egypt in the eighth century BCE?",
+      "back": "Kush"
+     },
+     {
+      "front": "Which country did the Nubian Kingdom of Kush rule for about a century?",
+      "back": "Egypt"
+     }
+    ]
+   },
+   {
+    "id": "history-of-africa/aksum-christianity",
+    "title": "Aksum adopts Christianity",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The king of Aksum, a kingdom in the Ethiopian and Eritrean highlands, converted to Christianity in the fourth century CE.",
+    "detail": "His subjects gradually followed. Aksum also controlled the Red Sea port of Adulis.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Africa",
+    "cards": [
+     {
+      "front": "Which kingdom in the Ethiopian and Eritrean highlands had a king who converted to Christianity in the fourth century?",
+      "back": "Aksum"
+     },
+     {
+      "front": "What religion did the king of Aksum adopt in the fourth century?",
+      "back": "Christianity"
+     }
+    ]
+   },
+   {
+    "id": "history-of-africa/great-zimbabwe",
+    "title": "Great Zimbabwe",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Great Zimbabwe, with its monumental stone walls, became a center of southern Africa’s gold trade around 1300.",
+    "detail": "Its rulers controlled gold exports to the east coast. A new trade route along the Zambezi helped draw business away in the 1400s.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Africa",
+    "cards": [
+     {
+      "front": "Which southern African center of the medieval gold trade is known for its monumental stone walls?",
+      "back": "Great Zimbabwe"
+     },
+     {
+      "front": "Which precious metal did the rulers of Great Zimbabwe export to the east coast?",
+      "back": "Gold"
+     }
+    ]
+   },
+   {
+    "id": "history-of-africa/kongo-atlantic-trade",
+    "title": "Kongo’s Atlantic trade",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Kingdom of Kongo began trading with Portugal in the late 1400s, and enslaved people became its most profitable export.",
+    "detail": "In the following century, the Atlantic trade grew as demand for enslaved labor rose in the Americas.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Africa",
+    "cards": [
+     {
+      "front": "Which European power established trading ties with the Kingdom of Kongo in the late 1400s?",
+      "back": "Portugal"
+     },
+     {
+      "front": "What was the Kingdom of Kongo’s most profitable export in its early Atlantic trade?",
+      "back": "Enslaved people"
+     }
+    ]
+   },
+   {
+    "id": "history-of-africa/year-of-africa",
+    "title": "Year of Africa",
+    "kind": "date",
+    "importance": 1,
+    "statement": "In 1960, known as the Year of Africa, 17 African countries declared independence.",
+    "detail": "The newly independent countries included much of what had been French West Africa.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Africa",
+    "cards": [
+     {
+      "front": "Why is 1960 known as the Year of Africa?",
+      "back": "17 African countries declared independence"
+     },
+     {
+      "front": "In what year did 17 African countries declare independence?",
+      "back": "1960"
+     }
+    ]
+   },
+   {
+    "id": "history-of-africa/african-unity",
+    "title": "African Union’s predecessor",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Organisation of African Unity, founded in 1963, was the predecessor of the African Union.",
+    "detail": "At a 1964 conference, member states chose to keep their existing borders over fears of civil war and regional instability.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Africa",
+    "cards": [
+     {
+      "front": "What organization was the predecessor of the African Union?",
+      "back": "Organisation of African Unity"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of Asia",
+  "facts": [
+   {
+    "id": "history-of-asia/han-confucianism",
+    "title": "Han Confucianism",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Han emperors such as Wu promoted Confucianism in China and had scholars entering government service study its teachings.",
+    "detail": "Shrines honoring Confucius were built during the dynasty. The Han kept the centralized administration of the Qin dynasty that preceded it.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Asia",
+    "cards": [
+     {
+      "front": "What tradition did Han emperors promote among scholars entering government service?",
+      "back": "Confucianism"
+     },
+     {
+      "front": "Which Chinese dynasty promoted Confucian teachings under Emperor Wu?",
+      "back": "Han dynasty"
+     }
+    ]
+   },
+   {
+    "id": "history-of-asia/khmer-angkor",
+    "title": "Khmer Angkor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Khmer Empire built monumental structures at Angkor during its centuries of power in mainland Southeast Asia.",
+    "detail": "Its rise dates to the early 800s, when Jayavarman II consolidated his rule over neighboring peoples.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Asia",
+    "cards": [
+     {
+      "front": "Which Southeast Asian empire built the monuments at Angkor?",
+      "back": "Khmer Empire"
+     },
+     {
+      "front": "Which site is known for the monumental architecture of the Khmer Empire?",
+      "back": "Angkor"
+     }
+    ]
+   },
+   {
+    "id": "history-of-asia/saladin-jerusalem",
+    "title": "Saladin retakes Jerusalem",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Saladin recaptured Jerusalem in 1187, ending the rule established there by the First Crusade.",
+    "detail": "The crusaders had captured the city in 1099, and smaller crusader states lasted until 1291.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Asia",
+    "cards": [
+     {
+      "front": "Who recaptured Jerusalem from the crusaders in 1187?",
+      "back": "Saladin"
+     },
+     {
+      "front": "Which city did Saladin retake in 1187, ending the rule established there by the First Crusade?",
+      "back": "Jerusalem"
+     }
+    ]
+   },
+   {
+    "id": "history-of-asia/hangul",
+    "title": "Creation of Hangul",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "King Sejong the Great created the Korean alphabet Hangul during the Joseon dynasty.",
+    "detail": "The dynasty also made advances in measuring rainfall and mapping the stars.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Asia",
+    "cards": [
+     {
+      "front": "Which Korean king created Hangul?",
+      "back": "Sejong the Great"
+     },
+     {
+      "front": "What writing system did King Sejong the Great create?",
+      "back": "Hangul"
+     }
+    ]
+   },
+   {
+    "id": "history-of-asia/mughal-foundation",
+    "title": "Mughal Empire",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Babur founded the Mughal Empire in 1526, and it eventually ruled most of the Indian subcontinent.",
+    "detail": "Under Mughal rule, Persian influence helped shape the region’s art, literature, and architecture.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Asia",
+    "cards": [
+     {
+      "front": "Who founded the Mughal Empire?",
+      "back": "Babur"
+     },
+     {
+      "front": "Which empire founded by Babur came to rule most of the Indian subcontinent?",
+      "back": "Mughal Empire"
+     }
+    ]
+   },
+   {
+    "id": "history-of-asia/first-opium-war",
+    "title": "First Opium War",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "After the First Opium War, Qing China ceded Hong Kong to Britain under the Treaty of Nanking.",
+    "detail": "The war followed Chinese commissioner Lin Zexu’s destruction of more than 20,000 chests of opium.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Asia",
+    "cards": [
+     {
+      "front": "What territory did Britain gain from China after the First Opium War?",
+      "back": "Hong Kong"
+     },
+     {
+      "front": "Which treaty ended the First Opium War and ceded Hong Kong to Britain?",
+      "back": "Treaty of Nanking"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of Europe",
+  "facts": [
+   {
+    "id": "history-of-europe/vesuvius",
+    "title": "Burial of Pompeii",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The eruption of Mount Vesuvius in 79 CE buried Pompeii in ash.",
+    "detail": "Herculaneum and Stabiae were buried in the same eruption.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Europe",
+    "cards": [
+     {
+      "front": "Which volcano buried Pompeii in 79 CE?",
+      "back": "Mount Vesuvius"
+     }
+    ]
+   },
+   {
+    "id": "history-of-europe/hundred-years-war",
+    "title": "Hundred Years’ War",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The Hundred Years’ War between England and France ran from 1337 to 1453.",
+    "detail": "It ended in 1453, the same year the Ottomans captured Constantinople.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Europe",
+    "cards": [
+     {
+      "front": "Which two kingdoms fought the Hundred Years’ War?",
+      "back": "England and France"
+     }
+    ]
+   },
+   {
+    "id": "history-of-europe/fall-of-constantinople",
+    "title": "Fall of Constantinople",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Ottoman capture of Constantinople in 1453 ended the Byzantine Empire.",
+    "detail": "The empire had survived for roughly a millennium after the Western Roman Empire fell.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Europe",
+    "cards": [
+     {
+      "front": "Which empire captured Constantinople in 1453?",
+      "back": "Ottoman Empire"
+     },
+     {
+      "front": "What empire came to an end when Constantinople fell in 1453?",
+      "back": "Byzantine Empire"
+     }
+    ]
+   },
+   {
+    "id": "history-of-europe/peace-of-westphalia",
+    "title": "Peace of Westphalia",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Peace of Westphalia ended the Thirty Years’ War in 1648 and guaranteed the right to practice Catholicism, Lutheranism, and Calvinism.",
+    "detail": "Famine and disease added to the devastation of the war, especially in the German states.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Europe",
+    "cards": [
+     {
+      "front": "Which war ended with the Peace of Westphalia in 1648?",
+      "back": "Thirty Years’ War"
+     }
+    ]
+   },
+   {
+    "id": "history-of-europe/french-first-republic",
+    "title": "France becomes a republic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "During the French Revolution, the National Convention abolished the monarchy and made France a republic in 1792.",
+    "detail": "France had briefly been a constitutional monarchy after the National Assembly approved the country’s first written constitution.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Europe",
+    "cards": [
+     {
+      "front": "What form of government replaced the French monarchy in 1792?",
+      "back": "A republic"
+     },
+     {
+      "front": "Which body abolished the French monarchy in 1792?",
+      "back": "National Convention"
+     }
+    ]
+   },
+   {
+    "id": "history-of-europe/german-unification",
+    "title": "German unification",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Prussia’s Otto von Bismarck led the unification of dozens of German states into the German Empire in 1871.",
+    "detail": "The wars that paved the way included the Franco-Prussian War, which brought down the Second French Empire.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Europe",
+    "cards": [
+     {
+      "front": "Who led the unification of Germany in 1871?",
+      "back": "Otto von Bismarck"
+     },
+     {
+      "front": "Which state led by Otto von Bismarck drove German unification in 1871?",
+      "back": "Prussia"
+     }
+    ]
+   },
+   {
+    "id": "history-of-europe/maastricht",
+    "title": "Maastricht Treaty",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Maastricht Treaty established the European Union in 1993, replacing the European Economic Community.",
+    "detail": "The euro was created in 1999 and went on to replace national currencies in participating countries.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Europe",
+    "cards": [
+     {
+      "front": "Which treaty established the European Union?",
+      "back": "Maastricht Treaty"
+     },
+     {
+      "front": "Which organization did the European Union replace under the Maastricht Treaty?",
+      "back": "European Economic Community"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of North America",
+  "facts": [
+   {
+    "id": "history-of-north-america/beringia",
+    "title": "Bering land bridge",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Lower sea levels during the last ice age exposed the Bering land bridge between Siberia and Alaska, a likely route into the Americas.",
+    "detail": "The timing and routes of early migration remain debated. A route along the Pacific coast has also been proposed.",
+    "source": "https://en.wikipedia.org/wiki/History_of_North_America",
+    "cards": [
+     {
+      "front": "What ice-age land bridge connected Siberia and Alaska?",
+      "back": "Bering land bridge"
+     },
+     {
+      "front": "Where in present-day North America did the Bering land bridge make landfall?",
+      "back": "Alaska"
+     }
+    ]
+   },
+   {
+    "id": "history-of-north-america/maya-writing",
+    "title": "Maya writing",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Maya developed a writing system and a complex calendar in Mesoamerica before European contact.",
+    "detail": "Maya culture persisted into the era of Spanish contact, even after political dominance in Mesoamerica had shifted north to the Aztecs.",
+    "source": "https://en.wikipedia.org/wiki/History_of_North_America",
+    "cards": [
+     {
+      "front": "Which people of southern Mexico and Central America had a writing system and complex calendar before Europeans arrived?",
+      "back": "The Maya"
+     }
+    ]
+   },
+   {
+    "id": "history-of-north-america/new-spain",
+    "title": "Conquest of the Aztecs",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Spanish conquest of the Aztec Empire gave Spain control of what is now Mexico and helped establish New Spain.",
+    "detail": "Hernán Cortés founded the Spanish settlement of Veracruz in 1519.",
+    "source": "https://en.wikipedia.org/wiki/History_of_North_America",
+    "cards": [
+     {
+      "front": "What empire did Spain conquer to gain control of what is now Mexico?",
+      "back": "Aztec Empire"
+     },
+     {
+      "front": "What was the Spanish viceroyalty based in present-day Mexico called?",
+      "back": "New Spain"
+     }
+    ]
+   },
+   {
+    "id": "history-of-north-america/tecumseh-confederacy",
+    "title": "Tecumseh’s confederacy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Tecumseh formed a Native confederacy to resist U.S. expansion in the Great Lakes region in the early 1800s.",
+    "detail": "His followers went to Canada and helped the British fight off a U.S. attempt to seize it during the War of 1812.",
+    "source": "https://en.wikipedia.org/wiki/History_of_North_America",
+    "cards": [
+     {
+      "front": "Who led a Native confederacy against U.S. expansion in the Great Lakes region in the early 1800s?",
+      "back": "Tecumseh"
+     }
+    ]
+   },
+   {
+    "id": "history-of-north-america/republic-of-texas",
+    "title": "Republic of Texas",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Texas declared itself an independent republic in 1836 and joined the United States in 1845.",
+    "detail": "Its annexation was followed by war between the United States and Mexico.",
+    "source": "https://en.wikipedia.org/wiki/History_of_North_America",
+    "cards": [
+     {
+      "front": "Which future U.S. state declared itself an independent republic in 1836?",
+      "back": "Texas"
+     },
+     {
+      "front": "When did the Republic of Texas join the United States?",
+      "back": "1845"
+     }
+    ]
+   },
+   {
+    "id": "history-of-north-america/nafta",
+    "title": "North American free trade",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The North American Free Trade Agreement created a free trade area among the United States, Mexico, and Canada in 1994.",
+    "detail": "A free trade agreement between the United States and Canada preceded it in 1989.",
+    "source": "https://en.wikipedia.org/wiki/History_of_North_America",
+    "cards": [
+     {
+      "front": "What agreement created a free trade area for the U.S., Canada, and Mexico in 1994?",
+      "back": "NAFTA"
+     },
+     {
+      "front": "Which country joined the U.S. and Canada in the 1994 North American Free Trade Agreement?",
+      "back": "Mexico"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of South America",
+  "facts": [
+   {
+    "id": "history-of-south-america/muisca",
+    "title": "Muisca salt trade",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The precolonial Muisca of present-day Colombia traded so much salt that they became known as the Salt People.",
+    "detail": "Muisca goldwork is also famous. A gold raft is a centerpiece of the Gold Museum in Bogotá.",
+    "source": "https://en.wikipedia.org/wiki/History_of_South_America",
+    "cards": [
+     {
+      "front": "Which people of precolonial Colombia were known as the Salt People?",
+      "back": "Muisca"
+     },
+     {
+      "front": "What commodity earned the Muisca their nickname?",
+      "back": "Salt"
+     }
+    ]
+   },
+   {
+    "id": "history-of-south-america/tordesillas",
+    "title": "Treaty of Tordesillas",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the 1494 Treaty of Tordesillas, Spain and Portugal divided their overseas claims along a line that gave Portugal a claim to eastern Brazil.",
+    "detail": "Portuguese settlement in Brazil eventually extended west of the treaty line.",
+    "source": "https://en.wikipedia.org/wiki/History_of_South_America",
+    "cards": [
+     {
+      "front": "Which treaty divided Spanish and Portuguese overseas claims in 1494?",
+      "back": "Treaty of Tordesillas"
+     },
+     {
+      "front": "Which European power gained a claim to eastern Brazil under the Treaty of Tordesillas?",
+      "back": "Portugal"
+     }
+    ]
+   },
+   {
+    "id": "history-of-south-america/pizarro-inca",
+    "title": "Fall of the Inca Empire",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Francisco Pizarro led the Spanish conquest that brought down the Inca Empire in the 1500s.",
+    "detail": "Disease and internal conflict contributed to the empire’s defeat. Its capital was Cuzco.",
+    "source": "https://en.wikipedia.org/wiki/History_of_South_America",
+    "cards": [
+     {
+      "front": "Who led the Spanish conquest of the Inca Empire?",
+      "back": "Francisco Pizarro"
+     },
+     {
+      "front": "Which empire fell to the Spanish conquest led by Francisco Pizarro?",
+      "back": "Inca Empire"
+     }
+    ]
+   },
+   {
+    "id": "history-of-south-america/bolivar",
+    "title": "Bolívar and independence",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Simón Bolívar helped win independence from Spain in northern and western South America, including in Gran Colombia, Peru, and Bolivia.",
+    "detail": "He tried to keep Spanish-speaking South America politically united, but the newly independent states soon went their separate ways.",
+    "source": "https://en.wikipedia.org/wiki/History_of_South_America",
+    "cards": [
+     {
+      "front": "Who helped lead the struggle for independence in Gran Colombia, Peru, and Bolivia?",
+      "back": "Simón Bolívar"
+     },
+     {
+      "front": "Which colonial power did Simón Bolívar fight to free Gran Colombia, Peru, and Bolivia from?",
+      "back": "Spain"
+     }
+    ]
+   },
+   {
+    "id": "history-of-south-america/operation-condor",
+    "title": "Operation Condor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the 1970s, South American military regimes collaborated through Operation Condor to kill left-wing dissidents.",
+    "detail": "Military dictatorships had taken power in countries including Chile, Argentina, Brazil, and Uruguay during the 1960s and 1970s.",
+    "source": "https://en.wikipedia.org/wiki/History_of_South_America",
+    "cards": [
+     {
+      "front": "What operation brought South American dictatorships together to target dissidents in the 1970s?",
+      "back": "Operation Condor"
+     },
+     {
+      "front": "Which political group did South American military regimes target through Operation Condor?",
+      "back": "Left-wing dissidents"
+     }
+    ]
+   },
+   {
+    "id": "history-of-south-america/pink-tide",
+    "title": "Pink tide",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The pink tide was a wave of left-wing electoral victories in Latin America beginning in the late 1990s, including Hugo Chávez’s win in Venezuela.",
+    "detail": "Other presidents associated with the shift included Lula da Silva in Brazil and Evo Morales in Bolivia.",
+    "source": "https://en.wikipedia.org/wiki/History_of_South_America",
+    "cards": [
+     {
+      "front": "What name is given to Latin America’s wave of left-wing electoral victories starting in the late 1990s?",
+      "back": "Pink tide"
+     },
+     {
+      "front": "In which country did Hugo Chávez win the presidency during Latin America’s pink tide?",
+      "back": "Venezuela"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of art",
+  "facts": [
+   {
+    "id": "history-of-art/lascaux",
+    "title": "Lascaux cave paintings",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The caves at Lascaux in France are famous for their large Paleolithic paintings of animals.",
+    "detail": "Most known Upper Paleolithic decorated caves in Europe are in France and Spain.",
+    "source": "https://en.wikipedia.org/wiki/History_of_art",
+    "cards": [
+     {
+      "front": "Which cave site in France’s Dordogne region is famous for its Paleolithic animal paintings?",
+      "back": "Lascaux"
+     },
+     {
+      "front": "What subjects are the large Paleolithic paintings at Lascaux best known for depicting?",
+      "back": "Animals"
+     }
+    ]
+   },
+   {
+    "id": "history-of-art/parthenon-color",
+    "title": "Color on the Parthenon",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Parthenon in Athens originally had architectural details painted in vivid red, blue, and green.",
+    "detail": "Ancient pigments were vulnerable to weathering, which helps explain the bare stone seen on many ruins today.",
+    "source": "https://en.wikipedia.org/wiki/History_of_art",
+    "cards": [
+     {
+      "front": "How did the ancient Greeks finish the architectural details of the Parthenon?",
+      "back": "They painted them in vivid colors"
+     }
+    ]
+   },
+   {
+    "id": "history-of-art/benin-brass",
+    "title": "Benin brass castings",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The historic Kingdom of Benin, in what is now southern Nigeria, produced cast brass heads and plaques.",
+    "detail": "The kingdom also made elaborate altar tusks. British forces brought the kingdom to an end in 1897.",
+    "source": "https://en.wikipedia.org/wiki/History_of_art",
+    "cards": [
+     {
+      "front": "Which historic kingdom in southern Nigeria is known for cast brass heads and plaques?",
+      "back": "Kingdom of Benin"
+     },
+     {
+      "front": "What metal alloy did artists in the Kingdom of Benin use for many of their heads and plaques?",
+      "back": "Brass"
+     }
+    ]
+   },
+   {
+    "id": "history-of-art/bosch-garden",
+    "title": "Bosch’s painted garden",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Northern Renaissance painter Hieronymus Bosch filled The Garden of Earthly Delights with strange hybrid creatures.",
+    "detail": "Another major artist of the Northern Renaissance, Albrecht Dürer, helped develop printmaking as an art form.",
+    "source": "https://en.wikipedia.org/wiki/History_of_art",
+    "cards": [
+     {
+      "front": "Who painted The Garden of Earthly Delights?",
+      "back": "Hieronymus Bosch"
+     }
+    ]
+   },
+   {
+    "id": "history-of-art/baroque-versailles",
+    "title": "Baroque at Versailles",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Palace of Versailles exemplifies the grand Baroque architecture built in France under Louis XIV.",
+    "detail": "Baroque interiors used dramatic lighting and elaborate decoration to bring architecture, painting, and sculpture together.",
+    "source": "https://en.wikipedia.org/wiki/History_of_art",
+    "cards": [
+     {
+      "front": "What style of architecture does the Palace of Versailles exemplify?",
+      "back": "Baroque"
+     },
+     {
+      "front": "Which French king’s reign was associated with grand Baroque buildings such as the Palace of Versailles?",
+      "back": "Louis XIV"
+     }
+    ]
+   },
+   {
+    "id": "history-of-art/impressionist-exhibitions",
+    "title": "Impressionists exhibit independently",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "French Impressionists held their first independent group exhibition in Paris in 1874 after facing rejection from the official art establishment.",
+    "detail": "The group included Claude Monet, Edgar Degas, and Berthe Morisot. The eighth and final exhibition took place in 1886.",
+    "source": "https://en.wikipedia.org/wiki/History_of_art",
+    "cards": [
+     {
+      "front": "Which movement held its first independent group exhibition in Paris in 1874?",
+      "back": "Impressionism"
+     },
+     {
+      "front": "How did the French Impressionists show their work as a group in 1874 despite official resistance?",
+      "back": "They organized an independent exhibition"
+     }
+    ]
+   },
+   {
+    "id": "history-of-art/pollock",
+    "title": "Pollock’s drip painting",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Abstract Expressionist Jackson Pollock made paintings by dripping and pouring paint onto large canvases laid on the floor.",
+    "detail": "Pollock’s approach reflected the movement’s interest in spontaneity and freedom of expression.",
+    "source": "https://en.wikipedia.org/wiki/History_of_art",
+    "cards": [
+     {
+      "front": "Which Abstract Expressionist became famous for dripping paint onto canvases laid on the floor?",
+      "back": "Jackson Pollock"
+     },
+     {
+      "front": "Where did Jackson Pollock lay his canvases when making his drip paintings?",
+      "back": "On the floor"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of literature",
+  "facts": [
+   {
+    "id": "history-of-literature/aeneid",
+    "title": "Virgil’s Aeneid",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Roman poet Virgil wrote the Aeneid, a Latin epic modeled on the epics of Homer.",
+    "detail": "Virgil was part of a flowering of Latin poetry that also included Horace and Ovid.",
+    "source": "https://en.wikipedia.org/wiki/History_of_literature",
+    "cards": [
+     {
+      "front": "Who wrote the Latin epic the Aeneid?",
+      "back": "Virgil"
+     },
+     {
+      "front": "Whose epics provided a model for Virgil’s Aeneid?",
+      "back": "Homer’s"
+     }
+    ]
+   },
+   {
+    "id": "history-of-literature/beowulf",
+    "title": "Beowulf",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Beowulf is an epic poem written in Old English.",
+    "detail": "Old English differs enough from present-day English that modern speakers cannot readily understand it.",
+    "source": "https://en.wikipedia.org/wiki/History_of_literature",
+    "cards": [
+     {
+      "front": "In what form of English was Beowulf written?",
+      "back": "Old English"
+     }
+    ]
+   },
+   {
+    "id": "history-of-literature/shahnameh",
+    "title": "Persia’s national epic",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ferdowsi wrote the Shahnameh, Iran’s national epic, which retells Persian history through myth and heroic legend.",
+    "detail": "Another celebrated work of Persian literature, the Rubáiyát of Omar Khayyám, is a collection of four-line poems.",
+    "source": "https://en.wikipedia.org/wiki/History_of_literature",
+    "cards": [
+     {
+      "front": "What national epic of Iran did Ferdowsi write?",
+      "back": "Shahnameh"
+     }
+    ]
+   },
+   {
+    "id": "history-of-literature/divine-comedy",
+    "title": "Dante’s Divine Comedy",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Dante Alighieri’s Divine Comedy follows the poet through Hell, Purgatory, and Paradise.",
+    "detail": "The poem reflects medieval Christian ideas of the afterlife and helped establish Tuscan as the basis of standard Italian.",
+    "source": "https://en.wikipedia.org/wiki/History_of_literature",
+    "cards": [
+     {
+      "front": "Who wrote the Divine Comedy?",
+      "back": "Dante Alighieri"
+     },
+     {
+      "front": "What three realms does Dante travel through in the Divine Comedy?",
+      "back": "Hell, Purgatory, and Paradise"
+     }
+    ]
+   },
+   {
+    "id": "history-of-literature/paradise-lost",
+    "title": "Milton’s Paradise Lost",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "John Milton wrote Paradise Lost as an English Christian epic to rival the epics of Homer and Virgil.",
+    "detail": "Writing in England during the same century included a very different kind of verse, the metaphysical love poetry of John Donne.",
+    "source": "https://en.wikipedia.org/wiki/History_of_literature",
+    "cards": [
+     {
+      "front": "Who wrote Paradise Lost?",
+      "back": "John Milton"
+     }
+    ]
+   },
+   {
+    "id": "history-of-literature/leaves-of-grass",
+    "title": "Leaves of Grass",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Walt Whitman wrote Leaves of Grass, a poetry collection celebrated for capturing the character of 19th-century America.",
+    "detail": "Whitman was part of a period of growing literacy in the United States, when more writers were able to earn a living from fiction.",
+    "source": "https://en.wikipedia.org/wiki/History_of_literature",
+    "cards": [
+     {
+      "front": "Who wrote Leaves of Grass?",
+      "back": "Walt Whitman"
+     },
+     {
+      "front": "What poetry collection is Walt Whitman celebrated for?",
+      "back": "Leaves of Grass"
+     }
+    ]
+   },
+   {
+    "id": "history-of-literature/nebula",
+    "title": "Nebula Awards",
+    "kind": "set",
+    "importance": 2,
+    "statement": "The Nebula Awards, established in 1965, recognize science fiction and fantasy literature.",
+    "detail": "The awards were one way these genres built their own institutions when mainstream literary critics paid them little attention.",
+    "source": "https://en.wikipedia.org/wiki/History_of_literature",
+    "cards": [
+     {
+      "front": "Which literary genres are recognized by the Nebula Awards?",
+      "back": "Science fiction and fantasy"
+     }
+    ]
+   }
+  ]
+ }
+]
