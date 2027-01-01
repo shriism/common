@@ -399,12 +399,12 @@
     "title": "Unsafe procedures",
     "kind": "fact",
     "importance": 1,
-    "statement": "The World Health Organization classifies an abortion as unsafe when the person performing it lacks the necessary skills or information, or when the setting falls below minimum medical standards.",
+    "statement": "The World Health Organization classifies an abortion as unsafe when the person performing it lacks the necessary skills or when the setting falls below minimum medical standards.",
     "detail": "Unsafe abortion contributes to maternal injury and death worldwide.",
     "source": "https://en.wikipedia.org/wiki/Abortion",
     "cards": [
      {
-      "front": "Besides the provider’s skills and information, what does the WHO consider when classifying an abortion as unsafe?",
+      "front": "Besides the provider’s skills, what does the WHO consider when classifying an abortion as unsafe?",
       "back": "Whether the setting meets minimum medical standards"
      }
     ]
