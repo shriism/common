@@ -1,0 +1,725 @@
+[
+ {
+  "topic": "Maize",
+  "facts": [
+   {
+    "id": "maize/pollination",
+    "title": "Tassels and silk",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Wind carries pollen from a corn plant’s tassel to the silks on an ear, each of which is linked to a potential kernel.",
+    "detail": "The tassel is the cluster of male flowers at the top of the stalk. The ear develops from a cluster of female flowers farther down.",
+    "source": "https://en.wikipedia.org/wiki/Maize",
+    "cards": [
+     {
+      "front": "Which part of a corn plant releases pollen?",
+      "back": "The tassel"
+     },
+     {
+      "front": "What develops when the flower connected to a strand of corn silk is pollinated?",
+      "back": "A kernel"
+     }
+    ]
+   },
+   {
+    "id": "maize/nixtamalization",
+    "title": "An alkaline soak",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Nixtamalization treats corn with an alkaline solution, making the grain’s niacin easier for the body to absorb.",
+    "detail": "Indigenous peoples in the Americas used alkaline water made with ashes or lime to loosen the hulls. Treated corn is used to make masa for tortillas and tamales.",
+    "source": "https://en.wikipedia.org/wiki/Maize",
+    "cards": [
+     {
+      "front": "What does nixtamalization treat corn with?",
+      "back": "An alkaline solution"
+     },
+     {
+      "front": "Which B vitamin in corn becomes more available through nixtamalization?",
+      "back": "Niacin"
+     }
+    ]
+   },
+   {
+    "id": "maize/sweet-corn",
+    "title": "Sweet corn",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Sweet corn is a high-sugar, low-starch variety that is eaten before its kernels fully mature.",
+    "detail": "It is the kind eaten as corn on the cob, while field corn is grown for uses such as animal feed and cornmeal.",
+    "source": "https://en.wikipedia.org/wiki/Maize",
+    "cards": [
+     {
+      "front": "What variety of corn is grown to be eaten as corn on the cob?",
+      "back": "Sweet corn"
+     }
+    ]
+   },
+   {
+    "id": "maize/silage",
+    "title": "Whole-plant feed",
+    "kind": "process",
+    "importance": 2,
+    "statement": "To make corn silage for livestock, farmers typically chop the whole plant, including the stalk, leaves, and grain.",
+    "detail": "Cattle and other ruminants find it more palatable and easier to digest than the dried plant. It can be made in silos or in silage wrappers.",
+    "source": "https://en.wikipedia.org/wiki/Maize",
+    "cards": [
+     {
+      "front": "What is the livestock feed made by chopping and storing the whole corn plant called?",
+      "back": "Corn silage"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Potato",
+  "facts": [
+   {
+    "id": "potato/stem-tuber",
+    "title": "Underground stems",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A potato is a swollen underground stem that stores nutrients, with buds in its eyes that can grow into shoots.",
+    "detail": "Growers usually start a new crop by planting tubers known as seed potatoes. The plant also makes small green fruits with seeds inside.",
+    "source": "https://en.wikipedia.org/wiki/Potato",
+    "cards": [
+     {
+      "front": "What part of the potato plant swells underground to form the edible tuber?",
+      "back": "A stem"
+     },
+     {
+      "front": "Where on a potato tuber do new shoots sprout?",
+      "back": "From its eyes"
+     }
+    ]
+   },
+   {
+    "id": "potato/arrival-in-europe",
+    "title": "Arrival in Europe",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Spanish brought potatoes from the Americas to Europe in the late 1500s.",
+    "detail": "The crop was slow to catch on. After 1750, it became a staple and helped support a growing European population.",
+    "source": "https://en.wikipedia.org/wiki/Potato",
+    "cards": [
+     {
+      "front": "Who introduced the potato to Europe?",
+      "back": "The Spanish"
+     },
+     {
+      "front": "In what century did the potato reach Europe from the Americas?",
+      "back": "The 16th century"
+     }
+    ]
+   },
+   {
+    "id": "potato/irish-famine",
+    "title": "The Irish famine",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Great Irish Famine followed widespread potato crop failures caused by a plant disease called late blight.",
+    "detail": "Blight spread rapidly through poorer communities in western Ireland in 1845. The limited range of potato varieties planted in Europe had left the crop vulnerable to disease.",
+    "source": "https://en.wikipedia.org/wiki/Potato",
+    "cards": [
+     {
+      "front": "What plant disease ruined potato harvests and helped cause the Great Irish Famine?",
+      "back": "Late blight"
+     }
+    ]
+   },
+   {
+    "id": "potato/greening",
+    "title": "Green skins",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Light can turn potato skins green and also raise the levels of natural toxins such as solanine in the tuber.",
+    "detail": "Growers pile soil around plants to keep tubers near the surface in the dark.",
+    "source": "https://en.wikipedia.org/wiki/Potato",
+    "cards": [
+     {
+      "front": "What makes potato skins turn green during storage?",
+      "back": "Exposure to light"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Rice",
+  "facts": [
+   {
+    "id": "rice/african-domestication",
+    "title": "West African domestication",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "African rice was domesticated independently of Asian rice in West Africa about 3,000 years ago.",
+    "detail": "African rice is the less commonly grown of the two domesticated species. The Spanish carried it to the Americas.",
+    "source": "https://en.wikipedia.org/wiki/Rice",
+    "cards": [
+     {
+      "front": "Where was African rice first domesticated?",
+      "back": "West Africa"
+     }
+    ]
+   },
+   {
+    "id": "rice/parboiling",
+    "title": "Parboiling",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Parboiled rice is steamed before milling, which moves some vitamins and minerals into the grain’s inner portion.",
+    "detail": "The steam also hardens the grain. Nutrients that move inward can survive the removal of the outer layers during milling.",
+    "source": "https://en.wikipedia.org/wiki/Rice",
+    "cards": [
+     {
+      "front": "How is rice treated before milling to make parboiled rice?",
+      "back": "It’s steamed."
+     },
+     {
+      "front": "How does parboiling help rice retain nutrients after milling?",
+      "back": "It moves some vitamins and minerals inward."
+     }
+    ]
+   },
+   {
+    "id": "rice/paddy-methane",
+    "title": "Methane from paddies",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Rice fields flooded for long periods release methane as organic matter breaks down in oxygen-poor soil.",
+    "detail": "Letting fields dry between periods of flooding can reduce these emissions.",
+    "source": "https://en.wikipedia.org/wiki/Rice",
+    "cards": [
+     {
+      "front": "What greenhouse gas is released when organic matter breaks down in flooded rice paddies?",
+      "back": "Methane"
+     },
+     {
+      "front": "Why does prolonged flooding favor methane production in rice fields?",
+      "back": "Flooding keeps oxygen from reaching the soil."
+     }
+    ]
+   },
+   {
+    "id": "rice/rice-duck-farming",
+    "title": "Ducks in paddies",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In traditional rice farming in parts of Asia, ducks raised in paddies control weeds, eat small pests, and fertilize the crop.",
+    "detail": "Farmers in China, Indonesia, and the Philippines have used this method. Some also raise fish in the same paddies.",
+    "source": "https://en.wikipedia.org/wiki/Rice",
+    "cards": [
+     {
+      "front": "Which birds have farmers traditionally raised in rice paddies to control weeds and pests?",
+      "back": "Ducks"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Salt (chemistry)",
+  "facts": [
+   {
+    "id": "salt-chemistry/neutralization",
+    "title": "Acid and base",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Neutralizing hydrochloric acid with sodium hydroxide produces sodium chloride and water.",
+    "detail": "Hydrogen ions from the acid combine with hydroxide ions from the base to make water. The sodium and chloride ions are left in solution.",
+    "source": "https://en.wikipedia.org/wiki/Salt_(chemistry)",
+    "cards": [
+     {
+      "front": "What salt forms when hydrochloric acid reacts with sodium hydroxide?",
+      "back": "Sodium chloride"
+     },
+     {
+      "front": "When an acid’s hydrogen ions react with a base’s hydroxide ions, what compound forms?",
+      "back": "Water"
+     }
+    ]
+   },
+   {
+    "id": "salt-chemistry/precipitation",
+    "title": "Solids from solutions",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Mixing two salt solutions can produce a solid precipitate if ions from the two solutions form an insoluble salt.",
+    "detail": "For example, mixing lead nitrate and sodium sulfate solutions produces solid lead sulfate. Sodium and nitrate ions stay dissolved.",
+    "source": "https://en.wikipedia.org/wiki/Salt_(chemistry)",
+    "cards": [
+     {
+      "front": "What do chemists call a solid that forms out of a solution?",
+      "back": "A precipitate"
+     },
+     {
+      "front": "Why can mixing two clear salt solutions produce a solid?",
+      "back": "Their ions can form an insoluble salt."
+     }
+    ]
+   },
+   {
+    "id": "salt-chemistry/hydrates",
+    "title": "Water in crystals",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Salt hydrates contain water in their crystal structure, and in hydrated copper sulfate the water helps give the crystals their blue color.",
+    "detail": "A hydrate can form when a salt crystallizes from water. The resulting crystal can have very different properties from the water-free form.",
+    "source": "https://en.wikipedia.org/wiki/Salt_(chemistry)",
+    "cards": [
+     {
+      "front": "A copper sulfate crystal has water built into its structure. What is that form of the salt called?",
+      "back": "A hydrate"
+     },
+     {
+      "front": "What color are copper sulfate crystals when water is part of their structure?",
+      "back": "Blue"
+     }
+    ]
+   },
+   {
+    "id": "salt-chemistry/taste-variety",
+    "title": "More than salty",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Different salts can produce very different tastes, such as the savory taste of monosodium glutamate and the bitterness of magnesium sulfate.",
+    "detail": "Table salt is sodium chloride. The chemical category includes salts that produce the other basic tastes too.",
+    "source": "https://en.wikipedia.org/wiki/Salt_(chemistry)",
+    "cards": [
+     {
+      "front": "What basic taste does monosodium glutamate produce?",
+      "back": "Umami"
+     },
+     {
+      "front": "What basic taste does magnesium sulfate produce?",
+      "back": "Bitter"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Silicon",
+  "facts": [
+   {
+    "id": "silicon/earths-crust",
+    "title": "Abundance in the crust",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Silicon makes up about 28% of Earth’s crust by mass, second only to oxygen.",
+    "detail": "Pure silicon rarely occurs in the crust. Much of the element is bound to oxygen in silicate minerals.",
+    "source": "https://en.wikipedia.org/wiki/Silicon",
+    "cards": [
+     {
+      "front": "Which element is second only to oxygen in abundance by mass in Earth’s crust?",
+      "back": "Silicon"
+     },
+     {
+      "front": "About what share of Earth’s crust by mass is silicon?",
+      "back": "About 28%"
+     }
+    ]
+   },
+   {
+    "id": "silicon/doping",
+    "title": "Doping for electronics",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Chipmakers adjust how silicon conducts electricity by adding tiny amounts of elements such as boron or phosphorus, a process called doping.",
+    "detail": "Pure silicon conducts too poorly for many circuit uses. The added elements can change both the number and type of charge carriers.",
+    "source": "https://en.wikipedia.org/wiki/Silicon",
+    "cards": [
+     {
+      "front": "What is the process of adding tiny amounts of other elements to silicon to change its conductivity called?",
+      "back": "Doping"
+     }
+    ]
+   },
+   {
+    "id": "silicon/silicone",
+    "title": "Silicon and silicone",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Silicon is a chemical element, and silicones are synthetic polymers based on it.",
+    "detail": "Silicones have uses in waterproofing treatments and caulking compounds. Highly purified elemental silicon is used in computer chips.",
+    "source": "https://en.wikipedia.org/wiki/Silicon",
+    "cards": [
+     {
+      "front": "What family of silicon-based polymers is used in caulking compounds?",
+      "back": "Silicones"
+     }
+    ]
+   },
+   {
+    "id": "silicon/noyce-chip",
+    "title": "First silicon chip",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Robert Noyce developed the first silicon-based integrated circuit at Fairchild Semiconductor in 1959, building on Jack Kilby’s work with germanium.",
+    "detail": "Germanium had also been used in the earliest working transistor. Silicon went on to dominate integrated circuit production.",
+    "source": "https://en.wikipedia.org/wiki/Silicon",
+    "cards": [
+     {
+      "front": "Who developed the first silicon-based integrated circuit at Fairchild Semiconductor?",
+      "back": "Robert Noyce"
+     },
+     {
+      "front": "What semiconductor had Jack Kilby used in his integrated circuit before Noyce’s silicon version?",
+      "back": "Germanium"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Silver",
+  "facts": [
+   {
+    "id": "silver/electrical-conductivity",
+    "title": "Electrical conductivity",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Silver conducts electricity better than any other metal.",
+    "detail": "That property makes it useful in electrical contacts and as a conductive ink for printed circuits and some radio tags.",
+    "source": "https://en.wikipedia.org/wiki/Silver",
+    "cards": [
+     {
+      "front": "Which metal has the highest electrical conductivity?",
+      "back": "Silver"
+     }
+    ]
+   },
+   {
+    "id": "silver/tarnish",
+    "title": "Tarnish",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Silver tarnishes when it reacts with sulfur compounds such as hydrogen sulfide, forming a surface layer of silver sulfide.",
+    "detail": "Some cleaning dips remove the tarnished appearance by converting the silver sulfide back to metallic silver.",
+    "source": "https://en.wikipedia.org/wiki/Silver",
+    "cards": [
+     {
+      "front": "What compound forms the tarnish on silverware?",
+      "back": "Silver sulfide"
+     },
+     {
+      "front": "What gas can react with silver and cause it to tarnish?",
+      "back": "Hydrogen sulfide"
+     }
+    ]
+   },
+   {
+    "id": "silver/electrum-coins",
+    "title": "Lydian coinage",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The earliest known coins were minted in Lydia around 600 BCE from electrum, a naturally occurring alloy of gold and silver.",
+    "detail": "Silver later served as the basis for many monetary systems, with their units of account tied to a fixed weight of the metal.",
+    "source": "https://en.wikipedia.org/wiki/Silver",
+    "cards": [
+     {
+      "front": "What alloy was used for the earliest known Lydian coins?",
+      "back": "Electrum"
+     }
+    ]
+   },
+   {
+    "id": "silver/photographic-film",
+    "title": "Traditional photographic film",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Developing traditional black-and-white film turns exposed silver halide crystals into metallic silver.",
+    "detail": "The crystals are sensitive to light. An exposure leaves a hidden image in the film’s coating, and development makes it visible.",
+    "source": "https://en.wikipedia.org/wiki/Silver",
+    "cards": [
+     {
+      "front": "What light-sensitive crystals are used in traditional black-and-white photographic film?",
+      "back": "Silver halides"
+     },
+     {
+      "front": "What do the exposed silver halide crystals become when black-and-white film is developed?",
+      "back": "Metallic silver"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Steel",
+  "facts": [
+   {
+    "id": "steel/galvanizing",
+    "title": "Galvanizing",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Galvanizing coats steel with zinc to protect it from corrosion.",
+    "detail": "The coating can be applied by dipping the steel in molten zinc or by electroplating.",
+    "source": "https://en.wikipedia.org/wiki/Steel",
+    "cards": [
+     {
+      "front": "What metal coats galvanized steel?",
+      "back": "Zinc"
+     },
+     {
+      "front": "What does galvanizing protect steel against?",
+      "back": "Corrosion"
+     }
+    ]
+   },
+   {
+    "id": "steel/electric-arc-recycling",
+    "title": "Recycling in arc furnaces",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Steelmakers commonly use electric arc furnaces to turn scrap metal into new steel.",
+    "detail": "These furnaces use a great deal of electricity, so the price of power can matter to a mill’s operating costs.",
+    "source": "https://en.wikipedia.org/wiki/Steel",
+    "cards": [
+     {
+      "front": "What type of furnace commonly turns steel scrap into new steel?",
+      "back": "An electric arc furnace"
+     }
+    ]
+   },
+   {
+    "id": "steel/weathering",
+    "title": "Protective rust",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Weathering steel, also known by the trade name COR-TEN, forms a stable rust layer that lets it be used without paint.",
+    "detail": "Architects and sculptors use it outdoors, where the rusted surface can be left visible.",
+    "source": "https://en.wikipedia.org/wiki/Steel",
+    "cards": [
+     {
+      "front": "What type of steel is designed to develop a stable rust layer outdoors?",
+      "back": "Weathering steel"
+     }
+    ]
+   },
+   {
+    "id": "steel/cast-iron",
+    "title": "Cast iron",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Cast iron usually contains more carbon than plain carbon steel and melts at a lower temperature.",
+    "detail": "Its low melting temperature and ability to take the shape of a mold make it well suited to casting.",
+    "source": "https://en.wikipedia.org/wiki/Steel",
+    "cards": [
+     {
+      "front": "Which usually has more carbon by weight, cast iron or plain carbon steel?",
+      "back": "Cast iron"
+     },
+     {
+      "front": "How does cast iron’s melting point compare with steel’s?",
+      "back": "Cast iron melts at a lower temperature."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Adult",
+  "facts": [
+   {
+    "id": "adult/age-of-majority",
+    "title": "Age of majority",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The age of majority, most commonly 18 worldwide, is the age at which a person legally becomes an adult.",
+    "detail": "Activities such as voting and driving can have their own minimum ages, depending on the jurisdiction.",
+    "source": "https://en.wikipedia.org/wiki/Adult",
+    "cards": [
+     {
+      "front": "What is the legal threshold for adulthood called?",
+      "back": "The age of majority"
+     },
+     {
+      "front": "What is the most common age of majority around the world?",
+      "back": "18"
+     }
+    ]
+   },
+   {
+    "id": "adult/voting-age",
+    "title": "Voting at 18",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ratified in 1971, the 26th Amendment protects U.S. citizens aged 18 and older from being denied the vote because of their age.",
+    "detail": "Before its ratification, many elections had a minimum voting age of 21. The Vietnam-era draft helped drive the campaign for a lower age.",
+    "source": "https://en.wikipedia.org/wiki/Adult",
+    "cards": [
+     {
+      "front": "Which amendment extended U.S. voting rights to 18-year-olds?",
+      "back": "The 26th Amendment"
+     },
+     {
+      "front": "At what age does the 26th Amendment protect a citizen’s right to vote?",
+      "back": "18"
+     }
+    ]
+   },
+   {
+    "id": "adult/health-coverage",
+    "title": "Family health coverage",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Affordable Care Act extended young adults’ eligibility to stay on a parent’s health insurance plan until age 26.",
+    "detail": "The provision was part of the U.S. health care law passed in 2010.",
+    "source": "https://en.wikipedia.org/wiki/Adult",
+    "cards": [
+     {
+      "front": "Under the Affordable Care Act, until what age can young adults generally stay on a parent’s health insurance plan?",
+      "back": "26"
+     }
+    ]
+   },
+   {
+    "id": "adult/emerging-adulthood",
+    "title": "Emerging adulthood",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Psychologist Jeffrey Arnett proposed the term emerging adulthood for a transitional stage from about 18 to 25.",
+    "detail": "In his account, young adults may be exploring their education and career options while taking on more responsibility and still feeling between adolescence and adulthood.",
+    "source": "https://en.wikipedia.org/wiki/Adult",
+    "cards": [
+     {
+      "front": "What did Jeffrey Arnett call the stage between adolescence and settled adult roles?",
+      "back": "Emerging adulthood"
+     },
+     {
+      "front": "What age range did Arnett propose for emerging adulthood?",
+      "back": "About 18 to 25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Child",
+  "facts": [
+   {
+    "id": "child/un-convention",
+    "title": "Children’s rights treaty",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The UN Convention on the Rights of the Child generally treats anyone under 18 as a child, unless applicable law grants adulthood sooner.",
+    "detail": "The treaty protects children’s fundamental rights, including protection from exploitation.",
+    "source": "https://en.wikipedia.org/wiki/Child",
+    "cards": [
+     {
+      "front": "What UN treaty on children’s rights generally defines a child as someone under 18?",
+      "back": "The Convention on the Rights of the Child"
+     },
+     {
+      "front": "When can someone under 18 count as an adult under the UN Convention on the Rights of the Child?",
+      "back": "When applicable law grants adulthood earlier."
+     }
+    ]
+   },
+   {
+    "id": "child/compulsory-schooling",
+    "title": "Compulsory schooling",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Compulsory state schooling spread across Europe in the latter half of the 1800s, moving many children from work into classrooms.",
+    "detail": "Education is compulsory up to a specified age in most places today. Some jurisdictions allow alternatives to school attendance, such as home schooling.",
+    "source": "https://en.wikipedia.org/wiki/Child",
+    "cards": [
+     {
+      "front": "What education policy helped move European children from workplaces into classrooms in the late 1800s?",
+      "back": "Compulsory schooling"
+     },
+     {
+      "front": "In what century did compulsory state schooling spread across Europe?",
+      "back": "The 19th century"
+     }
+    ]
+   },
+   {
+    "id": "child/school-and-learning-differences",
+    "title": "School and learning differences",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Learning differences such as dyslexia and dyscalculia may first become apparent when children start school.",
+    "detail": "School brings new tasks and challenges. Individualized education plans are among the ways schools can support children with disabilities.",
+    "source": "https://en.wikipedia.org/wiki/Child",
+    "cards": [
+     {
+      "front": "When may learning differences such as dyslexia and dyscalculia first become noticeable?",
+      "back": "When children start school"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Infant",
+  "facts": [
+   {
+    "id": "infant/preterm-birth",
+    "title": "Preterm birth",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A baby born before 37 weeks of pregnancy is classified as premature.",
+    "detail": "A baby born at 39 or 40 weeks is considered full term. A premature baby is still a newborn during the first 28 days after birth.",
+    "source": "https://en.wikipedia.org/wiki/Infant",
+    "cards": [
+     {
+      "front": "Before how many weeks of pregnancy is a birth classified as premature?",
+      "back": "37 weeks"
+     }
+    ]
+   },
+   {
+    "id": "infant/responsive-babbling",
+    "title": "Responding to babbling",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Studies have found that prompt, relevant responses to a baby’s babbling can help the baby learn language faster.",
+    "detail": "When a baby looks at a ball and babbles, naming the ball gives the baby a chance to connect the word with the object.",
+    "source": "https://en.wikipedia.org/wiki/Infant",
+    "cards": [
+     {
+      "front": "What kind of development can a caregiver support by responding promptly to a baby’s babbling?",
+      "back": "Language development"
+     }
+    ]
+   },
+   {
+    "id": "infant/safety-seat-laws",
+    "title": "Car seat laws",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Most industrialized countries require babies to ride in child safety seats in motor vehicles.",
+    "detail": "Outside the car, infants may travel in strollers, slings, or other baby carriers before they can walk.",
+    "source": "https://en.wikipedia.org/wiki/Infant",
+    "cards": [
+     {
+      "front": "What equipment do laws in most industrialized countries require for babies riding in motor vehicles?",
+      "back": "A child safety seat"
+     }
+    ]
+   },
+   {
+    "id": "infant/infant-mortality",
+    "title": "Infant mortality rate",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The infant mortality rate counts deaths before the first birthday per 1,000 live births.",
+    "detail": "The rate is a public health measure that reflects factors such as access to medical care and socioeconomic conditions.",
+    "source": "https://en.wikipedia.org/wiki/Infant",
+    "cards": [
+     {
+      "front": "What age range does the infant mortality rate count deaths in?",
+      "back": "The first year after birth"
+     },
+     {
+      "front": "The infant mortality rate reports deaths for every how many live births?",
+      "back": "1,000"
+     }
+    ]
+   }
+  ]
+ }
+]
