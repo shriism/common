@@ -87,8 +87,10 @@ final class AppModel {
     /// One question of every format, for checking the interface.
     private func openGallery() throws {
         var found: [String: QuizCard] = [:]
-        for topic in try content.topics(subject: nil) where topic.facts > 0 {
-            for fact in try content.facts(topic: topic.title) {
+        // Africa goes first so that the UI test always gets the same multiple-choice question.
+        let titles = ["Africa"] + (try content.topics(subject: nil).filter { $0.facts > 0 }.map(\.title))
+        for title in titles {
+            for fact in try content.facts(topic: title) {
                 for question in try content.questions(factID: fact.id) where found[question.format.name] == nil {
                     found[question.format.name] = QuizCard(fact: fact, question: question, isNew: question.format.demand == 0)
                 }

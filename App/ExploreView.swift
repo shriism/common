@@ -119,11 +119,16 @@ struct TopicView: View {
                         }
                     }
                 }
-            } footer: {
-                if let source = facts.first?.fact.source { Link("Wikipedia", destination: source) }
             }
         }
         .navigationTitle(topic.title)
+        .toolbar {
+            if let source = facts.first?.fact.source {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Link("Wikipedia", destination: source)
+                }
+            }
+        }
         .safeAreaInset(edge: .bottom) {
             Button("Practice") { model.play(topic: topic.title) }
                 .buttonStyle(ActionStyle(.filled(SubjectStyle.of(topic.subject).fill))).padding(16)

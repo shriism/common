@@ -52,6 +52,12 @@ final class RoundTests: XCTestCase {
         snap("progress")
         app.tabBars.buttons["Explore"].tap()
         snap("explore")
+        app.staticTexts["Geography"].tap()
+        app.staticTexts["Antarctica"].tap()
+        let source = app.navigationBars.descendants(matching: .any)["Wikipedia"].firstMatch
+        XCTAssertTrue(source.waitForExistence(timeout: 5))
+        XCTAssertTrue(source.isHittable)
+        snap("topic")
     }
 
     func testEveryAnswerFormat() {
