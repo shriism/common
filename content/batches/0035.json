@@ -1,0 +1,615 @@
+[
+ {
+  "topic": "0",
+  "facts": [
+   {
+    "id": "0/maya-shell",
+    "title": "Maya shell glyph",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Maya scribes often used a shell-shaped sign for zero.",
+    "detail": "Zero marked empty places in dates written in the Mesoamerican Long Count calendar.",
+    "source": "https://en.wikipedia.org/wiki/0",
+    "cards": [
+     {
+      "front": "What shape often represented zero in Maya numerals?",
+      "back": "A shell"
+     },
+     {
+      "front": "Which civilization often wrote zero with a shell-shaped glyph in Long Count dates?",
+      "back": "The Maya"
+     }
+    ]
+   },
+   {
+    "id": "0/division-by-zero",
+    "title": "Division by zero",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Division by zero is undefined in ordinary arithmetic because multiplication by zero always gives zero.",
+    "detail": "Dividing zero by a nonzero number is allowed and gives zero.",
+    "source": "https://en.wikipedia.org/wiki/0",
+    "cards": [
+     {
+      "front": "How does ordinary arithmetic treat division by zero?",
+      "back": "It is undefined"
+     },
+     {
+      "front": "Why can a nonzero number never be divided by zero in ordinary arithmetic?",
+      "back": "Multiplying by zero always gives zero"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Complex number",
+  "facts": [
+   {
+    "id": "complex-number/complex-plane",
+    "title": "The complex plane",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A complex number can be plotted as a point with its real part on the horizontal axis and its imaginary part on the vertical axis.",
+    "detail": "The picture also makes arithmetic geometric. Multiplication by a nonzero complex number can scale and rotate the plane.",
+    "source": "https://en.wikipedia.org/wiki/Complex_number",
+    "cards": [
+     {
+      "front": "What is the plane called when its horizontal and vertical axes show the real and imaginary parts of numbers?",
+      "back": "The complex plane"
+     },
+     {
+      "front": "What does the vertical coordinate of a point in the complex plane represent?",
+      "back": "The imaginary part"
+     }
+    ]
+   },
+   {
+    "id": "complex-number/engineering-j",
+    "title": "The engineering j",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Electrical engineers commonly write j for the imaginary unit because i already denotes electric current.",
+    "detail": "Complex numbers let engineers describe how resistors, capacitors, and inductors oppose alternating current using a single quantity called impedance.",
+    "source": "https://en.wikipedia.org/wiki/Complex_number",
+    "cards": [
+     {
+      "front": "What letter do electrical engineers usually use for the imaginary unit?",
+      "back": "j"
+     },
+     {
+      "front": "What does i usually stand for in electrical engineering, where j marks the imaginary unit?",
+      "back": "Electric current"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "E (mathematical constant)",
+  "facts": [
+   {
+    "id": "e-mathematical-constant/natural-base",
+    "title": "The natural base",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The constant e, about 2.718, is the base of the natural logarithm.",
+    "detail": "The exponential function with this base is its own derivative, so its rate of change equals its value.",
+    "source": "https://en.wikipedia.org/wiki/E_(mathematical_constant)",
+    "cards": [
+     {
+      "front": "What base does the natural logarithm, written ln, use?",
+      "back": "e"
+     },
+     {
+      "front": "What is the standard three-decimal approximation of the constant e?",
+      "back": "2.718"
+     }
+    ]
+   },
+   {
+    "id": "e-mathematical-constant/bernoulli-interest",
+    "title": "Compound interest",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Jacob Bernoulli introduced the constant e while studying what happens as interest is compounded continuously.",
+    "detail": "He found that compounding more and more often makes the balance approach a finite limit.",
+    "source": "https://en.wikipedia.org/wiki/E_(mathematical_constant)",
+    "cards": [
+     {
+      "front": "Who introduced the constant e while investigating compound interest?",
+      "back": "Jacob Bernoulli"
+     },
+     {
+      "front": "What financial problem led Jacob Bernoulli to the constant e?",
+      "back": "Compounding interest continuously"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Fraction",
+  "facts": [
+   {
+    "id": "fraction/parts-of-a-whole",
+    "title": "Reading equal parts",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "When a fraction is written with two positive integers, the numerator counts the equal parts taken and the denominator says how many make a whole.",
+    "detail": "Three quarters of a cake means three pieces of a cake divided into four equal pieces.",
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "cards": [
+     {
+      "front": "In a fraction of a cake, what does the denominator tell you?",
+      "back": "How many equal pieces make the whole"
+     },
+     {
+      "front": "What is the name for the part of a fraction that counts how many equal pieces you have?",
+      "back": "The numerator"
+     }
+    ]
+   },
+   {
+    "id": "fraction/egyptian-fractions",
+    "title": "Egyptian sums",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ancient Egyptian scribes usually wrote fractions as sums of distinct fractions with 1 on top.",
+    "detail": "Five sixths can be written as one half plus one third. Two thirds was an exception to the Egyptian practice.",
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "cards": [
+     {
+      "front": "What kind of fractions did ancient Egyptian scribes add together to write most fractions?",
+      "back": "Distinct fractions with 1 on top"
+     },
+     {
+      "front": "Which ancient civilization usually expressed fractions as sums of distinct unit fractions?",
+      "back": "Ancient Egypt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Integer",
+  "facts": [
+   {
+    "id": "integer/signed-whole-values",
+    "title": "Whole values below zero",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Integers are numbers with no fractional part, including zero and negative whole values.",
+    "detail": "On a number line, neighboring integers are one unit apart.",
+    "source": "https://en.wikipedia.org/wiki/Integer",
+    "cards": [
+     {
+      "front": "What are whole numbers called when negatives and zero are included?",
+      "back": "Integers"
+     }
+    ]
+   },
+   {
+    "id": "integer/computer-limits",
+    "title": "Computer storage limits",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A fixed-size integer type can store only a limited range of numbers, while a variable-length type can use more memory to store larger values.",
+    "detail": "Many programming languages call a fixed-size type int.",
+    "source": "https://en.wikipedia.org/wiki/Integer",
+    "cards": [
+     {
+      "front": "Why does a fixed-size integer type have a largest possible value?",
+      "back": "It has a fixed number of bits"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Natural number",
+  "facts": [
+   {
+    "id": "natural-number/cardinal-and-ordinal",
+    "title": "Counting and ranking",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A natural number is cardinal when it gives the size of a collection and ordinal when it gives a position in a sequence.",
+    "detail": "A number can also serve as a label, as on a sports jersey. That use is called nominal.",
+    "source": "https://en.wikipedia.org/wiki/Natural_number",
+    "cards": [
+     {
+      "front": "What is the term for the role 'seven' plays in 'seven days in a week'?",
+      "back": "Cardinal"
+     },
+     {
+      "front": "What is the term for the role 'third' plays in 'the third day of the month'?",
+      "back": "Ordinal"
+     }
+    ]
+   },
+   {
+    "id": "natural-number/starting-point",
+    "title": "The starting point",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The natural numbers start at either zero or one, depending on the convention.",
+    "detail": "The international standard for mathematical notation includes zero among the natural numbers.",
+    "source": "https://en.wikipedia.org/wiki/Natural_number",
+    "cards": [
+     {
+      "front": "Which number do conventions disagree on including among the natural numbers?",
+      "back": "Zero"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Number theory",
+  "facts": [
+   {
+    "id": "number-theory/clock-arithmetic",
+    "title": "Clock arithmetic",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In modular arithmetic, two integers count as equivalent if they leave the same remainder when divided by a fixed number.",
+    "detail": "The cycle length is called the modulus. On a 12-hour clock, 13 and 1 refer to the same position.",
+    "source": "https://en.wikipedia.org/wiki/Number_theory",
+    "cards": [
+     {
+      "front": "What kind of arithmetic repeats in cycles like the hours on a 12-hour clock?",
+      "back": "Modular arithmetic"
+     },
+     {
+      "front": "What do two numbers have in common if they are equivalent modulo a given number?",
+      "back": "The same remainder when divided by it"
+     }
+    ]
+   },
+   {
+    "id": "number-theory/babylonian-tablet",
+    "title": "A Babylonian clay tablet",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Babylonian clay tablet Plimpton 322 lists sets of whole numbers now known as Pythagorean triples.",
+    "detail": "These are sets of three positive integers that can be the side lengths of a right triangle. The tablet dates to around 1800 BCE.",
+    "source": "https://en.wikipedia.org/wiki/Number_theory",
+    "cards": [
+     {
+      "front": "What kind of number sets appear on the Babylonian tablet Plimpton 322?",
+      "back": "Pythagorean triples"
+     },
+     {
+      "front": "Which civilization made the clay tablet Plimpton 322?",
+      "back": "The Babylonians"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Prime number",
+  "facts": [
+   {
+    "id": "prime-number/unique-factorization",
+    "title": "One prime factorization",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The fundamental theorem of arithmetic says every whole number greater than one has a unique prime factorization, apart from the order of the factors.",
+    "detail": "A prime itself counts as a factorization with one factor.",
+    "source": "https://en.wikipedia.org/wiki/Prime_number",
+    "cards": [
+     {
+      "front": "What theorem says every whole number above one has just one set of prime factors, counting repeats?",
+      "back": "The fundamental theorem of arithmetic"
+     }
+    ]
+   },
+   {
+    "id": "prime-number/eratosthenes-sieve",
+    "title": "The ancient sieve",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The sieve of Eratosthenes finds primes by crossing out multiples of each prime in turn, leaving the primes themselves.",
+    "detail": "It is the oldest known method for generating a list of primes up to a chosen cutoff.",
+    "source": "https://en.wikipedia.org/wiki/Prime_number",
+    "cards": [
+     {
+      "front": "What is the ancient method for listing primes by crossing out multiples?",
+      "back": "The sieve of Eratosthenes"
+     },
+     {
+      "front": "What does the sieve of Eratosthenes cross out after it reaches a prime?",
+      "back": "The prime’s larger multiples"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Real number",
+  "facts": [
+   {
+    "id": "real-number/continuous-measurement",
+    "title": "Continuous measurement",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Real numbers describe quantities such as length, time, and temperature on a continuous number line.",
+    "detail": "Neighboring integers sit one unit apart, with real numbers filling every point between them.",
+    "source": "https://en.wikipedia.org/wiki/Real_number",
+    "cards": [
+     {
+      "front": "What set of numbers fills the entire ordinary number line?",
+      "back": "The real numbers"
+     }
+    ]
+   },
+   {
+    "id": "real-number/uncountable-infinity",
+    "title": "A larger infinity",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "There are more real numbers than natural numbers, even though both sets are infinite.",
+    "detail": "Georg Cantor proved that the real numbers are uncountable in 1874.",
+    "source": "https://en.wikipedia.org/wiki/Real_number",
+    "cards": [
+     {
+      "front": "How does the infinite set of real numbers compare in size with the set of counting numbers?",
+      "back": "It is larger"
+     },
+     {
+      "front": "Why are the real numbers called uncountable?",
+      "back": "No numbered list can include them all"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Exponentiation",
+  "facts": [
+   {
+    "id": "exponentiation/scientific-notation",
+    "title": "Scientific notation",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Scientific notation uses powers of ten to write very large or very small numbers compactly.",
+    "detail": "Powers of ten also appear in metric prefixes. Kilo- stands for a thousand, or 10³.",
+    "source": "https://en.wikipedia.org/wiki/Exponentiation",
+    "cards": [
+     {
+      "front": "What notation expresses the speed of light as about 2.998 × 10⁸ meters per second?",
+      "back": "Scientific notation"
+     },
+     {
+      "front": "What base is raised to a power in scientific notation?",
+      "back": "Ten"
+     }
+    ]
+   },
+   {
+    "id": "exponentiation/squares-and-cubes",
+    "title": "Squares and cubes",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The second power of a square’s side length gives its area, and the third power of a cube’s side length gives its volume.",
+    "detail": "A square uses the side length in two dimensions. A cube uses it in three.",
+    "source": "https://en.wikipedia.org/wiki/Exponentiation",
+    "cards": [
+     {
+      "front": "Why is the second power called a square?",
+      "back": "It gives a square’s area from its side length"
+     },
+     {
+      "front": "What does the third power of a cube’s side length describe?",
+      "back": "Its volume"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Logarithm",
+  "facts": [
+   {
+    "id": "logarithm/napier-tables",
+    "title": "Napier’s shortcut",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "John Napier introduced logarithms in 1614, making it possible to replace lengthy multiplication with addition using tables.",
+    "detail": "Navigators and surveyors used logarithm tables for demanding calculations, and the same idea later powered the slide rule.",
+    "source": "https://en.wikipedia.org/wiki/Logarithm",
+    "cards": [
+     {
+      "front": "Who introduced logarithms in 1614 to simplify calculation?",
+      "back": "John Napier"
+     },
+     {
+      "front": "What simpler operation can logarithm tables substitute for lengthy multiplication?",
+      "back": "Addition"
+     }
+    ]
+   },
+   {
+    "id": "logarithm/logarithmic-scales",
+    "title": "Scales that show ratios",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Logarithmic scales such as decibels and pH express ratios as differences between readings.",
+    "detail": "This lets a short scale cover a wide range. A difference of one pH unit represents a tenfold change in hydrogen ion activity.",
+    "source": "https://en.wikipedia.org/wiki/Logarithm",
+    "cards": [
+     {
+      "front": "What kind of scale is used for sound levels in decibels?",
+      "back": "A logarithmic scale"
+     },
+     {
+      "front": "On a logarithmic scale such as pH, what do equal steps represent in the underlying quantity?",
+      "back": "Equal ratios"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Abstract algebra",
+  "facts": [
+   {
+    "id": "abstract-algebra/symmetry-groups",
+    "title": "Groups of symmetries",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In abstract algebra, a group can describe the symmetries of an object by showing how symmetry operations combine.",
+    "detail": "Physicists also use groups to describe symmetries of physical laws.",
+    "source": "https://en.wikipedia.org/wiki/Abstract_algebra",
+    "cards": [
+     {
+      "front": "What structure in abstract algebra describes how symmetry operations combine?",
+      "back": "A group"
+     }
+    ]
+   },
+   {
+    "id": "abstract-algebra/noether-rings",
+    "title": "Noether’s ring theory",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Emmy Noether helped establish modern ring theory by showing how results about different kinds of polynomials follow from the same general principles.",
+    "detail": "A class of rings that satisfy a condition she studied is still called Noetherian.",
+    "source": "https://en.wikipedia.org/wiki/Abstract_algebra",
+    "cards": [
+     {
+      "front": "Which mathematician helped establish modern ring theory with her 1921 work on ideals?",
+      "back": "Emmy Noether"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Equation",
+  "facts": [
+   {
+    "id": "equation/equals-sign",
+    "title": "Parallel lines",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Robert Recorde introduced the equals sign in 1557, choosing two parallel lines of equal length to stand for equality.",
+    "detail": "The sign connects expressions that may contain unknown values, but it can also connect expressions made entirely of numbers.",
+    "source": "https://en.wikipedia.org/wiki/Equation",
+    "cards": [
+     {
+      "front": "Who introduced the equals sign in 1557?",
+      "back": "Robert Recorde"
+     },
+     {
+      "front": "Why did Robert Recorde choose two parallel lines of the same length for the equals sign?",
+      "back": "He thought identical parallel lines best illustrated equality"
+     }
+    ]
+   },
+   {
+    "id": "equation/differential-equations",
+    "title": "Rates of change",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A differential equation connects a quantity to one or more of its rates of change.",
+    "detail": "These equations model processes in which change matters, from heat flow to fluid motion.",
+    "source": "https://en.wikipedia.org/wiki/Equation",
+    "cards": [
+     {
+      "front": "What kind of equation relates a quantity to a rate at which it changes?",
+      "back": "A differential equation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Linear algebra",
+  "facts": [
+   {
+    "id": "linear-algebra/matrices-transform",
+    "title": "Matrices and motion",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A matrix can encode a linear transformation such as a rotation, and matrix multiplication combines transformations in succession.",
+    "detail": "A matrix can also encode a reflection across a line through the origin.",
+    "source": "https://en.wikipedia.org/wiki/Linear_algebra",
+    "cards": [
+     {
+      "front": "What array of numbers can encode a rotation about the origin in linear algebra?",
+      "back": "A matrix"
+     },
+     {
+      "front": "What does multiplying the matrices for two linear transformations represent?",
+      "back": "Applying the transformations in succession"
+     }
+    ]
+   },
+   {
+    "id": "linear-algebra/chinese-elimination",
+    "title": "Ancient Chinese elimination",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The ancient Chinese text The Nine Chapters on the Mathematical Art describes a counting-rod technique for simultaneous equations now called Gaussian elimination.",
+    "detail": "One chapter illustrates the method on problems with two to five equations.",
+    "source": "https://en.wikipedia.org/wiki/Linear_algebra",
+    "cards": [
+     {
+      "front": "What modern name is given to the method for simultaneous equations found in The Nine Chapters on the Mathematical Art?",
+      "back": "Gaussian elimination"
+     },
+     {
+      "front": "Where was Gaussian elimination used with counting rods long before Gauss?",
+      "back": "Ancient China"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Variable (mathematics)",
+  "facts": [
+   {
+    "id": "variable-mathematics/descartes-letters",
+    "title": "Unknowns x, y, and z",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "René Descartes set the still-common convention of writing unknowns as x, y, and z and known values as a, b, and c.",
+    "detail": "François Viète had used a different convention, with vowels for unknowns and consonants for known values.",
+    "source": "https://en.wikipedia.org/wiki/Variable_(mathematics)",
+    "cards": [
+     {
+      "front": "Who established the convention of using letters near the end of the alphabet for unknowns?",
+      "back": "René Descartes"
+     },
+     {
+      "front": "Which three letters did Descartes reserve for unknowns?",
+      "back": "x, y, and z"
+     }
+    ]
+   },
+   {
+    "id": "variable-mathematics/dependent-independent",
+    "title": "Inputs and outputs",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An independent variable is an input, and a dependent variable takes its value from one or more inputs.",
+    "detail": "If the pressure of a gas is modeled as a function of temperature at fixed volume and particle count, temperature is the input and pressure is the output.",
+    "source": "https://en.wikipedia.org/wiki/Variable_(mathematics)",
+    "cards": [
+     {
+      "front": "When gas pressure is modeled as a function of temperature, what kind of variable is pressure?",
+      "back": "Dependent variable"
+     },
+     {
+      "front": "When a formula gives an output for each input, what is the input variable called?",
+      "back": "Independent variable"
+     }
+    ]
+   }
+  ]
+ }
+]
