@@ -8,7 +8,7 @@ import collections, json, re, sys
 from library import DRAFTS, GROUPS, ROOT, Similar, batches, saved_article, topics
 
 WORDS = {1: 2000, 2: 2000, 3: 1300, 4: 900, 5: 450}  # source text per topic, by level
-FACTS = {1: "3-8", 2: "3-8", 3: "3-5", 4: "2-4", 5: "1-3"}
+FACTS = {1: "3-8", 2: "3-8", 3: "4-5", 4: "2-4", 5: "1-3"}
 
 def excerpt(body, budget):
     """The introduction, then the opening paragraphs of each main section in turn until the budget is spent."""

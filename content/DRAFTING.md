@@ -17,7 +17,7 @@ The topics in a group are related. Use that: contrast neighbours, and don't writ
 - **Only the source.** Every claim, including details, must be supported by the article, never by memory alone.
 - **Worth knowing.** Pick what helps someone understand news, history, science, places and conversation. Prefer concrete knowledge (what, where, who, which, how it works, how two things differ) to dictionary definitions, word origins, academic classifications and lists of subfields.
 - **Real flashcards.** The learner sees the front alone, without the topic's name, recalls the answer, flips, and rates their own recall. It must lead to one specific, short answer.
-- **Different angles.** Two cards for a fact must ask different things. "Who wrote X?" and "What did this author of X write?" are one question. About half of your facts should have a second card, and if there is no good second question, write one.
+- **Different angles.** Two cards for a fact must ask different things. "Who wrote X?" and "What did this author of X write?" are one question. Most facts should have a second card, for about six cards per topic at level 3. If there is no good second question, write only one.
 - **Nothing given away.** The front must not contain the answer or make it obvious.
 - **Plain and lively.** Short fronts, everyday American English, and a detail line that is interesting enough to remember.
 - **A real detail for every fact.** The detail line adds something specific to that fact. Never reuse one, and never fill it with a general remark about the topic.

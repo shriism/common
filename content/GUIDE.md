@@ -11,7 +11,7 @@ Once per computer, save every topic's article: `tools/fetch_articles.py` (20-60 
 3. **Essentials.** Skim the briefs and write `.build/groups/NNNN/essentials.txt`: one line per topic with the few things an educated adult should know about it. This is where drafts are weakest.
 4. **Draft.** Delegate each group: follow `content/DRAFTING.md` for group NNNN.
 5. **Blind test.** Run `tools/check_draft.py NNNN --questions`, then delegate to a fresh agent: follow `content/BLIND_TEST.md` for group NNNN.
-6. **Edit.** `tools/check_draft.py NNNN --edit` prints every card with its warnings and blind answers. Read every card through level 4. Look for missing essentials, wrong or unsupported facts, more than one right answer, giveaways, repeats, and facts not worth knowing. `tools/read_article.py` searches an article, and `tools/editing.py` applies edits and publishes.
+6. **Edit.** `tools/check_draft.py NNNN --edit` prints every card with its warnings and blind answers. Read every card through level 4. Look for missing essentials, wrong or unsupported facts, more than one right answer, giveaways, repeats, and facts not worth knowing. Keep the depth even across the app: a level 3 topic should end with about four facts and six cards, so replace what you cut. `tools/read_article.py` searches an article, and `tools/editing.py` applies edits and publishes.
 7. Run `tools/build_content.py`, then commit and push: `Add batch NNNN: 20 topics`.
 
 For level 5, read every card with a warning, every fact of importance 1, and a random fifth of the rest. If more than 2% of that fifth is wrong, redo the group.
