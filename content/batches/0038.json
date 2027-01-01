@@ -1,0 +1,671 @@
+[
+ {
+  "topic": "Acid",
+  "facts": [
+   {
+    "id": "acid/vinegar",
+    "title": "Vinegar's bite",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Vinegar is a dilute solution of acetic acid, which gives it its sharp taste.",
+    "detail": "Acids are common in foods, where they can change the flavor or help preserve the food.",
+    "source": "https://en.wikipedia.org/wiki/Acid",
+    "cards": [
+     {
+      "front": "Which acid gives vinegar its sharp taste?",
+      "back": "Acetic acid"
+     },
+     {
+      "front": "What kitchen ingredient is a dilute solution of acetic acid?",
+      "back": "Vinegar"
+     }
+    ]
+   },
+   {
+    "id": "acid/stomach",
+    "title": "Stomach acid",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The stomach secretes hydrochloric acid, which helps activate the protein-digesting enzyme pepsin.",
+    "detail": "Hydrochloric acid also helps break down large food molecules.",
+    "source": "https://en.wikipedia.org/wiki/Acid",
+    "cards": [
+     {
+      "front": "Which acid does the stomach secrete to help digest food?",
+      "back": "Hydrochloric acid"
+     },
+     {
+      "front": "Which protein-digesting enzyme does stomach acid help activate?",
+      "back": "Pepsin"
+     }
+    ]
+   },
+   {
+    "id": "acid/strength",
+    "title": "Strong and weak",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In water, a strong acid gives up a proton from essentially every acid molecule, while only some molecules of a weak acid do so.",
+    "detail": "Sulfuric acid, used in car batteries, gives up its first proton readily. Citric acid in citrus fruit is a weak acid.",
+    "source": "https://en.wikipedia.org/wiki/Acid",
+    "cards": [
+     {
+      "front": "What makes sulfuric acid in a car battery a strong acid?",
+      "back": "Nearly every molecule gives up its first proton in water."
+     },
+     {
+      "front": "What makes citric acid in lemons a weak acid?",
+      "back": "Only some of its molecules give up protons in water."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Base (chemistry)",
+  "facts": [
+   {
+    "id": "base-chemistry/antacids",
+    "title": "Antacids",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Magnesium hydroxide in an antacid neutralizes stomach acid by releasing hydroxide ions as it dissolves.",
+    "detail": "Magnesium hydroxide is only slightly soluble, so more can dissolve as stomach acid reacts with the dissolved hydroxide.",
+    "source": "https://en.wikipedia.org/wiki/Base_(chemistry)",
+    "cards": [
+     {
+      "front": "What does magnesium hydroxide do to excess stomach acid?",
+      "back": "It neutralizes it."
+     }
+    ]
+   },
+   {
+    "id": "base-chemistry/washing-soda",
+    "title": "Washing soda",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Washing soda is sodium carbonate, a base used to soften hard water.",
+    "detail": "In water, carbonate ions can take up hydrogen ions.",
+    "source": "https://en.wikipedia.org/wiki/Base_(chemistry)",
+    "cards": [
+     {
+      "front": "What is the chemical name for washing soda?",
+      "back": "Sodium carbonate"
+     },
+     {
+      "front": "What does washing soda do to hard water?",
+      "back": "It softens it."
+     }
+    ]
+   },
+   {
+    "id": "base-chemistry/soapmaking",
+    "title": "Soapmaking",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Sodium hydroxide, used to make soap, is a strong base that releases hydroxide ions in water.",
+    "detail": "Manufacturers also use sodium hydroxide to make paper and rayon.",
+    "source": "https://en.wikipedia.org/wiki/Base_(chemistry)",
+    "cards": [
+     {
+      "front": "Which strong sodium-based chemical is used to make soap?",
+      "back": "Sodium hydroxide"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Alloy",
+  "facts": [
+   {
+    "id": "alloy/sterling",
+    "title": "Sterling silver",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Adding copper to silver makes the stronger alloy known as sterling silver.",
+    "detail": "The added strength is useful in dishes and silverware.",
+    "source": "https://en.wikipedia.org/wiki/Alloy",
+    "cards": [
+     {
+      "front": "What metal is added to silver to make sterling silver?",
+      "back": "Copper"
+     },
+     {
+      "front": "Why is sterling silver useful for dishes and silverware?",
+      "back": "It's stronger than pure silver."
+     }
+    ]
+   },
+   {
+    "id": "alloy/duralumin",
+    "title": "Zeppelin frames",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Early Zeppelins used an aluminum alloy called duralumin that hardened as it aged after rapid cooling.",
+    "detail": "Alfred Wilm noticed that an aluminum alloy he had rapidly cooled was harder the next day.",
+    "source": "https://en.wikipedia.org/wiki/Alloy",
+    "cards": [
+     {
+      "front": "What aluminum alloy was a main building material for early Zeppelins?",
+      "back": "Duralumin"
+     }
+    ]
+   },
+   {
+    "id": "alloy/amalgam",
+    "title": "Mercury amalgams",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "An amalgam is a mercury alloy that can form when mercury dissolves a metal such as gold or silver.",
+    "detail": "Amalgams were used to gild objects such as armor and mirrors. Heating drove off the mercury and left the coating behind.",
+    "source": "https://en.wikipedia.org/wiki/Alloy",
+    "cards": [
+     {
+      "front": "What metal is present in every amalgam?",
+      "back": "Mercury"
+     },
+     {
+      "front": "What kind of alloy did ancient craftspeople make by dissolving a metal in mercury for gilding?",
+      "back": "An amalgam"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Bronze",
+  "facts": [
+   {
+    "id": "bronze/marine",
+    "title": "Ship propellers",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bronze is widely used in ship propellers because it is tough and resists corrosion in salt water.",
+    "detail": "The same properties made bronze useful in ship fittings before stainless steel came into wide use.",
+    "source": "https://en.wikipedia.org/wiki/Bronze",
+    "cards": [
+     {
+      "front": "What property helps bronze ship propellers hold up in seawater?",
+      "back": "Resistance to saltwater corrosion"
+     },
+     {
+      "front": "Ship propellers and submerged bearings are common marine uses of what copper alloy?",
+      "back": "Bronze"
+     }
+    ]
+   },
+   {
+    "id": "bronze/casting-detail",
+    "title": "Casting fine detail",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Many bronzes expand slightly as they set to capture fine detail, then shrink as they cool, making the sculpture easier to remove from its mold.",
+    "detail": "Bronze has been used for monumental sculpture since antiquity and is still used for it today.",
+    "source": "https://en.wikipedia.org/wiki/Bronze",
+    "cards": [
+     {
+      "front": "How do common bronzes fill tiny details in a sculpture mold as they set?",
+      "back": "They expand slightly before setting."
+     }
+    ]
+   },
+   {
+    "id": "bronze/percussion",
+    "title": "Bells and cymbals",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Professional cymbals are usually made of bronze, and many bells are made of a high-tin bronze called bell metal.",
+    "detail": "The alloy combines a ringing tone with the durability needed for cymbals.",
+    "source": "https://en.wikipedia.org/wiki/Bronze",
+    "cards": [
+     {
+      "front": "What metal alloy is used in nearly all professional cymbals?",
+      "back": "Bronze"
+     },
+     {
+      "front": "What name is given to the high-tin bronze traditionally used for bells?",
+      "back": "Bell metal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Analytical chemistry",
+  "facts": [
+   {
+    "id": "analytical-chemistry/qualitative-quantitative",
+    "title": "Presence versus amount",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Qualitative analysis finds out what is present in a sample, while quantitative analysis measures how much is present.",
+    "detail": "A Kastle–Meyer test checks for the presence of blood. A blood glucose monitor measures the amount of glucose in a sample.",
+    "source": "https://en.wikipedia.org/wiki/Analytical_chemistry",
+    "cards": [
+     {
+      "front": "What term describes an analysis that reports whether blood is present in a stain?",
+      "back": "Qualitative analysis"
+     },
+     {
+      "front": "What makes a blood glucose reading an example of quantitative analysis?",
+      "back": "It measures how much glucose is present."
+     }
+    ]
+   },
+   {
+    "id": "analytical-chemistry/chromatography",
+    "title": "Chromatography",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In methods such as gas chromatography, a mixture separates because its components travel through the instrument at different speeds.",
+    "detail": "A component that sticks more strongly to the stationary material moves more slowly. Gas chromatography can be paired with mass spectrometry in an instrument called a GC–MS.",
+    "source": "https://en.wikipedia.org/wiki/Analytical_chemistry",
+    "cards": [
+     {
+      "front": "In the lab instrument called a GC–MS, what separation method does GC stand for?",
+      "back": "Gas chromatography"
+     },
+     {
+      "front": "Why do the components of a mixture separate on a chromatography sheet?",
+      "back": "They travel at different speeds."
+     }
+    ]
+   },
+   {
+    "id": "analytical-chemistry/flame-spectrometry",
+    "title": "Elements by their light",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Robert Bunsen and Gustav Kirchhoff used light emitted in a flame to discover the elements rubidium and cesium.",
+    "detail": "Their method, flame emission spectrometry, was an early use of an instrument to analyze what a substance contains.",
+    "source": "https://en.wikipedia.org/wiki/Analytical_chemistry",
+    "cards": [
+     {
+      "front": "How did Bunsen and Kirchhoff detect rubidium and cesium?",
+      "back": "By analyzing light emitted in a flame."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Inorganic chemistry",
+  "facts": [
+   {
+    "id": "inorganic-chemistry/scope",
+    "title": "Mineral compounds",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Inorganic chemistry mainly studies compounds that are not based on carbon, including minerals such as gypsum and pyrite.",
+    "detail": "Gypsum is calcium sulfate, and pyrite is an iron sulfide.",
+    "source": "https://en.wikipedia.org/wiki/Inorganic_chemistry",
+    "cards": [
+     {
+      "front": "Which branch of chemistry studies mineral compounds such as gypsum and pyrite?",
+      "back": "Inorganic chemistry"
+     }
+    ]
+   },
+   {
+    "id": "inorganic-chemistry/mri",
+    "title": "MRI contrast",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Some MRI contrast agents contain gadolinium bound in a chemical complex.",
+    "detail": "This is one medical application of inorganic chemistry, which also studies metal-containing compounds in the body.",
+    "source": "https://en.wikipedia.org/wiki/Inorganic_chemistry",
+    "cards": [
+     {
+      "front": "Which metal is used in some MRI contrast agents?",
+      "back": "Gadolinium"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Carbon",
+  "facts": [
+   {
+    "id": "carbon/pencil-cores",
+    "title": "Pencil cores",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ordinary pencil cores contain graphite, a form of carbon, mixed with clay.",
+    "detail": "Graphite also serves as a lubricant and is used in electrodes for dry batteries.",
+    "source": "https://en.wikipedia.org/wiki/Carbon",
+    "cards": [
+     {
+      "front": "What form of carbon is used in ordinary pencil cores?",
+      "back": "Graphite"
+     },
+     {
+      "front": "What is mixed with graphite to make an ordinary pencil core?",
+      "back": "Clay"
+     }
+    ]
+   },
+   {
+    "id": "carbon/radiocarbon",
+    "title": "Radiocarbon dating",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Radiocarbon dating estimates the age of once-living material from the carbon-14 that remains after death.",
+    "detail": "Carbon-14 in the material decreases predictably after the organism dies, with a half-life of about 5,700 years.",
+    "source": "https://en.wikipedia.org/wiki/Carbon",
+    "cards": [
+     {
+      "front": "Which carbon isotope is used to date remains of once-living things?",
+      "back": "Carbon-14"
+     },
+     {
+      "front": "What happens to carbon-14 in an organism's remains that lets scientists date them?",
+      "back": "It decays at a predictable rate."
+     }
+    ]
+   },
+   {
+    "id": "carbon/activated-charcoal",
+    "title": "Activated charcoal filters",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Activated charcoal is used in water filters and kitchen extractor hoods because substances stick to its surface, a process called adsorption.",
+    "detail": "Activated charcoal is also used in gas mask filters.",
+    "source": "https://en.wikipedia.org/wiki/Carbon",
+    "cards": [
+     {
+      "front": "What form of carbon is used to trap unwanted substances in water filters?",
+      "back": "Activated charcoal"
+     },
+     {
+      "front": "What is the term for molecules sticking to the surface of activated charcoal in an extractor hood?",
+      "back": "Adsorption"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Carbon dioxide",
+  "facts": [
+   {
+    "id": "carbon-dioxide/dry-ice",
+    "title": "Dry ice",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Dry ice is solid carbon dioxide, which turns straight into gas at ordinary air pressure.",
+    "detail": "Dry ice can keep small shipments of ice cream frozen without leaving liquid behind as it warms.",
+    "source": "https://en.wikipedia.org/wiki/Carbon_dioxide",
+    "cards": [
+     {
+      "front": "What substance is dry ice made of?",
+      "back": "Solid carbon dioxide"
+     },
+     {
+      "front": "Why does dry ice in a shipping cooler disappear without leaving a puddle?",
+      "back": "It goes straight from solid to gas."
+     }
+    ]
+   },
+   {
+    "id": "carbon-dioxide/carbonation",
+    "title": "Pop Rocks",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Carbon dioxide forms the bubbles in soda water and makes Pop Rocks candy crackle as it dissolves.",
+    "detail": "Some brewers carbonate beer with carbon dioxide collected during fermentation.",
+    "source": "https://en.wikipedia.org/wiki/Carbon_dioxide",
+    "cards": [
+     {
+      "front": "Why does Pop Rocks candy crackle as it dissolves?",
+      "back": "Trapped carbon dioxide escapes in bubbles."
+     }
+    ]
+   },
+   {
+    "id": "carbon-dioxide/infrared",
+    "title": "Heat-trapping gas",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Carbon dioxide acts as a greenhouse gas by absorbing infrared radiation.",
+    "detail": "It lets visible light pass through, and burning fossil fuels is the main cause of its rise in the atmosphere.",
+    "source": "https://en.wikipedia.org/wiki/Carbon_dioxide",
+    "cards": [
+     {
+      "front": "What kind of radiation does carbon dioxide absorb to help warm the planet?",
+      "back": "Infrared radiation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Catalysis",
+  "facts": [
+   {
+    "id": "catalysis/peroxide",
+    "title": "Speeding a reaction",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Manganese dioxide acts as a catalyst by speeding the breakdown of hydrogen peroxide without being used up.",
+    "detail": "The peroxide breaks down into water and oxygen. The bubbles are oxygen escaping.",
+    "source": "https://en.wikipedia.org/wiki/Catalysis",
+    "cards": [
+     {
+      "front": "Manganese dioxide speeds up hydrogen peroxide breakdown without being consumed. What is its role?",
+      "back": "Catalyst"
+     }
+    ]
+   },
+   {
+    "id": "catalysis/exhaust",
+    "title": "Catalytic converters",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A car's catalytic converter uses metals such as platinum and rhodium to turn harmful exhaust gases into less harmful ones.",
+    "detail": "For example, a converter can turn carbon monoxide and nitric oxide into carbon dioxide and nitrogen.",
+    "source": "https://en.wikipedia.org/wiki/Catalysis",
+    "cards": [
+     {
+      "front": "What part of a car uses platinum and rhodium to treat exhaust?",
+      "back": "The catalytic converter"
+     },
+     {
+      "front": "What does a catalytic converter do to harmful exhaust gases?",
+      "back": "It turns them into less harmful gases."
+     }
+    ]
+   },
+   {
+    "id": "catalysis/cracking",
+    "title": "Oil refining",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Oil refineries use catalytic cracking to break long hydrocarbon chains into shorter ones.",
+    "detail": "Refineries also use catalysts for other jobs, such as reforming naphtha and converting hydrocarbons into synthesis gas.",
+    "source": "https://en.wikipedia.org/wiki/Catalysis",
+    "cards": [
+     {
+      "front": "What refinery process uses a catalyst to split long hydrocarbon chains?",
+      "back": "Catalytic cracking"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Chemical bond",
+  "facts": [
+   {
+    "id": "chemical-bond/sharing",
+    "title": "Shared electrons",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In a covalent bond, such as a single bond in methane or hydrogen gas, two atoms share electrons.",
+    "detail": "Most bonds within organic compounds are covalent. A single bond uses one shared pair of electrons.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_bond",
+    "cards": [
+     {
+      "front": "What kind of bond links carbon to hydrogen in methane?",
+      "back": "Covalent"
+     },
+     {
+      "front": "How do the two hydrogen atoms in a hydrogen molecule use electrons to bond?",
+      "back": "They share a pair of electrons."
+     }
+    ]
+   },
+   {
+    "id": "chemical-bond/moving-electrons",
+    "title": "Conducting metals",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Some electrons in metallic bonds can move freely among many atoms, allowing metals to conduct electricity and heat.",
+    "detail": "These electrons also contribute to the shine of metals.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_bond",
+    "cards": [
+     {
+      "front": "What particles move through a metal wire to carry electric current?",
+      "back": "Electrons"
+     }
+    ]
+   },
+   {
+    "id": "chemical-bond/water-boiling",
+    "title": "Hydrogen bonds in water",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Hydrogen bonds between molecules help explain the unusually high boiling points of water and ammonia.",
+    "detail": "Molecules of similar structure can boil at lower temperatures even when they are heavier.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_bond",
+    "cards": [
+     {
+      "front": "What attraction between water molecules helps explain water's relatively high boiling point?",
+      "back": "Hydrogen bonding"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Chemical compound",
+  "facts": [
+   {
+    "id": "chemical-compound/water-formula",
+    "title": "Water's formula",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The formula H₂O shows that each water molecule has two hydrogen atoms and one oxygen atom.",
+    "detail": "A subscript in a molecular formula gives the number of atoms of the element whose symbol it follows.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_compound",
+    "cards": [
+     {
+      "front": "How many oxygen atoms does a water molecule have?",
+      "back": "One"
+     },
+     {
+      "front": "What does the 2 in H₂O count?",
+      "back": "Hydrogen atoms per molecule"
+     }
+    ]
+   },
+   {
+    "id": "chemical-compound/oxygen-molecules",
+    "title": "Molecules of one element",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The O₂ molecules in air have only oxygen atoms, so oxygen gas is a molecular form of a single element.",
+    "detail": "A compound requires more than one element. Sulfur is another element that can form molecules made only of its own atoms.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_compound",
+    "cards": [
+     {
+      "front": "Why doesn't O₂ count as a compound even though it has two atoms?",
+      "back": "Both atoms are oxygen."
+     }
+    ]
+   },
+   {
+    "id": "chemical-compound/mobile-ions",
+    "title": "Conducting solutions",
+    "kind": "process",
+    "importance": 2,
+    "statement": "An ionic compound such as table salt conducts electricity when dissolved or melted because its ions are free to move.",
+    "detail": "In a solid salt crystal, the ions are held in place.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_compound",
+    "cards": [
+     {
+      "front": "What carries electric charge through a solution of dissolved table salt?",
+      "back": "Moving ions"
+     },
+     {
+      "front": "Why can a melted ionic compound conduct electricity when its solid crystal usually can't?",
+      "back": "Its ions can move in the melt."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Chemical reaction",
+  "facts": [
+   {
+    "id": "chemical-reaction/electrolysis",
+    "title": "Splitting water",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Electrolysis uses electricity to split water into hydrogen and oxygen gases.",
+    "detail": "Chemists call this a decomposition reaction because one starting substance breaks down into simpler substances.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_reaction",
+    "cards": [
+     {
+      "front": "What process splits water into gases using electricity?",
+      "back": "Electrolysis"
+     },
+     {
+      "front": "What two gases does water electrolysis produce?",
+      "back": "Hydrogen and oxygen"
+     }
+    ]
+   },
+   {
+    "id": "chemical-reaction/light-driven",
+    "title": "Light-driven reactions",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Photochemical reactions are driven by light and are involved in making vitamin D and in the first step of vision.",
+    "detail": "In vision, light triggers a reaction in a substance called rhodopsin.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_reaction",
+    "cards": [
+     {
+      "front": "What kind of chemical reaction begins when light hits rhodopsin in the eye?",
+      "back": "A photochemical reaction"
+     },
+     {
+      "front": "Which vitamin does the body make with the help of light-driven chemistry?",
+      "back": "Vitamin D"
+     }
+    ]
+   },
+   {
+    "id": "chemical-reaction/phlogiston",
+    "title": "Phlogiston theory",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Before Antoine Lavoisier's work, phlogiston theory held that burning materials gave off a fire-like substance called phlogiston.",
+    "detail": "Lavoisier showed that burning involves a reaction with oxygen from the air.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_reaction",
+    "cards": [
+     {
+      "front": "What imaginary substance did an old theory say was released when things burned?",
+      "back": "Phlogiston"
+     },
+     {
+      "front": "Which chemist overturned phlogiston theory by explaining combustion as a reaction with oxygen?",
+      "back": "Antoine Lavoisier"
+     }
+    ]
+   }
+  ]
+ }
+]
