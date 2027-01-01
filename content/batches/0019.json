@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "antarctica/drake-passage",
+    "title": "Drake Passage",
     "kind": "place",
     "importance": 1,
     "statement": "The Drake Passage separates Antarctica from South America.",
@@ -27,6 +28,7 @@
    },
    {
     "id": "antarctica/transantarctic-mountains",
+    "title": "Transantarctic Mountains",
     "kind": "place",
     "importance": 2,
     "statement": "The Transantarctic Mountains divide Antarctica into its eastern and western regions.",
@@ -45,6 +47,7 @@
    },
    {
     "id": "antarctica/freshwater-ice",
+    "title": "Freshwater ice",
     "kind": "quantity",
     "importance": 1,
     "statement": "About 70% of Earth’s freshwater is frozen in Antarctica.",
@@ -59,6 +62,7 @@
    },
    {
     "id": "antarctica/antarctic-treaty",
+    "title": "Antarctic Treaty",
     "kind": "fact",
     "importance": 1,
     "statement": "The Antarctic Treaty set Antarctica aside for peaceful scientific research.",
@@ -82,6 +86,7 @@
   "facts": [
    {
     "id": "arctic/arctic-circle",
+    "title": "Arctic Circle",
     "kind": "quantity",
     "importance": 1,
     "statement": "The Arctic Circle lies at about 66.5 degrees north and marks the approximate southern limit of the midnight sun.",
@@ -96,6 +101,7 @@
    },
    {
     "id": "arctic/arctic-council",
+    "title": "Arctic Council",
     "kind": "set",
     "importance": 2,
     "statement": "Finland and Sweden are the only Arctic Council countries without a coast on the Arctic Ocean.",
@@ -110,6 +116,7 @@
    },
    {
     "id": "arctic/northwest-passage",
+    "title": "Northwest Passage",
     "kind": "place",
     "importance": 1,
     "statement": "The Northwest Passage is an Arctic shipping route through waters Canada claims as its own.",
@@ -133,6 +140,7 @@
    },
    {
     "id": "arctic/arctic-tundra",
+    "title": "Arctic tundra",
     "kind": "fact",
     "importance": 2,
     "statement": "Arctic tundra often grows over permafrost, ground that stays frozen year-round and can release methane as it thaws.",
@@ -156,6 +164,7 @@
   "facts": [
    {
     "id": "caribbean/greater-and-lesser-antilles",
+    "title": "Greater and Lesser Antilles",
     "kind": "set",
     "importance": 1,
     "statement": "The Greater Antilles include Cuba, Jamaica, Hispaniola, and Puerto Rico, while the Lesser Antilles arc along the eastern Caribbean.",
@@ -170,6 +179,7 @@
    },
    {
     "id": "caribbean/hispaniola",
+    "title": "Hispaniola",
     "kind": "place",
     "importance": 1,
     "statement": "Haiti and the Dominican Republic share the island of Hispaniola.",
@@ -193,6 +203,7 @@
    },
    {
     "id": "caribbean/bahamas-atlantic",
+    "title": "The Bahamas",
     "kind": "place",
     "importance": 2,
     "statement": "The Bahamas is part of the Caribbean region and lies in the Atlantic outside the Caribbean Sea.",
@@ -216,6 +227,7 @@
    },
    {
     "id": "caribbean/saint-martin",
+    "title": "Saint Martin",
     "kind": "place",
     "importance": 2,
     "statement": "France and the Kingdom of the Netherlands share the Caribbean island of Saint Martin.",
@@ -244,6 +256,7 @@
   "facts": [
    {
     "id": "central-america/seven-countries",
+    "title": "Seven countries",
     "kind": "set",
     "importance": 1,
     "statement": "The usual seven-country definition of Central America includes Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, and Panama.",
@@ -258,6 +271,7 @@
    },
    {
     "id": "central-america/belize-official-language",
+    "title": "English in Belize",
     "kind": "distinction",
     "importance": 1,
     "statement": "Belize is the only Central American country with English as its official language.",
@@ -276,6 +290,7 @@
    },
    {
     "id": "central-america/caribbean-and-pacific",
+    "title": "Caribbean and Pacific",
     "kind": "place",
     "importance": 1,
     "statement": "The Caribbean Sea lies northeast of Central America and the Pacific Ocean lies southwest.",
@@ -299,6 +314,7 @@
    },
    {
     "id": "central-america/barrier-reef",
+    "title": "Mesoamerican Barrier Reef",
     "kind": "place",
     "importance": 2,
     "statement": "The Mesoamerican Barrier Reef stretches from Mexico to Honduras and includes the Belize Barrier Reef.",
@@ -327,6 +343,7 @@
   "facts": [
    {
     "id": "continent/seven-continent-model",
+    "title": "Seven-continent model",
     "kind": "set",
     "importance": 1,
     "statement": "The seven-continent model taught in the U.S. recognizes Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",
@@ -341,6 +358,7 @@
    },
    {
     "id": "continent/eurasia",
+    "title": "Eurasia",
     "kind": "distinction",
     "importance": 1,
     "statement": "Europe and Asia form one continuous landmass called Eurasia.",
@@ -359,6 +377,7 @@
    },
    {
     "id": "continent/pangaea",
+    "title": "Pangaea",
     "kind": "fact",
     "importance": 1,
     "statement": "Pangaea was a supercontinent that broke apart into landmasses that eventually formed today’s continents.",
@@ -373,6 +392,7 @@
    },
    {
     "id": "continent/zealandia",
+    "title": "Zealandia",
     "kind": "place",
     "importance": 2,
     "statement": "Zealandia is a mostly submerged continent whose exposed land includes New Zealand and New Caledonia.",
@@ -392,6 +412,7 @@
   "facts": [
    {
     "id": "east-asia/mongolia",
+    "title": "Mongolia",
     "kind": "place",
     "importance": 1,
     "statement": "Mongolia is a landlocked East Asian country north of China.",
@@ -415,6 +436,7 @@
    },
    {
     "id": "east-asia/korean-peninsula",
+    "title": "Korean Peninsula",
     "kind": "place",
     "importance": 1,
     "statement": "The Korean Peninsula is divided between North Korea and South Korea.",
@@ -438,6 +460,7 @@
    },
    {
     "id": "east-asia/hong-kong-and-macau",
+    "title": "Hong Kong and Macau",
     "kind": "set",
     "importance": 1,
     "statement": "Hong Kong and Macau are China’s two special administrative regions.",
@@ -452,6 +475,7 @@
    },
    {
     "id": "east-asia/chinese-characters",
+    "title": "Chinese characters",
     "kind": "fact",
     "importance": 2,
     "statement": "Japan began using Chinese characters in the fourth century, and they are still part of the Japanese writing system.",
@@ -475,6 +499,7 @@
   "facts": [
    {
     "id": "middle-east/egypt",
+    "title": "Egypt",
     "kind": "place",
     "importance": 1,
     "statement": "The usual definition of the Middle East includes all of Egypt alongside countries in western Asia.",
@@ -498,6 +523,7 @@
    },
    {
     "id": "middle-east/turkey",
+    "title": "Turkey",
     "kind": "place",
     "importance": 1,
     "statement": "Turkey spans western Asia and southeastern Europe, and both parts are generally included in the Middle East.",
@@ -521,6 +547,7 @@
    },
    {
     "id": "middle-east/persian-gulf",
+    "title": "Persian Gulf",
     "kind": "place",
     "importance": 1,
     "statement": "Several oil-rich Arab countries border the Persian Gulf.",
@@ -544,6 +571,7 @@
    },
    {
     "id": "middle-east/persian-in-iran",
+    "title": "Persian language",
     "kind": "fact",
     "importance": 1,
     "statement": "Persian is the main language of Iran, one of the most populous countries in the Middle East.",
@@ -567,6 +595,7 @@
   "facts": [
    {
     "id": "polynesia/polynesian-triangle",
+    "title": "Polynesian Triangle",
     "kind": "set",
     "importance": 1,
     "statement": "Hawaii, New Zealand, and Easter Island form the three corners of the Polynesian Triangle.",
@@ -585,6 +614,7 @@
    },
    {
     "id": "polynesia/samoa-and-american-samoa",
+    "title": "Samoa and American Samoa",
     "kind": "place",
     "importance": 1,
     "statement": "The Samoan islands are divided between independent Samoa in the west and American Samoa in the east.",
@@ -608,6 +638,7 @@
    },
    {
     "id": "polynesia/maori",
+    "title": "Māori",
     "kind": "fact",
     "importance": 1,
     "statement": "The Māori descend from Polynesian voyagers who settled New Zealand’s main islands.",
@@ -626,6 +657,7 @@
    },
    {
     "id": "polynesia/wayfinding",
+    "title": "Wayfinding",
     "kind": "fact",
     "importance": 2,
     "statement": "Traditional Polynesian navigators used stars and ocean swells to find their way between islands.",
@@ -649,6 +681,7 @@
   "facts": [
    {
     "id": "south-asia/landlocked-and-island-countries",
+    "title": "Landlocked and island countries",
     "kind": "set",
     "importance": 1,
     "statement": "Nepal and Bhutan are landlocked South Asian countries, while Sri Lanka and the Maldives are island countries.",
@@ -667,6 +700,7 @@
    },
    {
     "id": "south-asia/arabian-sea-and-bay-of-bengal",
+    "title": "Arabian Sea and Bay of Bengal",
     "kind": "place",
     "importance": 1,
     "statement": "The Arabian Sea is southwest of the Indian peninsula, and the Bay of Bengal is southeast of it.",
@@ -690,6 +724,7 @@
    },
    {
     "id": "south-asia/ganges-delta",
+    "title": "Ganges Delta",
     "kind": "place",
     "importance": 1,
     "statement": "The Ganges and Brahmaputra reach the sea through the Ganges Delta in the Bengal region.",
@@ -713,6 +748,7 @@
    },
    {
     "id": "south-asia/summer-monsoon",
+    "title": "Summer monsoon",
     "kind": "fact",
     "importance": 1,
     "statement": "South Asia gets most of its annual rain from the summer monsoon, which blows from the southwest across much of the region.",
@@ -736,6 +772,7 @@
   "facts": [
    {
     "id": "southeast-asia/mainland-and-maritime",
+    "title": "Mainland and maritime countries",
     "kind": "set",
     "importance": 1,
     "statement": "Southeast Asia includes mainland countries such as Myanmar, Laos, Cambodia, and Vietnam and maritime countries such as Indonesia and the Philippines.",
@@ -750,6 +787,7 @@
    },
    {
     "id": "southeast-asia/strait-of-malacca",
+    "title": "Strait of Malacca",
     "kind": "place",
     "importance": 1,
     "statement": "The Strait of Malacca, between the Malay Peninsula and Sumatra, has long been a major trade route between East and West.",
@@ -773,6 +811,7 @@
    },
    {
     "id": "southeast-asia/mekong",
+    "title": "Mekong",
     "kind": "place",
     "importance": 1,
     "statement": "The Mekong is Southeast Asia’s longest river and flows through or along Myanmar, Laos, Thailand, Cambodia, and Vietnam.",
@@ -796,6 +835,7 @@
    },
    {
     "id": "southeast-asia/south-china-sea",
+    "title": "South China Sea",
     "kind": "place",
     "importance": 1,
     "statement": "The South China Sea is Southeast Asia’s largest regional sea, with rivers from Vietnam, the Philippines, and other countries draining into it.",
@@ -819,6 +859,7 @@
    },
    {
     "id": "southeast-asia/asean",
+    "title": "ASEAN",
     "kind": "fact",
     "importance": 1,
     "statement": "The Association of Southeast Asian Nations, or ASEAN, brings the region’s countries together for political and economic cooperation.",
@@ -842,6 +883,7 @@
   "facts": [
    {
     "id": "sub-saharan-africa/sahel",
+    "title": "Sahel",
     "kind": "place",
     "importance": 1,
     "statement": "The Sahel is a semi-arid belt along the southern edge of the Sahara.",
@@ -865,6 +907,7 @@
    },
    {
     "id": "sub-saharan-africa/horn-of-africa",
+    "title": "Horn of Africa",
     "kind": "place",
     "importance": 1,
     "statement": "The Horn of Africa is the far eastern region of the continent that includes Somalia, Ethiopia, Eritrea, and Djibouti.",
@@ -888,6 +931,7 @@
    },
    {
     "id": "sub-saharan-africa/serengeti",
+    "title": "Serengeti",
     "kind": "place",
     "importance": 1,
     "statement": "The Serengeti ecosystem extends across northern Tanzania into Kenya.",
@@ -911,6 +955,7 @@
    },
    {
     "id": "sub-saharan-africa/central-african-rainforest",
+    "title": "Central African rainforest",
     "kind": "place",
     "importance": 2,
     "statement": "The Democratic Republic of the Congo contains much of the tropical rainforest west of the African Great Lakes.",

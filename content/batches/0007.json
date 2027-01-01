@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "algebra/graph-of-equation",
+    "title": "Graph of an equation",
     "kind": "concept",
     "importance": 1,
     "statement": "The graph of an equation in x and y consists of every point whose coordinates make the equation true.",
@@ -26,6 +27,7 @@
    },
    {
     "id": "algebra/quadratic-formula",
+    "title": "Quadratic formula",
     "kind": "fact",
     "importance": 2,
     "statement": "The quadratic formula gives the solutions of a second-degree polynomial equation in one variable.",
@@ -44,6 +46,7 @@
    },
    {
     "id": "algebra/al-khwarizmi",
+    "title": "Al-Khwarizmi",
     "kind": "fact",
     "importance": 2,
     "statement": "In the 800s, Persian mathematician Al-Khwarizmi wrote a book that gave systematic rules for solving equations.",
@@ -67,6 +70,7 @@
   "facts": [
    {
     "id": "arithmetic/binary",
+    "title": "Binary",
     "kind": "fact",
     "importance": 1,
     "statement": "Binary, the numeral system used extensively in computing, uses base two.",
@@ -85,6 +89,7 @@
    },
    {
     "id": "arithmetic/babylonian-base",
+    "title": "Babylonian base",
     "kind": "quantity",
     "importance": 2,
     "statement": "The ancient Babylonians used a place-value numeral system with a base of 60.",
@@ -103,6 +108,7 @@
    },
    {
     "id": "arithmetic/abacus",
+    "title": "Abacus",
     "kind": "fact",
     "importance": 2,
     "statement": "An abacus represents numbers and lets you calculate by moving beads along rods.",
@@ -121,6 +127,7 @@
    },
    {
     "id": "arithmetic/logarithm",
+    "title": "Logarithm",
     "kind": "distinction",
     "importance": 2,
     "statement": "A logarithm asks what exponent raises a given base to a target number, while exponentiation gives the result of raising a base to a given exponent.",
@@ -144,6 +151,7 @@
   "facts": [
    {
     "id": "geometry/euclid-elements",
+    "title": "Euclid's Elements",
     "kind": "fact",
     "importance": 1,
     "statement": "Euclid's Elements organized geometry around definitions, assumptions, and results proved from them.",
@@ -162,6 +170,7 @@
    },
    {
     "id": "geometry/congruence-and-similarity",
+    "title": "Congruence and similarity",
     "kind": "distinction",
     "importance": 1,
     "statement": "Congruent figures have the same shape and size, while similar figures can have the same shape at different sizes.",
@@ -180,6 +189,7 @@
    },
    {
     "id": "geometry/sphere-and-ball",
+    "title": "Sphere and ball",
     "kind": "distinction",
     "importance": 2,
     "statement": "In geometry, a sphere is the round surface that encloses a ball, while the ball includes the space inside.",
@@ -198,6 +208,7 @@
    },
    {
     "id": "geometry/compass-and-straightedge",
+    "title": "Compass and straightedge",
     "kind": "set",
     "importance": 2,
     "statement": "Classical geometric constructions use a compass and a straightedge.",
@@ -217,6 +228,7 @@
   "facts": [
    {
     "id": "number/primes",
+    "title": "Primes",
     "kind": "fact",
     "importance": 1,
     "statement": "A prime number is a whole number greater than one whose only positive divisors are one and itself.",
@@ -235,6 +247,7 @@
    },
    {
     "id": "number/rational-and-irrational",
+    "title": "Rational and irrational",
     "kind": "distinction",
     "importance": 1,
     "statement": "Rational numbers have decimal expansions that end or repeat, while irrational numbers have decimal expansions that do neither.",
@@ -253,6 +266,7 @@
    },
    {
     "id": "number/zero-as-a-number",
+    "title": "Zero as a number",
     "kind": "fact",
     "importance": 2,
     "statement": "The Indian mathematician Brahmagupta recorded rules for treating zero as a number in the seventh century.",
@@ -271,6 +285,7 @@
    },
    {
     "id": "number/imaginary-unit",
+    "title": "Imaginary unit",
     "kind": "fact",
     "importance": 2,
     "statement": "The imaginary unit i has a square of −1, which no real number has.",
@@ -294,6 +309,7 @@
   "facts": [
    {
     "id": "statistics/sample-and-census",
+    "title": "Sample and census",
     "kind": "distinction",
     "importance": 1,
     "statement": "A census aims to collect data from every member of a population, while a sample collects data from a subset.",
@@ -312,6 +328,7 @@
    },
    {
     "id": "statistics/experiment-and-observation",
+    "title": "Experiment and observation",
     "kind": "distinction",
     "importance": 1,
     "statement": "Experimenters deliberately change a study condition, while observational researchers record conditions as they find them.",
@@ -330,6 +347,7 @@
    },
    {
     "id": "statistics/confidence-interval",
+    "title": "Confidence interval",
     "kind": "fact",
     "importance": 2,
     "statement": "A method that produces 95% confidence intervals will capture the true population value in about 95% of repeated samples under the same conditions.",
@@ -348,6 +366,7 @@
    },
    {
     "id": "statistics/statistical-vs-practical-significance",
+    "title": "Statistical and practical significance",
     "kind": "distinction",
     "importance": 1,
     "statement": "A statistically significant result can be too small to matter in practice.",
@@ -371,6 +390,7 @@
   "facts": [
    {
     "id": "deity/zeus-and-jupiter",
+    "title": "Zeus and Jupiter",
     "kind": "fact",
     "importance": 1,
     "statement": "Jupiter was the Roman counterpart of Zeus, the Greek king of the gods.",
@@ -389,6 +409,7 @@
    },
    {
     "id": "deity/olympians",
+    "title": "Olympians",
     "kind": "set",
     "importance": 2,
     "statement": "Zeus, Hera, Athena, and Apollo belonged to the Twelve Olympians, a principal group of gods in ancient Greek religion.",
@@ -407,6 +428,7 @@
    },
    {
     "id": "deity/inti",
+    "title": "Inti",
     "kind": "fact",
     "importance": 2,
     "statement": "Inti was the Inca sun god, associated with agricultural prosperity.",
@@ -425,6 +447,7 @@
    },
    {
     "id": "deity/kukulkan",
+    "title": "Kukulkan",
     "kind": "fact",
     "importance": 2,
     "statement": "The Maya revered Kukulkan as a creator deity and built stepped pyramid temples in his honor.",
@@ -448,6 +471,7 @@
   "facts": [
    {
     "id": "ethics/classical-utilitarianism",
+    "title": "Classical utilitarianism",
     "kind": "concept",
     "importance": 1,
     "statement": "Classical utilitarianism judges an action by how much overall happiness it produces and how much suffering it prevents.",
@@ -470,6 +494,7 @@
    },
    {
     "id": "ethics/virtue-ethics",
+    "title": "Virtue ethics",
     "kind": "concept",
     "importance": 1,
     "statement": "Virtue ethics puts character traits such as courage, honesty, and compassion at the center of moral life.",
@@ -492,6 +517,7 @@
    },
    {
     "id": "ethics/hippocratic-oath",
+    "title": "Hippocratic Oath",
     "kind": "fact",
     "importance": 2,
     "statement": "The Hippocratic Oath is an early text that lays out ethical duties for medical practitioners.",
@@ -515,6 +541,7 @@
   "facts": [
    {
     "id": "knowledge/knowing-how-and-that",
+    "title": "Knowing how and that",
     "kind": "distinction",
     "importance": 1,
     "statement": "Knowing how to do something is practical knowledge, while knowing that something is true is factual knowledge.",
@@ -529,6 +556,7 @@
    },
    {
     "id": "knowledge/firsthand-acquaintance",
+    "title": "Firsthand acquaintance",
     "kind": "distinction",
     "importance": 2,
     "statement": "Knowledge by acquaintance is familiarity gained through direct experience, which can differ from knowing facts about the same thing.",
@@ -547,6 +575,7 @@
    },
    {
     "id": "knowledge/a-priori-and-empirical",
+    "title": "A priori and empirical",
     "kind": "distinction",
     "importance": 2,
     "statement": "A priori knowledge can be justified without observation, while empirical knowledge relies on experience.",
@@ -565,6 +594,7 @@
    },
    {
     "id": "knowledge/testimony",
+    "title": "Testimony",
     "kind": "concept",
     "importance": 2,
     "statement": "People can learn facts through testimony, by relying on someone else's account in speech or writing.",
@@ -588,6 +618,7 @@
   "facts": [
    {
     "id": "logic/syllogism",
+    "title": "Syllogism",
     "kind": "fact",
     "importance": 2,
     "statement": "A traditional Aristotelian syllogism has two premises and a conclusion.",
@@ -606,6 +637,7 @@
    },
    {
     "id": "logic/true-conclusion-fallacy",
+    "title": "True conclusion fallacy",
     "kind": "concept",
     "importance": 1,
     "statement": "A fallacy is a flaw in reasoning, and an argument can contain one even if it reaches a true conclusion.",
@@ -628,6 +660,7 @@
    },
    {
     "id": "logic/abduction",
+    "title": "Abduction",
     "kind": "concept",
     "importance": 2,
     "statement": "Abductive reasoning picks the explanation that best accounts for the evidence available.",
@@ -650,6 +683,7 @@
    },
    {
     "id": "logic/boolean-circuits",
+    "title": "Boolean circuits",
     "kind": "fact",
     "importance": 2,
     "statement": "Claude Shannon showed how Boolean logic could be used to design and understand electronic switching circuits.",
@@ -673,6 +707,7 @@
   "facts": [
    {
     "id": "religion/abrahamic-traditions",
+    "title": "Abrahamic traditions",
     "kind": "set",
     "importance": 1,
     "statement": "Judaism, Christianity, and Islam are Abrahamic religions, traditions that trace a spiritual lineage to Abraham.",
@@ -687,6 +722,7 @@
    },
    {
     "id": "religion/hinduism-vedas",
+    "title": "Hinduism and the Vedas",
     "kind": "fact",
     "importance": 1,
     "statement": "The Vedas are sacred texts in Hinduism.",
@@ -705,6 +741,7 @@
    },
    {
     "id": "religion/sikhism-punjab",
+    "title": "Origins of Sikhism",
     "kind": "fact",
     "importance": 1,
     "statement": "Sikhism began in Punjab with the teachings of Guru Nanak.",
@@ -723,6 +760,7 @@
    },
    {
     "id": "religion/rastafari-jamaica",
+    "title": "Origins of Rastafari",
     "kind": "fact",
     "importance": 2,
     "statement": "Rastafari began in Jamaica in the 1930s after Ethiopia crowned Haile Selassie I emperor.",
@@ -746,6 +784,7 @@
   "facts": [
    {
     "id": "folklore/brothers-grimm",
+    "title": "Brothers Grimm",
     "kind": "fact",
     "importance": 1,
     "statement": "The Brothers Grimm published a collection of European folktales starting in 1812.",
@@ -764,6 +803,7 @@
    },
    {
     "id": "folklore/material-and-customary-lore",
+    "title": "Material and customary lore",
     "kind": "distinction",
     "importance": 2,
     "statement": "Folklore includes tangible objects such as dreidels and traditional actions such as making a wish before blowing out birthday candles.",
@@ -778,6 +818,7 @@
    },
    {
     "id": "folklore/childlore",
+    "title": "Childlore",
     "kind": "concept",
     "importance": 2,
     "statement": "Childlore is folklore that children pass on to one another, such as playground games or rhymes.",
@@ -800,6 +841,7 @@
    },
    {
     "id": "folklore/smithsonian-folklife-festival",
+    "title": "Smithsonian Folklife Festival",
     "kind": "fact",
     "importance": 2,
     "statement": "The Smithsonian Folklife Festival showcases traditional arts and customs on the National Mall in Washington, D.C.",

@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "ancient-history/egyptian-kingdoms",
+    "title": "Egyptian kingdoms",
     "kind": "date",
     "importance": 1,
     "statement": "Ancient Egypt's Old Kingdom was the age of large-scale pyramid building, centuries before the New Kingdom expanded into Syria.",
@@ -18,6 +19,7 @@
    },
    {
     "id": "ancient-history/olmec-centers",
+    "title": "Olmec centers",
     "kind": "date",
     "importance": 2,
     "statement": "The Olmec built ceremonial centers and carved colossal stone heads in Mesoamerica long before the rise of the Classic Maya city-states.",
@@ -32,6 +34,7 @@
    },
    {
     "id": "ancient-history/persia-to-hellenistic-kingdoms",
+    "title": "Persia to Hellenistic kingdoms",
     "kind": "date",
     "importance": 1,
     "statement": "Cyrus the Great built the Achaemenid Persian Empire, which Alexander the Great overthrew about two centuries later.",
@@ -46,6 +49,7 @@
    },
    {
     "id": "ancient-history/qin-unification",
+    "title": "Qin unification",
     "kind": "date",
     "importance": 1,
     "statement": "The Qin ended China's Warring States period by conquering rival states and unifying China before the Han dynasty took power.",
@@ -60,6 +64,7 @@
    },
    {
     "id": "ancient-history/punic-wars",
+    "title": "Punic Wars",
     "kind": "date",
     "importance": 1,
     "statement": "The Roman Republic fought Carthage in the Punic Wars and destroyed the city before Rome became an empire ruled by emperors.",
@@ -79,6 +84,7 @@
   "facts": [
    {
     "id": "early-modern-period/approximate-range",
+    "title": "When it was",
     "kind": "date",
     "importance": 1,
     "statement": "The early modern period in European history is often dated roughly from 1500 to 1800.",
@@ -97,6 +103,7 @@
    },
    {
     "id": "early-modern-period/reformation-and-response",
+    "title": "Reformation and Counter-Reformation",
     "kind": "date",
     "importance": 1,
     "statement": "The Protestant Reformation broke the unity of the Western Church and prompted a Catholic revival known as the Counter-Reformation.",
@@ -115,6 +122,7 @@
    },
    {
     "id": "early-modern-period/scientific-revolution-astronomy",
+    "title": "Astronomy's revolution",
     "kind": "date",
     "importance": 1,
     "statement": "During the Scientific Revolution, Copernicus published his Sun-centered model before Kepler described elliptical orbits and Newton published his law of gravity.",
@@ -129,6 +137,7 @@
    },
    {
     "id": "early-modern-period/ming-silver",
+    "title": "Ming silver",
     "kind": "fact",
     "importance": 2,
     "statement": "In the 1500s, maritime trade brought large amounts of silver into Ming China, including silver from Spain's colonies in the Americas.",
@@ -147,6 +156,7 @@
    },
    {
     "id": "early-modern-period/edo-to-meiji",
+    "title": "Edo to Meiji",
     "kind": "date",
     "importance": 1,
     "statement": "Japan's Tokugawa shogunate began in the early 1600s and lasted until the Meiji Restoration in 1868.",
@@ -170,6 +180,7 @@
   "facts": [
    {
     "id": "history/era-sequence",
+    "title": "Order of eras",
     "kind": "date",
     "importance": 1,
     "statement": "One common timeline puts prehistory first, then ancient, post-classical, early modern, and modern history.",
@@ -184,6 +195,7 @@
    },
    {
     "id": "history/source-depends-on-question",
+    "title": "Primary sources",
     "kind": "distinction",
     "importance": 1,
     "statement": "A work can be a secondary source about a past event and a primary source about how its author understood that event.",
@@ -202,6 +214,7 @@
    },
    {
     "id": "history/check-the-source",
+    "title": "Check the source",
     "kind": "distinction",
     "importance": 1,
     "statement": "Historians check whether a source is genuine and separately evaluate whether what it says is reliable.",
@@ -220,6 +233,7 @@
    },
    {
     "id": "history/dynastic-histories",
+    "title": "Dynastic histories",
     "kind": "fact",
     "importance": 2,
     "statement": "In imperial China, a ruling dynasty was responsible for producing an official history of the dynasty that came before it.",
@@ -243,6 +257,7 @@
   "facts": [
    {
     "id": "modern-era/napoleonic-era",
+    "title": "Napoleonic era",
     "kind": "date",
     "importance": 1,
     "statement": "Napoleon's rise to power in 1799 followed the outbreak of the French Revolution, and his defeat at Waterloo in 1815 ended the Napoleonic era.",
@@ -257,6 +272,7 @@
    },
    {
     "id": "modern-era/second-industrial-revolution",
+    "title": "Second Industrial Revolution",
     "kind": "distinction",
     "importance": 1,
     "statement": "Mechanized textiles helped drive the First Industrial Revolution, and steel, electricity, and petroleum helped drive the Second.",
@@ -271,6 +287,7 @@
    },
    {
     "id": "modern-era/berlin-conference",
+    "title": "Berlin Conference",
     "kind": "date",
     "importance": 2,
     "statement": "At the Berlin Conference of 1884–1885, European powers formalized claims to spheres of influence in Africa.",
@@ -289,6 +306,7 @@
    },
    {
     "id": "modern-era/world-war-one-empires",
+    "title": "Fallen empires of World War I",
     "kind": "set",
     "importance": 1,
     "statement": "World War I brought down the German, Austro-Hungarian, Ottoman, and Russian empires.",
@@ -303,6 +321,7 @@
    },
    {
     "id": "modern-era/interwar-years",
+    "title": "Interwar years",
     "kind": "date",
     "importance": 1,
     "statement": "The interwar period ran from the end of World War I in 1918 to the start of World War II in 1939.",
@@ -321,6 +340,7 @@
    },
    {
     "id": "modern-era/contemporary-overlap",
+    "title": "Contemporary history",
     "kind": "distinction",
     "importance": 1,
     "statement": "Contemporary history often refers to the part of the modern era from the end of World War II onward.",
@@ -344,6 +364,7 @@
   "facts": [
    {
     "id": "post-classical-history/early-islam",
+    "title": "Early Islam",
     "kind": "date",
     "importance": 1,
     "statement": "Islam emerged in seventh-century Arabia and spread in the post-classical period into North Africa, Iberia, and parts of Asia.",
@@ -362,6 +383,7 @@
    },
    {
     "id": "post-classical-history/mongol-trade",
+    "title": "Mongol trade",
     "kind": "fact",
     "importance": 1,
     "statement": "The Mongol Empire revived Silk Road trade in the 1200s by making travel through Central Asia safer.",
@@ -380,6 +402,7 @@
    },
    {
     "id": "post-classical-history/mali-and-timbuktu",
+    "title": "Mali and Timbuktu",
     "kind": "fact",
     "importance": 1,
     "statement": "The Mali Empire gained wealth from trade across the Sahara, and its city of Timbuktu became a center of learning.",
@@ -398,6 +421,7 @@
    },
    {
     "id": "post-classical-history/black-death",
+    "title": "Black Death",
     "kind": "date",
     "importance": 1,
     "statement": "The Black Death struck in the mid-1300s, centuries after the Plague of Justinian.",
@@ -412,6 +436,7 @@
    },
    {
     "id": "post-classical-history/aztec-inca-overlap",
+    "title": "Aztecs and Incas",
     "kind": "date",
     "importance": 1,
     "statement": "The Aztec and Inca empires both expanded in the 1400s, the Aztecs in Mesoamerica and the Incas in the Andes.",
@@ -439,6 +464,7 @@
   "facts": [
    {
     "id": "prehistory/earliest-stone-tools",
+    "title": "Earliest stone tools",
     "kind": "date",
     "importance": 1,
     "statement": "The earliest known stone tools date to about 3.3 million years ago, long before our own species appeared.",
@@ -453,6 +479,7 @@
    },
    {
     "id": "prehistory/three-age-sequence",
+    "title": "Three-age system",
     "kind": "date",
     "importance": 1,
     "statement": "In the traditional three-age system used for much of Eurasia, the Stone Age comes before the Bronze Age, which comes before the Iron Age.",
@@ -467,6 +494,7 @@
    },
    {
     "id": "prehistory/farming-and-last-ice-age",
+    "title": "First farmers",
     "kind": "date",
     "importance": 2,
     "statement": "Farming was already underway in parts of the Near East around the end of the last ice age, thousands of years before the Neolithic began in northern Europe.",
@@ -485,6 +513,7 @@
    },
    {
     "id": "prehistory/bronze-age-overlap",
+    "title": "Bronze Age records",
     "kind": "distinction",
     "importance": 1,
     "statement": "The Bronze Age overlaps with recorded history in societies that kept written records and with prehistory in societies that did not.",
@@ -503,6 +532,7 @@
    },
    {
     "id": "prehistory/tin-trade",
+    "title": "Tin trade",
     "kind": "fact",
     "importance": 2,
     "statement": "Demand for scarce tin to make bronze helped spur long-distance trade during the Bronze Age.",
@@ -526,6 +556,7 @@
   "facts": [
    {
     "id": "civilization/grain-surplus",
+    "title": "Grain surplus",
     "kind": "concept",
     "importance": 1,
     "statement": "Because grain could be stored for long periods, surpluses could feed city residents who specialized in work such as making goods or serving as soldiers.",
@@ -548,6 +579,7 @@
    },
    {
     "id": "civilization/caral-supe",
+    "title": "Caral-Supe",
     "kind": "date",
     "importance": 1,
     "statement": "The Caral-Supe civilization developed urban settlements in coastal Peru around 3500 BCE, independently of early cities in the Old World.",
@@ -562,6 +594,7 @@
    },
    {
     "id": "civilization/inca-quipu",
+    "title": "Inca quipu",
     "kind": "fact",
     "importance": 1,
     "statement": "The Inca used quipus, devices made of knotted cords, to keep records.",
@@ -580,6 +613,7 @@
    },
    {
     "id": "civilization/money-and-barter",
+    "title": "Money and barter",
     "kind": "distinction",
     "importance": 1,
     "statement": "Money made trade easier in growing cities because people could sell to one person and use what they received to buy from someone else.",

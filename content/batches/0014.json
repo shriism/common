@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "asteroid/dart",
+    "title": "DART",
     "kind": "process",
     "importance": 1,
     "statement": "NASA's DART mission changed the orbit of an asteroid moon by deliberately crashing a spacecraft into it.",
@@ -18,6 +19,7 @@
    },
    {
     "id": "asteroid/bennu-sample",
+    "title": "Bennu sample",
     "kind": "fact",
     "importance": 2,
     "statement": "NASA's OSIRIS-REx mission returned a sample from the asteroid Bennu to Earth.",
@@ -36,6 +38,7 @@
    },
    {
     "id": "asteroid/jupiter-trojans",
+    "title": "Jupiter Trojans",
     "kind": "fact",
     "importance": 2,
     "statement": "The Jupiter Trojans are asteroids that share Jupiter's orbit around the Sun, gathering ahead of and behind the planet.",
@@ -54,6 +57,7 @@
    },
    {
     "id": "asteroid/chicxulub",
+    "title": "Chicxulub",
     "kind": "fact",
     "importance": 1,
     "statement": "The Chicxulub asteroid impact is widely thought to have caused the mass extinction at the end of the Cretaceous.",
@@ -77,6 +81,7 @@
   "facts": [
    {
     "id": "big-bang/microwave-background",
+    "title": "Microwave background",
     "kind": "process",
     "importance": 1,
     "statement": "The cosmic microwave background comes from light that began traveling freely about 380,000 years after the Big Bang, when electrons joined atomic nuclei.",
@@ -91,6 +96,7 @@
    },
    {
     "id": "big-bang/galaxy-redshifts",
+    "title": "Galaxy redshifts",
     "kind": "fact",
     "importance": 1,
     "statement": "Distant galaxies generally recede faster the farther away they are, a pattern known as Hubble's law.",
@@ -109,6 +115,7 @@
    },
    {
     "id": "big-bang/primordial-elements",
+    "title": "Primordial elements",
     "kind": "set",
     "importance": 1,
     "statement": "The early universe produced mostly hydrogen and helium, with a tiny amount of lithium.",
@@ -128,6 +135,7 @@
   "facts": [
    {
     "id": "black-hole/event-horizon",
+    "title": "Event horizon",
     "kind": "fact",
     "importance": 1,
     "statement": "A black hole's event horizon is the boundary from inside which even light cannot escape.",
@@ -146,6 +154,7 @@
    },
    {
     "id": "black-hole/stellar-collapse",
+    "title": "Stellar collapse",
     "kind": "fact",
     "importance": 1,
     "statement": "A stellar black hole can form when the core of a massive star collapses under its own gravity.",
@@ -164,6 +173,7 @@
    },
    {
     "id": "black-hole/first-image",
+    "title": "First image",
     "kind": "fact",
     "importance": 2,
     "statement": "The first published image of a black hole showed the shadow of the one at the center of the galaxy Messier 87.",
@@ -187,6 +197,7 @@
   "facts": [
    {
     "id": "comet/ion-tail",
+    "title": "Ion tail",
     "kind": "fact",
     "importance": 1,
     "statement": "A comet's ion tail points away from the Sun, even when the comet is moving away from the Sun.",
@@ -205,6 +216,7 @@
    },
    {
     "id": "comet/meteor-showers",
+    "title": "Meteor showers",
     "kind": "process",
     "importance": 1,
     "statement": "A comet can cause a meteor shower when Earth passes through the trail of debris the comet left behind.",
@@ -219,6 +231,7 @@
    },
    {
     "id": "comet/halley-return",
+    "title": "Halley's Comet",
     "kind": "fact",
     "importance": 2,
     "statement": "Edmond Halley showed that several historical comet sightings were of the same object and correctly predicted its return.",
@@ -242,6 +255,7 @@
   "facts": [
    {
     "id": "galaxy/spiral-elliptical",
+    "title": "Spiral and elliptical galaxies",
     "kind": "distinction",
     "importance": 1,
     "statement": "Spiral galaxies have bright arms in a rotating disk, while elliptical galaxies range from nearly round to elongated and have little visible structure.",
@@ -256,6 +270,7 @@
    },
    {
     "id": "galaxy/colliding-galaxies",
+    "title": "Colliding galaxies",
     "kind": "fact",
     "importance": 1,
     "statement": "When galaxies collide, their gas can interact and form new stars even though individual stars rarely collide.",
@@ -274,6 +289,7 @@
    },
    {
     "id": "galaxy/quasar",
+    "title": "Quasar",
     "kind": "fact",
     "importance": 2,
     "statement": "A quasar is an exceptionally bright galactic nucleus powered by matter falling toward a supermassive black hole.",
@@ -297,6 +313,7 @@
   "facts": [
    {
     "id": "jupiter/great-red-spot",
+    "title": "Great Red Spot",
     "kind": "fact",
     "importance": 1,
     "statement": "Jupiter's Great Red Spot is a giant, long-lived storm in its atmosphere.",
@@ -315,6 +332,7 @@
    },
    {
     "id": "jupiter/rotation",
+    "title": "Rotation",
     "kind": "quantity",
     "importance": 1,
     "statement": "Jupiter spins about once every 10 hours, giving it the shortest day of any planet in the Solar System.",
@@ -333,6 +351,7 @@
    },
    {
     "id": "jupiter/galilean-moons",
+    "title": "Galilean moons",
     "kind": "set",
     "importance": 1,
     "statement": "Io, Europa, Ganymede, and Callisto are Jupiter's four Galilean moons.",
@@ -352,6 +371,7 @@
   "facts": [
    {
     "id": "mars/red-dust",
+    "title": "Red dust",
     "kind": "fact",
     "importance": 1,
     "statement": "Iron oxides in dust and sand give Mars its reddish appearance.",
@@ -370,6 +390,7 @@
    },
    {
     "id": "mars/olympus-mons",
+    "title": "Olympus Mons",
     "kind": "fact",
     "importance": 1,
     "statement": "Olympus Mons is the tallest volcano on Mars.",
@@ -384,6 +405,7 @@
    },
    {
     "id": "mars/carbon-dioxide-atmosphere",
+    "title": "Carbon dioxide air",
     "kind": "fact",
     "importance": 1,
     "statement": "The thin atmosphere of Mars is made up almost entirely of carbon dioxide.",
@@ -407,6 +429,7 @@
   "facts": [
    {
     "id": "mercury-planet/solar-day",
+    "title": "Solar day",
     "kind": "quantity",
     "importance": 1,
     "statement": "On Mercury, the time from one sunrise to the next is about 176 Earth days, twice as long as a Mercury year.",
@@ -425,6 +448,7 @@
    },
    {
     "id": "mercury-planet/venus-hotter",
+    "title": "Venus is hotter",
     "kind": "distinction",
     "importance": 1,
     "statement": "Venus is hotter than Mercury even though Mercury is closer to the Sun, because Mercury has almost no atmosphere to trap heat.",
@@ -443,6 +467,7 @@
    },
    {
     "id": "mercury-planet/polar-ice",
+    "title": "Polar ice",
     "kind": "fact",
     "importance": 2,
     "statement": "Mercury has water ice in polar craters that never see direct sunlight.",
@@ -466,6 +491,7 @@
   "facts": [
    {
     "id": "milky-way/hazy-band",
+    "title": "Hazy band",
     "kind": "fact",
     "importance": 1,
     "statement": "The Milky Way's hazy band is the combined light of distant stars seen along the plane of our galaxy.",
@@ -484,6 +510,7 @@
    },
    {
     "id": "milky-way/barred-spiral",
+    "title": "Barred spiral",
     "kind": "fact",
     "importance": 1,
     "statement": "The Milky Way is a barred spiral galaxy with an elongated band of stars through its center.",
@@ -502,6 +529,7 @@
    },
    {
     "id": "milky-way/central-black-hole",
+    "title": "Central black hole",
     "kind": "fact",
     "importance": 1,
     "statement": "The Milky Way's central supermassive black hole is called Sagittarius A*.",
@@ -525,6 +553,7 @@
   "facts": [
    {
     "id": "natural-satellite/charon",
+    "title": "Charon",
     "kind": "fact",
     "importance": 1,
     "statement": "Charon is Pluto's largest moon.",
@@ -543,6 +572,7 @@
    },
    {
     "id": "natural-satellite/temporary-capture",
+    "title": "Temporary capture",
     "kind": "fact",
     "importance": 2,
     "statement": "Earth can temporarily capture a passing asteroid as a natural satellite.",
@@ -561,6 +591,7 @@
    },
    {
     "id": "natural-satellite/io-volcanism",
+    "title": "Io's volcanoes",
     "kind": "fact",
     "importance": 1,
     "statement": "Jupiter's moon Io is the most volcanically active body in the Solar System.",
@@ -584,6 +615,7 @@
   "facts": [
    {
     "id": "neptune/predicted-discovery",
+    "title": "Predicted discovery",
     "kind": "process",
     "importance": 1,
     "statement": "Astronomers predicted Neptune's position from irregularities in Uranus's orbit before identifying Neptune through a telescope.",
@@ -598,6 +630,7 @@
    },
    {
     "id": "neptune/orbital-period",
+    "title": "Orbital period",
     "kind": "quantity",
     "importance": 1,
     "statement": "Neptune takes about 165 Earth years to orbit the Sun once.",
@@ -612,6 +645,7 @@
    },
    {
     "id": "neptune/methane-blue",
+    "title": "Why it's blue",
     "kind": "fact",
     "importance": 2,
     "statement": "Methane in Neptune's atmosphere helps give the planet its faint blue color by absorbing red light.",

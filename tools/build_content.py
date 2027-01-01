@@ -32,11 +32,13 @@ def validate(drafts):
         if title in seen_topics: fail("written twice")
         seen_topics.add(title)
         if not entry["facts"]: fail("has no facts")
+        if len({f.get("title") for f in entry["facts"]}) != len(entry["facts"]): fail("repeated fact title")
         for fact in entry["facts"]:
             fid = fact["id"]
             if fid in seen_facts: fail(f"duplicate fact id {fid}")
             seen_facts.add(fid)
             if not re.fullmatch(r"[a-z0-9-]+/[a-z0-9-]+", fid): fail(f"bad fact id {fid}")
+            if not 2 <= len(fact.get("title", "")) <= 45: fail(f"{fid}: needs a title of 2-45 characters")
             if fact["kind"] not in KINDS: fail(f"{fid}: unknown kind {fact['kind']}")
             if fact["importance"] not in (1, 2, 3): fail(f"{fid}: importance must be 1-3")
             if not fact["source"].startswith("https://en.wikipedia.org/wiki/"): fail(f"{fid}: needs a Wikipedia source")
@@ -57,7 +59,7 @@ def compile_database(entries):
     db = sqlite3.connect(target)
     db.executescript("""
         CREATE TABLE topic (id INTEGER PRIMARY KEY, title TEXT UNIQUE, subject TEXT, level INTEGER, fact_count INTEGER DEFAULT 0);
-        CREATE TABLE fact (id TEXT PRIMARY KEY, topic_id INTEGER, kind TEXT, statement TEXT, detail TEXT, source TEXT, importance INTEGER);
+        CREATE TABLE fact (id TEXT PRIMARY KEY, topic_id INTEGER, title TEXT, kind TEXT, statement TEXT, detail TEXT, source TEXT, importance INTEGER);
         CREATE TABLE card (id TEXT PRIMARY KEY, fact_id TEXT, front TEXT, back TEXT, map TEXT);
     """)
     db.executemany("INSERT INTO topic (title, subject, level) VALUES (:title, :subject, :level)", topics())
@@ -66,8 +68,8 @@ def compile_database(entries):
         topic_id = ids[entry["topic"]]
         db.execute("UPDATE topic SET fact_count = ? WHERE id = ?", (len(entry["facts"]), topic_id))
         for f in entry["facts"]:
-            db.execute("INSERT INTO fact VALUES (?,?,?,?,?,?,?)",
-                       (f["id"], topic_id, f["kind"], f["statement"], f["detail"], f["source"], f["importance"]))
+            db.execute("INSERT INTO fact VALUES (?,?,?,?,?,?,?,?)",
+                       (f["id"], topic_id, f["title"], f["kind"], f["statement"], f["detail"], f["source"], f["importance"]))
             for card in f["cards"]:
                 digest = hashlib.sha256(card["front"].encode()).hexdigest()[:10]
                 place = json.dumps(card["map"]) if "map" in card else None

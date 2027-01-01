@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "hokusai/landscapes-in-ukiyo-e",
+    "title": "Landscapes in ukiyo-e",
     "kind": "fact",
     "importance": 1,
     "statement": "Hokusai, a Japanese painter and printmaker, helped make landscapes a major subject of ukiyo-e.",
@@ -22,6 +23,7 @@
    },
    {
     "id": "hokusai/great-wave-and-fuji",
+    "title": "Great Wave and Fuji",
     "kind": "fact",
     "importance": 1,
     "statement": "Hokusai's woodblock print The Great Wave off Kanagawa is part of his series Thirty-Six Views of Mount Fuji.",
@@ -40,6 +42,7 @@
    },
    {
     "id": "hokusai/hokusai-manga",
+    "title": "Hokusai Manga",
     "kind": "fact",
     "importance": 2,
     "statement": "Hokusai published a collection of sketches known as Hokusai Manga.",
@@ -58,6 +61,7 @@
    },
    {
     "id": "hokusai/european-influence",
+    "title": "European influence",
     "kind": "fact",
     "importance": 2,
     "statement": "Hokusai's work influenced French Impressionist painters including Claude Monet and Pierre-Auguste Renoir.",
@@ -81,6 +85,7 @@
   "facts": [
    {
     "id": "leonardo-da-vinci/mona-lisa",
+    "title": "Mona Lisa",
     "kind": "fact",
     "importance": 1,
     "statement": "Leonardo da Vinci, an Italian High Renaissance artist, painted the Mona Lisa.",
@@ -99,6 +104,7 @@
    },
    {
     "id": "leonardo-da-vinci/last-supper",
+    "title": "Last Supper",
     "kind": "fact",
     "importance": 1,
     "statement": "Leonardo's The Last Supper depicts Jesus telling his disciples that one of them will betray him.",
@@ -117,6 +123,7 @@
    },
    {
     "id": "leonardo-da-vinci/vitruvian-man",
+    "title": "Vitruvian Man",
     "kind": "fact",
     "importance": 2,
     "statement": "Leonardo explored the proportions of the human body in his drawing Vitruvian Man.",
@@ -135,6 +142,7 @@
    },
    {
     "id": "leonardo-da-vinci/flying-machines",
+    "title": "Flying machines",
     "kind": "fact",
     "importance": 2,
     "statement": "Leonardo sketched designs for flying machines, an example of his work as a Renaissance engineer as well as an artist.",
@@ -158,6 +166,7 @@
   "facts": [
    {
     "id": "michelangelo/sistine-frescoes",
+    "title": "Sistine frescoes",
     "kind": "set",
     "importance": 1,
     "statement": "Michelangelo, an Italian High Renaissance sculptor and painter, painted scenes from Genesis on the Sistine Chapel ceiling and The Last Judgment on its altar wall.",
@@ -176,6 +185,7 @@
    },
    {
     "id": "michelangelo/david",
+    "title": "David",
     "kind": "fact",
     "importance": 1,
     "statement": "Michelangelo's marble David became a symbol of freedom for Florence.",
@@ -194,6 +204,7 @@
    },
    {
     "id": "michelangelo/pieta",
+    "title": "Pietà",
     "kind": "fact",
     "importance": 1,
     "statement": "Michelangelo's Pietà shows the Virgin Mary grieving over the body of Jesus.",
@@ -212,6 +223,7 @@
    },
    {
     "id": "michelangelo/saint-peters-dome",
+    "title": "St. Peter's dome",
     "kind": "fact",
     "importance": 2,
     "statement": "Michelangelo reshaped the design of St. Peter's Basilica, including its dome.",
@@ -235,6 +247,7 @@
   "facts": [
    {
     "id": "pablo-picasso/cubism",
+    "title": "Cubism",
     "kind": "fact",
     "importance": 1,
     "statement": "Pablo Picasso, a Spanish artist who spent much of his life in France, developed Cubism with Georges Braque.",
@@ -253,6 +266,7 @@
    },
    {
     "id": "pablo-picasso/guernica",
+    "title": "Guernica",
     "kind": "fact",
     "importance": 1,
     "statement": "Picasso painted Guernica in response to the bombing of a town during the Spanish Civil War.",
@@ -271,6 +285,7 @@
    },
    {
     "id": "pablo-picasso/blue-and-rose-periods",
+    "title": "Blue and Rose periods",
     "kind": "set",
     "importance": 2,
     "statement": "Picasso's somber Blue Period gave way to a warmer Rose Period with frequent circus subjects.",
@@ -285,6 +300,7 @@
    },
    {
     "id": "pablo-picasso/collage",
+    "title": "Collage",
     "kind": "fact",
     "importance": 2,
     "statement": "Picasso helped pioneer collage in his Cubist work by attaching separate materials directly to his artworks.",
@@ -308,6 +324,7 @@
   "facts": [
    {
     "id": "rembrandt/dutch-golden-age",
+    "title": "Dutch Golden Age",
     "kind": "fact",
     "importance": 1,
     "statement": "Rembrandt was a leading painter and printmaker of the seventeenth-century Dutch Golden Age.",
@@ -326,6 +343,7 @@
    },
    {
     "id": "rembrandt/night-watch",
+    "title": "Night Watch",
     "kind": "fact",
     "importance": 1,
     "statement": "Rembrandt's The Night Watch is a group portrait of an Amsterdam civic militia company.",
@@ -344,6 +362,7 @@
    },
    {
     "id": "rembrandt/self-portraits",
+    "title": "Self-portraits",
     "kind": "fact",
     "importance": 2,
     "statement": "Rembrandt made self-portraits throughout his career, leaving a visual record of himself as he aged.",
@@ -362,6 +381,7 @@
    },
    {
     "id": "rembrandt/biblical-paintings",
+    "title": "Biblical paintings",
     "kind": "fact",
     "importance": 2,
     "statement": "Rembrandt painted dramatic biblical subjects, including Belshazzar's Feast and The Blinding of Samson.",
@@ -385,6 +405,7 @@
   "facts": [
    {
     "id": "vincent-van-gogh/post-impressionism",
+    "title": "Post-Impressionism",
     "kind": "fact",
     "importance": 1,
     "statement": "Vincent van Gogh was a Dutch Post-Impressionist whose expressive brushwork and bold colors helped shape modern painting.",
@@ -403,6 +424,7 @@
    },
    {
     "id": "vincent-van-gogh/starry-night",
+    "title": "Starry Night",
     "kind": "fact",
     "importance": 1,
     "statement": "Van Gogh painted The Starry Night, with its swirling sky and prominent cypress, while staying at a psychiatric hospital in Saint-Rémy.",
@@ -421,6 +443,7 @@
    },
    {
     "id": "vincent-van-gogh/sunflowers",
+    "title": "Sunflowers",
     "kind": "fact",
     "importance": 2,
     "statement": "Van Gogh painted several versions of Sunflowers as he prepared to host the artist Paul Gauguin in Arles.",
@@ -439,6 +462,7 @@
    },
    {
     "id": "vincent-van-gogh/theo",
+    "title": "Theo",
     "kind": "fact",
     "importance": 2,
     "statement": "Van Gogh's brother Theo supported him financially and exchanged letters with him for years.",
@@ -462,6 +486,7 @@
   "facts": [
    {
     "id": "henry-ford/model-t",
+    "title": "Model T",
     "kind": "fact",
     "importance": 1,
     "statement": "American industrialist Henry Ford made car ownership more affordable with the Ford Motor Company's Model T.",
@@ -480,6 +505,7 @@
    },
    {
     "id": "henry-ford/dealer-network",
+    "title": "Dealer network",
     "kind": "fact",
     "importance": 1,
     "statement": "Henry Ford's network of independently owned dealerships helped make Ford cars widely available across North America.",
@@ -498,6 +524,7 @@
    },
    {
     "id": "henry-ford/five-dollar-day",
+    "title": "Five-dollar day",
     "kind": "fact",
     "importance": 2,
     "statement": "Ford offered qualifying workers five dollars a day to attract skilled mechanics and cut employee turnover.",
@@ -516,6 +543,7 @@
    },
    {
     "id": "henry-ford/workweek",
+    "title": "Workweek",
     "kind": "fact",
     "importance": 2,
     "statement": "Ford was an early adopter of the five-day, 40-hour workweek for his factory workers.",
@@ -539,6 +567,7 @@
   "facts": [
    {
     "id": "christopher-columbus/west-to-asia",
+    "title": "West to Asia",
     "kind": "fact",
     "importance": 1,
     "statement": "Christopher Columbus was an Italian navigator who secured Spanish backing to sail west in search of a route to the East Indies.",
@@ -557,6 +586,7 @@
    },
    {
     "id": "christopher-columbus/first-landfall",
+    "title": "First landfall",
     "kind": "fact",
     "importance": 1,
     "statement": "Columbus first reached the Americas on an island in what are now the Bahamas.",
@@ -575,6 +605,7 @@
    },
    {
     "id": "christopher-columbus/lasting-contact",
+    "title": "Lasting contact",
     "kind": "fact",
     "importance": 1,
     "statement": "Columbus's voyages began sustained contact between Europe and the Americas centuries after Norse voyagers reached North America.",
@@ -593,6 +624,7 @@
    },
    {
     "id": "christopher-columbus/hispaniola-governor",
+    "title": "Governor of Hispaniola",
     "kind": "fact",
     "importance": 1,
     "statement": "Columbus was arrested and removed as colonial governor of Hispaniola after accusations of brutal rule.",
@@ -616,6 +648,7 @@
   "facts": [
    {
     "id": "charlie-chaplin/tramp",
+    "title": "The Tramp",
     "kind": "fact",
     "importance": 1,
     "statement": "Charlie Chaplin was an English comic actor and filmmaker who became a silent-film star as the Tramp.",
@@ -634,6 +667,7 @@
    },
    {
     "id": "charlie-chaplin/modern-times",
+    "title": "Modern Times",
     "kind": "fact",
     "importance": 1,
     "statement": "In Modern Times, Chaplin used the Tramp to satirize industrial life during the Great Depression.",
@@ -652,6 +686,7 @@
    },
    {
     "id": "charlie-chaplin/great-dictator",
+    "title": "The Great Dictator",
     "kind": "fact",
     "importance": 1,
     "statement": "Chaplin used his first film with sustained spoken dialogue, The Great Dictator, to satirize Adolf Hitler.",
@@ -670,6 +705,7 @@
    },
    {
     "id": "charlie-chaplin/united-artists",
+    "title": "United Artists",
     "kind": "fact",
     "importance": 2,
     "statement": "Chaplin co-founded United Artists so filmmakers could keep creative control of their own pictures.",
@@ -693,6 +729,7 @@
   "facts": [
    {
     "id": "walt-disney/mickey-mouse",
+    "title": "Mickey Mouse",
     "kind": "fact",
     "importance": 1,
     "statement": "Walt Disney, an American animation pioneer, developed Mickey Mouse with animator Ub Iwerks.",
@@ -711,6 +748,7 @@
    },
    {
     "id": "walt-disney/snow-white",
+    "title": "Snow White",
     "kind": "fact",
     "importance": 1,
     "statement": "Disney's Snow White and the Seven Dwarfs was the first animated feature made in full color with sound.",
@@ -729,6 +767,7 @@
    },
    {
     "id": "walt-disney/disneyland",
+    "title": "Disneyland",
     "kind": "fact",
     "importance": 1,
     "statement": "Walt Disney opened his first theme park, Disneyland, in Anaheim, California.",
@@ -747,6 +786,7 @@
    },
    {
     "id": "walt-disney/epcot",
+    "title": "EPCOT",
     "kind": "fact",
     "importance": 2,
     "statement": "Walt Disney originally envisioned EPCOT as an experimental city that would test new technology.",
@@ -766,6 +806,7 @@
   "facts": [
    {
     "id": "fashion/fashion-capitals",
+    "title": "Fashion capitals",
     "kind": "set",
     "importance": 1,
     "statement": "The four traditional fashion capitals host their major fashion weeks in this order: New York, London, Milan, and Paris.",
@@ -784,6 +825,7 @@
    },
    {
     "id": "fashion/haute-couture",
+    "title": "Haute couture",
     "kind": "fact",
     "importance": 2,
     "statement": "In France, the haute couture label is reserved for fashion houses that belong to a designated Paris trade organization.",
@@ -802,6 +844,7 @@
    },
    {
     "id": "fashion/chanel-and-corsets",
+    "title": "Chanel and corsets",
     "kind": "fact",
     "importance": 2,
     "statement": "After World War I, Coco Chanel introduced silhouettes that challenged the restrictive fashions of the corset era.",
@@ -820,6 +863,7 @@
    },
    {
     "id": "fashion/seasonal-collections",
+    "title": "Seasonal collections",
     "kind": "fact",
     "importance": 2,
     "statement": "Fashion designers traditionally show fall collections in spring and spring collections in fall.",
@@ -843,6 +887,7 @@
   "facts": [
    {
     "id": "museum/louvre",
+    "title": "Louvre",
     "kind": "fact",
     "importance": 1,
     "statement": "The Louvre opened to the public during the French Revolution, giving people access to the former royal collections.",
@@ -861,6 +906,7 @@
    },
    {
     "id": "museum/cabinets-of-curiosities",
+    "title": "Cabinets of curiosities",
     "kind": "fact",
     "importance": 2,
     "statement": "Some early European museums grew out of private cabinets of curiosities that mixed art, artifacts, and rare natural objects.",
@@ -879,6 +925,7 @@
    },
    {
     "id": "museum/parthenon-marbles",
+    "title": "Parthenon marbles",
     "kind": "fact",
     "importance": 2,
     "statement": "Greece has asked for the return of the Parthenon marbles removed by Lord Elgin in the early nineteenth century.",

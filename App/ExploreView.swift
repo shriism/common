@@ -108,15 +108,19 @@ struct TopicView: View {
         List {
             Section {
                 ForEach(facts, id: \.fact.id) { item in
-                    VStack(alignment: .leading, spacing: 6) {
-                        // Unmet facts stay hidden so that the first card is a real test.
-                        if let memory = item.memory {
-                            Text(item.fact.statement)
-                            Label(memory.due.formatted(.relative(presentation: .named)), systemImage: "clock")
-                                .font(.subheadline).foregroundStyle(.secondary)
-                        } else {
-                            Label("New", systemImage: "questionmark.circle").foregroundStyle(.secondary)
+                    Label {
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(item.fact.title)
+                            // The fact itself stays hidden until it's met, so that the first card is a real test.
+                            if let memory = item.memory {
+                                Text(item.fact.statement).font(.subheadline).foregroundStyle(.secondary)
+                                Text(memory.due.formatted(.relative(presentation: .named))).font(.caption).foregroundStyle(.tertiary)
+                            }
                         }
+                    } icon: {
+                        Image(systemName: item.memory == nil ? "circle" : "checkmark.circle.fill")
+                            .foregroundStyle(item.memory == nil ? Color(.tertiaryLabel) : SubjectStyle.of(topic.subject).accent)
+                            .accessibilityLabel(item.memory == nil ? "New" : "Learned")
                     }
                 }
             }

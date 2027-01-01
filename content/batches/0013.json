@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "abraham/promise-of-canaan",
+    "title": "Promise of Canaan",
     "kind": "fact",
     "importance": 1,
     "statement": "In Genesis, God calls Abraham to settle in Canaan and promises the land to his descendants.",
@@ -22,6 +23,7 @@
    },
    {
     "id": "abraham/isaac-and-ishmael",
+    "title": "Isaac and Ishmael",
     "kind": "set",
     "importance": 1,
     "statement": "In Genesis, Sarah and Hagar are the mothers of Abraham’s sons Isaac and Ishmael, respectively.",
@@ -36,6 +38,7 @@
    },
    {
     "id": "abraham/binding-of-isaac",
+    "title": "Binding of Isaac",
     "kind": "fact",
     "importance": 1,
     "statement": "In Genesis, Abraham is about to sacrifice Isaac when an angel stops him, and he sacrifices a ram instead.",
@@ -54,6 +57,7 @@
    },
    {
     "id": "abraham/cave-of-patriarchs",
+    "title": "Cave of the Patriarchs",
     "kind": "fact",
     "importance": 3,
     "statement": "In Genesis, Abraham buys the Cave of the Patriarchs near Hebron as a burial place for Sarah.",
@@ -77,6 +81,7 @@
   "facts": [
    {
     "id": "bible/old-and-new-testaments",
+    "title": "Old and New Testaments",
     "kind": "set",
     "importance": 1,
     "statement": "The Christian Bible has two main parts, the Old Testament and the New Testament.",
@@ -95,6 +100,7 @@
    },
    {
     "id": "bible/four-gospels",
+    "title": "Four Gospels",
     "kind": "set",
     "importance": 1,
     "statement": "Matthew, Mark, Luke, and John are the four Gospels in the New Testament.",
@@ -109,6 +115,7 @@
    },
    {
     "id": "bible/new-testament-greek",
+    "title": "New Testament Greek",
     "kind": "fact",
     "importance": 2,
     "statement": "Most scholars agree that the New Testament was originally written in Koine Greek.",
@@ -127,6 +134,7 @@
    },
    {
     "id": "bible/vulgate",
+    "title": "Vulgate",
     "kind": "fact",
     "importance": 2,
     "statement": "The Vulgate is a Latin translation of the Bible associated with Jerome.",
@@ -150,6 +158,7 @@
   "facts": [
    {
     "id": "catholic-church/holy-see-and-vatican-city",
+    "title": "Holy See and Vatican City",
     "kind": "distinction",
     "importance": 1,
     "statement": "The Holy See is the governing authority headed by the pope, while Vatican City is the territory he also rules as a sovereign state.",
@@ -168,6 +177,7 @@
    },
    {
     "id": "catholic-church/papal-conclave",
+    "title": "Papal conclave",
     "kind": "fact",
     "importance": 1,
     "statement": "When a pope dies or resigns, Catholic cardinals under age 80 elect his successor in a conclave.",
@@ -186,6 +196,7 @@
    },
    {
     "id": "catholic-church/eucharist-at-mass",
+    "title": "Eucharist at Mass",
     "kind": "fact",
     "importance": 1,
     "statement": "Catholics call it transubstantiation when the bread and wine at Mass become the body and blood of Christ while keeping their outward appearance.",
@@ -204,6 +215,7 @@
    },
    {
     "id": "catholic-church/vatican-ii",
+    "title": "Second Vatican Council",
     "kind": "fact",
     "importance": 2,
     "statement": "The Second Vatican Council opened the way for Catholic Mass to be celebrated in local languages.",
@@ -227,6 +239,7 @@
   "facts": [
    {
     "id": "christianity/first-century-judaea",
+    "title": "First-century Judaea",
     "kind": "fact",
     "importance": 1,
     "statement": "Christianity began in the first century as a movement within Judaism in the Roman province of Judea.",
@@ -245,6 +258,7 @@
    },
    {
     "id": "christianity/easter-resurrection",
+    "title": "Easter resurrection",
     "kind": "fact",
     "importance": 1,
     "statement": "At Easter, Christians celebrate their belief that Jesus rose from the dead.",
@@ -263,6 +277,7 @@
    },
    {
     "id": "christianity/trinity",
+    "title": "Trinity",
     "kind": "set",
     "importance": 1,
     "statement": "The Christian doctrine of the Trinity teaches that one God exists in three persons, the Father, the Son, and the Holy Spirit.",
@@ -277,6 +292,7 @@
    },
    {
     "id": "christianity/roman-empire-timeline",
+    "title": "Rome adopts Christianity",
     "kind": "date",
     "importance": 2,
     "statement": "In the Roman Empire, permission to practice Christianity in 313 preceded the Council of Nicaea in 325 and the adoption of Nicene Christianity as the state religion in 380.",
@@ -296,6 +312,7 @@
   "facts": [
    {
     "id": "eastern-orthodox-church/east-west-schism",
+    "title": "East–West Schism",
     "kind": "date",
     "importance": 1,
     "statement": "The East–West Schism between the churches of Rome and Constantinople is traditionally dated to 1054.",
@@ -314,6 +331,7 @@
    },
    {
     "id": "eastern-orthodox-church/self-governing-churches",
+    "title": "Self-governing churches",
     "kind": "fact",
     "importance": 1,
     "statement": "The Eastern Orthodox Church is a communion of self-governing, or autocephalous, churches led by councils of their own bishops.",
@@ -332,6 +350,7 @@
    },
    {
     "id": "eastern-orthodox-church/iconostasis",
+    "title": "Iconostasis",
     "kind": "fact",
     "importance": 2,
     "statement": "In an Eastern Orthodox church, an iconostasis is a screen of sacred images between the main worship space and the sanctuary.",
@@ -350,6 +369,7 @@
    },
    {
     "id": "eastern-orthodox-church/orthodox-heartlands",
+    "title": "Orthodox heartlands",
     "kind": "set",
     "importance": 2,
     "statement": "The Eastern Orthodox Church is the main religious tradition in countries including Greece, Romania, Serbia, and Bulgaria.",
@@ -369,6 +389,7 @@
   "facts": [
    {
     "id": "islam/five-pillars",
+    "title": "Five Pillars",
     "kind": "set",
     "importance": 1,
     "statement": "The Five Pillars of Islam are the profession of faith, daily prayer, almsgiving, fasting during Ramadan, and pilgrimage to Mecca.",
@@ -383,6 +404,7 @@
    },
    {
     "id": "islam/sunni-and-shia",
+    "title": "Sunni and Shia",
     "kind": "set",
     "importance": 1,
     "statement": "Sunni and Shia Islam are the two main branches of Islam, and their division began with a dispute over who should succeed Muhammad.",
@@ -401,6 +423,7 @@
    },
    {
     "id": "islam/sunnah-and-hadith",
+    "title": "Sunnah and hadith",
     "kind": "distinction",
     "importance": 2,
     "statement": "In Islam, the Sunnah is Muhammad’s example for how to live, while hadith are reports that preserve his words and actions.",
@@ -419,6 +442,7 @@
    },
    {
     "id": "islam/indonesia",
+    "title": "Indonesia",
     "kind": "fact",
     "importance": 2,
     "statement": "Indonesia is the world’s most populous Muslim-majority country.",
@@ -438,6 +462,7 @@
   "facts": [
    {
     "id": "judaism/tanakh",
+    "title": "Tanakh",
     "kind": "set",
     "importance": 1,
     "statement": "The Hebrew Bible, or Tanakh, has three divisions called the Torah, the Prophets, and the Writings.",
@@ -452,6 +477,7 @@
    },
    {
     "id": "judaism/talmud",
+    "title": "Talmud",
     "kind": "fact",
     "importance": 1,
     "statement": "The Talmud brings together the Mishnah, a written collection of Jewish oral law, and the Gemara, rabbinic discussions of it.",
@@ -470,6 +496,7 @@
    },
    {
     "id": "judaism/shabbat",
+    "title": "Shabbat",
     "kind": "fact",
     "importance": 1,
     "statement": "Shabbat is the Jewish day of rest, beginning just before sunset on Friday and ending after nightfall on Saturday.",
@@ -488,6 +515,7 @@
    },
    {
     "id": "judaism/high-holy-days",
+    "title": "High Holy Days",
     "kind": "set",
     "importance": 1,
     "statement": "In Judaism, Rosh Hashanah marks the New Year and Yom Kippur is the Day of Atonement.",
@@ -507,6 +535,7 @@
   "facts": [
    {
     "id": "moses/pharaohs-daughter",
+    "title": "Pharaoh's daughter",
     "kind": "fact",
     "importance": 2,
     "statement": "In Exodus, Pharaoh’s daughter finds the infant Moses by the Nile and adopts him.",
@@ -525,6 +554,7 @@
    },
    {
     "id": "moses/burning-bush",
+    "title": "Burning bush",
     "kind": "fact",
     "importance": 2,
     "statement": "In Exodus, Moses encounters a burning bush through which God calls him to return to Egypt.",
@@ -543,6 +573,7 @@
    },
    {
     "id": "moses/exodus-from-egypt",
+    "title": "Exodus from Egypt",
     "kind": "fact",
     "importance": 1,
     "statement": "In the biblical Exodus, Moses leads the Israelites out of slavery in Egypt.",
@@ -561,6 +592,7 @@
    },
    {
     "id": "moses/ten-commandments",
+    "title": "Ten Commandments",
     "kind": "fact",
     "importance": 1,
     "statement": "According to Exodus, Moses receives the Ten Commandments at Mount Sinai.",
@@ -584,6 +616,7 @@
   "facts": [
    {
     "id": "protestantism/luthers-theses",
+    "title": "Luther's Theses",
     "kind": "fact",
     "importance": 1,
     "statement": "Martin Luther challenged abuses in the sale of Catholic indulgences in his Ninety-five Theses of 1517.",
@@ -602,6 +635,7 @@
    },
    {
     "id": "protestantism/henry-viii-and-anglicanism",
+    "title": "Henry VIII and Anglicanism",
     "kind": "fact",
     "importance": 1,
     "statement": "Anglicanism took shape after Henry VIII broke the Church of England’s ties with papal authority.",
@@ -620,6 +654,7 @@
    },
    {
     "id": "protestantism/scripture-alone",
+    "title": "Scripture alone",
     "kind": "distinction",
     "importance": 1,
     "statement": "The Protestant principle of sola scriptura holds that the Bible is the final authority for Christian faith and practice.",
@@ -638,6 +673,7 @@
    },
    {
     "id": "protestantism/baptist-practice",
+    "title": "Baptist practice",
     "kind": "fact",
     "importance": 2,
     "statement": "Baptist churches traditionally practice believer’s baptism, immersing people in water after they profess their own faith.",
@@ -661,6 +697,7 @@
   "facts": [
    {
     "id": "quran/gabriel-and-muhammad",
+    "title": "Gabriel and Muhammad",
     "kind": "fact",
     "importance": 1,
     "statement": "Muslims believe that God revealed the Quran, Islam’s central scripture, to Muhammad through the angel Gabriel over about 23 years.",
@@ -679,6 +716,7 @@
    },
    {
     "id": "quran/surahs",
+    "title": "Surahs",
     "kind": "quantity",
     "importance": 2,
     "statement": "The Quran contains 114 chapters called surahs.",
@@ -697,6 +735,7 @@
    },
    {
     "id": "quran/arabic-recitation",
+    "title": "Arabic recitation",
     "kind": "fact",
     "importance": 1,
     "statement": "Muslims recite the Quran in Arabic during ritual prayers.",
@@ -715,6 +754,7 @@
    },
    {
     "id": "quran/early-compilation",
+    "title": "Early compilation",
     "kind": "process",
     "importance": 2,
     "statement": "According to Islamic tradition, Abu Bakr ordered the Quran collected after Muhammad’s death, and the later caliph Uthman established a standard version.",

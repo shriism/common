@@ -8,6 +8,8 @@ public enum KnowledgeKind: String, Codable, CaseIterable, Sendable {
 /// One essential thing worth knowing. Scheduling happens per fact, not per card.
 public struct Fact: Identifiable, Hashable, Sendable {
     public let id: String
+    /// A few words naming the fact without giving it away in full.
+    public let title: String
     public let topic: String
     public let subject: String
     public let level: Int

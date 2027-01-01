@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "artificial-intelligence/dartmouth-workshop",
+    "title": "Dartmouth workshop",
     "kind": "date",
     "importance": 2,
     "statement": "The 1956 workshop at Dartmouth College helped establish artificial intelligence as a field of research.",
@@ -18,6 +19,7 @@
    },
    {
     "id": "artificial-intelligence/game-milestones",
+    "title": "Game milestones",
     "kind": "set",
     "importance": 2,
     "statement": "Deep Blue beat a reigning world chess champion, Watson beat Jeopardy! champions, and AlphaGo beat a leading Go player.",
@@ -40,6 +42,7 @@
    },
    {
     "id": "artificial-intelligence/hallucinations",
+    "title": "Hallucinations",
     "kind": "concept",
     "importance": 1,
     "statement": "An AI hallucination is a false claim or invented information presented as though it were real.",
@@ -67,6 +70,7 @@
   "facts": [
    {
     "id": "computer/cpu",
+    "title": "CPU",
     "kind": "fact",
     "importance": 1,
     "statement": "The CPU carries out a computer program's instructions, including arithmetic and logic operations.",
@@ -85,6 +89,7 @@
    },
    {
     "id": "computer/ram-and-rom",
+    "title": "RAM and ROM",
     "kind": "distinction",
     "importance": 1,
     "statement": "Ordinary RAM holds working data that is lost when power goes off, while ROM retains its contents.",
@@ -108,6 +113,7 @@
   "facts": [
    {
     "id": "computer-science/ada-lovelace",
+    "title": "Ada Lovelace",
     "kind": "fact",
     "importance": 1,
     "statement": "Ada Lovelace published an algorithm for Charles Babbage's proposed Analytical Engine in 1843.",
@@ -126,6 +132,7 @@
    },
    {
     "id": "computer-science/databases-and-data-mining",
+    "title": "Databases and data mining",
     "kind": "distinction",
     "importance": 1,
     "statement": "A database organizes records for storage and retrieval, while data mining looks for patterns across large collections of records.",
@@ -144,6 +151,7 @@
    },
    {
     "id": "computer-science/control-structures",
+    "title": "Control structures",
     "kind": "set",
     "importance": 2,
     "statement": "Programs use sequence to run steps in order, selection to choose between actions, and repetition to run steps again.",
@@ -167,6 +175,7 @@
   "facts": [
    {
     "id": "cryptography/encryption-and-decryption",
+    "title": "Encryption and decryption",
     "kind": "distinction",
     "importance": 1,
     "statement": "Encryption turns readable information into ciphertext, and decryption restores the original information.",
@@ -185,6 +194,7 @@
    },
    {
     "id": "cryptography/shared-and-public-keys",
+    "title": "Shared and public keys",
     "kind": "distinction",
     "importance": 1,
     "statement": "Symmetric encryption uses a shared secret key, while public-key encryption uses a public key to encrypt and a private key to decrypt.",
@@ -203,6 +213,7 @@
    },
    {
     "id": "cryptography/digital-signatures",
+    "title": "Digital signatures",
     "kind": "concept",
     "importance": 2,
     "statement": "A digital signature helps verify who signed a message and whether its contents have changed since signing.",
@@ -230,6 +241,7 @@
   "facts": [
    {
     "id": "electronics/integrated-circuits",
+    "title": "Integrated circuits",
     "kind": "fact",
     "importance": 1,
     "statement": "An integrated circuit combines many electronic components on a single semiconductor chip.",
@@ -248,6 +260,7 @@
    },
    {
     "id": "electronics/analog-and-digital",
+    "title": "Analog and digital",
     "kind": "distinction",
     "importance": 1,
     "statement": "Analog circuits work with a continuous range of signal levels, while digital circuits use separate levels.",
@@ -262,6 +275,7 @@
    },
    {
     "id": "electronics/vacuum-tube-amplification",
+    "title": "Vacuum tube amplification",
     "kind": "fact",
     "importance": 2,
     "statement": "Vacuum tubes amplified weak electric signals in early radios and long-distance telephone systems.",
@@ -285,6 +299,7 @@
   "facts": [
    {
     "id": "coal/coal-formation",
+    "title": "Coal formation",
     "kind": "process",
     "importance": 1,
     "statement": "Coal forms when peat from dead plants is buried and changed by heat and pressure over millions of years.",
@@ -299,6 +314,7 @@
    },
    {
     "id": "coal/coal-ranks",
+    "title": "Coal ranks",
     "kind": "set",
     "importance": 2,
     "statement": "From lowest to highest rank, the four main grades of coal are lignite, subbituminous, bituminous and anthracite.",
@@ -313,6 +329,7 @@
    },
    {
     "id": "coal/coke-and-steel",
+    "title": "Coke and steel",
     "kind": "fact",
     "importance": 1,
     "statement": "Steelmaking often uses coke made from coal to turn iron ore into iron in a blast furnace.",
@@ -336,6 +353,7 @@
   "facts": [
    {
     "id": "electric-battery/volta",
+    "title": "Volta",
     "kind": "date",
     "importance": 2,
     "statement": "Alessandro Volta built the first electrochemical battery in 1800.",
@@ -354,6 +372,7 @@
    },
    {
     "id": "electric-battery/recharging",
+    "title": "Recharging",
     "kind": "distinction",
     "importance": 1,
     "statement": "Charging reverses the chemical reactions in a rechargeable battery, while a disposable battery is designed for one discharge.",
@@ -372,6 +391,7 @@
    },
    {
     "id": "electric-battery/dry-cells",
+    "title": "Dry cells",
     "kind": "fact",
     "importance": 2,
     "statement": "Dry cells made portable electrical devices practical by replacing a free-flowing liquid electrolyte with a paste.",
@@ -395,6 +415,7 @@
   "facts": [
    {
     "id": "explosive/mining",
+    "title": "Mining",
     "kind": "fact",
     "importance": 1,
     "statement": "Mining is the largest commercial use of explosives, which break rock so it can be removed.",
@@ -413,6 +434,7 @@
    },
    {
     "id": "explosive/detonation-and-deflagration",
+    "title": "Detonation and deflagration",
     "kind": "distinction",
     "importance": 2,
     "statement": "A detonation travels through the explosive faster than sound, while a deflagration spreads as a slower-moving flame.",
@@ -431,6 +453,7 @@
    },
    {
     "id": "explosive/nitroglycerin-history",
+    "title": "Nitroglycerin history",
     "kind": "fact",
     "importance": 2,
     "statement": "Nitroglycerin was the first explosive stronger than black powder to come into widespread use.",
@@ -454,6 +477,7 @@
   "facts": [
    {
     "id": "fossil-fuel/major-fuels",
+    "title": "Major fuels",
     "kind": "set",
     "importance": 1,
     "statement": "Coal, petroleum and natural gas are the three main fossil fuels.",
@@ -468,6 +492,7 @@
    },
    {
     "id": "fossil-fuel/nonrenewable",
+    "title": "Nonrenewable",
     "kind": "concept",
     "importance": 1,
     "statement": "Fossil fuels are nonrenewable because usable deposits are depleted far faster than new ones form.",
@@ -490,6 +515,7 @@
    },
    {
     "id": "fossil-fuel/petroleum-products",
+    "title": "Petroleum products",
     "kind": "set",
     "importance": 2,
     "statement": "Processing petroleum yields fuels such as gasoline, diesel and kerosene as well as materials such as plastics.",
@@ -509,6 +535,7 @@
   "facts": [
    {
     "id": "gunpowder/china-origin",
+    "title": "Chinese origins",
     "kind": "fact",
     "importance": 1,
     "statement": "Gunpowder originated in China, where it was documented by the ninth century during the Tang dynasty.",
@@ -527,6 +554,7 @@
    },
    {
     "id": "gunpowder/smokeless-powder",
+    "title": "Smokeless powder",
     "kind": "distinction",
     "importance": 1,
     "statement": "Smokeless powder largely replaced traditional black powder in firearms and produces much less smoke.",
@@ -545,6 +573,7 @@
    },
    {
     "id": "gunpowder/fireworks",
+    "title": "Fireworks",
     "kind": "fact",
     "importance": 2,
     "statement": "In some aerial fireworks, black powder provides the lift that sends a shell into the air.",
@@ -568,6 +597,7 @@
   "facts": [
    {
     "id": "hydropower/pumped-storage",
+    "title": "Pumped storage",
     "kind": "process",
     "importance": 1,
     "statement": "Pumped-storage hydropower stores energy by pumping water uphill and releases that water to generate electricity when needed.",
@@ -582,6 +612,7 @@
    },
    {
     "id": "hydropower/watermills",
+    "title": "Watermills",
     "kind": "fact",
     "importance": 2,
     "statement": "Watermills such as the Roman mill at Barbegal used flowing water to grind grain centuries before hydropower generated electricity.",
@@ -596,6 +627,7 @@
    },
    {
     "id": "hydropower/grand-coulee-salmon",
+    "title": "Grand Coulee and salmon",
     "kind": "fact",
     "importance": 2,
     "statement": "Grand Coulee Dam supplied power to the Columbia Basin but harmed migrating salmon.",
@@ -619,6 +651,7 @@
   "facts": [
    {
     "id": "natural-gas/methane",
+    "title": "Methane",
     "kind": "fact",
     "importance": 1,
     "statement": "Methane is the main component of natural gas.",
@@ -637,6 +670,7 @@
    },
    {
     "id": "natural-gas/added-odor",
+    "title": "Added odor",
     "kind": "fact",
     "importance": 1,
     "statement": "Gas suppliers give natural gas a smell like rotten eggs so people can detect leaks.",
@@ -655,6 +689,7 @@
    },
    {
     "id": "natural-gas/lng",
+    "title": "LNG",
     "kind": "fact",
     "importance": 1,
     "statement": "Liquefied natural gas, or LNG, is natural gas cooled into liquid form so it can be stored or shipped.",
@@ -673,6 +708,7 @@
    },
    {
     "id": "natural-gas/burning-and-leaks",
+    "title": "Burning and leaks",
     "kind": "distinction",
     "importance": 2,
     "statement": "Burning natural gas emits less carbon dioxide per unit of energy than burning coal, but methane leaks can reduce that climate advantage.",

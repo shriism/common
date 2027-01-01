@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "chemical-element/atomic-number",
+    "title": "Atomic number",
     "kind": "fact",
     "importance": 1,
     "statement": "An element’s atomic number is the number of protons in each of its atoms.",
@@ -22,6 +23,7 @@
    },
    {
     "id": "chemical-element/isotopes",
+    "title": "Isotopes",
     "kind": "distinction",
     "importance": 1,
     "statement": "Isotopes of the same element have the same number of protons and different numbers of neutrons.",
@@ -40,6 +42,7 @@
    },
    {
     "id": "chemical-element/periodic-table",
+    "title": "Periodic table",
     "kind": "fact",
     "importance": 1,
     "statement": "The modern periodic table orders elements by atomic number and puts elements with similar chemical properties in columns.",
@@ -58,6 +61,7 @@
    },
    {
     "id": "chemical-element/diamond-and-graphite",
+    "title": "Diamond and graphite",
     "kind": "distinction",
     "importance": 2,
     "statement": "Diamond and graphite are both forms of carbon with different arrangements of atoms.",
@@ -81,6 +85,7 @@
   "facts": [
    {
     "id": "chemistry/compound-or-mixture",
+    "title": "Compound or mixture",
     "kind": "distinction",
     "importance": 1,
     "statement": "A compound has different elements chemically joined in a fixed composition, while a mixture contains separate substances.",
@@ -99,6 +104,7 @@
    },
    {
     "id": "chemistry/table-salt-ions",
+    "title": "Table salt ions",
     "kind": "fact",
     "importance": 2,
     "statement": "A crystal of table salt is a repeating arrangement of positive sodium ions and negative chloride ions.",
@@ -117,6 +123,7 @@
    },
    {
     "id": "chemistry/reactions-rearrange-atoms",
+    "title": "Reactions rearrange atoms",
     "kind": "distinction",
     "importance": 1,
     "statement": "An ordinary chemical reaction rearranges existing atoms into different substances, while a nuclear reaction changes atomic nuclei.",
@@ -135,6 +142,7 @@
    },
    {
     "id": "chemistry/ph-and-acidity",
+    "title": "pH and acidity",
     "kind": "fact",
     "importance": 1,
     "statement": "A lower pH means a solution is more acidic.",
@@ -158,6 +166,7 @@
   "facts": [
    {
     "id": "matter/matter-and-light",
+    "title": "Matter and light",
     "kind": "distinction",
     "importance": 1,
     "statement": "Ordinary matter has mass and takes up space, while light consists of massless particles called photons.",
@@ -176,6 +185,7 @@
    },
    {
     "id": "matter/antimatter-annihilation",
+    "title": "Antimatter",
     "kind": "fact",
     "importance": 2,
     "statement": "A particle and its antimatter counterpart can annihilate on contact, converting into other particles.",
@@ -194,6 +204,7 @@
    },
    {
     "id": "matter/dark-matter-evidence",
+    "title": "Dark matter evidence",
     "kind": "fact",
     "importance": 1,
     "statement": "Astronomers infer the presence of dark matter from its gravitational effects on visible matter.",
@@ -217,6 +228,7 @@
   "facts": [
    {
     "id": "metal/steel-is-an-alloy",
+    "title": "Steel is an alloy",
     "kind": "distinction",
     "importance": 1,
     "statement": "Iron is a chemical element, while steel is an alloy based on iron and carbon.",
@@ -235,6 +247,7 @@
    },
    {
     "id": "metal/stainless-steel",
+    "title": "Stainless steel",
     "kind": "fact",
     "importance": 2,
     "statement": "Chromium helps stainless steel resist corrosion.",
@@ -253,6 +266,7 @@
    },
    {
     "id": "metal/brass-and-bronze",
+    "title": "Brass and bronze",
     "kind": "distinction",
     "importance": 2,
     "statement": "Brass combines copper with zinc, while traditional tin bronze combines copper with tin.",
@@ -271,6 +285,7 @@
    },
    {
     "id": "metal/ductile-and-malleable",
+    "title": "Ductile and malleable",
     "kind": "distinction",
     "importance": 2,
     "statement": "A ductile metal can be drawn into wire, while a malleable metal can be shaped by hammering or pressing.",
@@ -294,6 +309,7 @@
   "facts": [
    {
     "id": "water/ice-floats",
+    "title": "Ice floats",
     "kind": "concept",
     "importance": 1,
     "statement": "Water expands as it freezes, making ice less dense than liquid water.",
@@ -316,6 +332,7 @@
    },
    {
     "id": "water/pressure-and-boiling",
+    "title": "Pressure and boiling",
     "kind": "concept",
     "importance": 1,
     "statement": "Water boils at a lower temperature under lower pressure and at a higher temperature under higher pressure.",
@@ -338,6 +355,7 @@
    },
    {
     "id": "water/water-cycle",
+    "title": "Water cycle",
     "kind": "process",
     "importance": 1,
     "statement": "Water can evaporate from the ocean, condense in the air, fall as precipitation and run back to the ocean.",
@@ -352,6 +370,7 @@
    },
    {
     "id": "water/salt-water-conductivity",
+    "title": "Salt water conductivity",
     "kind": "distinction",
     "importance": 2,
     "statement": "Pure water conducts electricity poorly, while dissolved salts make water more conductive.",
@@ -375,6 +394,7 @@
   "facts": [
    {
     "id": "fire/sustaining-combustion",
+    "title": "Sustaining combustion",
     "kind": "concept",
     "importance": 1,
     "statement": "An ordinary flame sustains itself with heat from combustion as long as it has a continuing supply of fuel and oxygen.",
@@ -397,6 +417,7 @@
    },
    {
     "id": "fire/soot-and-flame-color",
+    "title": "Soot and flame color",
     "kind": "distinction",
     "importance": 2,
     "statement": "Glowing soot often gives wood fires their orange color, while gas burning completely can give a blue flame.",
@@ -415,6 +436,7 @@
    },
    {
     "id": "fire/fire-and-habitats",
+    "title": "Fire and habitats",
     "kind": "fact",
     "importance": 2,
     "statement": "Natural fires can support biodiversity by creating a patchwork of habitats at different stages of recovery.",
@@ -433,6 +455,7 @@
    },
    {
     "id": "fire/home-fire-cause",
+    "title": "Home fire causes",
     "kind": "fact",
     "importance": 1,
     "statement": "Cooking equipment, especially when left unattended, is the leading cause of U.S. home fires.",
@@ -456,6 +479,7 @@
   "facts": [
    {
     "id": "electricity/ac-and-dc",
+    "title": "AC and DC",
     "kind": "distinction",
     "importance": 1,
     "statement": "Direct current flows in one direction, while alternating current repeatedly reverses direction.",
@@ -474,6 +498,7 @@
    },
    {
     "id": "electricity/voltage-and-current",
+    "title": "Voltage and current",
     "kind": "distinction",
     "importance": 1,
     "statement": "Voltage measures the energy transferred per unit of charge between two points, while current measures charge flow per unit of time.",
@@ -492,6 +517,7 @@
    },
    {
     "id": "electricity/static-and-current",
+    "title": "Static and current",
     "kind": "distinction",
     "importance": 2,
     "statement": "Static electricity is a buildup of unbalanced charge, while electric current is charge in motion.",
@@ -510,6 +536,7 @@
    },
    {
     "id": "electricity/generators-and-solar-panels",
+    "title": "Generators and solar panels",
     "kind": "distinction",
     "importance": 2,
     "statement": "A typical turbine-driven generator uses a changing magnetic field to produce electricity, while a solar panel converts light directly into electricity.",
@@ -533,6 +560,7 @@
   "facts": [
    {
     "id": "energy/power-and-energy",
+    "title": "Power and energy",
     "kind": "distinction",
     "importance": 1,
     "statement": "A watt measures the rate of energy transfer, while a kilowatt-hour measures an amount of energy.",
@@ -551,6 +579,7 @@
    },
    {
     "id": "energy/kinetic-and-potential",
+    "title": "Kinetic and potential",
     "kind": "distinction",
     "importance": 1,
     "statement": "Kinetic energy comes from motion, while gravitational potential energy depends on position in a gravitational field.",
@@ -569,6 +598,7 @@
    },
    {
     "id": "energy/conservation",
+    "title": "Conservation",
     "kind": "concept",
     "importance": 1,
     "statement": "Energy can change form, but the total stays the same in an isolated system.",
@@ -591,6 +621,7 @@
    },
    {
     "id": "energy/hydropower",
+    "title": "Hydropower",
     "kind": "process",
     "importance": 2,
     "statement": "A hydroelectric dam turns the energy of elevated water into electricity by using moving water to spin a turbine.",
@@ -610,6 +641,7 @@
   "facts": [
    {
     "id": "physics/newton-motion-gravity",
+    "title": "Newton's laws",
     "kind": "fact",
     "importance": 1,
     "statement": "Isaac Newton brought the laws of motion and universal gravitation together in one framework.",
@@ -628,6 +660,7 @@
    },
    {
     "id": "physics/classical-and-modern",
+    "title": "Classical and modern",
     "kind": "distinction",
     "importance": 1,
     "statement": "Classical mechanics works well for everyday motion, while relativity matters near light speed and quantum mechanics describes effects at atomic scales.",
@@ -646,6 +679,7 @@
    },
    {
     "id": "physics/special-relativity-light-speed",
+    "title": "Speed of light",
     "kind": "fact",
     "importance": 2,
     "statement": "Einstein’s special relativity says that observers moving at different constant speeds measure the same speed of light in a vacuum.",
@@ -664,6 +698,7 @@
    },
    {
     "id": "physics/higgs-boson",
+    "title": "Higgs boson",
     "kind": "fact",
     "importance": 2,
     "statement": "In 2012 CERN announced evidence for the Higgs boson, a particle predicted by the Standard Model.",

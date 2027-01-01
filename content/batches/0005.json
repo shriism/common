@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "asia/suez-canal",
+    "title": "Suez Canal",
     "kind": "place",
     "importance": 1,
     "statement": "The Suez Canal marks part of the boundary between Asia and Africa in Egypt.",
@@ -27,6 +28,7 @@
    },
    {
     "id": "asia/bering-strait",
+    "title": "Bering Strait",
     "kind": "place",
     "importance": 1,
     "statement": "The Bering Strait separates Russia in Asia from Alaska in North America.",
@@ -50,6 +52,7 @@
    },
    {
     "id": "asia/himalayas",
+    "title": "Himalayas",
     "kind": "place",
     "importance": 1,
     "statement": "The Himalayas, which run along the Nepal–China border, are the highest mountain range in the world.",
@@ -73,6 +76,7 @@
    },
    {
     "id": "asia/yangtze",
+    "title": "Yangtze",
     "kind": "place",
     "importance": 1,
     "statement": "The Yangtze, in China, is the longest river in Asia.",
@@ -91,6 +95,7 @@
    },
    {
     "id": "asia/siberia",
+    "title": "Siberia",
     "kind": "place",
     "importance": 1,
     "statement": "Siberia is the vast northern region of Asia, in Russia.",
@@ -119,6 +124,7 @@
   "facts": [
    {
     "id": "europe/ural-mountains",
+    "title": "Ural Mountains",
     "kind": "place",
     "importance": 1,
     "statement": "The Ural Mountains form part of the conventional boundary between Europe and Asia.",
@@ -142,6 +148,7 @@
    },
    {
     "id": "europe/mediterranean",
+    "title": "Mediterranean",
     "kind": "place",
     "importance": 1,
     "statement": "The Mediterranean Sea lies along Europe’s southern edge, between Europe and Africa.",
@@ -165,6 +172,7 @@
    },
    {
     "id": "europe/iceland",
+    "title": "Iceland",
     "kind": "place",
     "importance": 1,
     "statement": "Iceland is a North Atlantic island counted as part of Europe.",
@@ -188,6 +196,7 @@
    },
    {
     "id": "europe/longest-rivers",
+    "title": "Longest rivers",
     "kind": "set",
     "importance": 1,
     "statement": "The Volga and Danube are Europe’s two longest rivers.",
@@ -202,6 +211,7 @@
    },
    {
     "id": "europe/cyprus",
+    "title": "Cyprus",
     "kind": "place",
     "importance": 2,
     "statement": "Cyprus is close to the Asian coast of Turkey and is a member of the European Union.",
@@ -230,6 +240,7 @@
   "facts": [
    {
     "id": "geography/map-scale",
+    "title": "Map scale",
     "kind": "concept",
     "importance": 1,
     "statement": "A map’s scale relates a distance on the map to the corresponding distance on the ground.",
@@ -252,6 +263,7 @@
    },
    {
     "id": "geography/gis",
+    "title": "GIS",
     "kind": "fact",
     "importance": 1,
     "statement": "A geographic information system, or GIS, stores and analyzes data tied to locations.",
@@ -270,6 +282,7 @@
    },
    {
     "id": "geography/remote-sensing",
+    "title": "Remote sensing",
     "kind": "concept",
     "importance": 1,
     "statement": "Remote sensing collects information about Earth’s surface from a distance.",
@@ -292,6 +305,7 @@
    },
    {
     "id": "geography/babylonian-world-maps",
+    "title": "Oldest world maps",
     "kind": "fact",
     "importance": 2,
     "statement": "The oldest known attempts to map the world come from ancient Babylon.",
@@ -315,6 +329,7 @@
   "facts": [
    {
     "id": "human-settlement/urban-sprawl",
+    "title": "Urban sprawl",
     "kind": "distinction",
     "importance": 1,
     "statement": "Urban sprawl is the spread of low-density development from a city into the surrounding countryside.",
@@ -333,6 +348,7 @@
    },
    {
     "id": "human-settlement/suburbs-exurbs",
+    "title": "Suburbs and exurbs",
     "kind": "distinction",
     "importance": 2,
     "statement": "A suburb typically lies on a city’s outskirts, while a lower-density exurb lies farther out but remains within the city’s commuting area.",
@@ -351,6 +367,7 @@
    },
    {
     "id": "human-settlement/megacity-megalopolis",
+    "title": "Megacity and megalopolis",
     "kind": "distinction",
     "importance": 2,
     "statement": "A megacity is one very large urban area, while a megalopolis is a linked chain of metropolitan areas.",
@@ -369,6 +386,7 @@
    },
    {
     "id": "human-settlement/post-disaster-housing",
+    "title": "Post-disaster housing",
     "kind": "process",
     "importance": 2,
     "statement": "Post-disaster housing typically progresses from emergency shelter to temporary housing and then to permanent rebuilding.",
@@ -388,6 +406,7 @@
   "facts": [
    {
     "id": "north-america/central-america-caribbean",
+    "title": "Central America and the Caribbean",
     "kind": "set",
     "importance": 1,
     "statement": "The continent of North America includes Central America and the Caribbean islands.",
@@ -402,6 +421,7 @@
    },
    {
     "id": "north-america/greenland",
+    "title": "Greenland",
     "kind": "place",
     "importance": 1,
     "statement": "Greenland is geographically part of North America and politically part of the Kingdom of Denmark.",
@@ -425,6 +445,7 @@
    },
    {
     "id": "north-america/darien-gap",
+    "title": "Darién Gap",
     "kind": "place",
     "importance": 1,
     "statement": "North America meets South America at the Darién Gap on the Panama–Colombia border.",
@@ -448,6 +469,7 @@
    },
    {
     "id": "north-america/rockies-appalachians",
+    "title": "Rockies and Appalachians",
     "kind": "distinction",
     "importance": 1,
     "statement": "The Rocky Mountains are in western North America, while the Appalachians are in the east.",
@@ -471,6 +493,7 @@
    },
    {
     "id": "north-america/denali",
+    "title": "Denali",
     "kind": "place",
     "importance": 1,
     "statement": "Denali, in Alaska, is the highest peak in North America.",
@@ -485,6 +508,7 @@
    },
    {
     "id": "north-america/great-lakes",
+    "title": "Great Lakes",
     "kind": "place",
     "importance": 1,
     "statement": "The Great Lakes region spans parts of the United States and Canada.",
@@ -513,6 +537,7 @@
   "facts": [
    {
     "id": "oceania/pacific-island-regions",
+    "title": "Pacific island regions",
     "kind": "set",
     "importance": 1,
     "statement": "Three widely used groupings for Pacific islands are Melanesia, Micronesia, and Polynesia.",
@@ -531,6 +556,7 @@
    },
    {
     "id": "oceania/new-guinea",
+    "title": "New Guinea",
     "kind": "place",
     "importance": 1,
     "statement": "New Guinea lies at the western edge of Oceania and is the world’s second-largest island.",
@@ -554,6 +580,7 @@
    },
    {
     "id": "oceania/great-barrier-reef",
+    "title": "Great Barrier Reef",
     "kind": "place",
     "importance": 1,
     "statement": "The Great Barrier Reef lies off Australia’s northeastern coast.",
@@ -577,6 +604,7 @@
    },
    {
     "id": "oceania/rapa-nui",
+    "title": "Rapa Nui",
     "kind": "place",
     "importance": 2,
     "statement": "Rapa Nui, also called Easter Island, is part of Polynesia and belongs to Chile.",
@@ -604,6 +632,7 @@
    },
    {
     "id": "oceania/hawaii",
+    "title": "Hawaii",
     "kind": "place",
     "importance": 1,
     "statement": "Hawaii is a U.S. state at the northern end of Polynesia.",
@@ -632,6 +661,7 @@
   "facts": [
    {
     "id": "south-america/andes",
+    "title": "Andes",
     "kind": "place",
     "importance": 1,
     "statement": "The Andes run along western South America and form the world’s longest mountain range on land.",
@@ -655,6 +685,7 @@
    },
    {
     "id": "south-america/amazon-river",
+    "title": "Amazon River",
     "kind": "place",
     "importance": 1,
     "statement": "The Amazon carries more water than any other river in the world.",
@@ -673,6 +704,7 @@
    },
    {
     "id": "south-america/brazil",
+    "title": "Brazil",
     "kind": "place",
     "importance": 1,
     "statement": "Brazil, South America’s most populous country, has Portuguese as its official language.",
@@ -696,6 +728,7 @@
    },
    {
     "id": "south-america/galapagos",
+    "title": "Galápagos",
     "kind": "place",
     "importance": 1,
     "statement": "The Galápagos Islands are administered by Ecuador.",
@@ -719,6 +752,7 @@
    },
    {
     "id": "south-america/atacama",
+    "title": "Atacama",
     "kind": "place",
     "importance": 1,
     "statement": "Chile’s Atacama Desert is one of the driest places on Earth.",
@@ -742,6 +776,7 @@
    },
    {
     "id": "south-america/bolivia-landlocked",
+    "title": "Landlocked Bolivia",
     "kind": "place",
     "importance": 2,
     "statement": "Bolivia became landlocked after Chile annexed its coastal territory in the War of the Pacific.",
@@ -770,6 +805,7 @@
   "facts": [
    {
     "id": "engineering/prototypes",
+    "title": "Prototypes",
     "kind": "fact",
     "importance": 1,
     "statement": "Engineers test prototypes to see how a design is likely to perform before full-scale production.",
@@ -788,6 +824,7 @@
    },
    {
     "id": "engineering/forensic-engineering",
+    "title": "Forensic engineering",
     "kind": "fact",
     "importance": 2,
     "statement": "Forensic engineering investigates why structures or products failed so that similar failures can be prevented.",
@@ -806,6 +843,7 @@
    },
    {
     "id": "engineering/cad",
+    "title": "CAD",
     "kind": "fact",
     "importance": 2,
     "statement": "Computer-aided design, or CAD, lets engineers make digital drawings and models of their designs.",
@@ -829,6 +867,7 @@
   "facts": [
    {
     "id": "machine/lever",
+    "title": "Lever",
     "kind": "concept",
     "importance": 1,
     "statement": "A lever can multiply your force when you push farther from the pivot than the load sits.",
@@ -851,6 +890,7 @@
    },
    {
     "id": "machine/simple-machines",
+    "title": "Simple machines",
     "kind": "set",
     "importance": 1,
     "statement": "The six classic simple machines are the lever, pulley, screw, wheel and axle, wedge, and inclined plane.",
@@ -865,6 +905,7 @@
    },
    {
     "id": "machine/gearing",
+    "title": "Gearing",
     "kind": "concept",
     "importance": 1,
     "statement": "Meshing gears can trade rotational speed for turning force.",
@@ -887,6 +928,7 @@
    },
    {
     "id": "machine/mechanization-automation",
+    "title": "Mechanization and automation",
     "kind": "distinction",
     "importance": 1,
     "statement": "Mechanization replaces or assists human muscle power, while automation also reduces the need for people to monitor and control the work.",
@@ -910,6 +952,7 @@
   "facts": [
    {
     "id": "tool/interchangeable-parts",
+    "title": "Interchangeable parts",
     "kind": "fact",
     "importance": 1,
     "statement": "Precision machine tools made it economical to manufacture interchangeable parts.",
@@ -928,6 +971,7 @@
    },
    {
     "id": "tool/torque",
+    "title": "Torque",
     "kind": "concept",
     "importance": 1,
     "statement": "Torque is the twisting effect a tool applies when it turns something like a screw or nut.",
@@ -950,6 +994,7 @@
    },
    {
     "id": "tool/animal-tool-use",
+    "title": "Animal tool use",
     "kind": "set",
     "importance": 2,
     "statement": "Sea otters, some dolphins, and New Caledonian crows use tools to help them get food.",
@@ -973,6 +1018,7 @@
   "facts": [
    {
     "id": "transport/containerization",
+    "title": "Containerization",
     "kind": "concept",
     "importance": 1,
     "statement": "Standard shipping containers let freight move between ships and land vehicles without unloading the goods inside.",
@@ -995,6 +1041,7 @@
    },
    {
     "id": "transport/sea-air-freight",
+    "title": "Sea and air freight",
     "kind": "distinction",
     "importance": 1,
     "statement": "Sea freight is generally cheaper for large shipments across oceans, while air freight is faster and often used for high-value goods.",
@@ -1009,6 +1056,7 @@
    },
    {
     "id": "transport/pipelines",
+    "title": "Pipelines",
     "kind": "set",
     "importance": 2,
     "statement": "Long-distance pipelines commonly carry freshwater, petroleum, and natural gas.",

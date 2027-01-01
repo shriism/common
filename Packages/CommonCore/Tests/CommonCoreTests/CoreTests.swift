@@ -4,7 +4,7 @@ import Testing
 
 private let t0 = Date(timeIntervalSince1970: 1_800_000_000)
 private func fact(_ id: String, _ subject: String = "Geography", level: Int = 3) -> Fact {
-    Fact(id: id, topic: "T", subject: subject, level: level, kind: .fact, statement: "s", detail: "d", source: nil, importance: 1)
+    Fact(id: id, title: "t", topic: "T", subject: subject, level: level, kind: .fact, statement: "s", detail: "d", source: nil, importance: 1)
 }
 
 @Suite struct SchedulerTests {

@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "anatomy/structure-and-function",
+    "title": "Structure and function",
     "kind": "distinction",
     "importance": 1,
     "statement": "Anatomy studies how body parts are built and arranged, while physiology studies how they work.",
@@ -18,6 +19,7 @@
    },
    {
     "id": "anatomy/muscle-types",
+    "title": "Muscle types",
     "kind": "set",
     "importance": 1,
     "statement": "Skeletal muscle moves bones, smooth muscle is found in the walls of organs such as the intestines, and cardiac muscle makes the heart contract.",
@@ -36,6 +38,7 @@
    },
    {
     "id": "anatomy/angiography",
+    "title": "Angiography",
     "kind": "fact",
     "importance": 2,
     "statement": "Angiography produces images of blood vessels.",
@@ -54,6 +57,7 @@
    },
    {
     "id": "anatomy/semmelweis-handwashing",
+    "title": "Semmelweis and handwashing",
     "kind": "fact",
     "importance": 2,
     "statement": "Ignaz Semmelweis showed that having medical trainees wash their hands before exams sharply reduced childbed fever.",
@@ -77,6 +81,7 @@
   "facts": [
    {
     "id": "blood/hemoglobin",
+    "title": "Hemoglobin",
     "kind": "fact",
     "importance": 1,
     "statement": "Hemoglobin is the protein in red blood cells that binds oxygen for transport.",
@@ -91,6 +96,7 @@
    },
    {
     "id": "blood/platelets",
+    "title": "Platelets",
     "kind": "fact",
     "importance": 1,
     "statement": "Platelets help stop bleeding by forming a plug at the site of a damaged blood vessel.",
@@ -109,6 +115,7 @@
    },
    {
     "id": "blood/plasma",
+    "title": "Plasma",
     "kind": "quantity",
     "importance": 2,
     "statement": "Plasma makes up about 55% of whole blood by volume.",
@@ -123,6 +130,7 @@
    },
    {
     "id": "blood/anemia",
+    "title": "Anemia",
     "kind": "fact",
     "importance": 1,
     "statement": "Anemia involves too few red blood cells or red blood cells that cannot carry oxygen effectively.",
@@ -146,6 +154,7 @@
   "facts": [
    {
     "id": "bone/adult-bone-count",
+    "title": "Number of bones",
     "kind": "quantity",
     "importance": 2,
     "statement": "The standard adult human skeleton has 206 bones, fewer than at birth because some bones fuse during growth.",
@@ -160,6 +169,7 @@
    },
    {
     "id": "bone/marrow",
+    "title": "Marrow",
     "kind": "fact",
     "importance": 1,
     "statement": "Bone marrow makes red blood cells, white blood cells, and platelets.",
@@ -178,6 +188,7 @@
    },
    {
     "id": "bone/remodeling",
+    "title": "Remodeling",
     "kind": "process",
     "importance": 2,
     "statement": "During bone remodeling, cells break down small areas of existing bone and replace them with new tissue.",
@@ -192,6 +203,7 @@
    },
    {
     "id": "bone/osteoporosis",
+    "title": "Osteoporosis",
     "kind": "fact",
     "importance": 1,
     "statement": "Osteoporosis makes bones fragile and raises the risk of fractures.",
@@ -215,6 +227,7 @@
   "facts": [
    {
     "id": "brain/central-nervous-system",
+    "title": "Central nervous system",
     "kind": "set",
     "importance": 1,
     "statement": "The central nervous system consists of the brain and spinal cord.",
@@ -229,6 +242,7 @@
    },
    {
     "id": "brain/cerebellum",
+    "title": "Cerebellum",
     "kind": "fact",
     "importance": 2,
     "statement": "The cerebellum helps fine-tune movements and refine them with practice.",
@@ -247,6 +261,7 @@
    },
    {
     "id": "brain/hypothalamus",
+    "title": "Hypothalamus",
     "kind": "fact",
     "importance": 2,
     "statement": "The hypothalamus helps keep conditions inside the body stable, including body temperature.",
@@ -270,6 +285,7 @@
   "facts": [
    {
     "id": "circulatory-system/arteries-and-veins",
+    "title": "Arteries and veins",
     "kind": "distinction",
     "importance": 1,
     "statement": "Arteries carry blood away from the heart, while veins carry it back.",
@@ -288,6 +304,7 @@
    },
    {
     "id": "circulatory-system/pulmonary-and-systemic",
+    "title": "Pulmonary and systemic circulation",
     "kind": "distinction",
     "importance": 1,
     "statement": "Pulmonary circulation takes blood from the heart to the lungs and back, while systemic circulation serves the rest of the body.",
@@ -306,6 +323,7 @@
    },
    {
     "id": "circulatory-system/capillaries",
+    "title": "Capillaries",
     "kind": "process",
     "importance": 1,
     "statement": "Capillaries are tiny vessels that link the smallest branches of arteries with the smallest branches of veins.",
@@ -320,6 +338,7 @@
    },
    {
     "id": "circulatory-system/deep-vein-thrombosis",
+    "title": "Deep vein thrombosis",
     "kind": "fact",
     "importance": 2,
     "statement": "Deep vein thrombosis is a clot in a deep vein, most often in the leg.",
@@ -343,6 +362,7 @@
   "facts": [
    {
     "id": "ear/sound-path",
+    "title": "Sound path",
     "kind": "process",
     "importance": 1,
     "statement": "Sound vibrates the eardrum, which passes the vibrations through three small bones to the cochlea.",
@@ -361,6 +381,7 @@
    },
    {
     "id": "ear/semicircular-canals",
+    "title": "Semicircular canals",
     "kind": "fact",
     "importance": 2,
     "statement": "The semicircular canals in the inner ear help sense when the head turns.",
@@ -379,6 +400,7 @@
    },
    {
     "id": "ear/hearing-loss-types",
+    "title": "Hearing loss types",
     "kind": "distinction",
     "importance": 2,
     "statement": "Conductive hearing loss comes from problems transmitting sound through the outer or middle ear, while sensorineural hearing loss can result from damage to the inner ear or auditory nerve.",
@@ -393,6 +415,7 @@
    },
    {
     "id": "ear/tinnitus",
+    "title": "Tinnitus",
     "kind": "fact",
     "importance": 2,
     "statement": "Tinnitus is hearing a sound that has no external source, often a ring, hiss, or click.",
@@ -416,6 +439,7 @@
   "facts": [
    {
     "id": "eye/retina",
+    "title": "Retina",
     "kind": "fact",
     "importance": 1,
     "statement": "The retina is the light-sensitive tissue in the eye that turns a focused image into signals for the brain.",
@@ -434,6 +458,7 @@
    },
    {
     "id": "eye/rods-and-cones",
+    "title": "Rods and cones",
     "kind": "distinction",
     "importance": 1,
     "statement": "Rods are best for seeing in dim light, while cones let us distinguish colors and work better in brighter light.",
@@ -452,6 +477,7 @@
    },
    {
     "id": "eye/fovea",
+    "title": "Fovea",
     "kind": "fact",
     "importance": 2,
     "statement": "The fovea is the small area of the retina where vision is sharpest.",
@@ -470,6 +496,7 @@
    },
    {
     "id": "eye/optic-nerve",
+    "title": "Optic nerve",
     "kind": "fact",
     "importance": 1,
     "statement": "The optic nerve carries visual signals from the retina to the brain.",
@@ -493,6 +520,7 @@
   "facts": [
    {
     "id": "hair/follicle-and-shaft",
+    "title": "Follicle and shaft",
     "kind": "distinction",
     "importance": 1,
     "statement": "Hair grows from a follicle in the skin, while the exposed shaft is made of dead cells rich in keratin.",
@@ -511,6 +539,7 @@
    },
    {
     "id": "hair/gray-hair",
+    "title": "Gray hair",
     "kind": "fact",
     "importance": 1,
     "statement": "Hair turns gray as its follicles produce less of the pigment melanin.",
@@ -529,6 +558,7 @@
    },
    {
     "id": "hair/growth-cycle",
+    "title": "Growth cycle",
     "kind": "fact",
     "importance": 2,
     "statement": "Individual hairs go through their growth cycles on separate schedules, so only some are actively growing at a given time.",
@@ -547,6 +577,7 @@
    },
    {
     "id": "hair/shaving-and-stubble",
+    "title": "Shaving and stubble",
     "kind": "fact",
     "importance": 2,
     "statement": "Shaving makes regrowth feel coarser by leaving blunt tips, with no increase in the thickness of the hair itself.",
@@ -570,6 +601,7 @@
   "facts": [
    {
     "id": "heart/chambers",
+    "title": "Chambers",
     "kind": "set",
     "importance": 1,
     "statement": "The human heart has four chambers: two upper chambers called atria and two lower chambers called ventricles.",
@@ -588,6 +620,7 @@
    },
    {
     "id": "heart/valves",
+    "title": "Valves",
     "kind": "fact",
     "importance": 1,
     "statement": "The heart's valves keep blood moving in one direction by closing against backward flow.",
@@ -606,6 +639,7 @@
    },
    {
     "id": "heart/heart-attack",
+    "title": "Heart attack",
     "kind": "fact",
     "importance": 1,
     "statement": "A heart attack occurs when part of the heart muscle dies after losing its blood supply.",
@@ -624,6 +658,7 @@
    },
    {
     "id": "heart/electrocardiogram",
+    "title": "Electrocardiogram",
     "kind": "fact",
     "importance": 1,
     "statement": "An electrocardiogram, or ECG, records the heart's electrical activity using electrodes on the skin.",
@@ -647,6 +682,7 @@
   "facts": [
    {
     "id": "human-body/urine-path",
+    "title": "Urine path",
     "kind": "process",
     "importance": 1,
     "statement": "Urine travels from the kidneys through the ureters to the bladder and leaves the body through the urethra.",
@@ -665,6 +701,7 @@
    },
    {
     "id": "human-body/absorption-in-digestion",
+    "title": "Absorption in digestion",
     "kind": "fact",
     "importance": 1,
     "statement": "The small intestine absorbs nutrients from the mixture of food and digestive juices arriving from the stomach.",
@@ -683,6 +720,7 @@
    },
    {
     "id": "human-body/body-water",
+    "title": "Body water",
     "kind": "quantity",
     "importance": 2,
     "statement": "Water makes up about 60% of the body weight of a typical adult man.",
@@ -697,6 +735,7 @@
    },
    {
     "id": "human-body/alveoli",
+    "title": "Alveoli",
     "kind": "fact",
     "importance": 1,
     "statement": "Alveoli are tiny air sacs in the lungs where oxygen passes into the bloodstream.",
@@ -720,6 +759,7 @@
   "facts": [
    {
     "id": "immune-system/innate-and-adaptive",
+    "title": "Innate and adaptive immunity",
     "kind": "distinction",
     "importance": 1,
     "statement": "Innate immunity responds quickly to broad threats, while adaptive immunity targets specific threats and can remember them.",
@@ -738,6 +778,7 @@
    },
    {
     "id": "immune-system/autoimmunity",
+    "title": "Autoimmunity",
     "kind": "concept",
     "importance": 1,
     "statement": "Autoimmunity occurs when the immune system attacks the body's own tissues.",
@@ -760,6 +801,7 @@
    },
    {
     "id": "immune-system/b-cells-and-killer-t-cells",
+    "title": "B cells and killer T cells",
     "kind": "distinction",
     "importance": 2,
     "statement": "Activated B cells can give rise to antibody-producing cells, while killer T cells destroy infected cells directly.",
@@ -778,6 +820,7 @@
    },
    {
     "id": "immune-system/passive-immunity",
+    "title": "Passive immunity",
     "kind": "concept",
     "importance": 2,
     "statement": "Passive immunity comes from receiving ready-made antibodies from another source and usually lasts only a short time.",
@@ -805,6 +848,7 @@
   "facts": [
    {
     "id": "liver/bile",
+    "title": "Bile",
     "kind": "fact",
     "importance": 1,
     "statement": "The liver makes bile, which helps break dietary fat into small droplets for digestion.",
@@ -823,6 +867,7 @@
    },
    {
     "id": "liver/cirrhosis",
+    "title": "Cirrhosis",
     "kind": "fact",
     "importance": 1,
     "statement": "Cirrhosis develops when scarring from liver damage becomes extensive.",
@@ -841,6 +886,7 @@
    },
    {
     "id": "liver/bilirubin-and-jaundice",
+    "title": "Bilirubin and jaundice",
     "kind": "fact",
     "importance": 2,
     "statement": "A buildup of bilirubin can cause jaundice, which turns the skin or whites of the eyes yellow.",
@@ -859,6 +905,7 @@
    },
    {
     "id": "liver/regrowth",
+    "title": "Regrowth",
     "kind": "fact",
     "importance": 2,
     "statement": "After part of the liver is removed, the remaining tissue can grow and restore liver function.",

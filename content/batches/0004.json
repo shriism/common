@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "animal/blue-whale",
+    "title": "Blue whale",
     "kind": "fact",
     "importance": 1,
     "statement": "The blue whale is the heaviest animal known to have lived.",
@@ -22,6 +23,7 @@
    },
    {
     "id": "animal/sponges",
+    "title": "Sponges",
     "kind": "fact",
     "importance": 2,
     "statement": "Sea sponges are animals that usually feed by filtering particles from water.",
@@ -40,6 +42,7 @@
    },
    {
     "id": "animal/cambrian-explosion",
+    "title": "Cambrian explosion",
     "kind": "date",
     "importance": 2,
     "statement": "Many major animal groups first appear in the fossil record during the Cambrian explosion, which began about 540 million years ago.",
@@ -54,6 +57,7 @@
    },
    {
     "id": "animal/first-domesticated-animal",
+    "title": "First domesticated animal",
     "kind": "fact",
     "importance": 2,
     "statement": "Dogs were the first animals humans domesticated.",
@@ -73,6 +77,7 @@
   "facts": [
    {
     "id": "biology/mendel-inheritance",
+    "title": "Mendel and inheritance",
     "kind": "fact",
     "importance": 1,
     "statement": "Gregor Mendel’s work on how traits pass from parents to offspring laid the foundation for modern genetics.",
@@ -91,6 +96,7 @@
    },
    {
     "id": "biology/linnaeus-naming",
+    "title": "Linnaeus and naming",
     "kind": "fact",
     "importance": 2,
     "statement": "Carl Linnaeus introduced a system of scientific names for the species he classified in the 1700s.",
@@ -109,6 +115,7 @@
    },
    {
     "id": "biology/human-genome-project",
+    "title": "Human Genome Project",
     "kind": "fact",
     "importance": 1,
     "statement": "The Human Genome Project was launched in 1990 to map the human genome.",
@@ -132,6 +139,7 @@
   "facts": [
    {
     "id": "cell-biology/nucleus",
+    "title": "Nucleus",
     "kind": "distinction",
     "importance": 1,
     "statement": "Eukaryotic cells typically enclose their chromosomes in a nucleus, while bacteria and archaea lack a nucleus.",
@@ -150,6 +158,7 @@
    },
    {
     "id": "cell-biology/cell-membrane",
+    "title": "Cell membrane",
     "kind": "fact",
     "importance": 1,
     "statement": "The cell membrane regulates which substances can enter or leave a cell.",
@@ -168,6 +177,7 @@
    },
    {
     "id": "cell-biology/mitochondria",
+    "title": "Mitochondria",
     "kind": "fact",
     "importance": 1,
     "statement": "Mitochondria use oxygen to make ATP, a molecule cells use to power their activities.",
@@ -186,6 +196,7 @@
    },
    {
     "id": "cell-biology/ribosomes",
+    "title": "Ribosomes",
     "kind": "fact",
     "importance": 1,
     "statement": "Ribosomes build proteins by linking amino acids in the order specified by messenger RNA.",
@@ -204,6 +215,7 @@
    },
    {
     "id": "cell-biology/hooke-cork",
+    "title": "Hooke and cork",
     "kind": "fact",
     "importance": 2,
     "statement": "Robert Hooke named cells after seeing tiny compartments in cork under a microscope in 1665.",
@@ -227,6 +239,7 @@
   "facts": [
    {
     "id": "death/autopsy",
+    "title": "Autopsy",
     "kind": "fact",
     "importance": 1,
     "statement": "An autopsy examines a body after death to determine how the person died.",
@@ -245,6 +258,7 @@
    },
    {
     "id": "death/postmortem-changes",
+    "title": "Postmortem changes",
     "kind": "set",
     "importance": 2,
     "statement": "Rigor mortis is stiffening after death, algor mortis is cooling, and livor mortis is blood settling in the body.",
@@ -263,6 +277,7 @@
    },
    {
     "id": "death/cryonics",
+    "title": "Cryonics",
     "kind": "fact",
     "importance": 2,
     "statement": "Cryonics preserves people at very low temperatures after death in the hope that future technology can revive them.",
@@ -286,6 +301,7 @@
   "facts": [
    {
     "id": "disease/acute-and-chronic",
+    "title": "Acute and chronic",
     "kind": "distinction",
     "importance": 1,
     "statement": "An acute illness is short-lived, while a chronic illness persists over a long period.",
@@ -300,6 +316,7 @@
    },
    {
     "id": "disease/incubation",
+    "title": "Incubation",
     "kind": "distinction",
     "importance": 1,
     "statement": "In an infectious disease, the incubation period runs from infection to the first symptoms.",
@@ -318,6 +335,7 @@
    },
    {
     "id": "disease/chickenpox-and-shingles",
+    "title": "Chickenpox and shingles",
     "kind": "fact",
     "importance": 1,
     "statement": "Shingles can develop when the virus that caused chickenpox becomes active again.",
@@ -336,6 +354,7 @@
    },
    {
     "id": "disease/congenital-and-hereditary",
+    "title": "Congenital and hereditary",
     "kind": "distinction",
     "importance": 2,
     "statement": "A congenital condition is present at birth, while a hereditary condition is caused by a genetic change passed down from a parent.",
@@ -359,6 +378,7 @@
   "facts": [
    {
     "id": "ecology/otters-and-kelp",
+    "title": "Otters and kelp",
     "kind": "process",
     "importance": 1,
     "statement": "Sea otters help protect kelp beds by keeping down the number of sea urchins that eat kelp.",
@@ -373,6 +393,7 @@
    },
    {
     "id": "ecology/chain-and-web",
+    "title": "Food chain and web",
     "kind": "distinction",
     "importance": 1,
     "statement": "A food chain traces one feeding path, while a food web shows how multiple feeding paths connect.",
@@ -391,6 +412,7 @@
    },
    {
     "id": "ecology/mutualism",
+    "title": "Mutualism",
     "kind": "concept",
     "importance": 1,
     "statement": "Mutualism is a relationship between species in which both benefit.",
@@ -418,6 +440,7 @@
   "facts": [
    {
     "id": "evolution/natural-selection",
+    "title": "Natural selection",
     "kind": "concept",
     "importance": 1,
     "statement": "Natural selection favors inherited traits that help their bearers leave more offspring in a given environment.",
@@ -440,6 +463,7 @@
    },
    {
     "id": "evolution/darwin-and-wallace",
+    "title": "Darwin and Wallace",
     "kind": "set",
     "importance": 1,
     "statement": "Charles Darwin and Alfred Russel Wallace independently developed the theory of evolution by natural selection.",
@@ -458,6 +482,7 @@
    },
    {
     "id": "evolution/genetic-drift",
+    "title": "Genetic drift",
     "kind": "distinction",
     "importance": 2,
     "statement": "Genetic drift changes how common a gene variant is through chance, while natural selection favors variants that help their bearers reproduce.",
@@ -476,6 +501,7 @@
    },
    {
     "id": "evolution/shared-limb-bones",
+    "title": "Shared limb bones",
     "kind": "fact",
     "importance": 2,
     "statement": "Bat wings and human hands share a basic bone pattern inherited from a common ancestor.",
@@ -499,6 +525,7 @@
   "facts": [
    {
     "id": "medicine/levels-of-care",
+    "title": "Levels of care",
     "kind": "set",
     "importance": 1,
     "statement": "Primary care is usually a patient’s first contact, secondary care typically involves specialists, and tertiary care handles complex cases with advanced resources.",
@@ -513,6 +540,7 @@
    },
    {
     "id": "medicine/palliative-care",
+    "title": "Palliative care",
     "kind": "fact",
     "importance": 1,
     "statement": "Palliative care aims to relieve suffering and improve quality of life for people with serious illnesses.",
@@ -531,6 +559,7 @@
    },
    {
     "id": "medicine/evidence-based-medicine",
+    "title": "Evidence-based medicine",
     "kind": "fact",
     "importance": 2,
     "statement": "Evidence-based medicine uses systematically gathered research to help decide which treatments and practices to use.",
@@ -549,6 +578,7 @@
    },
    {
     "id": "medicine/koch-and-bacteria",
+    "title": "Koch and bacteria",
     "kind": "fact",
     "importance": 2,
     "statement": "Robert Koch’s work around 1880 helped establish that bacteria can transmit disease.",
@@ -572,6 +602,7 @@
   "facts": [
    {
     "id": "plant/fruit-from-ovary",
+    "title": "Fruit from ovary",
     "kind": "process",
     "importance": 1,
     "statement": "A flower’s ovary can develop into a fruit after an egg inside an ovule is fertilized.",
@@ -586,6 +617,7 @@
    },
    {
     "id": "plant/seed-dispersal",
+    "title": "Seed dispersal",
     "kind": "process",
     "importance": 2,
     "statement": "Fruit-eating animals can spread seeds that survive digestion and pass out of the body.",
@@ -600,6 +632,7 @@
    },
    {
     "id": "plant/legumes-and-nitrogen",
+    "title": "Legumes and nitrogen",
     "kind": "fact",
     "importance": 2,
     "statement": "Bacteria in the roots of legumes such as beans turn nitrogen from the air into a form plants can use.",
@@ -618,6 +651,7 @@
    },
    {
     "id": "plant/carnivorous-plants",
+    "title": "Carnivorous plants",
     "kind": "fact",
     "importance": 2,
     "statement": "Carnivorous plants such as Venus flytraps digest small animals to obtain mineral nutrients.",
@@ -641,6 +675,7 @@
   "facts": [
    {
     "id": "reproduction/asexual-methods",
+    "title": "Asexual reproduction",
     "kind": "set",
     "importance": 1,
     "statement": "Asexual reproduction can take the form of splitting in bacteria, budding in yeast, or development from an unfertilized egg in some animals.",
@@ -655,6 +690,7 @@
    },
    {
     "id": "reproduction/meiosis",
+    "title": "Meiosis",
     "kind": "distinction",
     "importance": 1,
     "statement": "Meiosis halves the number of chromosomes in the resulting cells, while mitosis preserves the chromosome count.",
@@ -673,6 +709,7 @@
    },
    {
     "id": "reproduction/self-fertilization",
+    "title": "Self-fertilization",
     "kind": "fact",
     "importance": 2,
     "statement": "Self-fertilization is sexual reproduction in which both reproductive cells come from the same individual.",

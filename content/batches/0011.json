@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "communication/tone-of-voice",
+    "title": "Paralanguage",
     "kind": "concept",
     "importance": 1,
     "statement": "Paralanguage is the information carried by how people speak, such as their pitch, rhythm, or volume.",
@@ -26,6 +27,7 @@
    },
    {
     "id": "communication/message-and-feedback",
+    "title": "Message and feedback",
     "kind": "process",
     "importance": 2,
     "statement": "In Wilbur Schramm’s model, a sender encodes an idea into a message, the receiver decodes it, and the receiver sends feedback.",
@@ -40,6 +42,7 @@
    },
    {
     "id": "communication/bee-dance",
+    "title": "Bee dance",
     "kind": "fact",
     "importance": 1,
     "statement": "Bees use a dance to tell other bees where to find flowers.",
@@ -63,6 +66,7 @@
   "facts": [
    {
     "id": "education/learning-outside-school",
+    "title": "Learning outside school",
     "kind": "distinction",
     "importance": 1,
     "statement": "Outside the school system, non-formal education is organized instruction, while informal education takes place through everyday experience.",
@@ -81,6 +85,7 @@
    },
    {
     "id": "education/tertiary-degrees",
+    "title": "Tertiary degrees",
     "kind": "set",
     "importance": 1,
     "statement": "The usual progression of university degrees is bachelor’s, master’s, then doctorate.",
@@ -95,6 +100,7 @@
    },
    {
     "id": "education/medieval-universities",
+    "title": "Medieval universities",
     "kind": "set",
     "importance": 2,
     "statement": "Bologna, Paris, and Oxford were among the first universities in medieval Europe.",
@@ -113,6 +119,7 @@
    },
    {
     "id": "education/aztec-compulsory-schooling",
+    "title": "Aztec compulsory schooling",
     "kind": "fact",
     "importance": 2,
     "statement": "The Aztecs required young people to receive formal education regardless of social class as early as the 1300s.",
@@ -136,6 +143,7 @@
   "facts": [
    {
     "id": "emotion/emotions-and-moods",
+    "title": "Emotions and moods",
     "kind": "distinction",
     "importance": 1,
     "statement": "An emotion is usually a response to a specific event, while a mood tends to last longer and can have no obvious trigger.",
@@ -154,6 +162,7 @@
    },
    {
     "id": "emotion/ekman-facial-expressions",
+    "title": "Ekman facial expressions",
     "kind": "set",
     "importance": 2,
     "statement": "Paul Ekman’s classic research on facial expressions examined anger, disgust, fear, happiness, sadness, and surprise.",
@@ -168,6 +177,7 @@
    },
    {
     "id": "emotion/valence-and-arousal",
+    "title": "Valence and arousal",
     "kind": "distinction",
     "importance": 2,
     "statement": "Valence describes how pleasant or unpleasant an emotion feels, while arousal describes how energized or subdued it feels.",
@@ -186,6 +196,7 @@
    },
    {
     "id": "emotion/body-response-theories",
+    "title": "Body and emotion",
     "kind": "distinction",
     "importance": 2,
     "statement": "The James–Lange theory puts the body’s reaction before the feeling of emotion, while the Cannon–Bard theory puts both responses at the same time.",
@@ -209,6 +220,7 @@
   "facts": [
    {
     "id": "ethnicity/roma-origins",
+    "title": "Roma origins",
     "kind": "fact",
     "importance": 1,
     "statement": "The Roma of Europe trace their origins to India.",
@@ -227,6 +239,7 @@
    },
    {
     "id": "ethnicity/mestizo-ancestry",
+    "title": "Mestizo ancestry",
     "kind": "fact",
     "importance": 1,
     "statement": "In Mexico, mestizo commonly refers to people of mixed Spanish and Indigenous American ancestry.",
@@ -245,6 +258,7 @@
    },
    {
     "id": "ethnicity/armenian-identity",
+    "title": "Armenian identity",
     "kind": "distinction",
     "importance": 2,
     "statement": "Armenian ethnic identity can draw on Armenian heritage, language, or church affiliation as well as citizenship.",
@@ -263,6 +277,7 @@
    },
    {
     "id": "ethnicity/borders-and-migration",
+    "title": "Borders and migration",
     "kind": "distinction",
     "importance": 2,
     "statement": "A country can become multiethnic when its borders encompass distinct communities or when people from other ethnic groups move there.",
@@ -286,6 +301,7 @@
   "facts": [
    {
     "id": "language/great-vowel-shift",
+    "title": "Great Vowel Shift",
     "kind": "fact",
     "importance": 2,
     "statement": "The Great Vowel Shift changed the pronunciation of English vowels after their spellings were established.",
@@ -304,6 +320,7 @@
    },
    {
     "id": "language/broca-and-wernicke",
+    "title": "Broca and Wernicke",
     "kind": "distinction",
     "importance": 2,
     "statement": "Damage to Broca’s area can disrupt fluent speech, while damage to Wernicke’s area can impair understanding even if speech still sounds fluent.",
@@ -322,6 +339,7 @@
    },
    {
     "id": "language/indo-european-family",
+    "title": "Indo-European family",
     "kind": "set",
     "importance": 1,
     "statement": "English, Spanish, French, German, Russian, and Hindustani all belong to the Indo-European language family.",
@@ -336,6 +354,7 @@
    },
    {
     "id": "language/basque-isolate",
+    "title": "Basque",
     "kind": "fact",
     "importance": 2,
     "statement": "Basque is a European language with no demonstrated relation to any other language.",
@@ -359,6 +378,7 @@
   "facts": [
    {
     "id": "mass-media/diamond-sutra",
+    "title": "Diamond Sutra",
     "kind": "fact",
     "importance": 2,
     "statement": "The Diamond Sutra, printed in China in 868 CE, is the earliest known dated printed book.",
@@ -373,6 +393,7 @@
    },
    {
     "id": "mass-media/elizabeth-coronation",
+    "title": "Elizabeth II's coronation",
     "kind": "fact",
     "importance": 1,
     "statement": "The 1953 coronation of Elizabeth II was the first televised coronation of a British monarch and helped popularize television in Britain.",
@@ -391,6 +412,7 @@
    },
    {
     "id": "mass-media/muckrakers",
+    "title": "Muckrakers",
     "kind": "fact",
     "importance": 1,
     "statement": "In the early 1900s, American magazine writers known as muckrakers brought social problems and corruption to public attention.",
@@ -409,6 +431,7 @@
    },
    {
     "id": "mass-media/arab-spring-facebook",
+    "title": "Arab Spring and Facebook",
     "kind": "fact",
     "importance": 2,
     "statement": "During the 2011 Arab Spring, protesters used Facebook to share information and coordinate demonstrations.",
@@ -432,6 +455,7 @@
   "facts": [
    {
     "id": "mind/kinds-of-memory",
+    "title": "Kinds of memory",
     "kind": "distinction",
     "importance": 1,
     "statement": "Episodic memory stores personal events, semantic memory stores general knowledge, and procedural memory stores learned skills.",
@@ -450,6 +474,7 @@
    },
    {
     "id": "mind/hippocampus",
+    "title": "Hippocampus",
     "kind": "fact",
     "importance": 1,
     "statement": "The hippocampus helps form and retrieve long-term memories.",
@@ -468,6 +493,7 @@
    },
    {
     "id": "mind/object-permanence",
+    "title": "Object permanence",
     "kind": "concept",
     "importance": 1,
     "statement": "Object permanence is the understanding that an object still exists when you can no longer see it.",
@@ -490,6 +516,7 @@
    },
    {
     "id": "mind/mind-body-dualism",
+    "title": "Mind–body dualism",
     "kind": "distinction",
     "importance": 2,
     "statement": "Substance dualism treats mind and matter as distinct kinds of things, while physicalism holds that everything is physical.",
@@ -513,6 +540,7 @@
   "facts": [
    {
     "id": "psychology/pavlov-classical-conditioning",
+    "title": "Classical conditioning",
     "kind": "distinction",
     "importance": 1,
     "statement": "In classical conditioning an individual learns to associate two stimuli, while in operant conditioning behavior changes because of its consequences.",
@@ -531,6 +559,7 @@
    },
    {
     "id": "psychology/freud-psychoanalysis",
+    "title": "Freud and psychoanalysis",
     "kind": "fact",
     "importance": 1,
     "statement": "Sigmund Freud was the most prominent early developer of psychoanalysis, which explores the influence of unconscious processes on everyday life.",
@@ -549,6 +578,7 @@
    },
    {
     "id": "psychology/wundt-laboratory",
+    "title": "Wundt's laboratory",
     "kind": "fact",
     "importance": 2,
     "statement": "Wilhelm Wundt helped establish experimental psychology through his laboratory at Leipzig University.",
@@ -567,6 +597,7 @@
    },
    {
     "id": "psychology/random-assignment",
+    "title": "Random assignment",
     "kind": "distinction",
     "importance": 2,
     "statement": "Random assignment helps make study groups comparable before an intervention, while studies using existing groups may inherit differences between those groups.",
@@ -590,6 +621,7 @@
   "facts": [
    {
     "id": "writing/shang-oracle-bones",
+    "title": "Shang oracle bones",
     "kind": "fact",
     "importance": 1,
     "statement": "Some of China’s earliest surviving writing appears on Shang dynasty oracle bones from around 1200 BCE.",
@@ -608,6 +640,7 @@
    },
    {
     "id": "writing/phoenician-to-greek",
+    "title": "Phoenician to Greek",
     "kind": "process",
     "importance": 1,
     "statement": "The Phoenician alphabet descended from Proto-Sinaitic writing and was later adapted by the Greeks, who reused some consonant signs for vowels.",
@@ -622,6 +655,7 @@
    },
    {
     "id": "writing/cherokee-syllabary",
+    "title": "Cherokee syllabary",
     "kind": "distinction",
     "importance": 2,
     "statement": "In the Cherokee syllabary, a character represents a syllable, while letters in a typical alphabet represent individual consonants or vowels.",
@@ -640,6 +674,7 @@
    },
    {
     "id": "writing/undeciphered-indus-script",
+    "title": "Indus script",
     "kind": "fact",
     "importance": 2,
     "statement": "The script found on artifacts of the Indus Valley civilization remains undeciphered.",

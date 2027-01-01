@@ -89,7 +89,7 @@ public final class ContentStore: Sendable {
                 SELECT fact.*, topic.title topic_title, topic.subject, topic.level
                 FROM fact JOIN topic ON topic.id = fact.topic_id \(clause)
                 """, arguments: arguments).map { row in
-                Fact(id: row["id"], topic: row["topic_title"], subject: row["subject"], level: row["level"],
+                Fact(id: row["id"], title: row["title"], topic: row["topic_title"], subject: row["subject"], level: row["level"],
                      kind: KnowledgeKind(rawValue: row["kind"]) ?? .fact, statement: row["statement"],
                      detail: row["detail"], source: URL(string: row["source"]), importance: row["importance"])
             }

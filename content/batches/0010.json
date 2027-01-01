@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "agriculture/crop-origins",
+    "title": "Crop origins",
     "kind": "set",
     "importance": 2,
     "statement": "Corn was domesticated in Mesoamerica, potatoes in the Andes, and Asian rice in China.",
@@ -22,6 +23,7 @@
    },
    {
     "id": "agriculture/monoculture-and-intercropping",
+    "title": "Monoculture and intercropping",
     "kind": "distinction",
     "importance": 2,
     "statement": "Monoculture grows one crop variety over a large area, while intercropping grows multiple crops together at the same time.",
@@ -36,6 +38,7 @@
    },
    {
     "id": "agriculture/freshwater-withdrawals",
+    "title": "Freshwater withdrawals",
     "kind": "quantity",
     "importance": 1,
     "statement": "Agriculture accounts for about 70% of freshwater withdrawals worldwide.",
@@ -50,6 +53,7 @@
    },
    {
     "id": "agriculture/dust-bowl",
+    "title": "Dust Bowl",
     "kind": "fact",
     "importance": 2,
     "statement": "Unsustainable farming practices in North America helped cause the Dust Bowl of the 1930s.",
@@ -73,6 +77,7 @@
   "facts": [
    {
     "id": "economics/unemployment-rate",
+    "title": "Unemployment rate",
     "kind": "distinction",
     "importance": 1,
     "statement": "The unemployment rate measures the share of the labor force without a job and actively looking for one.",
@@ -87,6 +92,7 @@
    },
    {
     "id": "economics/fiscal-and-monetary-policy",
+    "title": "Fiscal and monetary policy",
     "kind": "distinction",
     "importance": 1,
     "statement": "Fiscal policy uses government spending and taxes, while monetary policy uses central bank tools such as interest rates.",
@@ -105,6 +111,7 @@
    },
    {
     "id": "economics/externalities",
+    "title": "Externalities",
     "kind": "concept",
     "importance": 2,
     "statement": "An externality is a cost or benefit to others that the price of a good or service leaves out.",
@@ -127,6 +134,7 @@
    },
    {
     "id": "economics/shortage-and-surplus",
+    "title": "Shortage and surplus",
     "kind": "distinction",
     "importance": 1,
     "statement": "At a given price, a shortage means buyers want more than sellers offer, while a surplus means sellers offer more than buyers want.",
@@ -150,6 +158,7 @@
   "facts": [
    {
     "id": "trade/tariffs-and-quotas",
+    "title": "Tariffs and quotas",
     "kind": "distinction",
     "importance": 1,
     "statement": "An import tariff taxes goods entering a country, while an import quota limits how much of a good can enter.",
@@ -168,6 +177,7 @@
    },
    {
     "id": "trade/world-trade-organization",
+    "title": "World Trade Organization",
     "kind": "fact",
     "importance": 1,
     "statement": "The World Trade Organization was created in 1995 to facilitate trade among its members.",
@@ -186,6 +196,7 @@
    },
    {
     "id": "trade/embargoes",
+    "title": "Embargoes",
     "kind": "fact",
     "importance": 1,
     "statement": "An embargo bars trade with a country, either broadly or for specified goods.",
@@ -204,6 +215,7 @@
    },
    {
     "id": "trade/fair-trade-standards",
+    "title": "Fair trade",
     "kind": "concept",
     "importance": 2,
     "statement": "Fair trade promotes labor, social, and environmental standards for how goods are produced.",
@@ -227,6 +239,7 @@
   "facts": [
    {
     "id": "manufacturing/ford-mass-production",
+    "title": "Ford and mass production",
     "kind": "fact",
     "importance": 1,
     "statement": "Henry Ford’s company popularized mass production by applying electrically powered equipment to sequential production.",
@@ -245,6 +258,7 @@
    },
    {
     "id": "manufacturing/push-and-pull",
+    "title": "Push and pull",
     "kind": "distinction",
     "importance": 2,
     "statement": "Push manufacturing makes goods based on forecasts, while pull manufacturing makes them in response to demand from the next production stage.",
@@ -263,6 +277,7 @@
    },
    {
     "id": "manufacturing/china-manufacturing-output",
+    "title": "China's output",
     "kind": "quantity",
     "importance": 2,
     "statement": "China led the world in manufacturing output in 2024, producing about one-third of the global total.",
@@ -286,6 +301,7 @@
   "facts": [
    {
     "id": "government/federalism",
+    "title": "Federalism",
     "kind": "distinction",
     "importance": 1,
     "statement": "In a federal system, the constitution divides governing power between the national government and states or similar units.",
@@ -304,6 +320,7 @@
    },
    {
     "id": "government/direct-and-representative-democracy",
+    "title": "Direct and representative democracy",
     "kind": "distinction",
     "importance": 1,
     "statement": "In a direct democracy citizens decide policy themselves, while in a representative democracy they elect people to make governing decisions.",
@@ -322,6 +339,7 @@
    },
    {
     "id": "government/coalition-government",
+    "title": "Coalition government",
     "kind": "fact",
     "importance": 1,
     "statement": "A coalition government forms when two or more political parties agree to govern together.",
@@ -340,6 +358,7 @@
    },
    {
     "id": "government/majority-and-minority-government",
+    "title": "Majority and minority government",
     "kind": "distinction",
     "importance": 2,
     "statement": "In a parliamentary system, a majority government holds more than half the seats, while a minority government governs without that majority.",
@@ -359,6 +378,7 @@
   "facts": [
    {
     "id": "state-polity/state-and-government",
+    "title": "State and government",
     "kind": "distinction",
     "importance": 1,
     "statement": "A state is the enduring political organization of a territory, while a government exercises its authority at a particular time.",
@@ -377,6 +397,7 @@
    },
    {
     "id": "state-polity/montevideo-criteria",
+    "title": "Montevideo criteria",
     "kind": "set",
     "importance": 2,
     "statement": "The Montevideo Convention identifies four qualifications for statehood: a permanent population, a defined territory, a government, and the capacity to deal with other states.",
@@ -391,6 +412,7 @@
    },
    {
     "id": "state-polity/city-states",
+    "title": "City-states",
     "kind": "set",
     "importance": 2,
     "statement": "Singapore, Monaco, and Vatican City are modern examples of independent city-states.",
@@ -409,6 +431,7 @@
    },
    {
     "id": "state-polity/state-and-nation",
+    "title": "State and nation",
     "kind": "distinction",
     "importance": 1,
     "statement": "A state governs territory, while a nation is a community tied together by a shared political, cultural, or historical identity.",
@@ -432,6 +455,7 @@
   "facts": [
    {
     "id": "politics/electoral-rules-and-party-systems",
+    "title": "Electoral rules and party systems",
     "kind": "distinction",
     "importance": 1,
     "statement": "First-past-the-post elections tend to favor two major parties, while proportional representation is more likely to support several.",
@@ -450,6 +474,7 @@
    },
    {
     "id": "politics/left-and-right-origins",
+    "title": "Left and right origins",
     "kind": "fact",
     "importance": 2,
     "statement": "The political labels left and right trace back to seating in France’s National Assembly during the French Revolution.",
@@ -468,6 +493,7 @@
    },
    {
     "id": "politics/party-platform",
+    "title": "Party platform",
     "kind": "concept",
     "importance": 1,
     "statement": "A political party’s platform is a written statement of the goals and policies the party supports.",
@@ -495,6 +521,7 @@
   "facts": [
    {
     "id": "law/common-law-and-civil-law",
+    "title": "Common law and civil law",
     "kind": "distinction",
     "importance": 1,
     "statement": "In common law systems, higher courts’ rulings can bind lower courts, while civil law systems rely primarily on written codes.",
@@ -513,6 +540,7 @@
    },
    {
     "id": "law/criminal-prosecution-and-civil-claims",
+    "title": "Criminal prosecution and civil claims",
     "kind": "distinction",
     "importance": 1,
     "statement": "In a criminal case the government prosecutes an alleged offense, while a civil case can involve one party asking another for compensation.",
@@ -531,6 +559,7 @@
    },
    {
     "id": "law/magna-carta",
+    "title": "Magna Carta",
     "kind": "fact",
     "importance": 2,
     "statement": "In 1215, English barons forced King John to accept Magna Carta, a charter that limited his authority.",
@@ -549,6 +578,7 @@
    },
    {
     "id": "law/administrative-review",
+    "title": "Administrative review",
     "kind": "fact",
     "importance": 2,
     "statement": "Judicial review of an agency decision can test whether the agency had legal authority and followed required procedures.",
@@ -572,6 +602,7 @@
   "facts": [
    {
     "id": "war/ceasefires",
+    "title": "Ceasefires",
     "kind": "fact",
     "importance": 1,
     "statement": "A ceasefire is an agreement to suspend fighting, often for a limited period.",
@@ -590,6 +621,7 @@
    },
    {
     "id": "war/humanitarian-law",
+    "title": "Humanitarian law",
     "kind": "distinction",
     "importance": 1,
     "statement": "International humanitarian law governs conduct during armed conflict, while a separate set of rules governs when resorting to force is lawful.",
@@ -604,6 +636,7 @@
    },
    {
     "id": "war/conflicts-since-1945",
+    "title": "War since 1945",
     "kind": "set",
     "importance": 1,
     "statement": "Since 1945, civil wars have grown more numerous, while wars between great powers, territorial conquests, and formal declarations of war have become less frequent.",
@@ -622,6 +655,7 @@
    },
    {
     "id": "war/deadliest-war",
+    "title": "Deadliest war",
     "kind": "fact",
     "importance": 1,
     "statement": "World War II caused more deaths than any other war in recorded history.",

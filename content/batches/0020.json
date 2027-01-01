@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "furniture/skara-brae-stone",
+    "title": "Skara Brae's stone furniture",
     "kind": "fact",
     "importance": 2,
     "statement": "At the Neolithic village of Skara Brae in Scotland, people made beds, dressers, and cupboards out of stone.",
@@ -22,6 +23,7 @@
    },
    {
     "id": "furniture/greek-dining-couch",
+    "title": "Greek dining couch",
     "kind": "fact",
     "importance": 2,
     "statement": "Ancient Greeks could recline at meals on a couch called a kline, which also served as a bed.",
@@ -40,6 +42,7 @@
    },
    {
     "id": "furniture/wood-veneer",
+    "title": "Wood veneer",
     "kind": "distinction",
     "importance": 1,
     "statement": "Wood veneer gives furniture a thin surface of one wood over a body that can be made from another.",
@@ -58,6 +61,7 @@
    },
    {
     "id": "furniture/chippendale-catalog",
+    "title": "Chippendale catalog",
     "kind": "fact",
     "importance": 2,
     "statement": "London furniture maker Thomas Chippendale published an influential catalog of furniture designs in 1754.",
@@ -81,6 +85,7 @@
   "facts": [
    {
     "id": "jewellery/morocco-shell-beads",
+    "title": "Moroccan shell beads",
     "kind": "fact",
     "importance": 2,
     "statement": "Some of the oldest known jewelry consists of pierced shell beads found in a cave in Morocco.",
@@ -99,6 +104,7 @@
    },
    {
     "id": "jewellery/gold-karats-gem-carats",
+    "title": "Karats and carats",
     "kind": "distinction",
     "importance": 1,
     "statement": "Karats express the gold content of an alloy, while carats measure the weight of gemstones.",
@@ -113,6 +119,7 @@
    },
    {
     "id": "jewellery/faberge-eggs",
+    "title": "Fabergé eggs",
     "kind": "fact",
     "importance": 1,
     "statement": "Peter Carl Fabergé made his famous jeweled eggs for the Russian imperial court.",
@@ -136,6 +143,7 @@
   "facts": [
    {
     "id": "friendship/liking-gap",
+    "title": "Liking gap",
     "kind": "concept",
     "importance": 2,
     "statement": "The liking gap is the tendency to underestimate how much other people like you.",
@@ -154,6 +162,7 @@
    },
    {
     "id": "friendship/childhood-adolescence",
+    "title": "Childhood and teenage friends",
     "kind": "distinction",
     "importance": 2,
     "statement": "Childhood friendships often start with proximity and play, while adolescent friendships put more weight on loyalty and shared values.",
@@ -172,6 +181,7 @@
    },
    {
     "id": "friendship/aristotle-three-kinds",
+    "title": "Aristotle's three kinds",
     "kind": "set",
     "importance": 2,
     "statement": "Aristotle distinguished friendships based on pleasure, usefulness, and virtue.",
@@ -195,6 +205,7 @@
   "facts": [
    {
     "id": "marriage/loving-v-virginia",
+    "title": "Loving v. Virginia",
     "kind": "fact",
     "importance": 1,
     "statement": "In Loving v. Virginia, the U.S. Supreme Court struck down state bans on interracial marriage.",
@@ -213,6 +224,7 @@
    },
    {
     "id": "marriage/annulment-and-divorce",
+    "title": "Annulment and divorce",
     "kind": "distinction",
     "importance": 1,
     "statement": "A divorce ends a marriage, while an annulment declares that the marriage was invalid from the start.",
@@ -231,6 +243,7 @@
    },
    {
     "id": "marriage/china-new-marriage-law",
+    "title": "China's New Marriage Law",
     "kind": "fact",
     "importance": 2,
     "statement": "China's 1950 New Marriage Law gave people the right to choose whom to marry and established monogamy and equality between spouses.",
@@ -254,6 +267,7 @@
   "facts": [
    {
     "id": "parenting/authoritative-and-authoritarian",
+    "title": "Authoritative and authoritarian",
     "kind": "distinction",
     "importance": 1,
     "statement": "Authoritative parenting combines clear limits with support and discussion, while authoritarian parenting emphasizes strict obedience.",
@@ -272,6 +286,7 @@
    },
    {
     "id": "parenting/observing-and-pitching-in",
+    "title": "Learning by pitching in",
     "kind": "concept",
     "importance": 2,
     "statement": "In many Indigenous American communities, children learn everyday skills by watching adults work and gradually joining in.",
@@ -290,6 +305,7 @@
    },
    {
     "id": "parenting/infant-interaction-across-cultures",
+    "title": "Infants across cultures",
     "kind": "distinction",
     "importance": 2,
     "statement": "Research comparing infant care found more face-to-face interaction among German parents and more outward-facing interaction among West African parents in the communities studied.",
@@ -313,6 +329,7 @@
   "facts": [
    {
     "id": "alcoholic-beverage/fermenting-and-distilling",
+    "title": "Fermenting and distilling",
     "kind": "process",
     "importance": 1,
     "statement": "To make distilled spirits, producers first ferment sugars into alcohol and then concentrate the alcohol by distillation.",
@@ -327,6 +344,7 @@
    },
    {
     "id": "alcoholic-beverage/fortified-wine-and-spirits",
+    "title": "Fortified wine and spirits",
     "kind": "distinction",
     "importance": 1,
     "statement": "Fortified wines such as port and sherry are made by adding a spirit to wine, while brandy is itself a distilled spirit.",
@@ -341,6 +359,7 @@
    },
    {
     "id": "alcoholic-beverage/prehistoric-haifa-beer",
+    "title": "Prehistoric Haifa beer",
     "kind": "fact",
     "importance": 2,
     "statement": "Researchers found evidence of beer brewing from about 13,000 years ago in a burial cave near Haifa, Israel.",
@@ -364,6 +383,7 @@
   "facts": [
    {
     "id": "bread/bread-before-farming",
+    "title": "Bread before farming",
     "kind": "date",
     "importance": 2,
     "statement": "The oldest known evidence of breadmaking comes from a site in Jordan about 14,500 years old, before agriculture spread.",
@@ -382,6 +402,7 @@
    },
    {
     "id": "bread/yeast-air-pockets",
+    "title": "Yeast air pockets",
     "kind": "process",
     "importance": 1,
     "statement": "Yeast makes bread dough rise by turning sugars into carbon dioxide, which forms bubbles in the dough.",
@@ -396,6 +417,7 @@
    },
    {
     "id": "bread/sourdough-starter",
+    "title": "Sourdough starter",
     "kind": "fact",
     "importance": 1,
     "statement": "A sourdough starter keeps naturally occurring yeasts and bacteria alive in a mixture of flour and water.",
@@ -419,6 +441,7 @@
   "facts": [
    {
     "id": "cereal/malting",
+    "title": "Malting",
     "kind": "process",
     "importance": 1,
     "statement": "Malting lets cereal grains start to sprout so their enzymes begin turning starches into sugars, then dries the grain.",
@@ -433,6 +456,7 @@
    },
    {
     "id": "cereal/cereals-and-pseudocereals",
+    "title": "Cereals and pseudocereals",
     "kind": "distinction",
     "importance": 2,
     "statement": "Cereals such as wheat and rice are grasses, while quinoa and buckwheat come from other plant families.",
@@ -447,6 +471,7 @@
    },
    {
     "id": "cereal/teff-injera",
+    "title": "Teff and injera",
     "kind": "fact",
     "importance": 2,
     "statement": "Teff is a traditional Ethiopian grain whose flour is often used to make injera.",
@@ -470,6 +495,7 @@
   "facts": [
    {
     "id": "cheese/curds-and-whey",
+    "title": "Curds and whey",
     "kind": "process",
     "importance": 1,
     "statement": "In typical cheesemaking, milk is acidified and set with rennet before the solid curds are separated from the liquid whey.",
@@ -484,6 +510,7 @@
    },
    {
     "id": "cheese/emmental-holes",
+    "title": "Emmental holes",
     "kind": "fact",
     "importance": 1,
     "statement": "The holes in Emmental cheese form as bacteria release carbon dioxide during aging.",
@@ -502,6 +529,7 @@
    },
    {
     "id": "cheese/stretched-curd-cheeses",
+    "title": "Stretched-curd cheeses",
     "kind": "set",
     "importance": 2,
     "statement": "Mozzarella and provolone get their fibrous texture from curds stretched in hot water, while cheeses such as Gouda, Edam, and Colby use curds washed in warm water.",
@@ -516,6 +544,7 @@
    },
    {
     "id": "cheese/preserved-cheese-china",
+    "title": "Oldest preserved cheese",
     "kind": "fact",
     "importance": 2,
     "statement": "The oldest preserved cheese yet found was discovered on mummies in a desert cemetery in what is now China.",
@@ -539,6 +568,7 @@
   "facts": [
    {
     "id": "coffee/early-brewing-yemen",
+    "title": "Early coffee in Yemen",
     "kind": "fact",
     "importance": 1,
     "statement": "Coffee drinking was well established among Sufi communities in Yemen by the late 1400s.",
@@ -557,6 +587,7 @@
    },
    {
     "id": "coffee/arabica-and-robusta",
+    "title": "Arabica and robusta",
     "kind": "distinction",
     "importance": 1,
     "statement": "Robusta coffee generally has more caffeine and a more bitter taste than arabica.",
@@ -575,6 +606,7 @@
    },
    {
     "id": "coffee/espresso-pressure",
+    "title": "Espresso pressure",
     "kind": "process",
     "importance": 1,
     "statement": "Espresso is brewed by forcing hot water through finely ground coffee under pressure.",
@@ -589,6 +621,7 @@
    },
    {
     "id": "coffee/kopi-luwak",
+    "title": "Kopi luwak",
     "kind": "fact",
     "importance": 2,
     "statement": "Kopi luwak is made from beans recovered after Asian palm civets eat the coffee fruit and pass the seeds.",
@@ -612,6 +645,7 @@
   "facts": [
    {
     "id": "cooking/sous-vide-and-en-papillote",
+    "title": "Sous vide and en papillote",
     "kind": "distinction",
     "importance": 1,
     "statement": "Sous vide cooks food sealed in a precisely heated water bath, while cooking en papillote bakes food in a pouch so it steams in its own moisture.",
@@ -630,6 +664,7 @@
    },
    {
     "id": "cooking/roux-thickens-sauces",
+    "title": "Roux",
     "kind": "fact",
     "importance": 1,
     "statement": "A roux made with butter and flour thickens sauces and stews.",
@@ -648,6 +683,7 @@
    },
    {
     "id": "cooking/maillard-and-caramelization",
+    "title": "Maillard and caramelization",
     "kind": "distinction",
     "importance": 1,
     "statement": "The Maillard reaction involves sugars reacting with amino acids, while caramelization comes from sugars breaking down under heat.",

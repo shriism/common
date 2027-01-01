@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "achaemenid-empire/satraps",
+    "title": "Satraps",
     "kind": "fact",
     "importance": 1,
     "statement": "Achaemenid Persian kings governed their provinces through regional governors called satraps.",
@@ -22,6 +23,7 @@
    },
    {
     "id": "achaemenid-empire/royal-road",
+    "title": "Royal Road",
     "kind": "fact",
     "importance": 1,
     "statement": "The Achaemenid Royal Road linked Susa to Sardis and carried messages by relay.",
@@ -40,6 +42,7 @@
    },
    {
     "id": "achaemenid-empire/aramaic",
+    "title": "Aramaic",
     "kind": "fact",
     "importance": 2,
     "statement": "Aramaic served as a shared language for written communication across the Achaemenid Empire.",
@@ -58,6 +61,7 @@
    },
    {
     "id": "achaemenid-empire/daric-and-siglos",
+    "title": "Daric and siglos",
     "kind": "set",
     "importance": 3,
     "statement": "Darius I established a two-metal coinage in Achaemenid Persia based on a gold daric and a silver siglos.",
@@ -81,6 +85,7 @@
   "facts": [
    {
     "id": "ancient-egypt/rosetta-stone",
+    "title": "Rosetta Stone",
     "kind": "fact",
     "importance": 1,
     "statement": "The Rosetta Stone helped scholars decipher Egyptian hieroglyphs because it includes Greek text alongside Egyptian writing.",
@@ -99,6 +104,7 @@
    },
    {
     "id": "ancient-egypt/hatshepsut",
+    "title": "Hatshepsut",
     "kind": "fact",
     "importance": 2,
     "statement": "Hatshepsut ruled Egypt as pharaoh and sent a trading expedition to Punt.",
@@ -117,6 +123,7 @@
    },
    {
     "id": "ancient-egypt/akhenaten-and-aten",
+    "title": "Akhenaten and Aten",
     "kind": "fact",
     "importance": 2,
     "statement": "Pharaoh Akhenaten elevated the sun deity Aten above Egypt's other gods and suppressed most of their worship.",
@@ -135,6 +142,7 @@
    },
    {
     "id": "ancient-egypt/mummification",
+    "title": "Mummification",
     "kind": "process",
     "importance": 1,
     "statement": "Egyptian embalmers preparing an elaborate mummy removed internal organs, dried the body with natron, and then wrapped it in linen.",
@@ -154,6 +162,7 @@
   "facts": [
    {
     "id": "ancient-greece/athens-and-sparta",
+    "title": "Athens and Sparta",
     "kind": "distinction",
     "importance": 1,
     "statement": "A citizens' assembly governed democratic Athens, while Sparta had two hereditary kings whose powers were checked by a council and officials called ephors.",
@@ -168,6 +177,7 @@
    },
    {
     "id": "ancient-greece/delian-league",
+    "title": "Delian League",
     "kind": "fact",
     "importance": 2,
     "statement": "The Delian League began as a Greek alliance against Persia and grew into an Athenian empire.",
@@ -186,6 +196,7 @@
    },
    {
     "id": "ancient-greece/peloponnesian-war",
+    "title": "Peloponnesian War",
     "kind": "fact",
     "importance": 1,
     "statement": "Sparta defeated Athens in the Peloponnesian War and imposed an oligarchy on the city.",
@@ -204,6 +215,7 @@
    },
    {
     "id": "ancient-greece/massalia",
+    "title": "Massalia",
     "kind": "fact",
     "importance": 2,
     "statement": "The modern French port of Marseille began as the ancient Greek colony of Massalia.",
@@ -227,6 +239,7 @@
   "facts": [
    {
     "id": "ancient-rome/twelve-tables",
+    "title": "Twelve Tables",
     "kind": "fact",
     "importance": 1,
     "statement": "The Twelve Tables were an early written foundation of Roman law, issued during the Republic.",
@@ -241,6 +254,7 @@
    },
    {
     "id": "ancient-rome/caracalla-citizenship",
+    "title": "Caracalla citizenship",
     "kind": "fact",
     "importance": 2,
     "statement": "Emperor Caracalla extended Roman citizenship to most free inhabitants of the empire in 212 CE.",
@@ -259,6 +273,7 @@
    },
    {
     "id": "ancient-rome/aqueducts",
+    "title": "Aqueducts",
     "kind": "fact",
     "importance": 1,
     "statement": "Roman aqueducts brought water into cities for uses that included supplying fountains.",
@@ -277,6 +292,7 @@
    },
    {
     "id": "ancient-rome/edict-of-milan",
+    "title": "Edict of Milan",
     "kind": "fact",
     "importance": 1,
     "statement": "The Edict of Milan allowed Christians in the Roman Empire to practice their religion openly.",
@@ -300,6 +316,7 @@
   "facts": [
    {
     "id": "andean-civilizations/nazca-lines",
+    "title": "Nazca Lines",
     "kind": "fact",
     "importance": 1,
     "statement": "The Nazca culture of southern Peru created the ground markings known as the Nazca Lines.",
@@ -318,6 +335,7 @@
    },
    {
     "id": "andean-civilizations/chimu-chan-chan",
+    "title": "Chimú and Chan Chan",
     "kind": "fact",
     "importance": 2,
     "statement": "Chan Chan was the adobe capital of the Chimú kingdom before the Inca conquered it.",
@@ -336,6 +354,7 @@
    },
    {
     "id": "andean-civilizations/mountain-farming",
+    "title": "Mountain farming",
     "kind": "fact",
     "importance": 2,
     "statement": "Andean farmers used terraces and planted crops at different elevations to cope with steep slopes and variable growing conditions.",
@@ -354,6 +373,7 @@
    },
    {
     "id": "andean-civilizations/llama-transport",
+    "title": "Llama transport",
     "kind": "fact",
     "importance": 2,
     "statement": "Llamas carried goods for Andean civilizations that had no wheeled vehicles or draft animals.",
@@ -377,6 +397,7 @@
   "facts": [
    {
     "id": "bronze-age/minoans-at-knossos",
+    "title": "Minoans at Knossos",
     "kind": "fact",
     "importance": 1,
     "statement": "The Minoans, based at Knossos on Crete, helped organize Aegean trade in the Bronze Age.",
@@ -395,6 +416,7 @@
    },
    {
     "id": "bronze-age/chinese-ritual-bronzes",
+    "title": "Chinese ritual bronzes",
     "kind": "fact",
     "importance": 2,
     "statement": "Bronze Age China used cast bronze for ceremonial vessels, including tripods called dings.",
@@ -413,6 +435,7 @@
    },
    {
     "id": "bronze-age/sintashta-chariots",
+    "title": "Sintashta chariots",
     "kind": "fact",
     "importance": 2,
     "statement": "Some of the earliest known chariots come from Bronze Age Sintashta burials on the Eurasian steppe.",
@@ -436,6 +459,7 @@
   "facts": [
    {
     "id": "classical-antiquity/ancient-olympics",
+    "title": "Ancient Olympics",
     "kind": "date",
     "importance": 2,
     "statement": "The traditional date for the first ancient Olympic Games is 776 BCE, in the Archaic period.",
@@ -454,6 +478,7 @@
    },
    {
     "id": "classical-antiquity/greek-pottery-styles",
+    "title": "Greek pottery styles",
     "kind": "date",
     "importance": 2,
     "statement": "Greek pottery moved from geometric styles to black-figure pottery and then to red-figure pottery.",
@@ -468,6 +493,7 @@
    },
    {
     "id": "classical-antiquity/aristotle-and-aquinas",
+    "title": "Aristotle and Aquinas",
     "kind": "fact",
     "importance": 2,
     "statement": "The Christian thinker Thomas Aquinas drew heavily on the philosophy of the ancient Greek thinker Aristotle.",
@@ -491,6 +517,7 @@
   "facts": [
    {
     "id": "gupta-empire/gupta-epics",
+    "title": "Gupta epics",
     "kind": "set",
     "importance": 1,
     "statement": "The Mahabharata and the Ramayana became established as canonical Hindu epics during the Gupta period.",
@@ -505,6 +532,7 @@
    },
    {
     "id": "gupta-empire/aryabhata",
+    "title": "Aryabhata",
     "kind": "fact",
     "importance": 1,
     "statement": "The Gupta-era mathematician Aryabhata calculated pi to four decimal places and described Earth as rotating on its axis.",
@@ -519,6 +547,7 @@
    },
    {
     "id": "gupta-empire/faxian",
+    "title": "Faxian",
     "kind": "fact",
     "importance": 2,
     "statement": "The Chinese Buddhist monk Faxian traveled through Gupta India and left an account of life under Chandragupta II.",
@@ -537,6 +566,7 @@
    },
    {
     "id": "gupta-empire/nalanda",
+    "title": "Nalanda",
     "kind": "fact",
     "importance": 2,
     "statement": "Nalanda was a center of learning in Gupta India in the fifth and sixth centuries.",
@@ -560,6 +590,7 @@
   "facts": [
    {
     "id": "han-dynasty/zhang-qian",
+    "title": "Zhang Qian",
     "kind": "fact",
     "importance": 1,
     "statement": "Han diplomat Zhang Qian established contacts with Central Asian states that helped lay the groundwork for the Silk Road.",
@@ -578,6 +609,7 @@
    },
    {
     "id": "han-dynasty/xin-interruption",
+    "title": "Xin dynasty",
     "kind": "date",
     "importance": 2,
     "statement": "Wang Mang's short-lived Xin dynasty interrupted Han rule between the Western and Eastern Han periods.",
@@ -592,6 +624,7 @@
    },
    {
     "id": "han-dynasty/two-capitals",
+    "title": "Two capitals",
     "kind": "set",
     "importance": 2,
     "statement": "The Western Han ruled from Chang'an, while the restored Eastern Han ruled from Luoyang.",
@@ -606,6 +639,7 @@
    },
    {
     "id": "han-dynasty/cai-lun-paper",
+    "title": "Cai Lun and paper",
     "kind": "fact",
     "importance": 1,
     "statement": "Cai Lun developed a standard way to make paper during the Han dynasty, when paper was already in use.",
@@ -629,6 +663,7 @@
   "facts": [
    {
     "id": "indus-valley-civilisation/harappan-cities",
+    "title": "Harappan cities",
     "kind": "set",
     "importance": 1,
     "statement": "Two of the largest cities of the Indus Valley civilization were Harappa and Mohenjo-daro, both in what is now Pakistan.",
@@ -643,6 +678,7 @@
    },
    {
     "id": "indus-valley-civilisation/street-drains",
+    "title": "Street drains",
     "kind": "fact",
     "importance": 1,
     "statement": "Indus Valley cities such as Harappa channeled household wastewater into covered street drains.",
@@ -661,6 +697,7 @@
    },
    {
     "id": "indus-valley-civilisation/undeciphered-symbols",
+    "title": "Undeciphered symbols",
     "kind": "fact",
     "importance": 1,
     "statement": "The symbols on Indus Valley seals and other objects remain undeciphered.",
@@ -679,6 +716,7 @@
    },
    {
     "id": "indus-valley-civilisation/mesopotamian-trade",
+    "title": "Mesopotamian trade",
     "kind": "fact",
     "importance": 2,
     "statement": "Indus Valley traders had commercial ties with Mesopotamia, with merchants from Dilmun acting as intermediaries.",
@@ -702,6 +740,7 @@
   "facts": [
    {
     "id": "iron-age/meteorite-iron",
+    "title": "Meteorite iron",
     "kind": "fact",
     "importance": 1,
     "statement": "Long before the Iron Age, ancient people worked iron that came from meteorites.",
@@ -720,6 +759,7 @@
    },
    {
     "id": "iron-age/regional-starts",
+    "title": "When it began",
     "kind": "date",
     "importance": 1,
     "statement": "The Iron Age began when iron largely replaced bronze in tools and weapons, a shift that came earlier in Greece than in Ireland.",
@@ -734,6 +774,7 @@
    },
    {
     "id": "iron-age/african-ironworking",
+    "title": "African ironworking",
     "kind": "fact",
     "importance": 2,
     "statement": "Many parts of Africa adopted ironworking without going through a distinct Bronze Age, while Nubia had a sustained Bronze Age.",

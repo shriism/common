@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "us-time/four-zones",
+    "title": "Four zones",
     "kind": "set",
     "importance": 1,
     "statement": "The contiguous United States has four time zones: Eastern, Central, Mountain and Pacific.",
@@ -22,6 +23,7 @@
    },
    {
     "id": "us-time/beyond-contiguous",
+    "title": "Alaska and Hawaii",
     "kind": "set",
     "importance": 1,
     "statement": "Alaska and Hawaii each have their own time zone: Alaska Time and Hawaii–Aleutian Time.",
@@ -40,6 +42,7 @@
    },
    {
     "id": "us-time/fully-pacific",
+    "title": "Pacific Time states",
     "kind": "set",
     "importance": 2,
     "statement": "California and Washington are entirely in Pacific Time, as is nearly all of Nevada.",
@@ -54,6 +57,7 @@
    },
    {
     "id": "us-time/fully-mountain",
+    "title": "Mountain Time states",
     "kind": "set",
     "importance": 2,
     "statement": "Six states are entirely in Mountain Time: Arizona, Colorado, Montana, New Mexico, Utah and Wyoming.",
@@ -72,6 +76,7 @@
    },
    {
     "id": "us-time/fully-central",
+    "title": "Central Time states",
     "kind": "set",
     "importance": 2,
     "statement": "Ten states are entirely in Central Time, forming a band from Minnesota and Wisconsin down to Louisiana and Alabama.",
@@ -90,6 +95,7 @@
    },
    {
     "id": "us-time/fully-eastern",
+    "title": "Eastern Time states",
     "kind": "set",
     "importance": 2,
     "statement": "Seventeen states are entirely in Eastern Time, including every state on the Atlantic coast except Florida.",
@@ -104,6 +110,7 @@
    },
    {
     "id": "us-time/eastern-central-split",
+    "title": "Eastern–Central split",
     "kind": "set",
     "importance": 2,
     "statement": "Five states are split between Eastern and Central Time: Florida, Indiana, Kentucky, Michigan and Tennessee.",
@@ -122,6 +129,7 @@
    },
    {
     "id": "us-time/central-mountain-split",
+    "title": "Central–Mountain split",
     "kind": "set",
     "importance": 2,
     "statement": "Five states are split between Central and Mountain Time: North Dakota, South Dakota, Nebraska, Kansas and Texas.",
@@ -140,6 +148,7 @@
    },
    {
     "id": "us-time/mountain-pacific-split",
+    "title": "Mountain–Pacific split",
     "kind": "set",
     "importance": 3,
     "statement": "Idaho and Oregon are both split between Mountain and Pacific Time.",
@@ -159,6 +168,7 @@
   "facts": [
    {
     "id": "credit-score/purpose",
+    "title": "Purpose",
     "kind": "concept",
     "importance": 1,
     "statement": "A credit score is a number that estimates how likely a person is to repay debts.",
@@ -181,6 +191,7 @@
    },
    {
     "id": "credit-score/bureaus",
+    "title": "Credit bureaus",
     "kind": "set",
     "importance": 1,
     "statement": "The three national credit bureaus in the U.S. are Equifax, Experian and TransUnion.",
@@ -195,6 +206,7 @@
    },
    {
     "id": "credit-score/biggest-factor",
+    "title": "Biggest score factor",
     "kind": "fact",
     "importance": 1,
     "statement": "Payment history is the biggest factor in a FICO credit score, at 35%.",
@@ -214,6 +226,7 @@
   "facts": [
    {
     "id": "inflation/meaning",
+    "title": "Meaning",
     "kind": "concept",
     "importance": 1,
     "statement": "Inflation is a general rise in prices, which means each unit of money buys less.",
@@ -236,6 +249,7 @@
    },
    {
     "id": "inflation/deflation",
+    "title": "Deflation",
     "kind": "distinction",
     "importance": 2,
     "statement": "A general fall in prices is called deflation.",
@@ -254,6 +268,7 @@
    },
    {
     "id": "inflation/interest-rates",
+    "title": "Interest rates",
     "kind": "process",
     "importance": 1,
     "statement": "Central banks fight inflation mainly by raising interest rates.",
@@ -277,6 +292,7 @@
   "facts": [
    {
     "id": "separation-of-powers/branches",
+    "title": "Three branches",
     "kind": "set",
     "importance": 1,
     "statement": "The three branches of the U.S. government are the legislative, executive and judicial branches.",
@@ -295,6 +311,7 @@
    },
    {
     "id": "separation-of-powers/roles",
+    "title": "What each branch does",
     "kind": "distinction",
     "importance": 1,
     "statement": "The legislative branch makes laws, the executive branch carries them out, and the judicial branch interprets them.",
@@ -313,6 +330,7 @@
    },
    {
     "id": "separation-of-powers/checks",
+    "title": "Checks and balances",
     "kind": "concept",
     "importance": 1,
     "statement": "Checks and balances let each branch of government limit the others.",
@@ -340,6 +358,7 @@
   "facts": [
    {
     "id": "photosynthesis/inputs-outputs",
+    "title": "What goes in and out",
     "kind": "process",
     "importance": 1,
     "statement": "In photosynthesis, plants use light to turn carbon dioxide and water into sugar, releasing oxygen.",
@@ -362,6 +381,7 @@
    },
    {
     "id": "photosynthesis/chloroplast",
+    "title": "Chloroplast",
     "kind": "fact",
     "importance": 2,
     "statement": "In plants, photosynthesis takes place in chloroplasts, using a green pigment called chlorophyll.",
@@ -385,6 +405,7 @@
   "facts": [
    {
     "id": "ww2/dates",
+    "title": "Dates",
     "kind": "date",
     "importance": 1,
     "statement": "World War II lasted from 1939 to 1945.",
@@ -407,6 +428,7 @@
    },
    {
     "id": "ww2/start",
+    "title": "How it began",
     "kind": "fact",
     "importance": 1,
     "statement": "World War II began in Europe when Germany invaded Poland.",
@@ -421,6 +443,7 @@
    },
    {
     "id": "ww2/us-entry",
+    "title": "U.S. entry",
     "kind": "fact",
     "importance": 1,
     "statement": "The United States entered World War II after Japan attacked Pearl Harbor in Hawaii in December 1941.",
@@ -448,6 +471,7 @@
    },
    {
     "id": "ww2/sequence",
+    "title": "Order of events",
     "kind": "date",
     "importance": 2,
     "statement": "Key events of World War II ran from the invasion of Poland (1939) and Pearl Harbor (1941) to D-Day (1944) and Hiroshima (1945).",
@@ -471,6 +495,7 @@
   "facts": [
    {
     "id": "africa/size-rank",
+    "title": "Size rank",
     "kind": "quantity",
     "importance": 1,
     "statement": "Africa is the second-largest continent, in both area and population. Asia is first in both.",
@@ -493,6 +518,7 @@
    },
    {
     "id": "africa/countries",
+    "title": "Countries",
     "kind": "quantity",
     "importance": 2,
     "statement": "Africa has 54 fully recognized countries.",
@@ -507,6 +533,7 @@
    },
    {
     "id": "africa/nigeria",
+    "title": "Nigeria",
     "kind": "place",
     "importance": 2,
     "statement": "Nigeria, in West Africa, is Africa's most populous country.",
@@ -539,6 +566,7 @@
   "facts": [
    {
     "id": "vaccine/how",
+    "title": "How vaccines work",
     "kind": "concept",
     "importance": 1,
     "statement": "A vaccine trains the immune system to recognize a disease before the body meets the real thing.",
@@ -561,6 +589,7 @@
    },
    {
     "id": "vaccine/smallpox",
+    "title": "Smallpox",
     "kind": "fact",
     "importance": 1,
     "statement": "Smallpox was the first disease to have a vaccine, and vaccination went on to eradicate it.",
@@ -588,6 +617,7 @@
   "facts": [
    {
     "id": "planet/order",
+    "title": "Order from the Sun",
     "kind": "set",
     "importance": 1,
     "statement": "The eight planets in order from the Sun are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
@@ -606,6 +636,7 @@
    },
    {
     "id": "planet/rocky-giant",
+    "title": "Rocky and giant planets",
     "kind": "distinction",
     "importance": 2,
     "statement": "Mercury, Venus, Earth and Mars are rocky planets. Jupiter, Saturn, Uranus and Neptune are giants.",
@@ -624,6 +655,7 @@
    },
    {
     "id": "planet/largest",
+    "title": "Largest planet",
     "kind": "fact",
     "importance": 1,
     "statement": "Jupiter is the largest planet in the Solar System.",
@@ -638,6 +670,7 @@
    },
    {
     "id": "planet/pluto",
+    "title": "Pluto",
     "kind": "fact",
     "importance": 2,
     "statement": "Pluto was reclassified as a dwarf planet in 2006.",
@@ -661,6 +694,7 @@
   "facts": [
    {
     "id": "pi/meaning",
+    "title": "Meaning",
     "kind": "concept",
     "importance": 1,
     "statement": "Pi is the ratio of a circle's circumference to its diameter.",
@@ -679,6 +713,7 @@
    },
    {
     "id": "pi/value",
+    "title": "Value",
     "kind": "quantity",
     "importance": 1,
     "statement": "Pi is approximately 3.14.",
@@ -698,6 +733,7 @@
   "facts": [
    {
     "id": "shakespeare/who",
+    "title": "The Bard",
     "kind": "fact",
     "importance": 1,
     "statement": "William Shakespeare was an English playwright and poet, widely regarded as the greatest writer in the English language.",
@@ -716,6 +752,7 @@
    },
    {
     "id": "shakespeare/era",
+    "title": "Era",
     "kind": "date",
     "importance": 2,
     "statement": "Shakespeare lived from 1564 to 1616.",
@@ -734,6 +771,7 @@
    },
    {
     "id": "shakespeare/stratford",
+    "title": "Stratford",
     "kind": "place",
     "importance": 3,
     "statement": "Shakespeare was born in Stratford-upon-Avon, England.",
@@ -757,6 +795,7 @@
   "facts": [
    {
     "id": "buddhism/founder",
+    "title": "Founder",
     "kind": "fact",
     "importance": 1,
     "statement": "Buddhism is based on the teachings of Siddhartha Gautama, known as the Buddha.",
@@ -775,6 +814,7 @@
    },
    {
     "id": "buddhism/four-truths",
+    "title": "Four Noble Truths",
     "kind": "concept",
     "importance": 2,
     "statement": "The Four Noble Truths say that life involves suffering, that craving causes it, that it can end, and that there is a path to ending it.",
@@ -798,6 +838,7 @@
   "facts": [
    {
     "id": "internet/arpanet",
+    "title": "ARPANET",
     "kind": "fact",
     "importance": 2,
     "statement": "The internet grew out of ARPANET, a network funded by the U.S. Defense Department and first connected in 1969.",
@@ -820,6 +861,7 @@
    },
    {
     "id": "internet/web-difference",
+    "title": "Internet vs. Web",
     "kind": "distinction",
     "importance": 1,
     "statement": "The internet is the global network of connected computers. The World Wide Web is one service that runs on it.",

@@ -66,6 +66,8 @@ final class RoundTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["Antarctica"].waitForExistence(timeout: 5))
         snap("subject")
         app.staticTexts["Antarctica"].tap()
+        XCTAssertTrue(app.staticTexts["Drake Passage"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.staticTexts["New"].exists)
         let source = app.navigationBars.descendants(matching: .any)["Wikipedia"].firstMatch
         XCTAssertTrue(source.waitForExistence(timeout: 5))
         XCTAssertTrue(source.isHittable)
@@ -76,6 +78,15 @@ final class RoundTests: XCTestCase {
         sleep(1)
         XCTAssertTrue(hasInk(source.screenshot().image), "the icon is blank")
         snap("topic")
+        // A fact that's been met also shows what it says.
+        app.buttons["Practice"].tap()
+        XCTAssertTrue(app.buttons["flip"].waitForExistence(timeout: 5))
+        app.buttons["flip"].tap()
+        app.buttons["knew"].tap()
+        app.buttons["End round"].tap()
+        XCTAssertTrue(app.staticTexts["in 2 days"].firstMatch.waitForExistence(timeout: 5))
+        sleep(1)
+        snap("topic-met")
         // A long title has to fit beside the Wikipedia button.
         back.tap()
         XCTAssertTrue(app.navigationBars["Geography"].waitForExistence(timeout: 5))

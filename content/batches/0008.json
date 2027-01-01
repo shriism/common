@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "atmosphere-of-earth/weather-layer",
+    "title": "Layers of the atmosphere",
     "kind": "set",
     "importance": 1,
     "statement": "Above the troposphere, where most weather occurs, lie the stratosphere, mesosphere, thermosphere, and exosphere, in that order.",
@@ -22,6 +23,7 @@
    },
    {
     "id": "atmosphere-of-earth/ozone-shield",
+    "title": "Ozone shield",
     "kind": "fact",
     "importance": 1,
     "statement": "The ozone layer in the stratosphere absorbs ultraviolet radiation from the Sun.",
@@ -40,6 +42,7 @@
    },
    {
     "id": "atmosphere-of-earth/sky-colors",
+    "title": "Sky colors",
     "kind": "concept",
     "importance": 2,
     "statement": "Air scatters blue sunlight more strongly than red sunlight, making a clear sky look blue and often leaving the setting Sun looking red.",
@@ -62,6 +65,7 @@
    },
    {
     "id": "atmosphere-of-earth/edge-of-space",
+    "title": "Edge of space",
     "kind": "quantity",
     "importance": 3,
     "statement": "The Kármán line, a commonly used boundary for outer space, is about 100 kilometers (62 miles) above Earth's surface.",
@@ -81,6 +85,7 @@
   "facts": [
    {
     "id": "land/erosion-and-weathering",
+    "title": "Erosion and weathering",
     "kind": "distinction",
     "importance": 1,
     "statement": "Weathering breaks rock down in place, while erosion moves material away.",
@@ -99,6 +104,7 @@
    },
    {
     "id": "land/fjord-formation",
+    "title": "Fjord formation",
     "kind": "fact",
     "importance": 2,
     "statement": "A fjord is a valley carved by a glacier that opens into the sea.",
@@ -117,6 +123,7 @@
    },
    {
     "id": "land/plateau",
+    "title": "Plateau",
     "kind": "fact",
     "importance": 2,
     "statement": "A plateau is a broad, relatively flat area of land raised above its surroundings, with a steep drop on at least one side.",
@@ -135,6 +142,7 @@
    },
    {
     "id": "land/agricultural-land",
+    "title": "Agricultural land",
     "kind": "quantity",
     "importance": 2,
     "statement": "About a third of Earth's land is used for agriculture.",
@@ -158,6 +166,7 @@
   "facts": [
    {
     "id": "ocean/oceans-by-size",
+    "title": "Oceans by size",
     "kind": "set",
     "importance": 1,
     "statement": "From largest to smallest by surface area, the five oceans are the Pacific, Atlantic, Indian, Southern, and Arctic.",
@@ -176,6 +185,7 @@
    },
    {
     "id": "ocean/share-of-water",
+    "title": "Share of Earth's water",
     "kind": "quantity",
     "importance": 1,
     "statement": "The ocean holds about 97% of all the water on Earth.",
@@ -190,6 +200,7 @@
    },
    {
     "id": "ocean/mariana-trench",
+    "title": "Mariana Trench",
     "kind": "fact",
     "importance": 2,
     "statement": "The Mariana Trench in the Pacific contains Challenger Deep, the deepest known point in the ocean.",
@@ -208,6 +219,7 @@
    },
    {
     "id": "ocean/acidification",
+    "title": "Acidification",
     "kind": "fact",
     "importance": 1,
     "statement": "Ocean acidification is the drop in seawater pH caused by the ocean absorbing carbon dioxide from the air.",
@@ -231,6 +243,7 @@
   "facts": [
    {
     "id": "climate/weather-and-climate",
+    "title": "Weather and climate",
     "kind": "distinction",
     "importance": 1,
     "statement": "Weather describes short-term conditions, while climate describes the pattern and variability of those conditions over many years.",
@@ -245,6 +258,7 @@
    },
    {
     "id": "climate/climate-proxies",
+    "title": "Climate proxies",
     "kind": "set",
     "importance": 2,
     "statement": "Scientists reconstruct past climates from indirect evidence such as tree rings, coral, ice cores, and lakebed sediments.",
@@ -259,6 +273,7 @@
    },
    {
     "id": "climate/human-caused-warming",
+    "title": "Human-caused warming",
     "kind": "fact",
     "importance": 1,
     "statement": "Human emissions of greenhouse gases are driving today's global warming by increasing the heat Earth retains.",
@@ -282,6 +297,7 @@
   "facts": [
    {
     "id": "geology/rock-types",
+    "title": "Rock types",
     "kind": "set",
     "importance": 1,
     "statement": "Igneous rock forms from solidifying magma or lava, sedimentary rock can form from hardened deposits, and metamorphic rock forms when heat and pressure alter existing rock.",
@@ -304,6 +320,7 @@
    },
    {
     "id": "geology/rock-layer-order",
+    "title": "Rock layer order",
     "kind": "fact",
     "importance": 2,
     "statement": "In an undisturbed stack of sedimentary rock, lower layers are older than the layers above them.",
@@ -318,6 +335,7 @@
    },
    {
     "id": "geology/dating-rocks",
+    "title": "Dating rocks",
     "kind": "fact",
     "importance": 2,
     "statement": "Radiometric dating uses radioactive isotopes in minerals to estimate the age of rocks in years.",
@@ -336,6 +354,7 @@
    },
    {
     "id": "geology/core-layers",
+    "title": "Core layers",
     "kind": "distinction",
     "importance": 1,
     "statement": "Earth's outer core is liquid, while its inner core is solid.",
@@ -359,6 +378,7 @@
   "facts": [
    {
     "id": "astronomy/astronomy-and-astrology",
+    "title": "Astronomy and astrology",
     "kind": "distinction",
     "importance": 1,
     "statement": "Astronomy studies objects and events in space, while astrology links the positions of objects in the sky to human affairs.",
@@ -373,6 +393,7 @@
    },
    {
     "id": "astronomy/hubble-other-galaxies",
+    "title": "Hubble and other galaxies",
     "kind": "fact",
     "importance": 1,
     "statement": "Edwin Hubble used observations of pulsating stars to show that Andromeda was a separate galaxy outside the Milky Way.",
@@ -391,6 +412,7 @@
    },
    {
     "id": "astronomy/galileo-venus",
+    "title": "Galileo and Venus",
     "kind": "fact",
     "importance": 2,
     "statement": "Galileo saw Venus go through phases like the Moon's, supporting the idea that planets orbit the Sun.",
@@ -409,6 +431,7 @@
    },
    {
     "id": "astronomy/infrared-telescopes",
+    "title": "Infrared telescopes",
     "kind": "fact",
     "importance": 2,
     "statement": "Infrared telescopes can pick up light from young stars hidden behind dust that blocks visible light.",
@@ -432,6 +455,7 @@
   "facts": [
    {
     "id": "moon/same-face",
+    "title": "Same face",
     "kind": "fact",
     "importance": 1,
     "statement": "The Moon keeps the same face turned toward Earth because it spins once in the time it takes to orbit Earth once.",
@@ -450,6 +474,7 @@
    },
    {
     "id": "moon/phase-cycle",
+    "title": "Phase cycle",
     "kind": "process",
     "importance": 1,
     "statement": "The Moon goes from new to full and back in about 29.5 days as we see different amounts of its sunlit side.",
@@ -472,6 +497,7 @@
    },
    {
     "id": "moon/two-eclipses",
+    "title": "Two eclipses",
     "kind": "distinction",
     "importance": 1,
     "statement": "In a solar eclipse at new moon, the Moon blocks our view of the Sun, while in a lunar eclipse at full moon, the Moon enters Earth's shadow.",
@@ -490,6 +516,7 @@
    },
    {
     "id": "moon/first-landing",
+    "title": "First landing",
     "kind": "date",
     "importance": 1,
     "statement": "Apollo 11 made the first crewed Moon landing in 1969.",
@@ -508,6 +535,7 @@
    },
    {
     "id": "moon/surface-gravity",
+    "title": "Surface gravity",
     "kind": "quantity",
     "importance": 2,
     "statement": "Gravity at the Moon's surface is about one-sixth as strong as gravity at Earth's surface.",
@@ -527,6 +555,7 @@
   "facts": [
    {
     "id": "solar-system/two-belts",
+    "title": "Two belts",
     "kind": "distinction",
     "importance": 1,
     "statement": "The main asteroid belt lies between Mars and Jupiter, while the icy Kuiper belt lies mostly beyond Neptune.",
@@ -545,6 +574,7 @@
    },
    {
     "id": "solar-system/mass-in-the-sun",
+    "title": "Mass in the Sun",
     "kind": "quantity",
     "importance": 1,
     "statement": "The Sun accounts for more than 99% of the Solar System's mass.",
@@ -559,6 +589,7 @@
    },
    {
     "id": "solar-system/moons-bigger-than-mercury",
+    "title": "Moons bigger than Mercury",
     "kind": "set",
     "importance": 2,
     "statement": "Ganymede and Titan, the two largest moons in the Solar System, are wider than Mercury.",
@@ -573,6 +604,7 @@
    },
    {
     "id": "solar-system/rings-on-giants",
+    "title": "Planets with rings",
     "kind": "set",
     "importance": 2,
     "statement": "Jupiter, Saturn, Uranus, and Neptune all have rings, with Saturn's the easiest to see from Earth.",
@@ -596,6 +628,7 @@
   "facts": [
    {
     "id": "sun/fusion",
+    "title": "Fusion",
     "kind": "fact",
     "importance": 1,
     "statement": "The Sun gets its energy from nuclear fusion, which joins hydrogen nuclei to make helium in its core.",
@@ -614,6 +647,7 @@
    },
    {
     "id": "sun/light-travel-time",
+    "title": "Light travel time",
     "kind": "quantity",
     "importance": 1,
     "statement": "Sunlight takes about eight minutes to reach Earth.",
@@ -628,6 +662,7 @@
    },
    {
     "id": "sun/future-stages",
+    "title": "Future stages",
     "kind": "process",
     "importance": 2,
     "statement": "The Sun is expected to swell into a red giant and eventually leave behind a white dwarf.",
@@ -642,6 +677,7 @@
    },
    {
     "id": "sun/solar-activity",
+    "title": "Solar activity",
     "kind": "fact",
     "importance": 2,
     "statement": "Solar activity can produce auroras on Earth and disrupt radio communications and electric power.",
@@ -665,6 +701,7 @@
   "facts": [
    {
     "id": "universe/age",
+    "title": "Age",
     "kind": "quantity",
     "importance": 1,
     "statement": "The universe has been expanding and cooling since the Big Bang about 13.8 billion years ago.",
@@ -679,6 +716,7 @@
    },
    {
     "id": "universe/observable-universe",
+    "title": "Observable universe",
     "kind": "quantity",
     "importance": 2,
     "statement": "The observable universe is about 93 billion light-years across today.",
@@ -693,6 +731,7 @@
    },
    {
     "id": "universe/dark-matter-and-energy",
+    "title": "Dark matter and energy",
     "kind": "distinction",
     "importance": 1,
     "statement": "Dark matter is inferred from its gravitational pull, while dark energy is the name for what appears to be driving the universe's accelerating expansion.",
@@ -711,6 +750,7 @@
    },
    {
     "id": "universe/cosmic-scale",
+    "title": "Cosmic scale",
     "kind": "set",
     "importance": 1,
     "statement": "The Solar System is inside the Milky Way, which is one galaxy among many in the observable universe.",
@@ -730,6 +770,7 @@
   "facts": [
    {
     "id": "time/atomic-second",
+    "title": "Atomic second",
     "kind": "fact",
     "importance": 2,
     "statement": "The standard second is defined using the frequency of a particular transition in cesium-133 atoms.",
@@ -744,6 +785,7 @@
    },
    {
     "id": "time/utc",
+    "title": "UTC",
     "kind": "fact",
     "importance": 1,
     "statement": "Civil time zones are usually defined by an offset from Coordinated Universal Time, or UTC.",
@@ -762,6 +804,7 @@
    },
    {
     "id": "time/time-dilation",
+    "title": "Time dilation",
     "kind": "concept",
     "importance": 2,
     "statement": "Relative to another observer, time can run slower for an object moving at high speed or in a stronger gravitational field.",

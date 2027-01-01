@@ -26,6 +26,7 @@ The reader is a U.S. adult filling gaps in general knowledge. Ask: *would an inf
 ## Writing
 
 - Use your own words. Never copy sentences from Wikipedia.
+- `title` names the fact in 1-5 words, in sentence case, for the topic page: "Drake Passage", "Rods and cones". Keep it specific, and don't repeat the topic's name.
 - `statement` is the whole fact in one sentence. `detail` adds one or two sentences of context that make it stick.
 - Every fact has 1-4 cards, usually 2. All of a fact's cards share one schedule, and the app rotates them.
 - **One idea per card.** The learner must be able to say the whole answer before flipping. Split long lists.

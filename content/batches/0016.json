@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "bank/interest-spread",
+    "title": "Interest spread",
     "kind": "concept",
     "importance": 1,
     "statement": "Banks can earn money by charging borrowers a higher interest rate than they pay to obtain the funds they lend.",
@@ -26,6 +27,7 @@
    },
    {
     "id": "bank/overdraft",
+    "title": "Overdraft",
     "kind": "concept",
     "importance": 1,
     "statement": "An overdraft occurs when a payment goes through for more than the available balance in a bank account.",
@@ -48,6 +50,7 @@
    },
    {
     "id": "bank/fdic",
+    "title": "FDIC",
     "kind": "fact",
     "importance": 1,
     "statement": "The Federal Deposit Insurance Corporation (FDIC) insures deposits at participating U.S. banks.",
@@ -66,6 +69,7 @@
    },
    {
     "id": "bank/liquidity-and-credit-risk",
+    "title": "Liquidity and credit risk",
     "kind": "distinction",
     "importance": 2,
     "statement": "For a bank, liquidity risk includes running short of funds for withdrawals, while credit risk is the chance that borrowers will fail to repay.",
@@ -89,6 +93,7 @@
   "facts": [
    {
     "id": "business/franchising",
+    "title": "Franchising",
     "kind": "concept",
     "importance": 1,
     "statement": "A franchise lets a business operator buy the right to open and run a business under a larger company's system.",
@@ -107,6 +112,7 @@
    },
    {
     "id": "business/initial-public-offering",
+    "title": "Initial public offering",
     "kind": "fact",
     "importance": 1,
     "statement": "In an initial public offering (IPO), a company offers its shares to the public for the first time.",
@@ -125,6 +131,7 @@
    },
    {
     "id": "business/parent-and-subsidiary",
+    "title": "Parent and subsidiary",
     "kind": "distinction",
     "importance": 2,
     "statement": "A parent company owns enough voting stock in a subsidiary to control that company's management and operations.",
@@ -139,6 +146,7 @@
    },
    {
     "id": "business/trademarks",
+    "title": "Trademarks",
     "kind": "concept",
     "importance": 2,
     "statement": "A business can use trademarks to protect its brand identifiers, such as a name or logo.",
@@ -162,6 +170,7 @@
   "facts": [
    {
     "id": "construction/zoning-and-building-codes",
+    "title": "Zoning and building codes",
     "kind": "distinction",
     "importance": 1,
     "statement": "Zoning governs how land may be used, while building codes set requirements for how a building is constructed.",
@@ -180,6 +189,7 @@
    },
    {
     "id": "construction/design-bid-build",
+    "title": "Design–bid–build",
     "kind": "process",
     "importance": 2,
     "statement": "In design–bid–build, the owner has the project designed, seeks competing bids, and then hires a contractor to build it.",
@@ -199,6 +209,7 @@
   "facts": [
    {
     "id": "corporation/limited-liability",
+    "title": "Limited liability",
     "kind": "concept",
     "importance": 1,
     "statement": "Limited liability generally limits a passive shareholder's exposure to corporate losses to the money invested.",
@@ -221,6 +232,7 @@
    },
    {
     "id": "corporation/board-and-shareholders",
+    "title": "Board and shareholders",
     "kind": "distinction",
     "importance": 1,
     "statement": "Shareholders typically elect or appoint a corporation's board of directors to govern the company on their behalf.",
@@ -235,6 +247,7 @@
    },
    {
     "id": "corporation/stock-buyback",
+    "title": "Stock buyback",
     "kind": "concept",
     "importance": 2,
     "statement": "In a stock buyback, a corporation purchases its own shares from investors, reducing the number of shares outstanding.",
@@ -257,6 +270,7 @@
    },
    {
     "id": "corporation/articles-and-bylaws",
+    "title": "Articles and bylaws",
     "kind": "distinction",
     "importance": 2,
     "statement": "Articles of incorporation are generally filed to form a corporation, while bylaws lay out how the corporation runs internally.",
@@ -280,6 +294,7 @@
   "facts": [
    {
     "id": "economy/gdp-output",
+    "title": "GDP output",
     "kind": "concept",
     "importance": 1,
     "statement": "Gross domestic product (GDP) measures the market value of final goods and services produced within an economy over a period.",
@@ -302,6 +317,7 @@
    },
    {
     "id": "economy/real-and-nominal-gdp",
+    "title": "Real and nominal GDP",
     "kind": "distinction",
     "importance": 1,
     "statement": "Real GDP adjusts the value of output for inflation, while nominal GDP measures it at current prices.",
@@ -316,6 +332,7 @@
    },
    {
     "id": "economy/gig-economy",
+    "title": "Gig economy",
     "kind": "concept",
     "importance": 2,
     "statement": "The gig economy centers on short-term jobs that workers take or are assigned as demand arises.",
@@ -334,6 +351,7 @@
    },
    {
     "id": "economy/market-and-planned-economies",
+    "title": "Market and planned economies",
     "kind": "distinction",
     "importance": 2,
     "statement": "Supply and demand guide what is produced and exchanged in a market economy, while political authorities direct those decisions in a planned economy.",
@@ -357,6 +375,7 @@
   "facts": [
    {
     "id": "finance/stocks-and-bonds",
+    "title": "Stocks and bonds",
     "kind": "distinction",
     "importance": 1,
     "statement": "Buying a company's stock gives an investor an ownership stake, while buying its bond makes the investor a lender to the company.",
@@ -375,6 +394,7 @@
    },
    {
     "id": "finance/municipal-bonds",
+    "title": "Municipal bonds",
     "kind": "concept",
     "importance": 2,
     "statement": "Local governments can borrow for public works by issuing municipal bonds.",
@@ -397,6 +417,7 @@
    },
    {
     "id": "finance/diversification",
+    "title": "Diversification",
     "kind": "concept",
     "importance": 1,
     "statement": "Diversification spreads investment risk across different holdings so that any one investment has less influence on the portfolio.",
@@ -415,6 +436,7 @@
    },
    {
     "id": "finance/dividends",
+    "title": "Dividends",
     "kind": "concept",
     "importance": 1,
     "statement": "A dividend is a distribution a company makes to its shareholders.",
@@ -442,6 +464,7 @@
   "facts": [
    {
     "id": "fishing/fish-farms-and-hatcheries",
+    "title": "Fish farms and hatcheries",
     "kind": "distinction",
     "importance": 1,
     "statement": "A fish farm raises fish commercially, usually for food, while a hatchery can raise young fish to release into the wild.",
@@ -456,6 +479,7 @@
    },
    {
     "id": "fishing/trawling",
+    "title": "Trawling",
     "kind": "fact",
     "importance": 2,
     "statement": "A fishing trawler catches fish by towing a net through the water.",
@@ -474,6 +498,7 @@
    },
    {
     "id": "fishing/bycatch",
+    "title": "Bycatch",
     "kind": "concept",
     "importance": 1,
     "statement": "Bycatch is marine wildlife caught unintentionally while fishers are targeting something else.",
@@ -496,6 +521,7 @@
    },
    {
     "id": "fishing/sustainable-fish-stocks",
+    "title": "Sustainable fish stocks",
     "kind": "quantity",
     "importance": 2,
     "statement": "In 2021, roughly six in ten fish stocks were fished at biologically sustainable levels, down from nine in ten in 1974.",
@@ -519,6 +545,7 @@
   "facts": [
    {
     "id": "goods/consumer-input-and-capital-goods",
+    "title": "Consumer, intermediate and capital goods",
     "kind": "set",
     "importance": 1,
     "statement": "A finished bicycle sold to a consumer is a final good, a component sold for assembly is an intermediate good, and factory machinery is a capital good.",
@@ -537,6 +564,7 @@
    },
    {
     "id": "goods/substitutes-and-complements",
+    "title": "Substitutes and complements",
     "kind": "distinction",
     "importance": 1,
     "statement": "Substitutes can fill in for one another, while complementary goods tend to be used together.",
@@ -555,6 +583,7 @@
    },
    {
     "id": "goods/elastic-and-inelastic-demand",
+    "title": "Elastic and inelastic demand",
     "kind": "distinction",
     "importance": 2,
     "statement": "Demand is more price elastic when a given price change causes a larger change in how much buyers purchase, and more inelastic when buyers change their purchases less.",
@@ -573,6 +602,7 @@
    },
    {
     "id": "goods/public-and-common-pool-goods",
+    "title": "Public and common-pool goods",
     "kind": "distinction",
     "importance": 2,
     "statement": "Public goods and common-pool resources can both be hard to restrict, but using a common-pool resource leaves less for others.",
@@ -596,6 +626,7 @@
   "facts": [
    {
     "id": "hunting/bag-limits-and-seasons",
+    "title": "Bag limits and seasons",
     "kind": "distinction",
     "importance": 1,
     "statement": "A bag limit controls how many animals may be taken, while an open or closed season controls when hunting a species is permitted.",
@@ -610,6 +641,7 @@
    },
    {
     "id": "hunting/poaching",
+    "title": "Poaching",
     "kind": "concept",
     "importance": 1,
     "statement": "Poaching is hunting or harvesting wildlife in violation of conservation or wildlife laws.",
@@ -628,6 +660,7 @@
    },
    {
     "id": "hunting/duck-stamp-wetlands",
+    "title": "Duck stamps and wetlands",
     "kind": "fact",
     "importance": 2,
     "statement": "Sales of U.S. Federal Duck Stamps help buy or lease wetlands for the National Wildlife Refuge System.",
@@ -646,6 +679,7 @@
    },
    {
     "id": "hunting/bison-hide-hunting",
+    "title": "Bison hide hunting",
     "kind": "fact",
     "importance": 2,
     "statement": "Commercial hunting for hides helped reduce the North American bison population from millions in the early 1800s to a few hundred by the 1880s.",
@@ -669,6 +703,7 @@
   "facts": [
    {
     "id": "insurance/premium-and-deductible",
+    "title": "Premium and deductible",
     "kind": "distinction",
     "importance": 1,
     "statement": "A premium is what you pay to keep insurance coverage, while a deductible is the part of a covered loss you pay before insurance contributes.",
@@ -687,6 +722,7 @@
    },
    {
     "id": "insurance/auto-liability-and-property",
+    "title": "Auto liability and property",
     "kind": "distinction",
     "importance": 1,
     "statement": "Auto liability insurance covers legal responsibility for harm to others, while auto property coverage can cover damage to or theft of your own car.",
@@ -701,6 +737,7 @@
    },
    {
     "id": "insurance/gap-coverage",
+    "title": "Gap coverage",
     "kind": "concept",
     "importance": 2,
     "statement": "Gap insurance can cover the difference when a car insurance payout falls short of the amount still owed on the auto loan.",
@@ -723,6 +760,7 @@
    },
    {
     "id": "insurance/life-insurance-and-annuities",
+    "title": "Life insurance and annuities",
     "kind": "distinction",
     "importance": 2,
     "statement": "Life insurance can pay a beneficiary when the insured person dies, while a lifetime annuity can keep paying as long as the recipient lives.",
@@ -737,6 +775,7 @@
    },
    {
     "id": "insurance/reinsurance",
+    "title": "Reinsurance",
     "kind": "concept",
     "importance": 2,
     "statement": "Reinsurance lets an insurer transfer part of its risk to another insurance company.",

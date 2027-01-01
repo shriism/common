@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "architecture/form-follows-function",
+    "title": "Form follows function",
     "kind": "fact",
     "importance": 1,
     "statement": "Skyscraper architect Louis Sullivan popularized the design principle “form follows function.”",
@@ -22,6 +23,7 @@
    },
    {
     "id": "architecture/fallingwater",
+    "title": "Fallingwater",
     "kind": "fact",
     "importance": 1,
     "statement": "Frank Lloyd Wright designed Fallingwater as an example of architecture shaped by its surroundings.",
@@ -36,6 +38,7 @@
    },
    {
     "id": "architecture/brutalism",
+    "title": "Brutalism",
     "kind": "fact",
     "importance": 2,
     "statement": "Brutalist buildings are known for sculptural forms and exposed, unfinished concrete.",
@@ -54,6 +57,7 @@
    },
    {
     "id": "architecture/bauhaus",
+    "title": "Bauhaus",
     "kind": "fact",
     "importance": 2,
     "statement": "The Bauhaus was a German school that brought art, craft, and technology together in architecture.",
@@ -77,6 +81,7 @@
   "facts": [
    {
     "id": "literature/homeric-epics",
+    "title": "Homeric epics",
     "kind": "set",
     "importance": 1,
     "statement": "The Iliad and the Odyssey are the two ancient Greek epics traditionally attributed to Homer.",
@@ -95,6 +100,7 @@
    },
    {
     "id": "literature/sanskrit-epics",
+    "title": "Sanskrit epics",
     "kind": "set",
     "importance": 1,
     "statement": "The Mahabharata and the Ramayana are two major Sanskrit epics from India.",
@@ -109,6 +115,7 @@
    },
    {
     "id": "literature/eugene-onegin",
+    "title": "Eugene Onegin",
     "kind": "fact",
     "importance": 2,
     "statement": "Alexander Pushkin wrote Eugene Onegin, a novel told in verse.",
@@ -132,6 +139,7 @@
   "facts": [
    {
     "id": "music/melody-and-harmony",
+    "title": "Melody and harmony",
     "kind": "distinction",
     "importance": 1,
     "statement": "Melody is the sequence of notes you hear as a tune, while harmony is how different pitches fit together.",
@@ -150,6 +158,7 @@
    },
    {
     "id": "music/timbre",
+    "title": "Timbre",
     "kind": "concept",
     "importance": 2,
     "statement": "Timbre is the quality that lets listeners tell sounds apart even when they have the same pitch and loudness.",
@@ -172,6 +181,7 @@
    },
    {
     "id": "music/jazz-origins",
+    "title": "Jazz origins",
     "kind": "fact",
     "importance": 1,
     "statement": "Jazz emerged in African American communities in the Southern United States.",
@@ -190,6 +200,7 @@
    },
    {
     "id": "music/classical-eras",
+    "title": "Musical eras",
     "kind": "date",
     "importance": 2,
     "statement": "In Western classical music history, the Baroque era came before the Classical era, which was followed by the Romantic era.",
@@ -209,6 +220,7 @@
   "facts": [
    {
     "id": "performing-arts/opera-origins",
+    "title": "Opera origins",
     "kind": "fact",
     "importance": 1,
     "statement": "Opera took shape in Italy in the late 1500s as a form of drama told mainly through singing.",
@@ -227,6 +239,7 @@
    },
    {
     "id": "performing-arts/japanese-theater",
+    "title": "Japanese theater",
     "kind": "set",
     "importance": 2,
     "statement": "Three traditional Japanese theater forms are Noh, known for masks and chant, Kabuki, known for elaborate makeup and costumes, and Bunraku, a type of puppetry.",
@@ -249,6 +262,7 @@
    },
    {
     "id": "performing-arts/modern-dance",
+    "title": "Modern dance",
     "kind": "fact",
     "importance": 2,
     "statement": "Modern dance grew partly out of a reaction against the strict techniques of classical ballet.",
@@ -272,6 +286,7 @@
   "facts": [
    {
     "id": "the-arts/applied-arts",
+    "title": "Applied arts",
     "kind": "distinction",
     "importance": 1,
     "statement": "The applied arts bring design to useful objects, while fine art is usually made chiefly for aesthetic or intellectual ends.",
@@ -290,6 +305,7 @@
    },
    {
     "id": "the-arts/islamic-religious-art",
+    "title": "Islamic religious art",
     "kind": "set",
     "importance": 2,
     "statement": "Islamic religious art has often expressed religious ideas through calligraphy and geometric patterns.",
@@ -304,6 +320,7 @@
    },
    {
     "id": "the-arts/conceptual-art",
+    "title": "Conceptual art",
     "kind": "fact",
     "importance": 2,
     "statement": "In conceptual art, the idea behind a work takes priority over its physical form or appearance.",
@@ -327,6 +344,7 @@
   "facts": [
    {
     "id": "visual-arts/ukiyo-e",
+    "title": "Ukiyo-e",
     "kind": "fact",
     "importance": 2,
     "statement": "Ukiyo-e is the Japanese art genre especially associated with woodblock printing.",
@@ -345,6 +363,7 @@
    },
    {
     "id": "visual-arts/plein-air",
+    "title": "Plein air",
     "kind": "fact",
     "importance": 2,
     "statement": "Plein air painting is painting outdoors, a practice made easier in the 1800s by collapsible paint tubes and portable easels.",
@@ -363,6 +382,7 @@
    },
    {
     "id": "visual-arts/chiaroscuro",
+    "title": "Chiaroscuro",
     "kind": "fact",
     "importance": 2,
     "statement": "Chiaroscuro uses light and shadow to give a painted figure or object a sense of volume.",
@@ -386,6 +406,7 @@
   "facts": [
    {
     "id": "clothing/wrapped-garments",
+    "title": "Wrapped garments",
     "kind": "set",
     "importance": 2,
     "statement": "The sari and dhoti are both wrapped garments from the Indian subcontinent, traditionally worn by women and men, respectively.",
@@ -400,6 +421,7 @@
    },
    {
     "id": "clothing/fast-fashion",
+    "title": "Fast fashion",
     "kind": "fact",
     "importance": 1,
     "statement": "Fast fashion is a business built on manufacturing fashionable clothing in large quantities and selling it cheaply.",
@@ -418,6 +440,7 @@
    },
    {
     "id": "clothing/sumptuary-laws",
+    "title": "Sumptuary laws",
     "kind": "fact",
     "importance": 2,
     "statement": "Sumptuary laws have been used to restrict what people could wear according to their social rank.",
@@ -441,6 +464,7 @@
   "facts": [
    {
     "id": "entertainment/busking",
+    "title": "Busking",
     "kind": "fact",
     "importance": 2,
     "statement": "Busking is public street performance, often for voluntary contributions from the audience.",
@@ -459,6 +483,7 @@
    },
    {
     "id": "entertainment/newsreels",
+    "title": "Newsreels",
     "kind": "fact",
     "importance": 2,
     "statement": "Newsreels brought filmed reports of current events to movie audiences in the early days of cinema.",
@@ -477,6 +502,7 @@
    },
    {
     "id": "entertainment/houdini",
+    "title": "Houdini",
     "kind": "fact",
     "importance": 1,
     "statement": "Harry Houdini became famous for performing escapes as entertainment.",
@@ -500,6 +526,7 @@
   "facts": [
    {
     "id": "family/blended-family",
+    "title": "Blended family",
     "kind": "distinction",
     "importance": 1,
     "statement": "A blended family or stepfamily forms when a new partnership brings in children from at least one partner’s earlier relationship.",
@@ -518,6 +545,7 @@
    },
    {
     "id": "family/chosen-family",
+    "title": "Chosen family",
     "kind": "distinction",
     "importance": 2,
     "statement": "A chosen family consists of people who take on the roles of family in someone’s life through mutual ties and support.",
@@ -536,6 +564,7 @@
    },
    {
     "id": "family/marriage-transfers",
+    "title": "Marriage transfers",
     "kind": "distinction",
     "importance": 2,
     "statement": "A dowry goes from the bride’s side to the groom, while a bride price goes from the groom’s side to the bride’s family.",
@@ -559,6 +588,7 @@
   "facts": [
    {
     "id": "food/staple-grains",
+    "title": "Staple grains",
     "kind": "set",
     "importance": 1,
     "statement": "Corn, wheat, and rice make up the great majority of the world’s grain production.",
@@ -573,6 +603,7 @@
    },
    {
     "id": "food/whole-grain",
+    "title": "Whole grain",
     "kind": "set",
     "importance": 1,
     "statement": "A whole grain contains all three parts of the original grain kernel: the bran, germ, and endosperm.",
@@ -587,6 +618,7 @@
    },
    {
     "id": "food/umami",
+    "title": "Umami",
     "kind": "set",
     "importance": 1,
     "statement": "The five basic tastes are sweet, sour, salty, bitter, and umami.",
@@ -605,6 +637,7 @@
    },
    {
     "id": "food/fermented-foods",
+    "title": "Fermented foods",
     "kind": "fact",
     "importance": 1,
     "statement": "Microorganisms such as bacteria and fungi are used in the fermentation of familiar foods and drinks, including bread, yogurt, and wine.",
@@ -628,6 +661,7 @@
   "facts": [
    {
     "id": "game/chess-origins",
+    "title": "Chess origins",
     "kind": "fact",
     "importance": 2,
     "statement": "Chess traces back to India, where chaturanga was a likely ancestor of the game.",
@@ -646,6 +680,7 @@
    },
    {
     "id": "game/skill-and-chance",
+    "title": "Skill and chance",
     "kind": "distinction",
     "importance": 1,
     "statement": "Chess and Go depend on player choices alone, backgammon and Parcheesi add dice rolls, and Candy Land is decided by luck.",
@@ -660,6 +695,7 @@
    },
    {
     "id": "game/dungeons-and-dragons",
+    "title": "Dungeons & Dragons",
     "kind": "fact",
     "importance": 1,
     "statement": "Dungeons & Dragons helped establish tabletop role-playing games, in which players make choices for fictional characters.",
@@ -678,6 +714,7 @@
    },
    {
     "id": "game/pong",
+    "title": "Pong",
     "kind": "fact",
     "importance": 2,
     "statement": "Pong became the first commercially successful arcade video game in the 1970s.",
@@ -697,6 +734,7 @@
   "facts": [
    {
     "id": "home/traditional-yurt",
+    "title": "Traditional yurt",
     "kind": "fact",
     "importance": 1,
     "statement": "A traditional yurt is a portable, round dwelling used by nomadic peoples in Central Asia.",
@@ -715,6 +753,7 @@
    },
    {
     "id": "home/mobile-home",
+    "title": "Mobile home",
     "kind": "fact",
     "importance": 1,
     "statement": "A mobile home is built in a factory on a permanent chassis so it can be transported to its site.",
@@ -733,6 +772,7 @@
    },
    {
     "id": "home/roman-housing",
+    "title": "Roman housing",
     "kind": "distinction",
     "importance": 2,
     "statement": "In ancient Rome, many residents lived in apartment blocks called insulae, while affluent households lived in houses called domus.",

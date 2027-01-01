@@ -4,6 +4,7 @@
   "facts": [
    {
     "id": "human/homo-sapiens",
+    "title": "Homo sapiens",
     "kind": "fact",
     "importance": 1,
     "statement": "Every living human belongs to the species Homo sapiens.",
@@ -22,6 +23,7 @@
    },
    {
     "id": "human/closest-relatives",
+    "title": "Closest relatives",
     "kind": "set",
     "importance": 1,
     "statement": "Chimpanzees and bonobos are humans’ closest living relatives.",
@@ -36,6 +38,7 @@
    },
    {
     "id": "human/origins-in-africa",
+    "title": "Origins in Africa",
     "kind": "date",
     "importance": 1,
     "statement": "Homo sapiens emerged in Africa roughly 300,000 years ago.",
@@ -54,6 +57,7 @@
    },
    {
     "id": "human/chromosome-pairs",
+    "title": "Chromosome pairs",
     "kind": "quantity",
     "importance": 1,
     "statement": "A typical human body cell with a nucleus has 23 pairs of chromosomes.",
@@ -72,6 +76,7 @@
    },
    {
     "id": "human/language-flexibility",
+    "title": "Language flexibility",
     "kind": "concept",
     "importance": 1,
     "statement": "Human language lets us combine a limited set of symbols to express an unlimited range of meanings.",
@@ -99,6 +104,7 @@
   "facts": [
    {
     "id": "life/cells",
+    "title": "Cells",
     "kind": "fact",
     "importance": 1,
     "statement": "Every living organism is made of one or more cells.",
@@ -117,6 +123,7 @@
    },
    {
     "id": "life/dna",
+    "title": "DNA",
     "kind": "fact",
     "importance": 1,
     "statement": "DNA carries the inherited instructions that cells use to grow and function.",
@@ -135,6 +142,7 @@
    },
    {
     "id": "life/viruses-and-cells",
+    "title": "Viruses and cells",
     "kind": "distinction",
     "importance": 1,
     "statement": "Bacteria are cells, while viruses can make copies only inside a host cell.",
@@ -153,6 +161,7 @@
    },
    {
     "id": "life/ancient-life",
+    "title": "Ancient life",
     "kind": "date",
     "importance": 1,
     "statement": "Life on Earth dates back at least 3.5 billion years.",
@@ -171,6 +180,7 @@
    },
    {
     "id": "life/evolution",
+    "title": "Evolution",
     "kind": "concept",
     "importance": 1,
     "statement": "Biological evolution happens when inherited traits change in frequency in a population across generations.",
@@ -198,6 +208,7 @@
   "facts": [
    {
     "id": "human-history/farming-and-settlement",
+    "title": "Farming and settlement",
     "kind": "process",
     "importance": 1,
     "statement": "The shift from foraging to farming let many people put down roots and build permanent settlements.",
@@ -216,6 +227,7 @@
    },
    {
     "id": "human-history/early-writing",
+    "title": "Early writing",
     "kind": "fact",
     "importance": 1,
     "statement": "Cuneiform in Mesopotamia is the earliest known writing system.",
@@ -234,6 +246,7 @@
    },
    {
     "id": "human-history/columbian-exchange",
+    "title": "Columbian Exchange",
     "kind": "fact",
     "importance": 1,
     "statement": "European colonization of the Americas set off the Columbian Exchange of plants, animals, people, and diseases across the Atlantic.",
@@ -252,6 +265,7 @@
    },
    {
     "id": "human-history/industrial-revolution",
+    "title": "Industrial Revolution",
     "kind": "fact",
     "importance": 1,
     "statement": "The Industrial Revolution began in Great Britain in the late 1700s and shifted production toward factories and machines.",
@@ -270,6 +284,7 @@
    },
    {
     "id": "human-history/cold-war",
+    "title": "Cold War",
     "kind": "fact",
     "importance": 1,
     "statement": "The Cold War was the rivalry between the United States and the Soviet Union and their allies after World War II.",
@@ -288,6 +303,7 @@
    },
    {
     "id": "human-history/united-nations",
+    "title": "United Nations",
     "kind": "date",
     "importance": 1,
     "statement": "The United Nations was founded in 1945 to help prevent future wars.",
@@ -307,6 +323,7 @@
   "facts": [
    {
     "id": "mathematics/proof",
+    "title": "Proof",
     "kind": "concept",
     "importance": 1,
     "statement": "A mathematical proof uses logical steps from accepted starting points or established results to show that a claim follows.",
@@ -329,6 +346,7 @@
    },
    {
     "id": "mathematics/numerals",
+    "title": "Numerals",
     "kind": "fact",
     "importance": 1,
     "statement": "The Hindu–Arabic numeral system used worldwide today developed in India and reached the West through Islamic mathematics.",
@@ -347,6 +365,7 @@
    },
    {
     "id": "mathematics/coordinates",
+    "title": "Coordinates",
     "kind": "concept",
     "importance": 1,
     "statement": "Cartesian coordinates specify a position on a flat plane with a pair of numbers.",
@@ -369,6 +388,7 @@
    },
    {
     "id": "mathematics/calculus",
+    "title": "Calculus",
     "kind": "fact",
     "importance": 1,
     "statement": "Isaac Newton and Gottfried Wilhelm Leibniz independently developed calculus in the 1600s.",
@@ -387,6 +407,7 @@
    },
    {
     "id": "mathematics/variables",
+    "title": "Variables",
     "kind": "concept",
     "importance": 1,
     "statement": "A variable is a symbol that can stand for an unknown or unspecified number in an equation or formula.",
@@ -414,6 +435,7 @@
   "facts": [
    {
     "id": "philosophy/socrates-plato-aristotle",
+    "title": "Socrates, Plato and Aristotle",
     "kind": "set",
     "importance": 1,
     "statement": "Socrates, Plato, and Aristotle helped shape ancient Greek philosophy around questions of conduct, knowledge, and reality.",
@@ -432,6 +454,7 @@
    },
    {
     "id": "philosophy/confucianism",
+    "title": "Confucianism",
     "kind": "fact",
     "importance": 1,
     "statement": "Confucianism traces back to Confucius and teaches that moral virtues help create harmony in society.",
@@ -450,6 +473,7 @@
    },
    {
     "id": "philosophy/ethical-judgments",
+    "title": "Ethical judgments",
     "kind": "distinction",
     "importance": 1,
     "statement": "Consequentialism judges actions by their results, while duty-based ethics judges them by whether they follow moral duties.",
@@ -464,6 +488,7 @@
    },
    {
     "id": "philosophy/deductive-validity",
+    "title": "Deduction and induction",
     "kind": "distinction",
     "importance": 1,
     "statement": "A valid deduction guarantees its conclusion if its starting statements are true, while an inductive generalization can be wrong even when the examples are accurate.",
@@ -482,6 +507,7 @@
    },
    {
     "id": "philosophy/knowledge-and-belief",
+    "title": "Knowledge and belief",
     "kind": "concept",
     "importance": 1,
     "statement": "A true belief can still fall short of knowledge if you arrived at it by a lucky guess.",
@@ -509,6 +535,7 @@
   "facts": [
    {
     "id": "earth/ocean-coverage",
+    "title": "Ocean coverage",
     "kind": "quantity",
     "importance": 1,
     "statement": "The ocean covers about 71% of Earth’s surface.",
@@ -523,6 +550,7 @@
    },
    {
     "id": "earth/age",
+    "title": "Age",
     "kind": "date",
     "importance": 1,
     "statement": "Earth formed about 4.5 billion years ago.",
@@ -537,6 +565,7 @@
    },
    {
     "id": "earth/seasons",
+    "title": "Seasons",
     "kind": "concept",
     "importance": 1,
     "statement": "Earth’s tilted axis gives the northern and southern hemispheres opposite seasons as the planet orbits the Sun.",
@@ -559,6 +588,7 @@
    },
    {
     "id": "earth/plate-movement",
+    "title": "Plate movement",
     "kind": "distinction",
     "importance": 1,
     "statement": "Earth’s tectonic plates can move toward each other, pull apart, or slide past each other.",
@@ -573,6 +603,7 @@
    },
    {
     "id": "earth/nitrogen-in-air",
+    "title": "Nitrogen in air",
     "kind": "quantity",
     "importance": 1,
     "statement": "Nitrogen makes up about 78% of Earth’s dry atmosphere.",
@@ -591,6 +622,7 @@
    },
    {
     "id": "earth/moon-tides",
+    "title": "Moon and tides",
     "kind": "fact",
     "importance": 1,
     "statement": "The Moon’s gravitational pull causes tides on Earth.",
@@ -614,6 +646,7 @@
   "facts": [
    {
     "id": "science/testable-explanations",
+    "title": "Testable explanations",
     "kind": "process",
     "importance": 1,
     "statement": "Scientists can test a proposed explanation by checking a prediction it makes against observations or experiments.",
@@ -628,6 +661,7 @@
    },
    {
     "id": "science/theory-and-hypothesis",
+    "title": "Theory and hypothesis",
     "kind": "distinction",
     "importance": 1,
     "statement": "A scientific hypothesis is a proposed explanation that can be tested, while a scientific theory explains a broader body of evidence.",
@@ -646,6 +680,7 @@
    },
    {
     "id": "science/correlation-and-cause",
+    "title": "Correlation and cause",
     "kind": "distinction",
     "importance": 1,
     "statement": "A correlation shows that two things vary together, while causation means a change in one produces a change in the other.",
@@ -664,6 +699,7 @@
    },
    {
     "id": "science/review-and-replication",
+    "title": "Review and replication",
     "kind": "distinction",
     "importance": 1,
     "statement": "Peer review scrutinizes how a study was done and interpreted, while replication tests whether a similar study yields a similar result.",
@@ -682,6 +718,7 @@
    },
    {
     "id": "science/basic-and-applied",
+    "title": "Basic and applied",
     "kind": "distinction",
     "importance": 1,
     "statement": "Basic research aims to understand something, while applied research uses knowledge to tackle a practical problem.",
@@ -701,6 +738,7 @@
   "facts": [
    {
     "id": "culture/diffusion",
+    "title": "Diffusion",
     "kind": "concept",
     "importance": 1,
     "statement": "Cultural diffusion occurs when a practice, idea, or object spreads from one culture to another.",
@@ -719,6 +757,7 @@
    },
    {
     "id": "culture/objects-and-ideas",
+    "title": "Objects and ideas",
     "kind": "distinction",
     "importance": 2,
     "statement": "Material culture includes the objects a society makes, while nonmaterial culture includes its values, beliefs, and practices.",
@@ -737,6 +776,7 @@
    },
    {
     "id": "culture/subcultures",
+    "title": "Subcultures",
     "kind": "fact",
     "importance": 1,
     "statement": "A subculture is a group within a broader culture whose members share distinctive practices or values.",
@@ -755,6 +795,7 @@
    },
    {
     "id": "culture/heritage-protection",
+    "title": "Heritage protection",
     "kind": "fact",
     "importance": 2,
     "statement": "UNESCO helps coordinate international efforts to preserve cultural heritage and diversity.",
@@ -778,6 +819,7 @@
   "facts": [
    {
     "id": "society/norms-and-laws",
+    "title": "Norms and laws",
     "kind": "distinction",
     "importance": 1,
     "statement": "Social norms are shared expectations about behavior, and some are enforced through laws.",
@@ -792,6 +834,7 @@
    },
    {
     "id": "society/division-of-labor",
+    "title": "Division of labor",
     "kind": "concept",
     "importance": 1,
     "statement": "The division of labor lets people cooperate by taking on different kinds of work.",
@@ -814,6 +857,7 @@
    },
    {
     "id": "society/kinship",
+    "title": "Kinship",
     "kind": "fact",
     "importance": 1,
     "statement": "Kinship includes socially recognized family ties through descent, marriage, and relationships such as adoption.",
@@ -832,6 +876,7 @@
    },
    {
     "id": "society/industry-and-services",
+    "title": "Industry and services",
     "kind": "distinction",
     "importance": 1,
     "statement": "An industrial economy centers on mechanized production, while a post-industrial economy is dominated by services and information.",
@@ -846,6 +891,7 @@
    },
    {
     "id": "society/social-stratification",
+    "title": "Social stratification",
     "kind": "concept",
     "importance": 2,
     "statement": "Social stratification divides a society into layers with unequal wealth, status, or power.",
@@ -869,6 +915,7 @@
   "facts": [
    {
     "id": "technology/early-inventions",
+    "title": "Early inventions",
     "kind": "set",
     "importance": 1,
     "statement": "Stone tools, controlled fire, and the wheel changed how people made things, prepared food, and carried goods.",
@@ -883,6 +930,7 @@
    },
    {
     "id": "technology/movable-type",
+    "title": "Movable type",
     "kind": "fact",
     "importance": 1,
     "statement": "Movable-type printing helped printed knowledge spread more widely in Renaissance Europe.",
@@ -901,6 +949,7 @@
    },
    {
     "id": "technology/transistors",
+    "title": "Transistors",
     "kind": "fact",
     "importance": 1,
     "statement": "The transistor helped make computers much smaller than early vacuum-tube machines.",
@@ -919,6 +968,7 @@
    },
    {
     "id": "technology/technology-and-engineering",
+    "title": "Science vs. engineering",
     "kind": "distinction",
     "importance": 1,
     "statement": "Engineering develops practical tools and systems, while science seeks explanations that can inform their design.",
