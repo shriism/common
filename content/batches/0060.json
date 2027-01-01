@@ -1,0 +1,691 @@
+[
+ {
+  "topic": "Arabic numerals",
+  "facts": [
+   {
+    "id": "arabic-numerals/ten-digits",
+    "title": "Ten digits",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Arabic numerals are the ten digits from 0 through 9 used in everyday writing.",
+    "detail": "The same symbols can serve as identifiers on license plates or product labels.",
+    "source": "https://en.wikipedia.org/wiki/Arabic_numerals",
+    "cards": [
+     {
+      "front": "What is the name for the everyday digits 0 through 9?",
+      "back": "Arabic numerals"
+     }
+    ]
+   },
+   {
+    "id": "arabic-numerals/place-value",
+    "title": "Place value",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In decimal notation, a digit in one place is worth ten times as much as the same digit one place to its right, and zero holds an empty place.",
+    "detail": "That structure made commercial arithmetic such as currency conversion easier than it was with Roman numerals.",
+    "source": "https://en.wikipedia.org/wiki/Arabic_numerals",
+    "cards": [
+     {
+      "front": "In decimal notation, how does the value of a digit change when it moves one place left?",
+      "back": "It becomes ten times as large"
+     },
+     {
+      "front": "What job does the 0 in 205 do?",
+      "back": "Holds the empty tens place"
+     }
+    ]
+   },
+   {
+    "id": "arabic-numerals/liber-abaci",
+    "title": "Fibonacci's book",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Fibonacci's 1202 book Liber Abaci helped popularize Arabic numerals in Europe by showing how place value made arithmetic easier.",
+    "detail": "He had learned the system in Béjaïa, a trading city in what is now Algeria.",
+    "source": "https://en.wikipedia.org/wiki/Arabic_numerals",
+    "cards": [
+     {
+      "front": "Which Italian mathematician promoted Arabic numerals in his 1202 book on calculation?",
+      "back": "Fibonacci"
+     },
+     {
+      "front": "Why was the place-value system promoted in Liber Abaci useful to merchants?",
+      "back": "It made calculations easier"
+     }
+    ]
+   },
+   {
+    "id": "arabic-numerals/printing-press",
+    "title": "Spread through print",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The printing press helped make Arabic numerals widely known across Europe in the 1400s.",
+    "detail": "By around 1800, Arabic numerals had largely replaced Roman numerals and counting boards in European accounting.",
+    "source": "https://en.wikipedia.org/wiki/Arabic_numerals",
+    "cards": [
+     {
+      "front": "What 15th-century invention helped spread Arabic numerals beyond Italy?",
+      "back": "The printing press"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ritual",
+  "facts": [
+   {
+    "id": "ritual/rites-of-passage",
+    "title": "Rites of passage",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A rite of passage marks a change in a person's social status, such as graduating or getting married.",
+    "detail": "Anthropologist Arnold van Gennep described three stages, from leaving an old role through a transition to taking on a new one.",
+    "source": "https://en.wikipedia.org/wiki/Ritual",
+    "cards": [
+     {
+      "front": "What kind of rite marks a student's transition to being a graduate?",
+      "back": "A rite of passage"
+     },
+     {
+      "front": "Why can a wedding count as a rite of passage?",
+      "back": "It marks the transition to married life"
+     }
+    ]
+   },
+   {
+    "id": "ritual/water-rites",
+    "title": "Water rites",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Water can symbolize purification in religious rituals such as immersion in a Jewish mikveh or wudu, the Muslim practice of washing before prayer.",
+    "detail": "Shinto has a purification practice called misogi, which can involve bathing in a sacred waterfall.",
+    "source": "https://en.wikipedia.org/wiki/Ritual",
+    "cards": [
+     {
+      "front": "What does immersion in a mikveh traditionally symbolize in Judaism?",
+      "back": "Purification"
+     },
+     {
+      "front": "What is the Muslim practice of washing before prayer called?",
+      "back": "Wudu"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Secularism",
+  "facts": [
+   {
+    "id": "secularism/government-and-religion",
+    "title": "Church and state",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Political secularism seeks to keep government separate from religious authority and can coexist with personal religious belief.",
+    "detail": "The American tradition of secularism emphasizes freedom of belief and avoiding an official religion.",
+    "source": "https://en.wikipedia.org/wiki/Secularism",
+    "cards": [
+     {
+      "front": "What principle is often described as the separation of church and state?",
+      "back": "Political secularism"
+     }
+    ]
+   },
+   {
+    "id": "secularism/laicite",
+    "title": "French laïcité",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "France put its model of church–state separation, known as laïcité, into law in 1905.",
+    "detail": "Turkey later adapted the French model under Mustafa Kemal Atatürk.",
+    "source": "https://en.wikipedia.org/wiki/Secularism",
+    "cards": [
+     {
+      "front": "What is the French name for the model of church–state separation established by a 1905 law?",
+      "back": "Laïcité"
+     },
+     {
+      "front": "In what year did France enshrine laïcité in law?",
+      "back": "1905"
+     }
+    ]
+   },
+   {
+    "id": "secularism/secularization",
+    "title": "Secularization",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Secularization is a social shift in which religion loses influence, while political secularism is a principle for organizing government.",
+    "detail": "Religious belief and practice declined in many historically Christian countries during the 20th century.",
+    "source": "https://en.wikipedia.org/wiki/Secularism",
+    "cards": [
+     {
+      "front": "What term describes a long-term decline in religion's role in society?",
+      "back": "Secularization"
+     }
+    ]
+   },
+   {
+    "id": "secularism/providence",
+    "title": "Religious freedom in Providence",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Roger Williams founded Providence Plantations in 1636 as a settlement with freedom of religion.",
+    "detail": "The settlement was in what is now Rhode Island.",
+    "source": "https://en.wikipedia.org/wiki/Secularism",
+    "cards": [
+     {
+      "front": "Who founded Providence Plantations as a settlement with religious freedom?",
+      "back": "Roger Williams"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cloud",
+  "facts": [
+   {
+    "id": "cloud/droplets-and-ice",
+    "title": "Droplets and ice",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Earth's visible clouds consist mainly of tiny water droplets or ice crystals that can form when moist air cools to its dew point.",
+    "detail": "Air can also become saturated when it takes in more water vapor from its surroundings.",
+    "source": "https://en.wikipedia.org/wiki/Cloud",
+    "cards": [
+     {
+      "front": "What forms the visible part of most clouds on Earth?",
+      "back": "Water droplets or ice crystals"
+     },
+     {
+      "front": "What is the temperature called at which moist air becomes saturated as it cools?",
+      "back": "The dew point"
+     }
+    ]
+   },
+   {
+    "id": "cloud/cumulonimbus",
+    "title": "Thunderstorm clouds",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cumulonimbus clouds grow into tall towers and can produce thunderstorms.",
+    "detail": "Strong upward air currents can spread the top into an anvil shape.",
+    "source": "https://en.wikipedia.org/wiki/Cloud",
+    "cards": [
+     {
+      "front": "What cloud type forms the tall towers associated with thunderstorms?",
+      "back": "Cumulonimbus"
+     }
+    ]
+   },
+   {
+    "id": "cloud/cirrus",
+    "title": "High wisps",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cirrus clouds are high, wispy clouds made of ice crystals.",
+    "detail": "They often form along a jet stream or ahead of a weather front.",
+    "source": "https://en.wikipedia.org/wiki/Cloud",
+    "cards": [
+     {
+      "front": "What cloud type looks like delicate white threads high in the sky?",
+      "back": "Cirrus"
+     },
+     {
+      "front": "What are the wispy strands of cirrus clouds made of?",
+      "back": "Ice crystals"
+     }
+    ]
+   },
+   {
+    "id": "cloud/warming-and-cooling",
+    "title": "Heating and cooling",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Clouds can cool Earth by reflecting incoming sunlight and warm it by trapping heat radiated from the surface.",
+    "detail": "The balance depends partly on how high and thick the clouds are.",
+    "source": "https://en.wikipedia.org/wiki/Cloud",
+    "cards": [
+     {
+      "front": "How can a cloud reduce daytime heating at Earth's surface?",
+      "back": "By reflecting incoming sunlight"
+     },
+     {
+      "front": "How can clouds slow cooling when there is no sunlight?",
+      "back": "By trapping heat radiated from the surface"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Earth science",
+  "facts": [
+   {
+    "id": "earth-science/plate-boundaries",
+    "title": "Plate boundaries",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Tectonic plates spread apart and create new crust at divergent boundaries, move toward each other at convergent boundaries, and slide past each other at transform boundaries.",
+    "detail": "Sliding at a transform boundary neither creates nor destroys crust.",
+    "source": "https://en.wikipedia.org/wiki/Earth_science",
+    "cards": [
+     {
+      "front": "Which kind of plate boundary creates new ocean floor as plates pull apart?",
+      "back": "A divergent boundary"
+     },
+     {
+      "front": "What do plates do at a transform boundary?",
+      "back": "Slide past each other"
+     }
+    ]
+   },
+   {
+    "id": "earth-science/subduction",
+    "title": "Subduction",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Subduction carries oceanic crust back into Earth's mantle as one plate moves down beneath another.",
+    "detail": "Earthquakes often occur near convergent boundaries where subduction takes place.",
+    "source": "https://en.wikipedia.org/wiki/Earth_science",
+    "cards": [
+     {
+      "front": "What is the process called when one tectonic plate sinks beneath another?",
+      "back": "Subduction"
+     },
+     {
+      "front": "What layer of Earth receives oceanic crust as it descends at a subduction zone?",
+      "back": "The mantle"
+     }
+    ]
+   },
+   {
+    "id": "earth-science/earths-spheres",
+    "title": "Earth's interacting spheres",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Earth scientists often group the planet's surface systems into the atmosphere for air, hydrosphere for water, biosphere for life, and lithosphere for rock.",
+    "detail": "The cryosphere includes Earth's glaciers, snow, and other frozen water and can be treated as part of the hydrosphere.",
+    "source": "https://en.wikipedia.org/wiki/Earth_science",
+    "cards": [
+     {
+      "front": "Which of Earth's spheres encompasses living organisms?",
+      "back": "The biosphere"
+     },
+     {
+      "front": "Which of Earth's spheres includes rivers and oceans?",
+      "back": "The hydrosphere"
+     }
+    ]
+   },
+   {
+    "id": "earth-science/uniformitarianism",
+    "title": "Present processes explain the past",
+    "kind": "concept",
+    "importance": 3,
+    "statement": "Uniformitarianism is the idea that processes observable today can help explain geological features from the distant past.",
+    "detail": "Earth scientists can collect observations in the field and use them to test explanations of how the planet changed over time.",
+    "source": "https://en.wikipedia.org/wiki/Earth_science",
+    "cards": [
+     {
+      "front": "What principle lets geologists use processes they can observe today to explain ancient rock features?",
+      "back": "Uniformitarianism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Colonialism",
+  "facts": [
+   {
+    "id": "colonialism/settlement-and-extraction",
+    "title": "Settlement and extraction",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Colonial rule took different forms, with settler colonialism organized around permanent settlement and exploitation colonialism focused on extracting resources or labor for the ruling power.",
+    "detail": "Australia is an example of large-scale settlement, while many European colonies in Africa and Asia were organized mainly for extraction.",
+    "source": "https://en.wikipedia.org/wiki/Colonialism",
+    "cards": [
+     {
+      "front": "What kind of colonialism centers on people moving from abroad to establish permanent communities?",
+      "back": "Settler colonialism"
+     },
+     {
+      "front": "In an exploitation colony, who is meant to benefit from the extraction of resources and labor?",
+      "back": "The ruling power"
+     }
+    ]
+   },
+   {
+    "id": "colonialism/postwar-independence",
+    "title": "Postwar independence",
+    "kind": "date",
+    "importance": 1,
+    "statement": "A major wave of decolonization followed World War II, with many colonies becoming independent between 1945 and 1975.",
+    "detail": "The process had earlier waves, including the Spanish American wars of independence in the early 1800s.",
+    "source": "https://en.wikipedia.org/wiki/Colonialism",
+    "cards": [
+     {
+      "front": "What happened to many of the world's colonies between 1945 and 1975?",
+      "back": "They gained independence"
+     }
+    ]
+   },
+   {
+    "id": "colonialism/japanese-empire",
+    "title": "Japanese expansion",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Japan took control of Taiwan after defeating China in the First Sino-Japanese War.",
+    "detail": "Japan's colonial policy sought access to resources in Asia to support industrial development at home.",
+    "source": "https://en.wikipedia.org/wiki/Colonialism",
+    "cards": [
+     {
+      "front": "What island also called Formosa came under Japanese rule after the First Sino-Japanese War?",
+      "back": "Taiwan"
+     }
+    ]
+   },
+   {
+    "id": "colonialism/league-mandates",
+    "title": "League mandates",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "After World War I, the victorious Allies took over former German colonies and much of the former Ottoman Empire as League of Nations mandates.",
+    "detail": "The mandates were sorted into three classes based on how soon their populations were considered ready for independence.",
+    "source": "https://en.wikipedia.org/wiki/Colonialism",
+    "cards": [
+     {
+      "front": "What were the territories called that the League of Nations placed under Allied administration after World War I?",
+      "back": "Mandates"
+     },
+     {
+      "front": "Which two defeated empires lost territories that became League of Nations mandates?",
+      "back": "The German and Ottoman empires"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Compass",
+  "facts": [
+   {
+    "id": "compass/magnetic-needle",
+    "title": "Magnetic needle",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The needle of a magnetic compass aligns with Earth's magnetic field and points toward local magnetic north.",
+    "detail": "A low-friction pivot lets the needle turn freely.",
+    "source": "https://en.wikipedia.org/wiki/Compass",
+    "cards": [
+     {
+      "front": "Which kind of north does an uncorrected magnetic compass indicate?",
+      "back": "Magnetic north"
+     },
+     {
+      "front": "What makes a freely pivoting compass needle turn after you rotate the compass case?",
+      "back": "Earth's magnetic field"
+     }
+    ]
+   },
+   {
+    "id": "compass/declination",
+    "title": "Magnetic declination",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Magnetic declination is the angle between magnetic north and true north at a given location.",
+    "detail": "True north points toward the geographic North Pole. Declination can vary by location and change as the magnetic poles shift.",
+    "source": "https://en.wikipedia.org/wiki/Compass",
+    "cards": [
+     {
+      "front": "What angle must a map reader account for when converting a magnetic compass reading to a true direction?",
+      "back": "Magnetic declination"
+     }
+    ]
+   },
+   {
+    "id": "compass/song-dynasty",
+    "title": "Early navigation in China",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first known compasses for navigation appeared in China during the Song dynasty in the 11th century.",
+    "detail": "One military text describes a floating iron fish that pointed south and could help travelers orient themselves at night.",
+    "source": "https://en.wikipedia.org/wiki/Compass",
+    "cards": [
+     {
+      "front": "Under which Chinese dynasty did the first known navigational compasses appear?",
+      "back": "The Song dynasty"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Navigation",
+  "facts": [
+   {
+    "id": "navigation/latitude-and-longitude",
+    "title": "Latitude and longitude",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Latitude measures position north or south of the equator, while longitude measures it east or west of the prime meridian.",
+    "detail": "The poles lie at 90 degrees north and south, and the prime meridian passes through Greenwich.",
+    "source": "https://en.wikipedia.org/wiki/Navigation",
+    "cards": [
+     {
+      "front": "What coordinate tells you how far north or south of the equator you are in degrees?",
+      "back": "Latitude"
+     },
+     {
+      "front": "What line marks zero degrees longitude?",
+      "back": "The prime meridian"
+     }
+    ]
+   },
+   {
+    "id": "navigation/satellite-signals",
+    "title": "Satellite positioning",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A GPS receiver uses precisely timed radio signals from satellites to determine its latitude, longitude, and altitude.",
+    "detail": "Other global satellite navigation systems include Europe's Galileo and China's BeiDou.",
+    "source": "https://en.wikipedia.org/wiki/Navigation",
+    "cards": [
+     {
+      "front": "What does a GPS receiver pick up to work out its position?",
+      "back": "Timed radio signals from satellites"
+     }
+    ]
+   },
+   {
+    "id": "navigation/sextant",
+    "title": "Celestial observations",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A sextant measures a celestial object's angle above the horizon, which can give approximate latitude when the object is Polaris.",
+    "detail": "Celestial navigation remains a backup for electronic positioning on the open ocean.",
+    "source": "https://en.wikipedia.org/wiki/Navigation",
+    "cards": [
+     {
+      "front": "What instrument did mariners use to measure a star's angle above the horizon?",
+      "back": "A sextant"
+     },
+     {
+      "front": "What coordinate can a Northern Hemisphere navigator estimate from Polaris's angle above the horizon?",
+      "back": "Latitude"
+     }
+    ]
+   },
+   {
+    "id": "navigation/position-fix",
+    "title": "Position fix",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A position fix can be found by plotting where two or more lines of position intersect on a chart.",
+    "detail": "A line of position can come from the bearing to a known landmark or the radar range to a charted object.",
+    "source": "https://en.wikipedia.org/wiki/Navigation",
+    "cards": [
+     {
+      "front": "What does the intersection of two lines of position give a navigator?",
+      "back": "A position fix"
+     },
+     {
+      "front": "Why does a single bearing to a lighthouse usually leave a ship's location uncertain?",
+      "back": "The ship could be anywhere along that line"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ageing",
+  "facts": [
+   {
+    "id": "ageing/reaction-and-knowledge",
+    "title": "Reaction and knowledge",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Reaction time tends to slow with age, while general knowledge such as vocabulary often holds steady or grows well into adulthood.",
+    "detail": "Psychologists call memory for facts and word meanings semantic memory.",
+    "source": "https://en.wikipedia.org/wiki/Ageing",
+    "cards": [
+     {
+      "front": "What tends to happen to reaction time as adults age?",
+      "back": "It gets slower"
+     },
+     {
+      "front": "How does adults' knowledge of word meanings typically change as they get older?",
+      "back": "It often stays steady or grows"
+     }
+    ]
+   },
+   {
+    "id": "ageing/photoaging",
+    "title": "Sun exposure and wrinkles",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Long-term sun exposure contributes to skin aging and is a major cause of wrinkles.",
+    "detail": "The effect is called photoaging and is particularly noticeable in exposed areas such as the face.",
+    "source": "https://en.wikipedia.org/wiki/Ageing",
+    "cards": [
+     {
+      "front": "What environmental exposure is a major cause of skin wrinkling over time?",
+      "back": "Sun exposure"
+     }
+    ]
+   },
+   {
+    "id": "ageing/sarcopenia",
+    "title": "Loss of muscle",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Sarcopenia is the age-related loss of muscle mass and strength.",
+    "detail": "Muscles also tend to respond less readily to exercise or injury in advanced age.",
+    "source": "https://en.wikipedia.org/wiki/Ageing",
+    "cards": [
+     {
+      "front": "What is the term for age-related loss of muscle mass and strength?",
+      "back": "Sarcopenia"
+     }
+    ]
+   },
+   {
+    "id": "ageing/cataracts",
+    "title": "Clouding of the lens",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cataracts occur when the lens of the eye turns cloudy, blurring vision, and are especially common in older adults.",
+    "detail": "Cataracts can be treated with surgery.",
+    "source": "https://en.wikipedia.org/wiki/Ageing",
+    "cards": [
+     {
+      "front": "What age-related eye condition blurs vision as the lens becomes cloudy?",
+      "back": "Cataracts"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Anesthesia",
+  "facts": [
+   {
+    "id": "anesthesia/general-anesthesia",
+    "title": "General anesthesia",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "General anesthesia uses injected or inhaled drugs to suppress activity in the central nervous system, temporarily causing unconsciousness and loss of sensation.",
+    "detail": "It can also keep a patient still and blunt the body's stress response during surgery.",
+    "source": "https://en.wikipedia.org/wiki/Anesthesia",
+    "cards": [
+     {
+      "front": "How does general anesthesia affect a patient's consciousness?",
+      "back": "It temporarily makes the patient unconscious"
+     },
+     {
+      "front": "What two routes can deliver general anesthetic drugs?",
+      "back": "Injection and inhalation"
+     }
+    ]
+   },
+   {
+    "id": "anesthesia/local-anesthesia",
+    "title": "Local numbing",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Local anesthesia blocks nerve signals from a small treated area, allowing the patient to remain awake.",
+    "detail": "A dentist numbing the area around a tooth is a familiar example.",
+    "source": "https://en.wikipedia.org/wiki/Anesthesia",
+    "cards": [
+     {
+      "front": "What kind of anesthesia lets a doctor numb just the skin around a cut before closing it?",
+      "back": "Local anesthesia"
+     },
+     {
+      "front": "What does a local anesthetic interrupt so that pain from the treated area isn't felt?",
+      "back": "Nerve signals"
+     }
+    ]
+   },
+   {
+    "id": "anesthesia/nerve-blocks",
+    "title": "Regional nerve blocks",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A regional nerve block can numb a larger area, such as a limb, by blocking signals in the nerves that serve it.",
+    "detail": "An epidural is a form of regional block that acts on nerves near the spinal cord.",
+    "source": "https://en.wikipedia.org/wiki/Anesthesia",
+    "cards": [
+     {
+      "front": "What technique can numb an entire arm by interrupting signals in the nerves that serve it?",
+      "back": "A regional nerve block"
+     }
+    ]
+   },
+   {
+    "id": "anesthesia/ether-demonstration",
+    "title": "Public ether demonstration",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1846, dentist William Morton gave a successful public demonstration of surgical anesthesia using ether at Massachusetts General Hospital.",
+    "detail": "With the patient unconscious, surgeon John Collins Warren removed a neck tumor.",
+    "source": "https://en.wikipedia.org/wiki/Anesthesia",
+    "cards": [
+     {
+      "front": "What substance did William Morton use in his landmark 1846 demonstration of surgical anesthesia?",
+      "back": "Ether"
+     },
+     {
+      "front": "At what Boston hospital did William Morton publicly demonstrate ether anesthesia in 1846?",
+      "back": "Massachusetts General Hospital"
+     }
+    ]
+   }
+  ]
+ }
+]
