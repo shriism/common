@@ -342,6 +342,10 @@
      {
       "front": "Which metal is used in some MRI contrast agents?",
       "back": "Gadolinium"
+     },
+     {
+      "front": "Why is a patient sometimes injected with a gadolinium compound before an MRI?",
+      "back": "To add contrast to the images"
      }
     ]
    },

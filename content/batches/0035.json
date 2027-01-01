@@ -225,6 +225,10 @@
      {
       "front": "What is the term for the role 'third' plays in 'the third day of the month'?",
       "back": "Ordinal"
+     },
+     {
+      "front": "Does the number on a football jersey count, rank or just label the player?",
+      "back": "Just labels the player"
      }
     ]
    },

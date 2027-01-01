@@ -164,6 +164,10 @@
      {
       "front": "At a jump in a step graph, how do the left-hand and right-hand limits compare?",
       "back": "They are different"
+     },
+     {
+      "front": "A graph suddenly jumps from 0 to 1. Why does it have no limit at the jump?",
+      "back": "The two sides approach different heights"
      }
     ]
    },
@@ -199,6 +203,10 @@
      {
       "front": "Who helped lay the foundations of modern analysis by making calculus more rigorous in the early 1800s?",
       "back": "Augustin-Louis Cauchy"
+     },
+     {
+      "front": "In the 1800s, Cauchy and others gave which branch of math a firmer logical footing?",
+      "back": "Calculus"
      }
     ]
    },
