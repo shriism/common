@@ -1,0 +1,672 @@
+[
+ {
+  "topic": "Genocide",
+  "facts": [
+   {
+    "id": "genocide/lemkin",
+    "title": "Raphael Lemkin",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Polish Jewish lawyer Raphael Lemkin coined the term genocide during World War II.",
+    "detail": "His book Axis Rule in Occupied Europe appeared in 1944 as the Holocaust was becoming known outside Europe.",
+    "source": "https://en.wikipedia.org/wiki/Genocide",
+    "cards": [
+     {
+      "front": "Who coined the term genocide?",
+      "back": "Raphael Lemkin"
+     }
+    ]
+   },
+   {
+    "id": "genocide/convention",
+    "title": "Genocide Convention",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The UN General Assembly adopted the Genocide Convention in 1948.",
+    "detail": "The treaty entered into force in 1951 after 20 countries had ratified it.",
+    "source": "https://en.wikipedia.org/wiki/Genocide",
+    "cards": [
+     {
+      "front": "In what year did the UN General Assembly adopt the Genocide Convention?",
+      "back": "1948"
+     }
+    ]
+   },
+   {
+    "id": "genocide/intent",
+    "title": "Intent to destroy",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Under the Genocide Convention, an act counts as genocide only if it is committed with intent to destroy all or part of a national, ethnic, racial, or religious group.",
+    "detail": "The treaty also covers forcible transfers of children between groups when carried out with that intent.",
+    "source": "https://en.wikipedia.org/wiki/Genocide",
+    "cards": [
+     {
+      "front": "What intent must prosecutors prove under the Genocide Convention?",
+      "back": "Intent to destroy a protected group in whole or in part"
+     },
+     {
+      "front": "Which four kinds of groups are protected by the UN Genocide Convention?",
+      "back": "National, ethnic, racial, and religious groups"
+     }
+    ]
+   },
+   {
+    "id": "genocide/un-tribunals",
+    "title": "UN criminal tribunals",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "After the genocides in Rwanda and Bosnia in the 1990s, the United Nations set up tribunals to try individuals for genocide.",
+    "detail": "The tribunals also heard cases involving other international crimes.",
+    "source": "https://en.wikipedia.org/wiki/Genocide",
+    "cards": [
+     {
+      "front": "Which two genocides of the 1990s led the UN to set up criminal tribunals?",
+      "back": "The Rwandan and Bosnian genocides"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Peace",
+  "facts": [
+   {
+    "id": "peace/league-covenant",
+    "title": "League of Nations covenant",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The 1919 Treaty of Versailles included the covenant establishing the League of Nations.",
+    "detail": "The League was based in Geneva, and U.S. President Woodrow Wilson was among its advocates.",
+    "source": "https://en.wikipedia.org/wiki/Peace",
+    "cards": [
+     {
+      "front": "Which 1919 treaty included the covenant of the League of Nations?",
+      "back": "Treaty of Versailles"
+     },
+     {
+      "front": "Which international organization did the covenant in the Treaty of Versailles establish?",
+      "back": "League of Nations"
+     }
+    ]
+   },
+   {
+    "id": "peace/un-peacekeepers",
+    "title": "Blue Helmets",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "UN peacekeeping troops, known as the Blue Helmets, are supplied voluntarily by member countries.",
+    "detail": "The Security Council authorizes peacekeeping missions, which can help keep fighting from restarting after it has paused.",
+    "source": "https://en.wikipedia.org/wiki/Peace",
+    "cards": [
+     {
+      "front": "Who provides troops for UN peacekeeping missions?",
+      "back": "UN member countries"
+     },
+     {
+      "front": "Who are the Blue Helmets in international conflicts?",
+      "back": "UN peacekeepers"
+     }
+    ]
+   },
+   {
+    "id": "peace/nobel-committee",
+    "title": "Nobel Peace Prize",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The five-member Norwegian Nobel Committee selects the Nobel Peace Prize laureates.",
+    "detail": "Norway's parliament chooses the committee members. The prize was first awarded in 1901.",
+    "source": "https://en.wikipedia.org/wiki/Peace",
+    "cards": [
+     {
+      "front": "Which committee selects the Nobel Peace Prize laureates?",
+      "back": "Norwegian Nobel Committee"
+     },
+     {
+      "front": "How many people sit on the committee that awards the Nobel Peace Prize?",
+      "back": "Five"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Terrorism",
+  "facts": [
+   {
+    "id": "terrorism/september-11",
+    "title": "September 11 attacks",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The September 11 attacks struck the World Trade Center and the Pentagon in 2001.",
+    "detail": "The U.S. government responded by declaring a war on terror that led to military operations abroad.",
+    "source": "https://en.wikipedia.org/wiki/Terrorism",
+    "cards": [
+     {
+      "front": "In what year did the September 11 attacks take place?",
+      "back": "2001"
+     },
+     {
+      "front": "Besides the World Trade Center, what building was struck in the September 11 attacks?",
+      "back": "The Pentagon"
+     }
+    ]
+   },
+   {
+    "id": "terrorism/international-definition",
+    "title": "International legal definition",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Countries have adopted treaties covering specific acts associated with terrorism without reaching agreement on one binding international definition of terrorism.",
+    "detail": "Definitions can vary among agencies within a single government as well as across countries.",
+    "source": "https://en.wikipedia.org/wiki/Terrorism",
+    "cards": [
+     {
+      "front": "Why is there no single international treaty against all terrorism?",
+      "back": "Countries can’t agree on a definition"
+     },
+     {
+      "front": "International treaties have no single definition of terrorism. What do they cover instead?",
+      "back": "Specific acts"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Library",
+  "facts": [
+   {
+    "id": "library/legal-deposit",
+    "title": "Legal deposit",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Under legal deposit, publishers must give a designated library a copy of each publication.",
+    "detail": "This helps national libraries preserve a country's published output. National libraries often hold rare works and usually keep their collections on site.",
+    "source": "https://en.wikipedia.org/wiki/Library",
+    "cards": [
+     {
+      "front": "What is the rule called when publishers must send a copy of every publication to a designated library?",
+      "back": "Legal deposit"
+     },
+     {
+      "front": "What must a publisher do for a new book under a legal deposit rule?",
+      "back": "Deposit a copy with the designated library."
+     }
+    ]
+   },
+   {
+    "id": "library/book-stacks",
+    "title": "Book stacks",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The library stack system arose in the 1800s to store growing book collections in a space apart from the reading room.",
+    "detail": "Some libraries eventually put shelves on tracks so they could fit more books into less space.",
+    "source": "https://en.wikipedia.org/wiki/Library",
+    "cards": [
+     {
+      "front": "In a library with separate stacks and reading rooms, what are the stacks used for?",
+      "back": "Storing the collection"
+     },
+     {
+      "front": "In what century did libraries begin storing collections in stacks separate from reading rooms?",
+      "back": "The 1800s"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "School",
+  "facts": [
+   {
+    "id": "school/public-school",
+    "title": "British public schools",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In Britain, some selective fee-paying private schools are called public schools, while in North America the term refers to publicly funded schools.",
+    "detail": "Publicly funded schools in Britain are generally called state schools or maintained schools.",
+    "source": "https://en.wikipedia.org/wiki/School",
+    "cards": [
+     {
+      "front": "In British usage, what kind of institution is traditionally called a public school?",
+      "back": "A selective, fee-paying private school"
+     },
+     {
+      "front": "How are public schools funded in North America?",
+      "back": "Through public funds"
+     }
+    ]
+   },
+   {
+    "id": "school/charter-schools",
+    "title": "Charter schools",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "U.S. charter schools are publicly funded elementary or secondary schools with exemptions from some rules governing traditional public schools.",
+    "detail": "Public magnet schools offer another option and may teach specialized programs unavailable in typical schools.",
+    "source": "https://en.wikipedia.org/wiki/School",
+    "cards": [
+     {
+      "front": "What kind of U.S. public school operates under exemptions from some rules for traditional schools?",
+      "back": "A charter school"
+     },
+     {
+      "front": "Where does a U.S. charter school get its funding?",
+      "back": "Public funds"
+     }
+    ]
+   },
+   {
+    "id": "school/one-room",
+    "title": "One-room schoolhouses",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In early U.S. one-room schools, a single teacher often taught children from several grades together.",
+    "detail": "From the 1920s, many one-room schools were consolidated into larger schools, with buses increasingly used to get students there.",
+    "source": "https://en.wikipedia.org/wiki/School",
+    "cards": [
+     {
+      "front": "How were grade levels grouped in a typical U.S. one-room schoolhouse?",
+      "back": "Several grades shared one classroom."
+     },
+     {
+      "front": "How many teachers typically taught the grades in a U.S. one-room schoolhouse?",
+      "back": "One"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "University",
+  "facts": [
+   {
+    "id": "university/johns-hopkins",
+    "title": "Johns Hopkins",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Johns Hopkins University was the first U.S. university to adopt the German research university model.",
+    "detail": "When Johns Hopkins was founded in 1876, nearly all its faculty members had studied in Germany.",
+    "source": "https://en.wikipedia.org/wiki/University",
+    "cards": [
+     {
+      "front": "Which U.S. university pioneered the German research university model in America?",
+      "back": "Johns Hopkins University"
+     },
+     {
+      "front": "Which country's research university model did Johns Hopkins bring to the United States?",
+      "back": "Germany's"
+     }
+    ]
+   },
+   {
+    "id": "university/al-qarawiyyin",
+    "title": "Al-Qarawiyyin",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Al-Qarawiyyin began as a mosque founded by Fatima al-Fihri in 859 and was reorganized as a university in 1963.",
+    "detail": "Because the institution changed over time, scholars differ on whether to call it a university before the modern reorganization.",
+    "source": "https://en.wikipedia.org/wiki/University",
+    "cards": [
+     {
+      "front": "Who founded al-Qarawiyyin as a mosque in 859?",
+      "back": "Fatima al-Fihri"
+     },
+     {
+      "front": "What kind of institution was al-Qarawiyyin when Fatima al-Fihri founded it?",
+      "back": "A mosque"
+     }
+    ]
+   },
+   {
+    "id": "university/bologna-charter",
+    "title": "Bologna's scholarly charter",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In the 1100s, the University of Bologna adopted the Constitutio Habita, a charter guaranteeing scholars unhindered passage for study.",
+    "detail": "The charter has been cited as an early expression of academic freedom.",
+    "source": "https://en.wikipedia.org/wiki/University",
+    "cards": [
+     {
+      "front": "Which Italian university adopted the Constitutio Habita in the 1100s?",
+      "back": "University of Bologna"
+     },
+     {
+      "front": "What did the Constitutio Habita guarantee traveling scholars?",
+      "back": "Unhindered passage for study"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Grammar",
+  "facts": [
+   {
+    "id": "grammar/descriptive-and-prescriptive",
+    "title": "Descriptive and prescriptive rules",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Descriptive grammar records how people use a language, while prescriptive grammar sets rules for how people should use it.",
+    "detail": "A linguist may document who says “I didn't do nothing” and when they say it. A school rule may tell students to use “I didn't do anything.”",
+    "source": "https://en.wikipedia.org/wiki/Grammar",
+    "cards": [
+     {
+      "front": "A linguist records when English speakers use double negatives. Which approach to grammar is this?",
+      "back": "Descriptive grammar"
+     },
+     {
+      "front": "What does a prescriptive rule about double negatives aim to do?",
+      "back": "Tell speakers or writers what form to use."
+     }
+    ]
+   },
+   {
+    "id": "grammar/nebrija",
+    "title": "Nebrija's Spanish grammar",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Antonio de Nebrija published the first Spanish grammar in 1492.",
+    "detail": "He had already published a work on Latin in 1486, when scholars were beginning to give more attention to grammars of everyday languages.",
+    "source": "https://en.wikipedia.org/wiki/Grammar",
+    "cards": [
+     {
+      "front": "Who published the first Spanish grammar in 1492?",
+      "back": "Antonio de Nebrija"
+     },
+     {
+      "front": "In what year did Antonio de Nebrija publish his grammar of Spanish?",
+      "back": "1492"
+     }
+    ]
+   },
+   {
+    "id": "grammar/florentine-standard",
+    "title": "Florentine standard",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Standard Italian is based on the speech of Florence because of the city's influence on early Italian literature.",
+    "detail": "Other standard varieties can also take their speech patterns from outside the capital. Standard Spanish draws on educated speakers from northern regions including Castile and León.",
+    "source": "https://en.wikipedia.org/wiki/Grammar",
+    "cards": [
+     {
+      "front": "Which city's speech is the basis of standard Italian?",
+      "back": "Florence"
+     },
+     {
+      "front": "Why did the speech of Florence become the basis of standard Italian?",
+      "back": "Its role in early Italian literature"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Linguistics",
+  "facts": [
+   {
+    "id": "linguistics/william-jones",
+    "title": "William Jones",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "William Jones helped launch comparative linguistics in the 1700s by using the comparative method.",
+    "detail": "Early comparative linguists grouped related languages into families and reconstructed features of their common ancestors.",
+    "source": "https://en.wikipedia.org/wiki/Linguistics",
+    "cards": [
+     {
+      "front": "Which 18th-century scholar helped launch comparative linguistics by applying the comparative method?",
+      "back": "William Jones"
+     }
+    ]
+   },
+   {
+    "id": "linguistics/franz-boas",
+    "title": "Franz Boas",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In the early 1900s, Franz Boas helped make the documentation of Indigenous languages a central part of American linguistics.",
+    "detail": "Concern that languages were disappearing helped motivate the work, which brought together the study of language and culture.",
+    "source": "https://en.wikipedia.org/wiki/Linguistics",
+    "cards": [
+     {
+      "front": "Who helped make Indigenous language documentation central to American linguistics in the early 1900s?",
+      "back": "Franz Boas"
+     }
+    ]
+   },
+   {
+    "id": "linguistics/forensic",
+    "title": "Language as evidence",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Forensic linguists analyze features such as writing style and vocabulary to provide evidence in legal cases.",
+    "detail": "A forensic linguist may be called on in a criminal case.",
+    "source": "https://en.wikipedia.org/wiki/Linguistics",
+    "cards": [
+     {
+      "front": "What field uses patterns in the wording of a document as evidence in a criminal case?",
+      "back": "Forensic linguistics"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Literacy",
+  "facts": [
+   {
+    "id": "literacy/phonics",
+    "title": "Phonics",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Phonics teaches readers to work out written words from letter sounds, which beginners blend together in a method called synthetic phonics.",
+    "detail": "Embedded phonics teaches these sound patterns in the course of reading whole texts.",
+    "source": "https://en.wikipedia.org/wiki/Literacy",
+    "cards": [
+     {
+      "front": "What reading method teaches beginners to connect letters with sounds?",
+      "back": "Phonics"
+     },
+     {
+      "front": "In synthetic phonics, how does a beginner read an unfamiliar word?",
+      "back": "Sound out the parts and blend them."
+     }
+    ]
+   },
+   {
+    "id": "literacy/freire",
+    "title": "Paulo Freire",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Brazilian educator Paulo Freire was arrested and exiled in 1964 for teaching rural workers to read.",
+    "detail": "Later efforts to expand literacy in Brazil included the Axé project in Salvador, which worked with young people through music and dance.",
+    "source": "https://en.wikipedia.org/wiki/Literacy",
+    "cards": [
+     {
+      "front": "Which Brazilian educator was arrested and exiled in 1964 for teaching rural workers to read?",
+      "back": "Paulo Freire"
+     },
+     {
+      "front": "What skill was Paulo Freire teaching rural workers before his arrest and exile in 1964?",
+      "back": "Reading"
+     }
+    ]
+   },
+   {
+    "id": "literacy/welsh-schools",
+    "title": "Welsh circulating schools",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1731, Griffith Jones started a system of circulating schools that taught people in Wales to read in Welsh.",
+    "detail": "The schools also taught English, opening up more educational resources to Welsh speakers.",
+    "source": "https://en.wikipedia.org/wiki/Literacy",
+    "cards": [
+     {
+      "front": "Who started Welsh-language circulating schools in 1731?",
+      "back": "Griffith Jones"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Personal name",
+  "facts": [
+   {
+    "id": "personal-name/family-name-first",
+    "title": "Family name first",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In traditional Chinese and Korean name order, the family name comes first, as in Xi Jinping and Moon Jae-in.",
+    "detail": "Western publications generally keep that order when writing Chinese and Korean names.",
+    "source": "https://en.wikipedia.org/wiki/Personal_name",
+    "cards": [
+     {
+      "front": "Which part of Xi Jinping's name is his family name?",
+      "back": "Xi"
+     },
+     {
+      "front": "Which part of Moon Jae-in's name is his given name?",
+      "back": "Jae-in"
+     }
+    ]
+   },
+   {
+    "id": "personal-name/spanish-surnames",
+    "title": "Two surnames in Spain",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Spain, people traditionally use two surnames, one from each parent.",
+    "detail": "Some people go by the second surname when the first is common. Former prime minister José Luis Rodríguez Zapatero is often called Zapatero.",
+    "source": "https://en.wikipedia.org/wiki/Personal_name",
+    "cards": [
+     {
+      "front": "In Spain's traditional two-surname system, where do the two surnames come from?",
+      "back": "One from each parent"
+     },
+     {
+      "front": "How many surnames does a Spanish name traditionally carry?",
+      "back": "Two"
+     }
+    ]
+   },
+   {
+    "id": "personal-name/russian-patronymics",
+    "title": "Russian patronymics",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A Russian patronymic is formed from the father's given name, as in Ivanovich for a son of Ivan and Ivanovna for a daughter.",
+    "detail": "In the formal Russian ordering, the family name can come before the given name and patronymic.",
+    "source": "https://en.wikipedia.org/wiki/Personal_name",
+    "cards": [
+     {
+      "front": "What is the Russian patronymic Ivanovich based on?",
+      "back": "The father's given name, Ivan"
+     },
+     {
+      "front": "What patronymic would a Russian daughter of Ivan traditionally have?",
+      "back": "Ivanovna"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Speech",
+  "facts": [
+   {
+    "id": "speech/past-tense-errors",
+    "title": "Past-tense errors",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Children learning English sometimes apply the regular past-tense ending “-ed” to irregular verbs, saying “singed” when they mean “sang.”",
+    "detail": "Speech researchers use errors like this to study how children pick up language patterns.",
+    "source": "https://en.wikipedia.org/wiki/Speech",
+    "cards": [
+     {
+      "front": "Why might a child say “Yesterday I singed a song”?",
+      "back": "They applied the regular past-tense rule to “sing.”"
+     }
+    ]
+   },
+   {
+    "id": "speech/babbling-and-first-words",
+    "title": "Babbling and first words",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Most babies begin babbling at about four to six months and say their first words within their first year.",
+    "detail": "Children typically put two or three words together before age three.",
+    "source": "https://en.wikipedia.org/wiki/Speech",
+    "cards": [
+     {
+      "front": "At about what age do most babies start babbling?",
+      "back": "Four to six months"
+     },
+     {
+      "front": "During which year of life do most babies say their first words?",
+      "back": "Their first year"
+     }
+    ]
+   },
+   {
+    "id": "speech/categorical-perception",
+    "title": "Speech sound categories",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Listeners are usually more sensitive to changes that cross a speech sound boundary than to equal changes within a single sound category.",
+    "detail": "Experiments with Hebrew speakers use the boundary between the sounds made by b and p to illustrate the effect.",
+    "source": "https://en.wikipedia.org/wiki/Speech",
+    "cards": [
+     {
+      "front": "When is a small sound change easier to hear, according to research on speech categories?",
+      "back": "When it crosses a boundary such as b to p"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Word",
+  "facts": [
+   {
+    "id": "word/lexeme",
+    "title": "One word, many forms",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A lexeme groups the grammatical forms of one vocabulary item, such as “teapot” and “teapots” or “love,” “loves,” “loving,” and “loved.”",
+    "detail": "In the same way, Turkish groups ev (“house”) and its plural evler under one lexeme.",
+    "source": "https://en.wikipedia.org/wiki/Word",
+    "cards": [
+     {
+      "front": "What linguistic unit includes the forms “teapot” and “teapots” together?",
+      "back": "A lexeme"
+     },
+     {
+      "front": "How many lexemes are represented by “love,” “loves,” “loving,” and “loved”?",
+      "back": "One"
+     }
+    ]
+   },
+   {
+    "id": "word/japanese-articles",
+    "title": "Articles in Japanese",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Japanese relies on context for the distinction conveyed by articles such as “a” and “the” in English.",
+    "detail": "Japanese does have particles that can mark a noun phrase's role in a sentence.",
+    "source": "https://en.wikipedia.org/wiki/Word",
+    "cards": [
+     {
+      "front": "Which English word class, exemplified by “a” and “the,” has no equivalent class in Japanese?",
+      "back": "Articles"
+     },
+     {
+      "front": "How can Japanese convey whether a noun refers to something specific or already identifiable?",
+      "back": "Through context"
+     }
+    ]
+   }
+  ]
+ }
+]
