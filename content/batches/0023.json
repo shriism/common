@@ -854,8 +854,27 @@
     "source": "https://en.wikipedia.org/wiki/Country",
     "cards": [
      {
-      "front": "Which country has a region called Macedonia that was at the center of a dispute over North Macedonia's name?",
+      "front": "Which neighbor objected for years to North Macedonia’s name?",
       "back": "Greece"
+     },
+     {
+      "front": "Which West African country used to be called Upper Volta?",
+      "back": "Burkina Faso"
+     }
+    ]
+   },
+   {
+    "id": "country/long-and-short-names",
+    "title": "Formal and everyday names",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Most countries have a formal long name that often describes the form of government and a short name for everyday use.",
+    "detail": "The long name can change when the government changes, even if the familiar name stays the same.",
+    "source": "https://en.wikipedia.org/wiki/Country",
+    "cards": [
+     {
+      "front": "France’s formal name is the French Republic. What does a formal name often tell you about a country?",
+      "back": "Its form of government"
      }
     ]
    }

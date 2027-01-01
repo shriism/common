@@ -412,6 +412,36 @@
       "back": "Chlorophyll"
      }
     ]
+   },
+   {
+    "id": "photosynthesis/calvin-cycle",
+    "title": "Calvin cycle",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The Calvin cycle uses carbon dioxide to build sugars, drawing on energy captured earlier in photosynthesis.",
+    "detail": "The cycle does not use light directly.",
+    "source": "https://en.wikipedia.org/wiki/Photosynthesis",
+    "cards": [
+     {
+      "front": "From what gas in the air do plants build their sugars?",
+      "back": "Carbon dioxide"
+     }
+    ]
+   },
+   {
+    "id": "photosynthesis/ingenhousz-light",
+    "title": "Ingenhousz’s experiment",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "In 1779, Jan Ingenhousz showed that photosynthesis requires light.",
+    "detail": "His finding showed that soil and water alone were insufficient.",
+    "source": "https://en.wikipedia.org/wiki/Photosynthesis",
+    "cards": [
+     {
+      "front": "In 1779, Jan Ingenhousz showed that plants need what besides soil and water?",
+      "back": "Light"
+     }
+    ]
    }
   ]
  },
@@ -624,6 +654,40 @@
       "back": "Edward Jenner"
      }
     ]
+   },
+   {
+    "id": "vaccine/herd-immunity",
+    "title": "Herd immunity",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Widespread vaccination can produce herd immunity by making outbreaks less likely to start or spread.",
+    "detail": "Widespread vaccination has sharply limited the spread of polio.",
+    "source": "https://en.wikipedia.org/wiki/Vaccine",
+    "cards": [
+     {
+      "front": "What is the community-wide protection from widespread vaccination called?",
+      "back": "Herd immunity"
+     },
+     {
+      "front": "If enough people are vaccinated, why are babies too young for the shot also safer?",
+      "back": "Outbreaks are less likely to start or spread"
+     }
+    ]
+   },
+   {
+    "id": "vaccine/therapeutic-vaccines",
+    "title": "Therapeutic vaccines",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A therapeutic vaccine is used against a disease someone already has, such as cancer.",
+    "detail": "Preventive vaccines are given to protect against future infections.",
+    "source": "https://en.wikipedia.org/wiki/Vaccine",
+    "cards": [
+     {
+      "front": "Most vaccines prevent disease. What does a therapeutic vaccine do?",
+      "back": "Treats a disease you already have"
+     }
+    ]
    }
   ]
  },
@@ -740,6 +804,40 @@
       "back": "3.14"
      }
     ]
+   },
+   {
+    "id": "pi/circle-and-sphere",
+    "title": "Area and volume",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Pi appears in the formulas for a circle’s area (πr²) and a sphere’s volume (4πr³/3).",
+    "detail": "It also appears in the formula for a sphere’s surface area, 4πr².",
+    "source": "https://en.wikipedia.org/wiki/Pi",
+    "cards": [
+     {
+      "front": "What is the area of a circle of radius r?",
+      "back": "πr²"
+     },
+     {
+      "front": "Which solid has the volume 4πr³/3?",
+      "back": "A sphere"
+     }
+    ]
+   },
+   {
+    "id": "pi/egyptian-approximation",
+    "title": "Rhind Papyrus",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "The Egyptian Rhind Papyrus uses a rule for circle area that amounts to taking pi as about 3.16.",
+    "detail": "The surviving papyrus was written around 1650 BCE and copied from an older document.",
+    "source": "https://en.wikipedia.org/wiki/Pi",
+    "cards": [
+     {
+      "front": "Which ancient people used a value of about 3.16 for pi around 1650 BCE?",
+      "back": "The Egyptians"
+     }
+    ]
    }
   ]
  },
@@ -845,6 +943,40 @@
       "back": "Life involves suffering; craving causes it; it can end; and the Noble Eightfold Path leads to its end."
      }
     ]
+   },
+   {
+    "id": "buddhism/middle-way",
+    "title": "Middle Way",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The Buddha described the Middle Way as a path between harsh self-denial and indulgence in sensory pleasures.",
+    "detail": "His teaching also used the idea of a middle course between eternalism and nihilism.",
+    "source": "https://en.wikipedia.org/wiki/Buddhism",
+    "cards": [
+     {
+      "front": "The Buddha’s Middle Way avoids two extremes. One is self-indulgence. What is the other?",
+      "back": "Harsh self-denial"
+     }
+    ]
+   },
+   {
+    "id": "buddhism/three-jewels",
+    "title": "Three Jewels",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Buddhists take refuge in the Three Jewels: the Buddha, the Dharma and the Sangha.",
+    "detail": "Dharma here means the Buddha’s teaching.",
+    "source": "https://en.wikipedia.org/wiki/Buddhism",
+    "cards": [
+     {
+      "front": "What are the Three Jewels Buddhists take refuge in?",
+      "back": "Buddha, Dharma and Sangha"
+     },
+     {
+      "front": "In Buddhism, what does the word Dharma mean?",
+      "back": "The Buddha’s teaching"
+     }
+    ]
    }
   ]
  },
@@ -890,6 +1022,40 @@
      {
       "front": "What's the difference between the internet and the Web?",
       "back": "The internet is the worldwide network of computers. The Web is a system of linked pages that runs on it, as email also does."
+     }
+    ]
+   },
+   {
+    "id": "internet/dns-lookup",
+    "title": "Name lookup",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The Domain Name System (DNS) translates domain names into IP addresses.",
+    "detail": "For example, it can look up an address for en.wikipedia.org.",
+    "source": "https://en.wikipedia.org/wiki/Internet",
+    "cards": [
+     {
+      "front": "When you type a web address, what does your computer look up to find the site?",
+      "back": "Its IP address"
+     },
+     {
+      "front": "Which system works like the internet’s phone book, turning site names into numbers?",
+      "back": "DNS, the Domain Name System"
+     }
+    ]
+   },
+   {
+    "id": "internet/packet-routing",
+    "title": "Packet routing",
+    "kind": "process",
+    "importance": 2,
+    "statement": "IP routers guide packets of data toward their destinations across the internet.",
+    "detail": "The packets can travel on networks that use different hardware and networking technologies.",
+    "source": "https://en.wikipedia.org/wiki/Internet",
+    "cards": [
+     {
+      "front": "Data crosses the internet in small chunks. What are they called?",
+      "back": "Packets"
      }
     ]
    }

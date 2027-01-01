@@ -354,6 +354,10 @@
      {
       "front": "What do port and sherry have in common?",
       "back": "A spirit is added to the wine"
+     },
+     {
+      "front": "Which distilled spirit is often added to wine to fortify it?",
+      "back": "Brandy"
      }
     ]
    },
@@ -373,6 +377,25 @@
      {
       "front": "Which kind of alcoholic drink was identified in 13,000-year-old wheat and barley residue near Haifa?",
       "back": "Beer"
+     }
+    ]
+   },
+   {
+    "id": "alcoholic-beverage/abv",
+    "title": "Alcohol by volume",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Alcohol by volume (ABV) expresses how much of a drink’s volume is alcohol.",
+    "detail": "A standard drink is another way to quantify alcohol intake, but its definition varies by country.",
+    "source": "https://en.wikipedia.org/wiki/Alcoholic_beverage",
+    "cards": [
+     {
+      "front": "What does ABV stand for on a bottle of beer or wine?",
+      "back": "Alcohol by volume"
+     },
+     {
+      "front": "A beer labeled 5% ABV is 5 percent what?",
+      "back": "Alcohol, by volume"
      }
     ]
    }
@@ -449,8 +472,12 @@
     "source": "https://en.wikipedia.org/wiki/Cereal",
     "cards": [
      {
-      "front": "What is the purpose of starting germination when grain is malted?",
-      "back": "To convert starches to sugars"
+      "front": "What happens to grain in malting, the first step in making beer?",
+      "back": "It is allowed to sprout, then dried"
+     },
+     {
+      "front": "Which malted grain is most commonly used to brew beer?",
+      "back": "Barley"
      }
     ]
    },
@@ -485,6 +512,21 @@
      {
       "front": "Which Ethiopian staple grain is commonly ground into flour for injera?",
       "back": "Teff"
+     }
+    ]
+   },
+   {
+    "id": "cereal/refined-grain",
+    "title": "What refining removes",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Refining a grain removes the bran and germ, leaving the starchy endosperm.",
+    "detail": "Whole grains supply vitamins, minerals and protein as well as carbohydrates.",
+    "source": "https://en.wikipedia.org/wiki/Cereal",
+    "cards": [
+     {
+      "front": "What does white flour lack that whole-grain flour has?",
+      "back": "The bran and germ"
      }
     ]
    }

@@ -442,6 +442,29 @@
      {
       "front": "Which Greek mythological figure ignored his elders and flew too close to the sun?",
       "back": "Icarus"
+     },
+     {
+      "front": "What warning does the myth of Icarus, who flew too close to the sun, carry?",
+      "back": "Listen to your elders’ advice"
+     }
+    ]
+   },
+   {
+    "id": "narrative/first-and-third-person",
+    "title": "Point of view",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A first-person narrator tells the story as “I,” while a third-person narrator refers to the characters from the outside.",
+    "detail": "The first-person storyteller is often the main character.",
+    "source": "https://en.wikipedia.org/wiki/Narrative",
+    "cards": [
+     {
+      "front": "“Call me Ishmael.” What point of view is the narrator using?",
+      "back": "First person"
+     },
+     {
+      "front": "“She opened the door, but he was gone.” What point of view is this?",
+      "back": "Third person"
      }
     ]
    }
@@ -477,6 +500,44 @@
      {
       "front": "Why can a newspaper editorial count as nonfiction even when it takes a side?",
       "back": "It offers a sincere opinion on real events"
+     },
+     {
+      "front": "A newspaper editorial takes sides. Is it fiction, news or opinion?",
+      "back": "Opinion, which is still nonfiction"
+     }
+    ]
+   },
+   {
+    "id": "non-fiction/reference-works",
+    "title": "Reference works",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Atlases, almanacs, dictionaries and telephone directories are all types of nonfiction reference work.",
+    "detail": "Even a collection of quotations can be a reference work.",
+    "source": "https://en.wikipedia.org/wiki/Non-fiction",
+    "cards": [
+     {
+      "front": "Atlases, almanacs and dictionaries belong to what type of book?",
+      "back": "Reference books"
+     }
+    ]
+   },
+   {
+    "id": "non-fiction/biography-and-personality",
+    "title": "The biographer’s challenge",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Virginia Woolf described biography as the difficult task of bringing verifiable truth and a person’s elusive personality together.",
+    "detail": "She pictured truth as granite and personality as a rainbow.",
+    "source": "https://en.wikipedia.org/wiki/Non-fiction",
+    "cards": [
+     {
+      "front": "Virginia Woolf said which kind of book must combine the granite of fact with the rainbow of personality?",
+      "back": "Biography"
+     },
+     {
+      "front": "What is a book called that tells the story of a real person’s life, written by someone else?",
+      "back": "A biography"
      }
     ]
    }

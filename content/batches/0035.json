@@ -39,6 +39,36 @@
       "back": "Multiplying by zero always gives zero"
      }
     ]
+   },
+   {
+    "id": "0/additive-identity",
+    "title": "Adding zero",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Zero is the additive identity, meaning that adding it to a number leaves the number unchanged.",
+    "detail": "The same rule applies to complex numbers as well as ordinary real numbers.",
+    "source": "https://en.wikipedia.org/wiki/0",
+    "cards": [
+     {
+      "front": "Which number leaves any other number unchanged when you add it?",
+      "back": "Zero"
+     }
+    ]
+   },
+   {
+    "id": "0/year-zero",
+    "title": "The missing year",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In conventional BC/AD dating, the year after 1 BC is AD 1, with no intervening year zero.",
+    "detail": "Astronomical year numbering instead uses year zero for 1 BC.",
+    "source": "https://en.wikipedia.org/wiki/0",
+    "cards": [
+     {
+      "front": "How many years after 1 BC was AD 1?",
+      "back": "One, because there was no year zero"
+     }
+    ]
    }
   ]
  },
@@ -80,6 +110,36 @@
      {
       "front": "What does i usually stand for in electrical engineering, where j marks the imaginary unit?",
       "back": "Electric current"
+     }
+    ]
+   },
+   {
+    "id": "complex-number/polynomial-roots",
+    "title": "Polynomial roots",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The fundamental theorem of algebra guarantees that every nonconstant polynomial with real or complex coefficients has a complex root.",
+    "detail": "For instance, a real square cannot be negative, but the equation (x + 1)² = −9 has complex solutions.",
+    "source": "https://en.wikipedia.org/wiki/Complex_number",
+    "cards": [
+     {
+      "front": "What does the fundamental theorem of algebra promise every polynomial equation has?",
+      "back": "At least one solution, if complex numbers count"
+     }
+    ]
+   },
+   {
+    "id": "complex-number/bombelli",
+    "title": "Bombelli’s arithmetic",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Italian mathematician Rafael Bombelli developed rules for calculating with complex numbers while working on cubic equations.",
+    "detail": "Even a cubic with three real roots can involve square roots of negative numbers in the usual algebraic formula.",
+    "source": "https://en.wikipedia.org/wiki/Complex_number",
+    "cards": [
+     {
+      "front": "In which country did Rafael Bombelli first work out rules for complex numbers?",
+      "back": "Italy"
      }
     ]
    }
@@ -125,6 +185,36 @@
       "back": "Compounding interest continuously"
      }
     ]
+   },
+   {
+    "id": "e-mathematical-constant/eulers-identity",
+    "title": "Euler’s identity",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Euler’s identity links five familiar constants in the equation e^(iπ) + 1 = 0.",
+    "detail": "It is a special case of Euler’s formula for complex exponentials.",
+    "source": "https://en.wikipedia.org/wiki/E_(mathematical_constant)",
+    "cards": [
+     {
+      "front": "Which famous equation, often called beautiful, links e, i, π, 1 and 0?",
+      "back": "Euler’s identity: e^(iπ) + 1 = 0"
+     }
+    ]
+   },
+   {
+    "id": "e-mathematical-constant/euler-letter",
+    "title": "The letter e",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Leonhard Euler introduced the letter e for the mathematical constant in an unpublished paper on the forces in cannons.",
+    "detail": "Gottfried Leibniz had used the letter b for the same number.",
+    "source": "https://en.wikipedia.org/wiki/E_(mathematical_constant)",
+    "cards": [
+     {
+      "front": "Which Swiss mathematician first wrote the constant 2.718… as e?",
+      "back": "Leonhard Euler"
+     }
+    ]
    }
   ]
  },
@@ -168,6 +258,40 @@
       "back": "Ancient Egypt"
      }
     ]
+   },
+   {
+    "id": "fraction/equivalent-fractions",
+    "title": "Reducing fractions",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Dividing a fraction’s numerator and denominator by the same nonzero number preserves its value.",
+    "detail": "For instance, two quarters of a cake amount to the same share as one half.",
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "cards": [
+     {
+      "front": "What is 6/8 in its simplest form?",
+      "back": "3/4"
+     }
+    ]
+   },
+   {
+    "id": "fraction/mixed-numbers",
+    "title": "Mixed numbers",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A mixed number writes a whole-number part beside a proper fraction.",
+    "detail": "In the mixed form, the two parts sit side by side without a plus sign.",
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "cards": [
+     {
+      "front": "What is 2½, a whole number with a fraction beside it, called?",
+      "back": "A mixed number"
+     },
+     {
+      "front": "How do you write 2½ as an improper fraction?",
+      "back": "5/2"
+     }
+    ]
    }
   ]
  },
@@ -186,6 +310,14 @@
      {
       "front": "What are whole numbers called when negatives and zero are included?",
       "back": "Integers"
+     },
+     {
+      "front": "Is 3.5 an integer, a fraction or a negative number?",
+      "back": "A fraction. Integers have no fractional part"
+     },
+     {
+      "front": "Which number separates the positive integers from the negative ones?",
+      "back": "Zero"
      }
     ]
    },
@@ -199,8 +331,38 @@
     "source": "https://en.wikipedia.org/wiki/Integer",
     "cards": [
      {
-      "front": "Why does a fixed-size integer type have a largest possible value?",
-      "back": "It has a fixed number of bits"
+      "front": "Why can adding one to a computer’s largest integer cause an error?",
+      "back": "It has only a fixed number of bits to store numbers"
+     }
+    ]
+   },
+   {
+    "id": "integer/arithmetic-closure",
+    "title": "Arithmetic and integers",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Dividing one integer by another can take you outside the integers, while adding, subtracting or multiplying them always produces another integer.",
+    "detail": "For example, dividing one by two gives a result outside the integers.",
+    "source": "https://en.wikipedia.org/wiki/Integer",
+    "cards": [
+     {
+      "front": "Add, subtract, multiply or divide: which can turn two integers into a fraction?",
+      "back": "Divide"
+     }
+    ]
+   },
+   {
+    "id": "integer/countable",
+    "title": "Counting both directions",
+    "kind": "concept",
+    "importance": 3,
+    "statement": "The integers are countably infinite because they can be paired one-for-one with the natural numbers.",
+    "detail": "One way to list them starts at zero and alternates positive and negative values.",
+    "source": "https://en.wikipedia.org/wiki/Integer",
+    "cards": [
+     {
+      "front": "Which set is bigger, all integers or just the counting numbers?",
+      "back": "Neither. They can be paired up one for one"
      }
     ]
    }

@@ -197,8 +197,42 @@
     "source": "https://en.wikipedia.org/wiki/Construction",
     "cards": [
      {
-      "front": "An owner has drawings prepared, then invites builders to compete for the job. Which delivery method is this?",
-      "back": "Design–bid–build"
+      "front": "What do builders compete with to win a construction job?",
+      "back": "Bids"
+     },
+     {
+      "front": "On a big building job, whom does the main contractor hire for wiring or plumbing?",
+      "back": "Subcontractors"
+     }
+    ]
+   },
+   {
+    "id": "construction/design-build",
+    "title": "One contract",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "In design-build, the owner hires one firm or team to handle both the design and the construction.",
+    "detail": "The same contract can also cover finding a site, arranging financing and getting permits.",
+    "source": "https://en.wikipedia.org/wiki/Construction",
+    "cards": [
+     {
+      "front": "In a design-build project, how many contracts does the owner sign for design and construction?",
+      "back": "One"
+     }
+    ]
+   },
+   {
+    "id": "construction/off-site-assembly",
+    "title": "Off-site construction",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In prefabricated construction, parts are made off-site and brought to the job site ready to install or assemble.",
+    "detail": "A project can use prefabrication for just some of its elements.",
+    "source": "https://en.wikipedia.org/wiki/Construction",
+    "cards": [
+     {
+      "front": "What is a house called if its parts are made in a factory and assembled on site?",
+      "back": "Prefabricated, or prefab"
      }
     ]
    }

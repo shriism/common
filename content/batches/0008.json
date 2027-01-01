@@ -251,8 +251,12 @@
     "source": "https://en.wikipedia.org/wiki/Climate",
     "cards": [
      {
-      "front": "How does climate differ from weather?",
-      "back": "Weather is what happens over hours or days. Climate is the usual pattern over decades."
+      "front": "A snowstorm is weather. What is climate?",
+      "back": "The usual pattern of weather over many years"
+     },
+     {
+      "front": "How many years of weather observations typically define a climate normal?",
+      "back": "30 years"
      }
     ]
    },
@@ -287,6 +291,21 @@
      {
       "front": "How do rising greenhouse gas levels warm the planet?",
       "back": "They increase how much heat the planet retains, raising global temperatures."
+     }
+    ]
+   },
+   {
+    "id": "climate/koppen-classification",
+    "title": "Köppen classification",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The Köppen classification uses temperature and precipitation patterns to group climates in ways that reflect the distribution of biomes.",
+    "detail": "The system was first developed in 1899.",
+    "source": "https://en.wikipedia.org/wiki/Climate",
+    "cards": [
+     {
+      "front": "The Köppen system sorts the world’s climates by rainfall and what else?",
+      "back": "Temperature"
      }
     ]
    }

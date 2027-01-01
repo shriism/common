@@ -125,12 +125,12 @@
     "title": "Microwave background discovery",
     "kind": "fact",
     "importance": 1,
-    "statement": "Arno Penzias and Robert Wilson discovered the cosmic microwave background in 1965, providing strong evidence for the Big Bang.",
+    "statement": "Arno Penzias and Robert Wilson discovered the cosmic microwave background in 1964, providing strong evidence for the Big Bang.",
     "detail": "Support had previously been split between the Big Bang and the steady-state model, in which new matter forms as galaxies move apart.",
     "source": "https://en.wikipedia.org/wiki/Physical_cosmology",
     "cards": [
      {
-      "front": "Who discovered the cosmic microwave background in 1965?",
+      "front": "Who discovered the cosmic microwave background in 1964?",
       "back": "Arno Penzias and Robert Wilson"
      },
      {

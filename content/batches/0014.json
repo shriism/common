@@ -89,8 +89,12 @@
     "source": "https://en.wikipedia.org/wiki/Big_Bang",
     "cards": [
      {
-      "front": "What allowed the light we now detect as the cosmic microwave background to travel freely?",
-      "back": "Electrons joined atomic nuclei"
+      "front": "What faint glow from the early universe can still be detected in every direction?",
+      "back": "The cosmic microwave background"
+     },
+     {
+      "front": "About how long after the Big Bang did the light we see as the cosmic microwave background begin traveling freely?",
+      "back": "380,000 years"
      }
     ]
    },
@@ -125,6 +129,21 @@
      {
       "front": "Which two elements were by far the most abundant before the first stars formed?",
       "back": "Hydrogen and Helium"
+     }
+    ]
+   },
+   {
+    "id": "big-bang/hoyle-name",
+    "title": "Hoyle’s radio broadcast",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Astronomer Fred Hoyle is credited with coining the term “Big Bang” on BBC radio in 1949 while contrasting it with his steady-state model.",
+    "detail": "The term did not become widespread until the 1970s.",
+    "source": "https://en.wikipedia.org/wiki/Big_Bang",
+    "cards": [
+     {
+      "front": "The name “Big Bang” was coined in 1949 by an astronomer who rejected the theory. Who?",
+      "back": "Fred Hoyle"
      }
     ]
    }
@@ -623,8 +642,12 @@
     "source": "https://en.wikipedia.org/wiki/Neptune",
     "cards": [
      {
-      "front": "What first tipped astronomers off to the existence of Neptune?",
-      "back": "Unexpected changes in Uranus's orbit"
+      "front": "The wobbling orbit of which planet led astronomers to Neptune?",
+      "back": "Uranus"
+     },
+     {
+      "front": "Which French mathematician predicted where Neptune would be found?",
+      "back": "Urbain Le Verrier"
      }
     ]
    },
@@ -659,6 +682,25 @@
      {
       "front": "How does methane change the color of the sunlight reflected by Neptune?",
       "back": "Methane absorbs some of the red light, leaving the reflected light with a faint blue tint."
+     }
+    ]
+   },
+   {
+    "id": "neptune/triton",
+    "title": "Triton’s backward orbit",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Triton, Neptune’s largest moon, orbits backward relative to the planet’s spin, evidence that Neptune captured it.",
+    "detail": "It may once have been a dwarf planet in the Kuiper belt.",
+    "source": "https://en.wikipedia.org/wiki/Neptune",
+    "cards": [
+     {
+      "front": "What is Neptune’s largest moon?",
+      "back": "Triton"
+     },
+     {
+      "front": "What is odd about the way Neptune’s moon Triton orbits?",
+      "back": "It goes backward"
      }
     ]
    }

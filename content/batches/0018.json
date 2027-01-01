@@ -105,6 +105,40 @@
       "back": "Ordinary RAM loses what it was holding. ROM retains its contents."
      }
     ]
+   },
+   {
+    "id": "computer/gpu",
+    "title": "Graphics processors",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A graphics processing unit (GPU) performs the calculations needed to display three-dimensional graphics and can speed up neural network training.",
+    "detail": "GPUs can do many calculations in parallel.",
+    "source": "https://en.wikipedia.org/wiki/Computer",
+    "cards": [
+     {
+      "front": "What does GPU stand for?",
+      "back": "Graphics processing unit"
+     },
+     {
+      "front": "Chips made for video game graphics turned out to be ideal for what kind of AI work?",
+      "back": "Machine learning"
+     }
+    ]
+   },
+   {
+    "id": "computer/jacquard-cards",
+    "title": "Punched cards",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Punched cards controlled weaving on the Jacquard loom before Charles Babbage planned to use them to feed programs into his Analytical Engine.",
+    "detail": "The Analytical Engine, designed in the 1830s, was never finished.",
+    "source": "https://en.wikipedia.org/wiki/Computer",
+    "cards": [
+     {
+      "front": "Early computers read punched cards, an idea borrowed from what machine?",
+      "back": "The Jacquard loom"
+     }
+    ]
    }
   ]
  },
@@ -324,6 +358,10 @@
      {
       "front": "What is the highest rank of coal?",
       "back": "Anthracite"
+     },
+     {
+      "front": "What is the lowest rank of coal, also called brown coal?",
+      "back": "Lignite"
      }
     ]
    },
@@ -343,6 +381,25 @@
      {
       "front": "What solid fuel made from coal is used to extract iron from ore in a conventional blast furnace?",
       "back": "Coke"
+     }
+    ]
+   },
+   {
+    "id": "coal/seams",
+    "title": "Coal seams",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Coal occurs in sedimentary layers called seams and consists chiefly of carbon.",
+    "detail": "It also contains smaller amounts of elements including sulfur and nitrogen.",
+    "source": "https://en.wikipedia.org/wiki/Coal",
+    "cards": [
+     {
+      "front": "What are the layers of coal in sedimentary rock called?",
+      "back": "Coal seams"
+     },
+     {
+      "front": "Coal is mostly made of which element?",
+      "back": "Carbon"
      }
     ]
    }
@@ -605,8 +662,8 @@
     "source": "https://en.wikipedia.org/wiki/Hydropower",
     "cards": [
      {
-      "front": "How does pumped-storage hydropower store energy for later use?",
-      "back": "By moving water uphill"
+      "front": "How can a hydropower plant work like a giant battery?",
+      "back": "It pumps water uphill, then lets it flow back down"
      }
     ]
    },
@@ -620,8 +677,8 @@
     "source": "https://en.wikipedia.org/wiki/Hydropower",
     "cards": [
      {
-      "front": "Which job did the Roman watermill at Barbegal do?",
-      "back": "Grinding grain"
+      "front": "Long before electricity, what did most watermills do?",
+      "back": "Grind grain into flour"
      }
     ]
    },
@@ -641,6 +698,25 @@
      {
       "front": "How did Grand Coulee Dam affect migrating salmon in the Columbia Basin?",
       "back": "The dam disrupted their migration and harmed the salmon populations."
+     }
+    ]
+   },
+   {
+    "id": "hydropower/head-and-flow",
+    "title": "Head and flow",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "The power available from falling water depends on how far it drops and how much water flows per second.",
+    "detail": "In hydropower, the term static head refers to the contribution from the height of the drop.",
+    "source": "https://en.wikipedia.org/wiki/Hydropower",
+    "cards": [
+     {
+      "front": "A dam’s power depends on how much water flows and what else?",
+      "back": "How far the water falls"
+     },
+     {
+      "front": "Why are hydroelectric dams built so high?",
+      "back": "Water falling farther gives more power"
      }
     ]
    }
