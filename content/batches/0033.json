@@ -1,0 +1,680 @@
+[
+ {
+  "topic": "Israel",
+  "facts": [
+   {
+    "id": "israel/location",
+    "title": "Eastern Mediterranean",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Israel lies in West Asia on the eastern Mediterranean coast, directly south of Lebanon.",
+    "detail": "Its southern tip reaches the Red Sea at the Gulf of Eilat.",
+    "source": "https://en.wikipedia.org/wiki/Israel",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Israel",
+      "map": {
+       "latitude": 31.25,
+       "longitude": 34.8,
+       "radiusKm": 160
+      }
+     },
+     {
+      "front": "Which sea borders Israel to the west?",
+      "back": "The Mediterranean Sea"
+     }
+    ]
+   },
+   {
+    "id": "israel/capital",
+    "title": "Seat of government",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Jerusalem is the seat of Israel's government and the city Israel designates as its capital.",
+    "detail": "The status of East Jerusalem is disputed internationally.",
+    "source": "https://en.wikipedia.org/wiki/Israel",
+    "cards": [
+     {
+      "front": "Which city does Israel designate as its capital?",
+      "back": "Jerusalem"
+     }
+    ]
+   },
+   {
+    "id": "israel/hebrew",
+    "title": "Hebrew and Arabic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Hebrew is Israel's official and most widely used language, and Arabic has had special legal status since it ceased to be an official language in 2018.",
+    "detail": "Hebrew was revived as an everyday language. Arabic is the main language of instruction in Arab schools in Israel.",
+    "source": "https://en.wikipedia.org/wiki/Israel",
+    "cards": [
+     {
+      "front": "What is Israel's official and most widely used language?",
+      "back": "Hebrew"
+     },
+     {
+      "front": "Which formerly official language has special legal status in Israel?",
+      "back": "Arabic"
+     }
+    ]
+   },
+   {
+    "id": "israel/independence",
+    "title": "Declaration of independence",
+    "kind": "date",
+    "importance": 1,
+    "statement": "David Ben-Gurion declared Israel's independence in 1948 as the British Mandate for Palestine was ending.",
+    "detail": "Armies from neighboring Arab states entered the former mandate territory the next day.",
+    "source": "https://en.wikipedia.org/wiki/Israel",
+    "cards": [
+     {
+      "front": "In what year did Israel declare independence?",
+      "back": "1948"
+     },
+     {
+      "front": "Who proclaimed Israel's independence?",
+      "back": "David Ben-Gurion"
+     }
+    ]
+   },
+   {
+    "id": "israel/egypt-peace-treaty",
+    "title": "Peace with Egypt",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Under the 1979 peace treaty between Israel and Egypt, Israel agreed to return the Sinai Peninsula to Egypt.",
+    "detail": "U.S. President Jimmy Carter mediated the agreement, and the return of the Sinai was completed in 1982.",
+    "source": "https://en.wikipedia.org/wiki/Israel",
+    "cards": [
+     {
+      "front": "Which country signed a peace treaty with Israel in 1979?",
+      "back": "Egypt"
+     },
+     {
+      "front": "Which peninsula did Israel agree to return under its 1979 peace treaty with Egypt?",
+      "back": "The Sinai Peninsula"
+     }
+    ]
+   },
+   {
+    "id": "israel/knesset",
+    "title": "Parliament",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Israel's parliament, the Knesset, is elected by proportional representation.",
+    "detail": "The system generally leads to coalition governments.",
+    "source": "https://en.wikipedia.org/wiki/Israel",
+    "cards": [
+     {
+      "front": "What is Israel's parliament called?",
+      "back": "The Knesset"
+     },
+     {
+      "front": "What electoral system determines how seats are allocated in Israel's Knesset?",
+      "back": "Proportional representation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Italy",
+  "facts": [
+   {
+    "id": "italy/location",
+    "title": "Mediterranean peninsula",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Italy extends from the Alps into the Mediterranean Sea in southern Europe and includes the islands of Sicily and Sardinia.",
+    "detail": "Italy surrounds two small independent states, Vatican City and San Marino.",
+    "source": "https://en.wikipedia.org/wiki/Italy",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Italy",
+      "map": {
+       "latitude": 42.4,
+       "longitude": 12.65,
+       "radiusKm": 580
+      }
+     },
+     {
+      "front": "Which two major Mediterranean islands are part of Italy?",
+      "back": "Sicily and Sardinia"
+     }
+    ]
+   },
+   {
+    "id": "italy/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Rome became Italy's capital after the Kingdom of Italy captured the city from the Papal States.",
+    "detail": "The kingdom had previously governed from Turin and then Florence.",
+    "source": "https://en.wikipedia.org/wiki/Italy",
+    "cards": [
+     {
+      "front": "What is Italy's capital?",
+      "back": "Rome"
+     },
+     {
+      "front": "Which state controlled Rome before the Kingdom of Italy captured it?",
+      "back": "The Papal States"
+     }
+    ]
+   },
+   {
+    "id": "italy/italian",
+    "title": "Italian and regional languages",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Italian is the national official language, and German shares official status locally in South Tyrol.",
+    "detail": "Schools and television helped spread standard Italian in the twentieth century.",
+    "source": "https://en.wikipedia.org/wiki/Italy",
+    "cards": [
+     {
+      "front": "What is Italy's official language nationwide?",
+      "back": "Italian"
+     },
+     {
+      "front": "In which Italian province does German share official status with Italian?",
+      "back": "South Tyrol"
+     }
+    ]
+   },
+   {
+    "id": "italy/unification",
+    "title": "Unification",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Giuseppe Garibaldi helped unite Italy by leading the campaign in Sicily and Naples that paved the way for the Kingdom of Italy in 1861.",
+    "detail": "Victor Emmanuel II became the first king of the united kingdom.",
+    "source": "https://en.wikipedia.org/wiki/Italy",
+    "cards": [
+     {
+      "front": "Who led the campaign in Sicily and Naples that helped unite Italy?",
+      "back": "Giuseppe Garibaldi"
+     },
+     {
+      "front": "In what year was the unified Kingdom of Italy proclaimed?",
+      "back": "1861"
+     }
+    ]
+   },
+   {
+    "id": "italy/republic",
+    "title": "Birth of the republic",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Italian voters chose to replace the monarchy with a republic in a 1946 referendum.",
+    "detail": "It was the first nationwide vote in Italy in which women took part.",
+    "source": "https://en.wikipedia.org/wiki/Italy",
+    "cards": [
+     {
+      "front": "What form of government did Italians choose in the 1946 referendum?",
+      "back": "A republic"
+     },
+     {
+      "front": "In what year did Italy vote to abolish its monarchy?",
+      "back": "1946"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Japan",
+  "facts": [
+   {
+    "id": "japan/location",
+    "title": "Pacific islands",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Japan is an island country in the Pacific Ocean off the coast of East Asia.",
+    "detail": "The island chain stretches from the Sea of Okhotsk in the north to the East China Sea in the south.",
+    "source": "https://en.wikipedia.org/wiki/Japan",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Japan",
+      "map": {
+       "latitude": 36.2,
+       "longitude": 138.2,
+       "radiusKm": 850
+      }
+     },
+     {
+      "front": "Which ocean lies directly east of Japan?",
+      "back": "The Pacific Ocean"
+     }
+    ]
+   },
+   {
+    "id": "japan/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Tokyo, Japan's capital and largest city, was once known as Edo.",
+    "detail": "The Tokugawa shogunate governed from Edo.",
+    "source": "https://en.wikipedia.org/wiki/Japan",
+    "cards": [
+     {
+      "front": "What is Japan's capital?",
+      "back": "Tokyo"
+     },
+     {
+      "front": "What was Tokyo called under the Tokugawa shogunate?",
+      "back": "Edo"
+     }
+    ]
+   },
+   {
+    "id": "japan/japanese",
+    "title": "Japanese and kana",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Japanese is the main language of Japan, and its writing system uses two sets of syllable characters called kana.",
+    "detail": "Written Japanese also makes use of the Latin alphabet and Arabic numerals.",
+    "source": "https://en.wikipedia.org/wiki/Japan",
+    "cards": [
+     {
+      "front": "What is the main spoken language in Japan?",
+      "back": "Japanese"
+     },
+     {
+      "front": "What is the collective name for the two sets of syllable characters used to write Japanese?",
+      "back": "Kana"
+     }
+    ]
+   },
+   {
+    "id": "japan/article-nine",
+    "title": "Renunciation of war",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Article 9 of Japan's postwar constitution renounces war and the use of military force in international disputes.",
+    "detail": "Japan adopted the constitution in 1947. Its military is called the Japan Self-Defense Forces.",
+    "source": "https://en.wikipedia.org/wiki/Japan",
+    "cards": [
+     {
+      "front": "What does Article 9 of Japan's constitution renounce?",
+      "back": "War and military force in international disputes"
+     },
+     {
+      "front": "Which article of Japan's constitution renounces war?",
+      "back": "Article 9"
+     }
+    ]
+   },
+   {
+    "id": "japan/ring-of-fire",
+    "title": "Pacific Ring of Fire",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Japan's position on the Pacific Ring of Fire makes it especially prone to earthquakes and volcanic eruptions.",
+    "detail": "The tsunami that followed the 2011 Tōhoku earthquake triggered the Fukushima nuclear accident.",
+    "source": "https://en.wikipedia.org/wiki/Japan",
+    "cards": [
+     {
+      "front": "What Pacific zone helps explain Japan's frequent earthquakes and volcanic eruptions?",
+      "back": "The Ring of Fire"
+     }
+    ]
+   },
+   {
+    "id": "japan/shinkansen",
+    "title": "Bullet trains",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Shinkansen is Japan's high-speed passenger rail network linking major cities.",
+    "detail": "The trains are known for running safely and on time.",
+    "source": "https://en.wikipedia.org/wiki/Japan",
+    "cards": [
+     {
+      "front": "What is Japan's bullet train network called?",
+      "back": "The Shinkansen"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Kenya",
+  "facts": [
+   {
+    "id": "kenya/location",
+    "title": "Indian Ocean coast",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Kenya lies in East Africa with a coastline on the Indian Ocean and a western shore on Lake Victoria.",
+    "detail": "The Great Rift Valley cuts through the country's central highlands.",
+    "source": "https://en.wikipedia.org/wiki/Kenya",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Kenya",
+      "map": {
+       "latitude": 0.25,
+       "longitude": 37.85,
+       "radiusKm": 500
+      }
+     },
+     {
+      "front": "Which ocean borders Kenya?",
+      "back": "The Indian Ocean"
+     }
+    ]
+   },
+   {
+    "id": "kenya/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Nairobi is Kenya's capital and largest city.",
+    "detail": "Mombasa, the country's oldest city, is an Indian Ocean port.",
+    "source": "https://en.wikipedia.org/wiki/Kenya",
+    "cards": [
+     {
+      "front": "What is the capital of Kenya?",
+      "back": "Nairobi"
+     }
+    ]
+   },
+   {
+    "id": "kenya/languages",
+    "title": "Swahili and English",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Kenya's official languages, Swahili and English, help people from different language communities communicate.",
+    "detail": "English is used widely in schools, commerce, and government.",
+    "source": "https://en.wikipedia.org/wiki/Kenya",
+    "cards": [
+     {
+      "front": "What are Kenya's two official languages?",
+      "back": "Swahili and English"
+     }
+    ]
+   },
+   {
+    "id": "kenya/independence",
+    "title": "Independence from Britain",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Kenya gained independence from Britain in 1963 and became a republic the following year, with Jomo Kenyatta as its first president.",
+    "detail": "Before independence, Kenyatta led the Kenya African National Union.",
+    "source": "https://en.wikipedia.org/wiki/Kenya",
+    "cards": [
+     {
+      "front": "In what year did Kenya gain independence from Britain?",
+      "back": "1963"
+     },
+     {
+      "front": "Who became Kenya's first president after independence?",
+      "back": "Jomo Kenyatta"
+     }
+    ]
+   },
+   {
+    "id": "kenya/maasai-mara",
+    "title": "Maasai Mara migration",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Kenya's Maasai Mara is known for an annual migration in which wildebeest and zebras cross the Mara River.",
+    "detail": "The crossings involve more than a million wildebeest and are a major draw for safari visitors.",
+    "source": "https://en.wikipedia.org/wiki/Kenya",
+    "cards": [
+     {
+      "front": "Which Kenyan reserve is a major safari destination for watching migrating wildebeest and zebras?",
+      "back": "Maasai Mara"
+     }
+    ]
+   },
+   {
+    "id": "kenya/distance-running",
+    "title": "Distance running",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Kenya is known for middle- and long-distance runners, including Catherine Ndereba, a four-time winner of the Boston Marathon.",
+    "detail": "Kipchoge Keino helped establish Kenya's reputation for distance running in the 1970s.",
+    "source": "https://en.wikipedia.org/wiki/Kenya",
+    "cards": [
+     {
+      "front": "In what kind of track and road events has Kenya produced many Olympic champions?",
+      "back": "Middle- and long-distance running"
+     },
+     {
+      "front": "Which U.S. race did Kenyan distance runner Catherine Ndereba win four times?",
+      "back": "The Boston Marathon"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Malaysia",
+  "facts": [
+   {
+    "id": "malaysia/location",
+    "title": "Malay Peninsula and Borneo",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Malaysia lies in Southeast Asia, with parts on the Malay Peninsula and on Borneo separated by the South China Sea.",
+    "detail": "The peninsula shares a land border with Thailand, and East Malaysia shares land borders with Brunei and Indonesia.",
+    "source": "https://en.wikipedia.org/wiki/Malaysia",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Malaysia",
+      "map": {
+       "latitude": 4.4,
+       "longitude": 102.2,
+       "radiusKm": 1100
+      }
+     },
+     {
+      "front": "Which island contains East Malaysia?",
+      "back": "Borneo"
+     }
+    ]
+   },
+   {
+    "id": "malaysia/capital",
+    "title": "National and administrative capitals",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Kuala Lumpur is Malaysia's national capital and seat of parliament, while Putrajaya is the federal administrative capital.",
+    "detail": "The executive and judicial branches are based in Putrajaya.",
+    "source": "https://en.wikipedia.org/wiki/Malaysia",
+    "cards": [
+     {
+      "front": "What is Malaysia's national capital?",
+      "back": "Kuala Lumpur"
+     },
+     {
+      "front": "What is Malaysia's federal administrative capital?",
+      "back": "Putrajaya"
+     }
+    ]
+   },
+   {
+    "id": "malaysia/malay",
+    "title": "Malay",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Malaysian Malay is Malaysia's national and official language, and it is officially written in the Latin alphabet.",
+    "detail": "The traditional Jawi script is also permitted. English remains widely used as a second language.",
+    "source": "https://en.wikipedia.org/wiki/Malaysia",
+    "cards": [
+     {
+      "front": "What is Malaysia's national and official language?",
+      "back": "Malay"
+     }
+    ]
+   },
+   {
+    "id": "malaysia/formation",
+    "title": "Formation of the federation",
+    "kind": "date",
+    "importance": 1,
+    "statement": "In 1963 Malaya joined with North Borneo, Sarawak, and Singapore to form Malaysia, and Singapore became independent two years later.",
+    "detail": "Malaya had already gained independence from Britain in 1957.",
+    "source": "https://en.wikipedia.org/wiki/Malaysia",
+    "cards": [
+     {
+      "front": "In what year was Malaysia formed?",
+      "back": "1963"
+     },
+     {
+      "front": "Which member left the Malaysian federation in 1965 to become an independent country?",
+      "back": "Singapore"
+     }
+    ]
+   },
+   {
+    "id": "malaysia/elective-monarchy",
+    "title": "Elected monarch",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Malaysia's nine hereditary state rulers elect one of their own to serve as king for five years.",
+    "detail": "By informal agreement, the position rotates among those rulers.",
+    "source": "https://en.wikipedia.org/wiki/Malaysia",
+    "cards": [
+     {
+      "front": "Who elects Malaysia's king?",
+      "back": "The nine hereditary state rulers"
+     },
+     {
+      "front": "How long is the Malaysian king's term?",
+      "back": "Five years"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mexico",
+  "facts": [
+   {
+    "id": "mexico/location",
+    "title": "North American borders",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Mexico lies in North America, with the United States to the north and Guatemala and Belize to the southeast.",
+    "detail": "Its coasts meet the Pacific Ocean, the Gulf of Mexico, and the Caribbean Sea.",
+    "source": "https://en.wikipedia.org/wiki/Mexico",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Mexico",
+      "map": {
+       "latitude": 23.6,
+       "longitude": -102.5,
+       "radiusKm": 1050
+      }
+     },
+     {
+      "front": "Which two countries border Mexico to the southeast?",
+      "back": "Guatemala and Belize"
+     }
+    ]
+   },
+   {
+    "id": "mexico/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Mexico City, the capital of Mexico, was built on the site of the Aztec capital Tenochtitlan.",
+    "detail": "Mexico City became the seat of Spanish colonial rule in New Spain.",
+    "source": "https://en.wikipedia.org/wiki/Mexico",
+    "cards": [
+     {
+      "front": "What is the capital of Mexico?",
+      "back": "Mexico City"
+     },
+     {
+      "front": "Which Aztec city stood on the site where Mexico City was built?",
+      "back": "Tenochtitlan"
+     }
+    ]
+   },
+   {
+    "id": "mexico/spanish",
+    "title": "Spanish and Indigenous languages",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Spanish is Mexico's most widely spoken language, and Nahuatl is the most widely spoken Indigenous language.",
+    "detail": "Mexican law recognizes Indigenous languages as national languages alongside Spanish.",
+    "source": "https://en.wikipedia.org/wiki/Mexico",
+    "cards": [
+     {
+      "front": "What is the most widely spoken language in Mexico?",
+      "back": "Spanish"
+     },
+     {
+      "front": "What is Mexico's most widely spoken Indigenous language?",
+      "back": "Nahuatl"
+     }
+    ]
+   },
+   {
+    "id": "mexico/independence",
+    "title": "Independence from Spain",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Mexico's war for independence from Spain began in 1810 with Miguel Hidalgo's call to revolt and ended with independence in 1821.",
+    "detail": "Mexico marks Independence Day on September 16, the anniversary of Hidalgo's call, known as the Cry of Dolores.",
+    "source": "https://en.wikipedia.org/wiki/Mexico",
+    "cards": [
+     {
+      "front": "Who issued the call to revolt that began Mexico's war of independence?",
+      "back": "Miguel Hidalgo"
+     },
+     {
+      "front": "In what year did Mexico gain independence from Spain?",
+      "back": "1821"
+     }
+    ]
+   },
+   {
+    "id": "mexico/guadalupe-hidalgo",
+    "title": "Treaty of Guadalupe Hidalgo",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mexico lost nearly half its territory to the United States under the 1848 Treaty of Guadalupe Hidalgo, which ended the Mexican–American War.",
+    "detail": "The U.S. annexation of Texas in 1845 helped set the stage for the war.",
+    "source": "https://en.wikipedia.org/wiki/Mexico",
+    "cards": [
+     {
+      "front": "What treaty ended the Mexican–American War?",
+      "back": "The Treaty of Guadalupe Hidalgo"
+     },
+     {
+      "front": "About how much of its territory did Mexico lose in the Mexican–American War?",
+      "back": "Nearly half"
+     }
+    ]
+   },
+   {
+    "id": "mexico/revolution",
+    "title": "Mexican Revolution",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Mexican Revolution began in 1910 with uprisings against Porfirio Díaz and led to the constitution Mexico adopted in 1917.",
+    "detail": "The constitution gave workers legal rights and strengthened the government's power to take over land.",
+    "source": "https://en.wikipedia.org/wiki/Mexico",
+    "cards": [
+     {
+      "front": "Which ruler was driven from power at the start of the Mexican Revolution?",
+      "back": "Porfirio Díaz"
+     },
+     {
+      "front": "In what year did Mexico adopt the constitution that came out of the Mexican Revolution?",
+      "back": "1917"
+     }
+    ]
+   }
+  ]
+ }
+]
