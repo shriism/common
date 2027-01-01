@@ -1,0 +1,1334 @@
+[
+ {
+  "topic": "Achaemenid Empire",
+  "facts": [
+   {
+    "id": "achaemenid-empire/satraps",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Achaemenid Persian kings governed their provinces through regional governors called satraps.",
+    "detail": "Satraps answered to the king, who sent inspectors around the empire to report on local conditions.",
+    "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What did a satrap govern in the Achaemenid Empire?",
+      "answer": "A province",
+      "wrong": [
+       "A royal palace",
+       "A temple district",
+       "A merchant guild"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What was the Achaemenid title for the governor of a province?",
+      "accepted": [
+       "Satrap"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "achaemenid-empire/royal-road",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Achaemenid Royal Road linked Susa to Sardis and carried messages by relay.",
+    "detail": "Darius I had the road built. Mounted couriers used stations spaced along the route.",
+    "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which route was the Royal Road of Darius I?",
+      "answer": "Susa to Sardis",
+      "wrong": [
+       "Susa to Persepolis",
+       "Sardis to Athens",
+       "Babylon to Ecbatana"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What was the Persian road from Susa to Sardis called?",
+      "accepted": [
+       "Royal Road",
+       "Persian Royal Road",
+       "Achaemenid Royal Road",
+       "King's Road"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "achaemenid-empire/aramaic",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Aramaic served as a shared language for written communication across the Achaemenid Empire.",
+    "detail": "The Persians adopted it for this purpose after conquering Mesopotamia, where it was already in use.",
+    "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which language did the Achaemenids adopt for written communication across their empire after conquering Mesopotamia?",
+      "answer": "Aramaic",
+      "wrong": [
+       "Old Persian",
+       "Elamite",
+       "Akkadian"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What language from Mesopotamia became the Achaemenid Empire's shared written language?",
+      "accepted": [
+       "Aramaic",
+       "Imperial Aramaic",
+       "Official Aramaic"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "achaemenid-empire/daric-and-siglos",
+    "kind": "set",
+    "importance": 3,
+    "statement": "Darius I established a two-metal coinage in Achaemenid Persia based on a gold daric and a silver siglos.",
+    "detail": "Darius I was also responsible for expanding Persepolis as a ceremonial capital.",
+    "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What two metals made up Darius I's coinage standard?",
+      "answer": "Gold and silver",
+      "wrong": [
+       "Gold and bronze",
+       "Silver and bronze",
+       "Silver and copper"
+      ]
+     },
+     {
+      "format": "list",
+      "prompt": "Name the gold and silver coins of Darius I's two-metal standard.",
+      "items": [
+       [
+        "Daric",
+        "Persian daric"
+       ],
+       [
+        "Siglos",
+        "Syglos",
+        "Siglus",
+        "Persian siglos",
+        "Persian shekel"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ancient Egypt",
+  "facts": [
+   {
+    "id": "ancient-egypt/rosetta-stone",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Rosetta Stone helped scholars decipher Egyptian hieroglyphs because it includes Greek text alongside Egyptian writing.",
+    "detail": "The stone also carries Demotic, a script widely used in Egypt at the time. Thomas Young and Jean-François Champollion helped decipher hieroglyphs in the 1800s.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which language on the Rosetta Stone helped scholars read Egyptian hieroglyphs?",
+      "answer": "Ancient Greek",
+      "wrong": [
+       "Imperial Aramaic",
+       "Classical Latin",
+       "Old Persian"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What inscribed stone helped scholars decipher Egyptian hieroglyphs using its Greek text?",
+      "accepted": [
+       "Rosetta Stone",
+       "The Rosetta Stone",
+       "Rosetta"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ancient-egypt/hatshepsut",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hatshepsut ruled Egypt as pharaoh and sent a trading expedition to Punt.",
+    "detail": "She also restored temples damaged by the Hyksos.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Egyptian ruler sent a trading expedition to Punt and restored temples damaged by the Hyksos?",
+      "answer": "Hatshepsut",
+      "wrong": [
+       "Cleopatra VII",
+       "Tutankhamun",
+       "Akhenaten"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which New Kingdom queen ruled as pharaoh and sent traders to Punt?",
+      "accepted": [
+       "Hatshepsut"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ancient-egypt/akhenaten-and-aten",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Pharaoh Akhenaten elevated the sun deity Aten above Egypt's other gods and suppressed most of their worship.",
+    "detail": "He moved the capital to Akhetaten, now known as Amarna. The traditional religious order returned after his death.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which deity did Akhenaten make supreme in Egypt?",
+      "answer": "Aten",
+      "wrong": [
+       "Amun",
+       "Osiris",
+       "Horus"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which pharaoh promoted worship of Aten and moved his capital to what is now Amarna?",
+      "accepted": [
+       "Akhenaten",
+       "Akhenaton",
+       "Amenhotep IV",
+       "Amenhotep 4",
+       "Amenophis IV"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ancient-egypt/mummification",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Egyptian embalmers preparing an elaborate mummy removed internal organs, dried the body with natron, and then wrapped it in linen.",
+    "detail": "Canopic jars held some organs separately. Egyptians preserved the body as part of preparing the dead for the afterlife.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What did Egyptian embalmers use to dry a body before wrapping it?",
+      "answer": "Natron salts",
+      "wrong": [
+       "Beeswax paste",
+       "Cedar resin",
+       "Powdered limestone"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put these Egyptian mummification steps in order.",
+      "items": [
+       "Remove internal organs",
+       "Dry the body with natron",
+       "Wrap the body in linen"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ancient Greece",
+  "facts": [
+   {
+    "id": "ancient-greece/athens-and-sparta",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A citizens' assembly governed democratic Athens, while Sparta had two hereditary kings whose powers were checked by a council and officials called ephors.",
+    "detail": "In Athens all citizens had equal privileges in the assembly. Enslaved people and resident foreigners had no political rights.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Greece",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "How did Sparta's government differ from democratic Athens?",
+      "answer": "Sparta had two hereditary kings",
+      "wrong": [
+       "Sparta had one elected king",
+       "Sparta had two elected consuls",
+       "Sparta had one hereditary tyrant"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Which Greek city-state used each political institution?",
+      "groups": [
+       {
+        "name": "Athens",
+        "items": [
+         "Citizens' assembly as the governing body"
+        ]
+       },
+       {
+        "name": "Sparta",
+        "items": [
+         "Two hereditary kings",
+         "Ephors who watched the kings"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ancient-greece/delian-league",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Delian League began as a Greek alliance against Persia and grew into an Athenian empire.",
+    "detail": "Athens's growing naval power gave it leverage over the other member states.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Greece",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which city turned the Delian League into the basis of its empire?",
+      "answer": "Athens",
+      "wrong": [
+       "Sparta",
+       "Thebes",
+       "Corinth"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What anti-Persian alliance became an empire under Athens?",
+      "accepted": [
+       "Delian League",
+       "The Delian League"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ancient-greece/peloponnesian-war",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sparta defeated Athens in the Peloponnesian War and imposed an oligarchy on the city.",
+    "detail": "Athens agreed to give up its fleet and join the Spartan-led league. The oligarchs installed in Athens were known as the Thirty Tyrants.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Greece",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Who defeated Athens in the Peloponnesian War?",
+      "answer": "Sparta",
+      "wrong": [
+       "Persia",
+       "Macedon",
+       "Thebes"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "In which war did Athens surrender to Sparta and have the Thirty Tyrants installed?",
+      "accepted": [
+       "Peloponnesian War",
+       "The Peloponnesian War",
+       "Second Peloponnesian War",
+       "The Second Peloponnesian War",
+       "Great Peloponnesian War"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ancient-greece/massalia",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The modern French port of Marseille began as the ancient Greek colony of Massalia.",
+    "detail": "The Greeks also founded settlements that became Naples and Syracuse. Such colonies helped extend trade among Greek city-states.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Greece",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which modern city began as the Greek colony of Massalia?",
+      "answer": "Marseille",
+      "wrong": [
+       "Naples",
+       "Syracuse",
+       "Istanbul"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What was the ancient Greek name of the colony that became Marseille?",
+      "accepted": [
+       "Massalia",
+       "Massalía",
+       "Massilia",
+       "Massilía",
+       "Μασσαλία"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ancient Rome",
+  "facts": [
+   {
+    "id": "ancient-rome/twelve-tables",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Twelve Tables were an early written foundation of Roman law, issued during the Republic.",
+    "detail": "Centuries later, Roman law preserved in Justinian's codes became a model for legal codes in continental Western Europe.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Rome",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which written laws date to the Roman Republic?",
+      "answer": "The Twelve Tables",
+      "wrong": [
+       "The Code of Justinian",
+       "The Edict of Milan",
+       "The Edict of Caracalla"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What early Roman legal text was issued in 449 BCE?",
+      "accepted": [
+       "Twelve Tables",
+       "The Twelve Tables",
+       "Law of the Twelve Tables",
+       "The Law of the Twelve Tables",
+       "XII Tables",
+       "12 Tables",
+       "Lex Duodecim Tabularum"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ancient-rome/caracalla-citizenship",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Emperor Caracalla extended Roman citizenship to most free inhabitants of the empire in 212 CE.",
+    "detail": "Rome had already granted full citizenship to most of its Italian allies after the Social War, centuries earlier.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Rome",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which emperor extended Roman citizenship to most free people in the empire?",
+      "answer": "Caracalla",
+      "wrong": [
+       "Hadrian",
+       "Diocletian",
+       "Constantine"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Whose edict in 212 CE granted citizenship to most free inhabitants of the Roman Empire?",
+      "accepted": [
+       "Caracalla",
+       "Emperor Caracalla",
+       "Marcus Aurelius Antoninus"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ancient-rome/aqueducts",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Roman aqueducts brought water into cities for uses that included supplying fountains.",
+    "detail": "By the third century, eleven aqueducts supplied the city of Rome, with a combined length of about 280 miles.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Rome",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Roman infrastructure brought fresh water to urban fountains?",
+      "answer": "Aqueducts",
+      "wrong": [
+       "Public baths",
+       "City sewers",
+       "Paved highways"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What were the Roman structures that carried water into cities called?",
+      "accepted": [
+       "Aqueducts",
+       "Aqueduct",
+       "Roman aqueducts",
+       "Roman aqueduct"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ancient-rome/edict-of-milan",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Edict of Milan allowed Christians in the Roman Empire to practice their religion openly.",
+    "detail": "It was issued in 313 CE, while Constantine was still sharing power. He became sole ruler in 324.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Rome",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What did the Edict of Milan grant Christians?",
+      "answer": "Freedom to practice their religion",
+      "wrong": [
+       "Exemption from military service",
+       "Control over provincial courts",
+       "Citizenship throughout the empire"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What was the 313 CE Roman edict granting Christians religious liberty called?",
+      "accepted": [
+       "Edict of Milan",
+       "The Edict of Milan",
+       "Edict of Milano",
+       "Edict of Mediolanum"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Andean civilizations",
+  "facts": [
+   {
+    "id": "andean-civilizations/nazca-lines",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Nazca culture of southern Peru created the ground markings known as the Nazca Lines.",
+    "detail": "The Nazca also built underground aqueducts called puquios, some of which still function.",
+    "source": "https://en.wikipedia.org/wiki/Andean_civilizations",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What are the Nazca Lines of southern Peru?",
+      "answer": "Markings made on the ground",
+      "wrong": [
+       "Rows of irrigated fields",
+       "Paintings on rock walls",
+       "A network of ancient roads"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What pre-Columbian culture created Peru's famous desert geoglyphs in the valleys around Ica?",
+      "accepted": [
+       "Nazca",
+       "Nasca",
+       "Nazca culture",
+       "Nasca culture",
+       "The Nazca",
+       "The Nasca",
+       "Nazca people",
+       "Nasca people"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "andean-civilizations/chimu-chan-chan",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Chan Chan was the adobe capital of the Chimú kingdom before the Inca conquered it.",
+    "detail": "The city stood near present-day Trujillo in coastal Peru. The Inca conquest came roughly half a century before the Spanish reached the region.",
+    "source": "https://en.wikipedia.org/wiki/Andean_civilizations",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Andean people ruled from the adobe city of Chan Chan?",
+      "answer": "Chimú",
+      "wrong": [
+       "Wari",
+       "Nazca",
+       "Chachapoyas"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What was the name of the Chimú capital near modern Trujillo, Peru?",
+      "accepted": [
+       "Chan Chan",
+       "Chanchan",
+       "Chan-Chan"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "andean-civilizations/mountain-farming",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Andean farmers used terraces and planted crops at different elevations to cope with steep slopes and variable growing conditions.",
+    "detail": "Some Andean states extended this strategy by establishing settlements at different elevations.",
+    "source": "https://en.wikipedia.org/wiki/Andean_civilizations",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "How did Andean farmers adapt to steep slopes and uncertain growing conditions?",
+      "answer": "They farmed terraces at several elevations",
+      "wrong": [
+       "They grew all crops on valley floors",
+       "They planted only on high plateaus",
+       "They farmed exclusively along riverbanks"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What stepped fields did Andean farmers build on steep slopes?",
+      "accepted": [
+       "Terraces",
+       "Terrace",
+       "Farm terraces",
+       "Agricultural terraces",
+       "Terraced fields",
+       "Andenes",
+       "Andén",
+       "Anden"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "andean-civilizations/llama-transport",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Llamas carried goods for Andean civilizations that had no wheeled vehicles or draft animals.",
+    "detail": "People traveled on foot. Llamas carried loads but were too small to serve as adult mounts or pull plows.",
+    "source": "https://en.wikipedia.org/wiki/Andean_civilizations",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What job did llamas do in pre-Columbian Andean transport?",
+      "answer": "Carry packs of goods",
+      "wrong": [
+       "Pull carts of goods",
+       "Pull plows through fields",
+       "Carry adult riders"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which domesticated animal carried packs for pre-Columbian Andean societies?",
+      "accepted": [
+       "Llama",
+       "Llamas"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Bronze Age",
+  "facts": [
+   {
+    "id": "bronze-age/minoans-at-knossos",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Minoans, based at Knossos on Crete, helped organize Aegean trade in the Bronze Age.",
+    "detail": "The wider trading network moved raw materials and finished bronze goods among islands and beyond the Aegean.",
+    "source": "https://en.wikipedia.org/wiki/Bronze_Age",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which civilization was centered on Knossos in Bronze Age Crete?",
+      "answer": "Minoans",
+      "wrong": [
+       "Cycladic civilization",
+       "Hittites",
+       "Mycenaeans"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What was the Minoan center on Crete named?",
+      "accepted": [
+       "Knossos",
+       "Cnossos",
+       "Cnossus",
+       "Knossus",
+       "Knosos"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bronze-age/chinese-ritual-bronzes",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Bronze Age China used cast bronze for ceremonial vessels, including tripods called dings.",
+    "detail": "Many large vessels carry inscriptions that help historians reconstruct early Chinese history.",
+    "source": "https://en.wikipedia.org/wiki/Bronze_Age",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What kind of object was a bronze ding in ancient China?",
+      "answer": "A ceremonial tripod",
+      "wrong": [
+       "A handheld mirror",
+       "A socketed axe",
+       "A horse fitting"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What were the ancient Chinese sacrificial tripods cast in bronze called?",
+      "accepted": [
+       "Ding",
+       "Dings",
+       "Bronze ding",
+       "Bronze dings"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bronze-age/sintashta-chariots",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Some of the earliest known chariots come from Bronze Age Sintashta burials on the Eurasian steppe.",
+    "detail": "The Sintashta culture later extended east into Central Asia, where it developed into the Andronovo culture.",
+    "source": "https://en.wikipedia.org/wiki/Bronze_Age",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What kind of transport is documented by finds in Bronze Age Sintashta burials?",
+      "answer": "Wheeled chariots",
+      "wrong": [
+       "Wooden sledges",
+       "River barges",
+       "Covered wagons"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What early vehicles are the Sintashta burials particularly known for?",
+      "accepted": [
+       "Chariots",
+       "Chariot",
+       "Horse-drawn chariots",
+       "Horse drawn chariots"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Classical antiquity",
+  "facts": [
+   {
+    "id": "classical-antiquity/ancient-olympics",
+    "kind": "date",
+    "importance": 2,
+    "statement": "The traditional date for the first ancient Olympic Games is 776 BCE, in the Archaic period.",
+    "detail": "The games are traditionally dated to the same century as the earliest known inscriptions in the Greek alphabet.",
+    "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "In which period do the first ancient Olympic Games traditionally fall?",
+      "answer": "Archaic Greece",
+      "wrong": [
+       "Classical Greece",
+       "Hellenistic Greece",
+       "Roman Greece"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "What is the traditional year of the first ancient Olympic Games?",
+      "value": 776,
+      "tolerance": 0,
+      "unit": "BCE"
+     }
+    ]
+   },
+   {
+    "id": "classical-antiquity/greek-pottery-styles",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Greek pottery moved from geometric styles to black-figure pottery and then to red-figure pottery.",
+    "detail": "Black-figure pottery originated in Corinth. The Andokides Painter developed the red-figure style around 530 BCE.",
+    "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Greek pottery style succeeded black-figure?",
+      "answer": "Red-figure",
+      "wrong": [
+       "Geometric",
+       "Orientalizing",
+       "Protogeometric"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put these Greek pottery styles in order of appearance.",
+      "items": [
+       "Geometric",
+       "Black-figure",
+       "Red-figure"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "classical-antiquity/aristotle-and-aquinas",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Christian thinker Thomas Aquinas drew heavily on the philosophy of the ancient Greek thinker Aristotle.",
+    "detail": "Classical influence extended to medicine, where the works of Hippocrates and Galen shaped practice for centuries.",
+    "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Christian philosopher drew heavily on the work of Aristotle?",
+      "answer": "Thomas Aquinas",
+      "wrong": [
+       "Augustine of Hippo",
+       "Martin Luther",
+       "John Calvin"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which ancient Greek philosopher greatly influenced Thomas Aquinas?",
+      "accepted": [
+       "Aristotle",
+       "Aristoteles"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Gupta Empire",
+  "facts": [
+   {
+    "id": "gupta-empire/gupta-epics",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The Mahabharata and the Ramayana became established as canonical Hindu epics during the Gupta period.",
+    "detail": "The Gupta era also produced major Sanskrit writers, including the poet and playwright Kalidasa.",
+    "source": "https://en.wikipedia.org/wiki/Gupta_Empire",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which pair of Hindu epics became canonical during the Gupta period?",
+      "answer": "Mahabharata and Ramayana",
+      "wrong": [
+       "Rigveda and Samaveda",
+       "Upanishads and Brahmanas",
+       "Dhammapada and Jataka tales"
+      ]
+     },
+     {
+      "format": "list",
+      "prompt": "Name the two major Hindu epics that became canonical during the Gupta period.",
+      "items": [
+       [
+        "Mahabharata",
+        "Mahābhārata",
+        "The Mahabharata"
+       ],
+       [
+        "Ramayana",
+        "Rāmāyaṇa",
+        "The Ramayana"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gupta-empire/aryabhata",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Gupta-era mathematician Aryabhata calculated pi to four decimal places and described Earth as rotating on its axis.",
+    "detail": "He also explained that the Moon shines by reflecting sunlight.",
+    "source": "https://en.wikipedia.org/wiki/Gupta_Empire",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which Gupta-era mathematician approximated pi and described Earth as rotating on its axis?",
+      "answer": "Aryabhata",
+      "wrong": [
+       "Kalidasa",
+       "Varahamihira",
+       "Vatsyayana"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which mathematician of Gupta India described Earth as rotating on its axis?",
+      "accepted": [
+       "Aryabhata",
+       "Āryabhaṭa",
+       "Aryabhatta"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gupta-empire/faxian",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Chinese Buddhist monk Faxian traveled through Gupta India and left an account of life under Chandragupta II.",
+    "detail": "He visited places including Mathura and Pataliputra and recorded observations on local government.",
+    "source": "https://en.wikipedia.org/wiki/Gupta_Empire",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which visitor from China recorded conditions in India under Chandragupta II?",
+      "answer": "Faxian",
+      "wrong": [
+       "Zhang Qian",
+       "Cai Lun",
+       "Sima Qian"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which Chinese Buddhist pilgrim who reached India in 405 CE wrote about life in the Gupta Empire?",
+      "accepted": [
+       "Faxian",
+       "Fa Xian",
+       "Fa-Hsien",
+       "Fa Hsien",
+       "Fahien",
+       "Fa-Hien",
+       "Fa Hien"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gupta-empire/nalanda",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Nalanda was a center of learning in Gupta India in the fifth and sixth centuries.",
+    "detail": "It was one of the monastic institutions called mahaviharas that supported education in the empire.",
+    "source": "https://en.wikipedia.org/wiki/Gupta_Empire",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What role did Nalanda play in Gupta India?",
+      "answer": "A monastic center of learning",
+      "wrong": [
+       "A royal mint for gold coins",
+       "A port for overseas trade",
+       "A fortress on the frontier"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What was the name of the Gupta-era mahavihara known as a center of learning in the fifth and sixth centuries?",
+      "accepted": [
+       "Nalanda",
+       "Nālandā",
+       "Nalanda Mahavihara",
+       "Nalanda University"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Han dynasty",
+  "facts": [
+   {
+    "id": "han-dynasty/zhang-qian",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Han diplomat Zhang Qian established contacts with Central Asian states that helped lay the groundwork for the Silk Road.",
+    "detail": "The trade network eventually connected China and the Roman Empire, carrying goods including Chinese silk and Roman glassware.",
+    "source": "https://en.wikipedia.org/wiki/Han_dynasty",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Whose travels laid groundwork for Silk Road trade during the Han dynasty?",
+      "answer": "Zhang Qian",
+      "wrong": [
+       "Wang Mang",
+       "Cai Lun",
+       "Liu Bang"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What trade network grew out of Han contacts with Central Asia such as those made by Zhang Qian?",
+      "accepted": [
+       "Silk Road",
+       "The Silk Road",
+       "Silk Roads",
+       "The Silk Roads",
+       "Silk Route",
+       "Silk Routes",
+       "The Silk Route"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "han-dynasty/xin-interruption",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Wang Mang's short-lived Xin dynasty interrupted Han rule between the Western and Eastern Han periods.",
+    "detail": "Wang Mang had served as acting emperor for a child heir before claiming the throne for his own dynasty.",
+    "source": "https://en.wikipedia.org/wiki/Han_dynasty",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What dynasty briefly interrupted Han rule in China?",
+      "answer": "Xin",
+      "wrong": [
+       "Qin",
+       "Zhou",
+       "Sui"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put these periods of Chinese history in order.",
+      "items": [
+       "Western Han",
+       "Xin dynasty",
+       "Eastern Han"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "han-dynasty/two-capitals",
+    "kind": "set",
+    "importance": 2,
+    "statement": "The Western Han ruled from Chang'an, while the restored Eastern Han ruled from Luoyang.",
+    "detail": "Chang'an is modern Xi'an. When Emperor Guangwu restored the dynasty, he chose Luoyang, farther east, as his capital.",
+    "source": "https://en.wikipedia.org/wiki/Han_dynasty",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which pair gives the Western and Eastern Han capitals in that order?",
+      "answer": "Chang'an and Luoyang",
+      "wrong": [
+       "Luoyang and Chang'an",
+       "Chang'an and Dunhuang",
+       "Luoyang and Dunhuang"
+      ]
+     },
+     {
+      "format": "list",
+      "prompt": "Name the capitals of the Western Han and Eastern Han.",
+      "items": [
+       [
+        "Chang'an",
+        "Changan",
+        "Chang An",
+        "Xi'an",
+        "Xian"
+       ],
+       [
+        "Luoyang",
+        "Luo Yang",
+        "Lo-yang",
+        "Loyang"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "han-dynasty/cai-lun-paper",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cai Lun developed a standard way to make paper during the Han dynasty, when paper was already in use.",
+    "detail": "A surviving piece of Chinese hemp paper dates to the second century BCE, well before Cai Lun's process in 105 CE.",
+    "source": "https://en.wikipedia.org/wiki/Han_dynasty",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which technology did Cai Lun develop a standard process for?",
+      "answer": "Papermaking",
+      "wrong": [
+       "Silk weaving",
+       "Bronze casting",
+       "Iron smelting"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Who developed a standard papermaking process in Han China in 105 CE?",
+      "accepted": [
+       "Cai Lun",
+       "Ts'ai Lun",
+       "Tsai Lun",
+       "Cailun"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Indus Valley Civilisation",
+  "facts": [
+   {
+    "id": "indus-valley-civilisation/harappan-cities",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Two of the largest cities of the Indus Valley civilization were Harappa and Mohenjo-daro, both in what is now Pakistan.",
+    "detail": "Large urban centers had emerged by about 2600 BCE. More than a thousand settlements have been identified across the civilization's territory.",
+    "source": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which pair were major Indus Valley cities in what is now Pakistan?",
+      "answer": "Harappa and Mohenjo-daro",
+      "wrong": [
+       "Dholavira and Lothal",
+       "Kalibangan and Rakhigarhi",
+       "Rupar and Dholavira"
+      ]
+     },
+     {
+      "format": "list",
+      "prompt": "Which two large Indus cities stood in western Punjab and the lower Indus Valley, respectively?",
+      "items": [
+       [
+        "Harappa",
+        "Harapa"
+       ],
+       [
+        "Mohenjo-daro",
+        "Mohenjo Daro",
+        "Mohenjodaro",
+        "Moenjodaro",
+        "Moenjo Daro"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "indus-valley-civilisation/street-drains",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Indus Valley cities such as Harappa channeled household wastewater into covered street drains.",
+    "detail": "Individual homes or groups of homes drew water from wells. Wastewater from rooms apparently used for bathing went into the drains.",
+    "source": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Where did wastewater from homes in cities such as Harappa go?",
+      "answer": "Into covered street drains",
+      "wrong": [
+       "Into neighborhood drinking wells",
+       "Into open storage jars",
+       "Into shared bathing pools"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What covered structures along major Indus city streets carried away household wastewater?",
+      "accepted": [
+       "Drains",
+       "Street drains",
+       "Covered drains",
+       "Covered street drains",
+       "Sewers",
+       "Sewer drains",
+       "Drainage channels",
+       "Drainage system",
+       "Sewer system",
+       "Sewerage system"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "indus-valley-civilisation/undeciphered-symbols",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The symbols on Indus Valley seals and other objects remain undeciphered.",
+    "detail": "A typical inscription is about five characters long. Scholars disagree on whether the signs encoded a language.",
+    "source": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What makes Indus Valley seals difficult to use as historical records?",
+      "answer": "Their signs remain undeciphered",
+      "wrong": [
+       "Only later copies survive",
+       "Their writing is mostly damaged",
+       "Their signs record only numbers"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What undeciphered sign system appears on seals from cities such as Harappa?",
+      "accepted": [
+       "Indus script",
+       "Harappan script",
+       "Indus Valley script",
+       "Indus signs",
+       "Indus symbols",
+       "Harappan signs",
+       "Harappan symbols",
+       "Indus Valley signs",
+       "Indus Valley symbols"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "indus-valley-civilisation/mesopotamian-trade",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Indus Valley traders had commercial ties with Mesopotamia, with merchants from Dilmun acting as intermediaries.",
+    "detail": "Indus-style artifacts found in Bahrain, Oman, and southern Mesopotamia support the idea of trade in stages through the Persian Gulf.",
+    "source": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which distant civilization traded with the Indus Valley through intermediaries from Dilmun?",
+      "answer": "Mesopotamia",
+      "wrong": [
+       "Mycenaean Greece",
+       "Minoan Crete",
+       "Ancient Egypt"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What Persian Gulf trading center supplied middlemen in commerce between the Indus Valley and Mesopotamia?",
+      "accepted": [
+       "Dilmun",
+       "Telmun",
+       "Tilmun"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Iron Age",
+  "facts": [
+   {
+    "id": "iron-age/meteorite-iron",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Long before the Iron Age, ancient people worked iron that came from meteorites.",
+    "detail": "Nine small beads from burials at Gerzeh in Egypt date to about 3200 BCE and were made from meteoric iron.",
+    "source": "https://en.wikipedia.org/wiki/Iron_Age",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Where did the iron in the ancient beads found at Gerzeh come from?",
+      "answer": "A meteorite",
+      "wrong": [
+       "Locally smelted iron ore",
+       "An iron-rich river deposit",
+       "A copper-smelting byproduct"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Before iron smelting became practical, what natural objects supplied the iron for Egypt's Gerzeh beads?",
+      "accepted": [
+       "Meteorites",
+       "Meteorite",
+       "A meteorite",
+       "An iron meteorite",
+       "Iron meteorites",
+       "Meteoric iron"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "iron-age/regional-starts",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The Iron Age began when iron largely replaced bronze in tools and weapons, a shift that came earlier in Greece than in Ireland.",
+    "detail": "Ireland entered the Iron Age around 500 BCE, after the Greek Iron Age had ended.",
+    "source": "https://en.wikipedia.org/wiki/Iron_Age",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What usually marks the local start of the Iron Age?",
+      "answer": "Iron tools replace bronze ones",
+      "wrong": [
+       "The first iron object appears",
+       "The first bronze furnace opens",
+       "Written accounts first mention iron"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put these milestones in order for Greece and Ireland.",
+      "items": [
+       "Greek Iron Age begins",
+       "Greek Iron Age ends",
+       "Irish Iron Age begins",
+       "Irish Iron Age ends"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "iron-age/african-ironworking",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Many parts of Africa adopted ironworking without going through a distinct Bronze Age, while Nubia had a sustained Bronze Age.",
+    "detail": "Nubia went on to become a major manufacturer and exporter of iron.",
+    "source": "https://en.wikipedia.org/wiki/Iron_Age",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which African region had a sustained Bronze Age and later became a major iron exporter?",
+      "answer": "Nubia",
+      "wrong": [
+       "The Nok region",
+       "The Tanzanian highlands",
+       "The upper Congo basin"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which ancient region south of Egypt had a sustained Bronze Age and later exported iron on a large scale?",
+      "accepted": [
+       "Nubia",
+       "Kush",
+       "Kingdom of Kush"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
