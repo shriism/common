@@ -1,0 +1,1061 @@
+[
+ {
+  "topic": "Asteroid",
+  "facts": [
+   {
+    "id": "asteroid/dart",
+    "kind": "process",
+    "importance": 1,
+    "statement": "NASA's DART mission changed the orbit of an asteroid moon by deliberately crashing a spacecraft into it.",
+    "detail": "After the 2022 crash, Dimorphos took about 32 minutes less to circle its larger companion, Didymos.",
+    "source": "https://en.wikipedia.org/wiki/Asteroid",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "How did DART change an asteroid moon's orbit?",
+      "answer": "It rammed the moon",
+      "wrong": [
+       "It towed the moon",
+       "It heated the moon",
+       "It orbited the moon"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put the events of NASA's DART test in order.",
+      "items": [
+       "DART launches from Earth",
+       "The spacecraft strikes Dimorphos",
+       "NASA confirms a shorter orbit"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "asteroid/bennu-sample",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "NASA's OSIRIS-REx mission returned a sample from the asteroid Bennu to Earth.",
+    "detail": "The spacecraft picked up the sample in 2020, then delivered it to Earth in 2023.",
+    "source": "https://en.wikipedia.org/wiki/Asteroid",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which asteroid supplied the sample returned by OSIRIS-REx?",
+      "answer": "Bennu",
+      "wrong": [
+       "Ryugu",
+       "Itokawa",
+       "Eros"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which NASA mission brought a piece of Bennu back to Earth?",
+      "accepted": [
+       "OSIRIS-REx",
+       "OSIRIS REx",
+       "OSIRISREX"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "asteroid/jupiter-trojans",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Jupiter Trojans are asteroids that share Jupiter's orbit around the Sun, gathering ahead of and behind the planet.",
+    "detail": "NASA launched its Lucy mission to fly past members of these groups.",
+    "source": "https://en.wikipedia.org/wiki/Asteroid",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Where do the Jupiter Trojans travel?",
+      "answer": "Ahead of and behind Jupiter",
+      "wrong": [
+       "Inside Jupiter's ring system",
+       "Between Jupiter's largest moons",
+       "Around both poles of Jupiter"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What are the asteroids that share Jupiter's path around the Sun called?",
+      "accepted": [
+       "Jupiter Trojans",
+       "Jupiter's Trojan asteroids",
+       "Trojans",
+       "Trojan asteroids",
+       "Jovian Trojans",
+       "Jupiter Trojan asteroids",
+       "Jupiter's Trojans"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "asteroid/chicxulub",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Chicxulub asteroid impact is widely thought to have caused the mass extinction at the end of the Cretaceous.",
+    "detail": "Astronomers survey asteroids whose paths cross Earth's orbit because they could eventually collide with our planet.",
+    "source": "https://en.wikipedia.org/wiki/Asteroid",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What event is widely linked to the mass extinction at the end of the Cretaceous?",
+      "answer": "An asteroid impact",
+      "wrong": [
+       "A nearby supernova",
+       "A reversal of Earth's magnetic field",
+       "A burst of solar flares"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is the name of the asteroid impact linked to the extinction at the end of the Cretaceous?",
+      "accepted": [
+       "Chicxulub",
+       "Chicxulub impact",
+       "Chicxulub crater",
+       "Chicxulub asteroid",
+       "Chicxulub impact event"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Big Bang",
+  "facts": [
+   {
+    "id": "big-bang/microwave-background",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The cosmic microwave background comes from light that began traveling freely about 380,000 years after the Big Bang, when electrons joined atomic nuclei.",
+    "detail": "The expansion of the universe stretched that light to microwave wavelengths. Arno Penzias and Robert Wilson picked up the signal in 1964.",
+    "source": "https://en.wikipedia.org/wiki/Big_Bang",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What allowed the light we now detect as the cosmic microwave background to travel freely?",
+      "answer": "Electrons joined atomic nuclei",
+      "wrong": [
+       "The first planets cooled",
+       "The first stars switched on",
+       "Galaxies merged into clusters"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put these events in the history of the cosmic microwave background in order.",
+      "items": [
+       "The early universe is full of free electrons and nuclei",
+       "Electrons bind to nuclei",
+       "Light travels freely through space",
+       "The light is detected as microwaves"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "big-bang/galaxy-redshifts",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Distant galaxies generally recede faster the farther away they are, a pattern known as Hubble's law.",
+    "detail": "Astronomers identify redshift by looking for familiar patterns in a galaxy's spectrum shifted to longer wavelengths.",
+    "source": "https://en.wikipedia.org/wiki/Big_Bang",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What pattern in distant galaxies supports an expanding universe?",
+      "answer": "Farther galaxies generally recede faster",
+      "wrong": [
+       "Nearer galaxies generally recede faster",
+       "Farther galaxies generally approach faster",
+       "Nearer galaxies generally approach faster"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What law says that most galaxies recede faster the farther away they are?",
+      "accepted": [
+       "Hubble's law",
+       "Hubble law",
+       "Hubble–Lemaître law",
+       "Hubble-Lemaitre law",
+       "Hubble Lemaître law",
+       "Hubble's expansion law"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "big-bang/primordial-elements",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The early universe produced mostly hydrogen and helium, with a tiny amount of lithium.",
+    "detail": "The Big Bang model predicts the relative amounts. Measurements agree especially closely for deuterium, a heavy form of hydrogen.",
+    "source": "https://en.wikipedia.org/wiki/Big_Bang",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which pair made up nearly all ordinary matter before the first stars formed?",
+      "answer": "Hydrogen and helium",
+      "wrong": [
+       "Hydrogen and oxygen",
+       "Helium and lithium",
+       "Helium and carbon"
+      ]
+     },
+     {
+      "format": "list",
+      "prompt": "Which two elements were by far the most abundant before the first stars formed?",
+      "items": [
+       [
+        "Hydrogen",
+        "H"
+       ],
+       [
+        "Helium",
+        "He"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Black hole",
+  "facts": [
+   {
+    "id": "black-hole/event-horizon",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A black hole's event horizon is the boundary from inside which even light cannot escape.",
+    "detail": "Outside observers cannot receive any signal that was sent from inside the boundary.",
+    "source": "https://en.wikipedia.org/wiki/Black_hole",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Two pulses of light head outward from just inside and just outside a black hole's event horizon. Which can escape?",
+      "answer": "Only the pulse from outside",
+      "wrong": [
+       "Only the pulse from inside",
+       "Both pulses can escape",
+       "Neither pulse can escape"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is the boundary around a black hole from inside which light cannot escape?",
+      "accepted": [
+       "Event horizon",
+       "The event horizon",
+       "Black hole event horizon",
+       "Black hole's event horizon"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "black-hole/stellar-collapse",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A stellar black hole can form when the core of a massive star collapses under its own gravity.",
+    "detail": "The collapse can happen directly or leave a black hole after a supernova, when some material falls back onto the remnant.",
+    "source": "https://en.wikipedia.org/wiki/Black_hole",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What can create a stellar black hole at the end of a massive star's life?",
+      "answer": "The collapse of its core",
+      "wrong": [
+       "The expansion of its atmosphere",
+       "The ejection of its outer layers",
+       "The dimming of its surface"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How can a massive star leave a black hole behind?",
+      "answer": "The star's core collapses under its own gravity and becomes compact enough to form a black hole."
+     }
+    ]
+   },
+   {
+    "id": "black-hole/first-image",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first published image of a black hole showed the shadow of the one at the center of the galaxy Messier 87.",
+    "detail": "The Event Horizon Telescope released the image in 2019 after combining observations from radio telescopes across the world.",
+    "source": "https://en.wikipedia.org/wiki/Black_hole",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which galaxy hosted the black hole in the first published black hole image?",
+      "answer": "Messier 87",
+      "wrong": [
+       "The Milky Way",
+       "The Andromeda Galaxy",
+       "The Whirlpool Galaxy"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Name the galaxy whose central black hole was the first ever imaged.",
+      "accepted": [
+       "Messier 87",
+       "M87",
+       "M 87"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Comet",
+  "facts": [
+   {
+    "id": "comet/ion-tail",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A comet's ion tail points away from the Sun, even when the comet is moving away from the Sun.",
+    "detail": "The solar wind carries electrically charged gas away from the comet. A separate tail of dust often curves instead of pointing straight back.",
+    "source": "https://en.wikipedia.org/wiki/Comet",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "A comet with an ion tail is heading outward from the Sun. Where does that tail point?",
+      "answer": "Away from the Sun",
+      "wrong": [
+       "Back toward the Sun",
+       "Across the comet's orbit",
+       "Toward the nearest planet"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "Why can a comet's ion tail point in the same direction the comet is moving?",
+      "answer": "The solar wind pushes the charged gas away from the Sun. If the comet is also heading away from the Sun, the tail can point ahead of it."
+     }
+    ]
+   },
+   {
+    "id": "comet/meteor-showers",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A comet can cause a meteor shower when Earth passes through the trail of debris the comet left behind.",
+    "detail": "The Perseids appear in August when Earth passes through the trail left by Comet Swift–Tuttle.",
+    "source": "https://en.wikipedia.org/wiki/Comet",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What creates the Perseid meteor shower?",
+      "answer": "Earth crosses a comet's debris trail",
+      "wrong": [
+       "A comet's tail sweeps across Earth",
+       "Earth passes through the asteroid belt",
+       "A comet breaks apart above Earth"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put the steps of a comet-fed meteor shower in order.",
+      "items": [
+       "The Sun warms the passing comet",
+       "The comet sheds rocky grains",
+       "Earth crosses the debris trail",
+       "Meteors appear in Earth's sky"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "comet/halley-return",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Edmond Halley showed that several historical comet sightings were of the same object and correctly predicted its return.",
+    "detail": "Halley compared the orbits reported in 1531, 1607, and 1682 and forecast another appearance in 1758 or 1759.",
+    "source": "https://en.wikipedia.org/wiki/Comet",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What did Edmond Halley conclude about three similar comet sightings from 1531 to 1682?",
+      "answer": "One comet had returned repeatedly",
+      "wrong": [
+       "Three comets had traveled together",
+       "One comet had split into three",
+       "Three comets had left the Solar System"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Whose namesake comet returned in the 1750s as he had predicted?",
+      "accepted": [
+       "Edmond Halley",
+       "Halley",
+       "Edmund Halley"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Galaxy",
+  "facts": [
+   {
+    "id": "galaxy/spiral-elliptical",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Spiral galaxies have bright arms in a rotating disk, while elliptical galaxies range from nearly round to elongated and have little visible structure.",
+    "detail": "The spiral arms of the Whirlpool Galaxy were observed through a telescope in the 1840s.",
+    "source": "https://en.wikipedia.org/wiki/Galaxy",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What distinguishes a spiral galaxy from an elliptical galaxy?",
+      "answer": "Bright arms in a disk",
+      "wrong": [
+       "A smooth, oval outline",
+       "A nearly spherical shape",
+       "An elongated, featureless profile"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Match each feature to the kind of galaxy it describes.",
+      "groups": [
+       {
+        "name": "Spiral",
+        "items": [
+         "Bright arms around a bulge",
+         "Rotating disk with winding arms"
+        ]
+       },
+       {
+        "name": "Elliptical",
+        "items": [
+         "Smooth, nearly spherical profile",
+         "Elongated shape with little structure"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "galaxy/colliding-galaxies",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "When galaxies collide, their gas can interact and form new stars even though individual stars rarely collide.",
+    "detail": "The Antennae Galaxies show how an encounter can pull out long tails of stars.",
+    "source": "https://en.wikipedia.org/wiki/Galaxy",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What can happen when two galaxies pass through each other?",
+      "answer": "Their gas can form new stars",
+      "wrong": [
+       "Most of their stars collide",
+       "Their gas stops forming stars",
+       "Their stars all leave both galaxies"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How can a galactic collision trigger star formation if the stars typically miss each other?",
+      "answer": "The stars are far apart, but the galaxies' gas and dust can interact and trigger the formation of new stars."
+     }
+    ]
+   },
+   {
+    "id": "galaxy/quasar",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A quasar is an exceptionally bright galactic nucleus powered by matter falling toward a supermassive black hole.",
+    "detail": "Quasars can outshine the rest of their host galaxies, so early observations made them look more like points of light than whole galaxies.",
+    "source": "https://en.wikipedia.org/wiki/Galaxy",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What powers a quasar?",
+      "answer": "Matter falling toward a black hole",
+      "wrong": [
+       "Stars merging inside a cluster",
+       "A supernova in a galaxy's disk",
+       "Gas forming stars in spiral arms"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is the usual name for an active galactic nucleus so bright it can outshine its host galaxy?",
+      "accepted": [
+       "Quasar",
+       "Quasi-stellar object",
+       "Quasistellar object",
+       "QSO"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Jupiter",
+  "facts": [
+   {
+    "id": "jupiter/great-red-spot",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Jupiter's Great Red Spot is a giant, long-lived storm in its atmosphere.",
+    "detail": "The storm has been recorded since 1831 and has shrunk substantially since early measurements.",
+    "source": "https://en.wikipedia.org/wiki/Jupiter",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What is Jupiter's Great Red Spot?",
+      "answer": "A long-lived storm",
+      "wrong": [
+       "A deep impact scar",
+       "A volcanic hot spot",
+       "A moon's dark shadow"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is the name of the giant storm that has been tracked on Jupiter since 1831?",
+      "accepted": [
+       "Great Red Spot",
+       "The Great Red Spot",
+       "Jupiter's Great Red Spot",
+       "GRS"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "jupiter/rotation",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Jupiter spins about once every 10 hours, giving it the shortest day of any planet in the Solar System.",
+    "detail": "That fast spin makes the planet bulge around its equator, a shape visible even in an amateur telescope.",
+    "source": "https://en.wikipedia.org/wiki/Jupiter",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which planet spins the fastest, with the shortest day in the Solar System?",
+      "answer": "Jupiter",
+      "wrong": [
+       "Saturn",
+       "Neptune",
+       "Mars"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "About how many Earth hours does it take Jupiter to spin once?",
+      "value": 10,
+      "tolerance": 1,
+      "unit": "hours"
+     }
+    ]
+   },
+   {
+    "id": "jupiter/galilean-moons",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Io, Europa, Ganymede, and Callisto are Jupiter's four Galilean moons.",
+    "detail": "Galileo's telescopic observations in 1610 showed that there were moons orbiting a planet other than Earth.",
+    "source": "https://en.wikipedia.org/wiki/Jupiter",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which pair belongs to Jupiter's four Galilean moons?",
+      "answer": "Io and Europa",
+      "wrong": [
+       "Titan and Callisto",
+       "Phobos and Ganymede",
+       "Triton and Europa"
+      ]
+     },
+     {
+      "format": "list",
+      "prompt": "Name Jupiter's four Galilean moons.",
+      "items": [
+       [
+        "Io",
+        "Jupiter I",
+        "Jupiter 1"
+       ],
+       [
+        "Europa",
+        "Jupiter II",
+        "Jupiter 2"
+       ],
+       [
+        "Ganymede",
+        "Jupiter III",
+        "Jupiter 3"
+       ],
+       [
+        "Callisto",
+        "Jupiter IV",
+        "Jupiter 4"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mars",
+  "facts": [
+   {
+    "id": "mars/red-dust",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Iron oxides in dust and sand give Mars its reddish appearance.",
+    "detail": "Early observers mistook the bright, dust-covered regions for continents and some of the darker patches for seas.",
+    "source": "https://en.wikipedia.org/wiki/Mars",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What gives the Martian landscape its rusty color?",
+      "answer": "Iron oxides in dust",
+      "wrong": [
+       "Sulfur in volcanic rock",
+       "Carbon dioxide in ice",
+       "Organic compounds in soil"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What group of iron compounds gives the dust on Mars its reddish color?",
+      "accepted": [
+       "Iron oxides",
+       "Iron oxide",
+       "Rust",
+       "Oxidized iron",
+       "Iron oxide minerals",
+       "Iron oxides in dust"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mars/olympus-mons",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Olympus Mons is the tallest volcano on Mars.",
+    "detail": "The broad shield volcano is over 370 miles wide, and its peak rises more than 13 miles above the foot of its northwestern cliffs.",
+    "source": "https://en.wikipedia.org/wiki/Mars",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which feature is the tallest volcano on Mars?",
+      "answer": "Olympus Mons",
+      "wrong": [
+       "Valles Marineris",
+       "Hellas Planitia",
+       "Syrtis Major Planum"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Name the huge shield volcano that is Mars's tallest volcano.",
+      "accepted": [
+       "Olympus Mons",
+       "Mount Olympus",
+       "Mt Olympus",
+       "Mt. Olympus",
+       "Olympus"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mars/carbon-dioxide-atmosphere",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The thin atmosphere of Mars is made up almost entirely of carbon dioxide.",
+    "detail": "Average surface pressure on Mars is only about 0.6 percent of Earth's.",
+    "source": "https://en.wikipedia.org/wiki/Mars",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "About how much of the air on Mars is carbon dioxide?",
+      "answer": "More than 90%",
+      "wrong": [
+       "Around 70%",
+       "Around 50%",
+       "Less than 20%"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which gas makes up almost all of the atmosphere on Mars?",
+      "accepted": [
+       "Carbon dioxide",
+       "CO2",
+       "CO₂",
+       "Carbon dioxide gas"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mercury (planet)",
+  "facts": [
+   {
+    "id": "mercury-planet/solar-day",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "On Mercury, the time from one sunrise to the next is about 176 Earth days, twice as long as a Mercury year.",
+    "detail": "Mercury spins three times for every two trips around the Sun, so the same point faces the Sun again after two orbits.",
+    "source": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "How does the time between sunrises on Mercury compare with its year?",
+      "answer": "It's about twice as long",
+      "wrong": [
+       "It's about three times as long",
+       "It's about half as long",
+       "It's about the same length"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "About how many Earth days pass between sunrises on Mercury?",
+      "value": 176,
+      "tolerance": 15,
+      "unit": "Earth days"
+     }
+    ]
+   },
+   {
+    "id": "mercury-planet/venus-hotter",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Venus is hotter than Mercury even though Mercury is closer to the Sun, because Mercury has almost no atmosphere to trap heat.",
+    "detail": "Temperatures near Mercury's equator can rise to about 790°F in sunlight and drop to about −270°F at night.",
+    "source": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which planet has a hotter surface than Mercury?",
+      "answer": "Venus",
+      "wrong": [
+       "Earth",
+       "Mars",
+       "Neptune"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "Why isn't Mercury the hottest planet even though it is closest to the Sun?",
+      "answer": "Mercury has almost no atmosphere to hold in heat, so Venus is hotter."
+     }
+    ]
+   },
+   {
+    "id": "mercury-planet/polar-ice",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mercury has water ice in polar craters that never see direct sunlight.",
+    "detail": "The planet's axis is barely tilted, so sunlight does not reach the floors of some craters near its poles.",
+    "source": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Where can water ice survive on Mercury's surface?",
+      "answer": "In permanently shaded polar craters",
+      "wrong": [
+       "In sunlit equatorial craters",
+       "On exposed polar ridges",
+       "On broad equatorial plains"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How can ice persist in some craters on Mercury despite the planet's proximity to the Sun?",
+      "answer": "Some polar crater floors remain in permanent shadow, where the ice is shielded from direct sunlight."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Milky Way",
+  "facts": [
+   {
+    "id": "milky-way/hazy-band",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Milky Way's hazy band is the combined light of distant stars seen along the plane of our galaxy.",
+    "detail": "In 1610, Galileo used a telescope to pick out individual stars in the band.",
+    "source": "https://en.wikipedia.org/wiki/Milky_Way",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What produces the Milky Way's broad band of light in a dark sky?",
+      "answer": "The combined glow of distant stars",
+      "wrong": [
+       "Sunlight scattered by Earth's air",
+       "Moonlight reflected by thin clouds",
+       "Gas glowing in Earth's atmosphere"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "Why does the light of the Milky Way look like a continuous band to the naked eye?",
+      "answer": "Looking along the plane of the galaxy, we see the light of many distant stars that are too hard to distinguish individually."
+     }
+    ]
+   },
+   {
+    "id": "milky-way/barred-spiral",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Milky Way is a barred spiral galaxy with an elongated band of stars through its center.",
+    "detail": "Observations from the Spitzer Space Telescope in 2005 showed that the central bar was larger than previously thought.",
+    "source": "https://en.wikipedia.org/wiki/Milky_Way",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which description matches the overall shape of the Milky Way?",
+      "answer": "A spiral with a central bar",
+      "wrong": [
+       "A spiral with no central bar",
+       "A smooth, elongated ellipsoid",
+       "An irregular cloud of stars"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What type of galaxy is the Milky Way, including the feature that runs through its center?",
+      "accepted": [
+       "Barred spiral galaxy",
+       "Barred spiral",
+       "Bar spiral galaxy",
+       "Barred spiral type galaxy",
+       "SB galaxy"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "milky-way/central-black-hole",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Milky Way's central supermassive black hole is called Sagittarius A*.",
+    "detail": "The motion of material near the galaxy's center points to a compact object with a mass about four million times the Sun's.",
+    "source": "https://en.wikipedia.org/wiki/Milky_Way",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What is Sagittarius A* at the center of the Milky Way?",
+      "answer": "A supermassive black hole",
+      "wrong": [
+       "A dense star cluster",
+       "A cloud where stars form",
+       "An exploding giant star"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is the name of the supermassive black hole at the center of the Milky Way?",
+      "accepted": [
+       "Sagittarius A*",
+       "Sagittarius A-star",
+       "Sagittarius A star",
+       "Sgr A*",
+       "Sgr A-star",
+       "Sgr A star"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Natural satellite",
+  "facts": [
+   {
+    "id": "natural-satellite/charon",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Charon is Pluto's largest moon.",
+    "detail": "Pluto and Charon orbit a shared center of mass that lies in open space between them.",
+    "source": "https://en.wikipedia.org/wiki/Natural_satellite",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which moon is the largest one orbiting Pluto?",
+      "answer": "Charon",
+      "wrong": [
+       "Hydra",
+       "Nix",
+       "Kerberos"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which dwarf planet does Charon orbit?",
+      "accepted": [
+       "Pluto"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "natural-satellite/temporary-capture",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Earth can temporarily capture a passing asteroid as a natural satellite.",
+    "detail": "The asteroid 2006 RH120 spent about nine months circling Earth in 2006 and 2007.",
+    "source": "https://en.wikipedia.org/wiki/Natural_satellite",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "How did Earth gain an extra natural satellite for about nine months in 2006 and 2007?",
+      "answer": "Gravity trapped a passing asteroid",
+      "wrong": [
+       "A piece broke off the Moon",
+       "A spent probe stayed in orbit",
+       "Dust clumped into a new moon"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How can Earth briefly gain a second natural moon?",
+      "answer": "Earth's gravity can capture a passing asteroid into a temporary orbit."
+     }
+    ]
+   },
+   {
+    "id": "natural-satellite/io-volcanism",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Jupiter's moon Io is the most volcanically active body in the Solar System.",
+    "detail": "Jupiter's gravity flexes Io as it travels along its slightly elongated orbit, generating heat inside the moon.",
+    "source": "https://en.wikipedia.org/wiki/Natural_satellite",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What distinguishes Io from every other body in the Solar System?",
+      "answer": "It has the most volcanic activity",
+      "wrong": [
+       "It has the strongest magnetic field",
+       "It has the densest atmosphere",
+       "It has the most impact craters"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Name the moon that is the most volcanically active body in the Solar System.",
+      "accepted": [
+       "Io",
+       "Jupiter I",
+       "Jupiter 1"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Neptune",
+  "facts": [
+   {
+    "id": "neptune/predicted-discovery",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Astronomers predicted Neptune's position from irregularities in Uranus's orbit before identifying Neptune through a telescope.",
+    "detail": "Johann Gottfried Galle found Neptune in 1846 within one degree of the position Urbain Le Verrier predicted.",
+    "source": "https://en.wikipedia.org/wiki/Neptune",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What first tipped astronomers off to the existence of Neptune?",
+      "answer": "Unexpected changes in Uranus's orbit",
+      "wrong": [
+       "Unexpected changes in Saturn's rings",
+       "A slow wobble in Jupiter's spin",
+       "A long gap in comet sightings"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put the steps leading to Neptune's discovery in order.",
+      "items": [
+       "Astronomers notice irregularities in Uranus's orbit",
+       "Mathematicians predict an unknown planet's position",
+       "Galle recognizes Neptune through a telescope"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "neptune/orbital-period",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Neptune takes about 165 Earth years to orbit the Sun once.",
+    "detail": "In 2011, Neptune completed its first full orbit since astronomers discovered it.",
+    "source": "https://en.wikipedia.org/wiki/Neptune",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "About how long is a year on Neptune?",
+      "answer": "165 Earth years",
+      "wrong": [
+       "85 Earth years",
+       "30 Earth years",
+       "12 Earth years"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "About how many Earth years does Neptune take to circle the Sun once?",
+      "value": 165,
+      "tolerance": 15,
+      "unit": "Earth years"
+     }
+    ]
+   },
+   {
+    "id": "neptune/methane-blue",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Methane in Neptune's atmosphere helps give the planet its faint blue color by absorbing red light.",
+    "detail": "Early Voyager 2 images exaggerated the contrast to show clouds and winds, making the planet look much deeper blue.",
+    "source": "https://en.wikipedia.org/wiki/Neptune",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which gas helps make Neptune look blue by absorbing red light?",
+      "answer": "Methane",
+      "wrong": [
+       "Hydrogen",
+       "Helium",
+       "Nitrogen"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How does methane change the color of the sunlight reflected by Neptune?",
+      "answer": "Methane absorbs some of the red light, leaving the reflected light with a faint blue tint."
+     }
+    ]
+   }
+  ]
+ }
+]
