@@ -275,6 +275,44 @@
       "back": "Hunting"
      }
     ]
+   },
+   {
+    "id": "garden/english-landscape",
+    "title": "English landscape gardens",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "English landscape gardens first developed in the 18th century and could dispense with flowers entirely.",
+    "detail": "The landscape style is part of a broader distinction between formal and naturalistic garden design.",
+    "source": "https://en.wikipedia.org/wiki/Garden",
+    "cards": [
+     {
+      "front": "Which country gave its name to natural-looking landscape gardens, often without flowers?",
+      "back": "England"
+     },
+     {
+      "front": "In which century did the English landscape garden first develop?",
+      "back": "The 18th century"
+     }
+    ]
+   },
+   {
+    "id": "garden/rain-gardens",
+    "title": "Rain gardens",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A rain garden absorbs runoff from nearby hard surfaces that would otherwise enter a storm drain.",
+    "detail": "The garden uses rain that has already fallen onto the surrounding area.",
+    "source": "https://en.wikipedia.org/wiki/Garden",
+    "cards": [
+     {
+      "front": "What type of garden is designed to catch runoff before it enters storm drains?",
+      "back": "A rain garden"
+     },
+     {
+      "front": "What does a rain garden keep out of storm drains?",
+      "back": "Runoff from roofs and pavement"
+     }
+    ]
    }
   ]
  },
@@ -606,6 +644,10 @@
      {
       "front": "What is the racetrack betting system in which the payout depends on the pool of bets?",
       "back": "Parimutuel betting"
+     },
+     {
+      "front": "What kind of odds can a racetrack bettor agree to when placing the bet?",
+      "back": "Fixed odds"
      }
     ]
    },
@@ -621,6 +663,25 @@
      {
       "front": "Which English monarch chartered the lottery drawn in 1569?",
       "back": "Elizabeth I"
+     }
+    ]
+   },
+   {
+    "id": "gambling/gambling-revenue",
+    "title": "Gambling revenue",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Legal gambling provides significant government revenue in places such as Macau, China, and Monaco.",
+    "detail": "Governments often license gambling operators or restrict where they can operate.",
+    "source": "https://en.wikipedia.org/wiki/Gambling",
+    "cards": [
+     {
+      "front": "Which Chinese city, a former Portuguese colony, lives largely off casinos?",
+      "back": "Macau"
+     },
+     {
+      "front": "Which tiny European country is famous for its casino?",
+      "back": "Monaco"
      }
     ]
    }
@@ -645,6 +706,10 @@
      {
       "front": "Which older Japanese martial art did Kanō Jigorō study before founding judo?",
       "back": "Jujutsu"
+     },
+     {
+      "front": "In what year did judo enter the Summer Olympics?",
+      "back": "1964"
      }
     ]
    },
@@ -675,6 +740,25 @@
      {
       "front": "When contestants perform kata in a tournament, what kind of performance is judged?",
       "back": "A choreographed routine"
+     }
+    ]
+   },
+   {
+    "id": "martial-arts/ancient-wrestling",
+    "title": "Ancient wrestling",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ancient Egyptian and Mesopotamian art from around 3000 BCE shows belt wrestling.",
+    "detail": "The sport also appears in the Sumerian Epic of Gilgamesh.",
+    "source": "https://en.wikipedia.org/wiki/Martial_arts",
+    "cards": [
+     {
+      "front": "Which combat sport already appears in Egyptian art from about 3000 BCE?",
+      "back": "Wrestling"
+     },
+     {
+      "front": "In which ancient epic does the Sumerian hero wrestle?",
+      "back": "The Epic of Gilgamesh"
      }
     ]
    }

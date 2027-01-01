@@ -33,6 +33,10 @@
      {
       "front": "What slogan expresses Wilde and Pater’s view that art has value in itself?",
       "back": "Art for art’s sake"
+     },
+     {
+      "front": "Which two writers championed the slogan “art for art’s sake”?",
+      "back": "Oscar Wilde and Walter Pater"
      }
     ]
    },
@@ -48,6 +52,21 @@
      {
       "front": "What theory of art did Arthur Danto and George Dickie propose?",
       "back": "The institutional theory of art"
+     }
+    ]
+   },
+   {
+    "id": "aesthetics/the-sublime",
+    "title": "The sublime",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The sublime is an aesthetic quality that inspires awe and fear, distinct from simple beauty.",
+    "detail": "Immanuel Kant examined the sublime in response to earlier theories by Edmund Burke.",
+    "source": "https://en.wikipedia.org/wiki/Aesthetics",
+    "cards": [
+     {
+      "front": "Standing before a huge storm or mountain, you feel awe mixed with fear. What do philosophers call this quality?",
+      "back": "The sublime"
      }
     ]
    }
@@ -147,6 +166,40 @@
       "back": "Bayesian updating"
      }
     ]
+   },
+   {
+    "id": "belief/trust-and-claims",
+    "title": "Trust and claims",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Believing in someone usually expresses trust or faith, while believing that something is so means taking a claim to be true.",
+    "detail": "The distinction can blur when “believing in” something simply means believing it exists, as with fairies.",
+    "source": "https://en.wikipedia.org/wiki/Belief",
+    "cards": [
+     {
+      "front": "How does “I believe in you” differ from “I believe that it’s raining”?",
+      "back": "One expresses trust, the other accepts a claim as true"
+     }
+    ]
+   },
+   {
+    "id": "belief/twin-earth",
+    "title": "Putnam’s Twin Earth",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Hilary Putnam imagined a Twin Earth whose water behaves like ours but has a different chemical composition, to argue that what our beliefs refer to can depend on our environment.",
+    "detail": "In the example, two people can think “water is wet” and refer to different substances, even though the thinkers themselves are identical down to the molecule.",
+    "source": "https://en.wikipedia.org/wiki/Belief",
+    "cards": [
+     {
+      "front": "In a famous thought experiment, which imaginary planet has “water” that isn’t H₂O?",
+      "back": "Twin Earth"
+     },
+     {
+      "front": "Who imagined Twin Earth, a planet whose “water” has a different chemistry?",
+      "back": "Hilary Putnam"
+     }
+    ]
    }
   ]
  },
@@ -201,6 +254,25 @@
       "back": "A defeater"
      }
     ]
+   },
+   {
+    "id": "epistemology/scope-of-skepticism",
+    "title": "Scope of skepticism",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Skepticism about other minds doubts that you can know what others think or feel, while global skepticism denies that knowledge is possible in any domain.",
+    "detail": "One argument for global skepticism asks how you can be certain you are awake when dreams can feel real.",
+    "source": "https://en.wikipedia.org/wiki/Epistemology",
+    "cards": [
+     {
+      "front": "You can see someone smile but never feel their joy. Which problem in philosophy does this raise?",
+      "back": "The problem of other minds"
+     },
+     {
+      "front": "What everyday experience do skeptics use to ask how you know you’re awake?",
+      "back": "Dreaming"
+     }
+    ]
    }
   ]
  },
@@ -253,6 +325,25 @@
      {
       "front": "Which researcher compared the brain’s preparation for a wrist flick with the reported timing of the decision to move?",
       "back": "Benjamin Libet"
+     },
+     {
+      "front": "What control over a movement did Libet think people still had after the brain began preparing it?",
+      "back": "They could veto the movement"
+     }
+    ]
+   },
+   {
+    "id": "free-will/hard-determinism",
+    "title": "Hard determinism",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Hard determinism holds that every event is determined and that free will therefore does not exist.",
+    "detail": "One form concerns causal determinism, in which the past and the laws of nature allow only one course of events.",
+    "source": "https://en.wikipedia.org/wiki/Free_will",
+    "cards": [
+     {
+      "front": "Which position says determinism is true and rules out free will?",
+      "back": "Hard determinism"
      }
     ]
    }
@@ -307,6 +398,29 @@
      {
       "front": "Which ancient philosopher prized mental pleasures and advocated moderation as the surest path to happiness?",
       "back": "Epicurus"
+     },
+     {
+      "front": "Did Epicurus value pleasures of the mind or of the body more?",
+      "back": "The mind"
+     }
+    ]
+   },
+   {
+    "id": "good-and-evil/zoroastrian-dualism",
+    "title": "Zoroastrian struggle",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Zoroastrian tradition portrays the world as the scene of a struggle between Ahura Mazda and the destructive spirit Angra Mainyu.",
+    "detail": "Angra Mainyu is also known as Ahriman.",
+    "source": "https://en.wikipedia.org/wiki/Good_and_evil",
+    "cards": [
+     {
+      "front": "Who is the good god of Zoroastrianism?",
+      "back": "Ahura Mazda"
+     },
+     {
+      "front": "In which ancient Persian religion does Ahura Mazda battle a destructive spirit?",
+      "back": "Zoroastrianism"
      }
     ]
    }
@@ -363,6 +477,25 @@
       "back": "David Lewis"
      }
     ]
+   },
+   {
+    "id": "metaphysics/first-philosophy",
+    "title": "First philosophy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Aristotle called metaphysics “first philosophy” because it examines questions about reality that underlie other branches of philosophy.",
+    "detail": "Those questions include what it means for anything to exist and what kinds of things there are.",
+    "source": "https://en.wikipedia.org/wiki/Metaphysics",
+    "cards": [
+     {
+      "front": "What did Aristotle call “first philosophy”?",
+      "back": "Metaphysics"
+     },
+     {
+      "front": "Why did Aristotle call metaphysics “first philosophy”?",
+      "back": "Its questions underlie the rest of philosophy"
+     }
+    ]
    }
   ]
  },
@@ -396,6 +529,40 @@
      {
       "front": "Which moral psychologist argued that people often reason in support of a moral judgment they reached intuitively?",
       "back": "Jonathan Haidt"
+     },
+     {
+      "front": "According to Jonathan Haidt, which usually comes first in moral judgment, gut feeling or reasoning?",
+      "back": "Gut feeling"
+     }
+    ]
+   },
+   {
+    "id": "morality/moral-realism",
+    "title": "Moral realism",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Moral realism holds that some moral statements are true because they describe objective moral facts.",
+    "detail": "A moral realist can accept that a culture shapes people’s judgments without treating its customs as what makes conduct right.",
+    "source": "https://en.wikipedia.org/wiki/Morality",
+    "cards": [
+     {
+      "front": "“Cruelty is wrong whatever anyone thinks.” Which view says such statements can be objectively true?",
+      "back": "Moral realism"
+     }
+    ]
+   },
+   {
+    "id": "morality/perspective-and-empathy",
+    "title": "Perspective and empathy",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Brain imaging studies find that networks used in moral judgment overlap with networks involved in reading other people’s intentions and sharing their feelings.",
+    "detail": "The overlap suggests that moral judgment draws on brain systems used across several activities.",
+    "source": "https://en.wikipedia.org/wiki/Morality",
+    "cards": [
+     {
+      "front": "Brain networks for moral judgment overlap with those for sharing feelings. What is that ability called?",
+      "back": "Empathy"
      }
     ]
    }
@@ -433,8 +600,12 @@
     "source": "https://en.wikipedia.org/wiki/Ontology",
     "cards": [
      {
-      "front": "What argument defends the existence of numbers by pointing to the role they play in our best scientific theories?",
-      "back": "The Quine–Putnam indispensability argument"
+      "front": "Why do some philosophers, such as Quine and Putnam, say numbers must exist?",
+      "back": "Our best scientific theories depend on them"
+     },
+     {
+      "front": "What term do philosophers use for the things a theory assumes exist?",
+      "back": "Ontological commitments"
      }
     ]
    },
@@ -450,6 +621,25 @@
      {
       "front": "Which principle favors simpler theories when philosophers decide what kinds of things to posit?",
       "back": "Ockham’s razor"
+     }
+    ]
+   },
+   {
+    "id": "ontology/concrete-and-abstract",
+    "title": "Concrete and abstract",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An object such as a tree is concrete because it exists in space and time, while an object such as a number is called abstract because it exists outside space and time.",
+    "detail": "Whether abstract objects like numbers exist at all is itself a matter of philosophical debate.",
+    "source": "https://en.wikipedia.org/wiki/Ontology",
+    "cards": [
+     {
+      "front": "Why do philosophers call a number abstract but a tree concrete?",
+      "back": "A tree exists in space and time"
+     },
+     {
+      "front": "A tree is a concrete object. What kind of object is the number seven?",
+      "back": "An abstract object"
      }
     ]
    }

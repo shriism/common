@@ -149,6 +149,10 @@
      {
       "front": "What renewable energy source uses underground heat to warm homes in Iceland?",
       "back": "Geothermal energy"
+     },
+     {
+      "front": "In a geothermal power plant, what turns the turbines?",
+      "back": "Steam"
      }
     ]
    },
@@ -183,6 +187,29 @@
      {
       "front": "What process turns crop sugars into bioethanol?",
       "back": "Fermentation"
+     },
+     {
+      "front": "Which crop is the main source of U.S. bioethanol?",
+      "back": "Corn"
+     }
+    ]
+   },
+   {
+    "id": "renewable-energy/solar-heat-and-electricity",
+    "title": "Solar heat and electricity",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Solar thermal systems turn sunlight into heat, while photovoltaic systems turn it directly into electricity.",
+    "detail": "How much electricity a site can generate from sunlight depends partly on its geographic location.",
+    "source": "https://en.wikipedia.org/wiki/Renewable_energy",
+    "cards": [
+     {
+      "front": "Besides electricity, what can solar systems collect for homes and water tanks?",
+      "back": "Heat"
+     },
+     {
+      "front": "Which solar technology converts sunlight directly into electricity?",
+      "back": "Photovoltaics"
      }
     ]
    }
@@ -537,8 +564,12 @@
     "source": "https://en.wikipedia.org/wiki/Masonry",
     "cards": [
      {
-      "front": "What kept early heavy masonry structures stable against sideways movement?",
-      "back": "The weight of the masonry"
+      "front": "What mostly held ancient stone monuments like the pyramids steady?",
+      "back": "Their own weight"
+     },
+     {
+      "front": "Which ancient Egyptian monuments are examples of early masonry construction?",
+      "back": "The Egyptian pyramids"
      }
     ]
    },
@@ -552,8 +583,27 @@
     "source": "https://en.wikipedia.org/wiki/Masonry",
     "cards": [
      {
-      "front": "What do builders call a brick facing installed over an independent structural wall?",
+      "front": "A wall looks like brick but is held up by a frame behind it. What is the brick layer called?",
       "back": "Brick veneer"
+     }
+    ]
+   },
+   {
+    "id": "masonry/ashlar-and-rubble",
+    "title": "Ashlar and rubble",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Ashlar masonry uses shaped stone blocks, while rubble masonry uses irregular stones.",
+    "detail": "With careful selection or cutting, builders can lay either type in rows of even height.",
+    "source": "https://en.wikipedia.org/wiki/Masonry",
+    "cards": [
+     {
+      "front": "What kind of masonry uses dressed stone blocks?",
+      "back": "Ashlar masonry"
+     },
+     {
+      "front": "What kind of masonry uses irregularly shaped stones?",
+      "back": "Rubble masonry"
      }
     ]
    }
@@ -574,6 +624,10 @@
      {
       "front": "What is the process of extracting copper from ore with heat called?",
       "back": "Smelting"
+     },
+     {
+      "front": "What naturally occurring metal did early communities work before they learned to smelt its ores?",
+      "back": "Copper"
      }
     ]
    },
@@ -587,8 +641,8 @@
     "source": "https://en.wikipedia.org/wiki/Metallurgy",
     "cards": [
      {
-      "front": "What steel were southern Indian metalworkers making in crucibles by about 200 BCE?",
-      "back": "Wootz steel"
+      "front": "Which modern country produced wootz, a prized early steel, by about 200 BCE?",
+      "back": "India"
      }
     ]
    },
@@ -608,6 +662,25 @@
      {
       "front": "Why temper hardened steel if doing so makes it less hard?",
       "back": "To make it less likely to break on impact."
+     }
+    ]
+   },
+   {
+    "id": "metallurgy/electroplating",
+    "title": "Electroplating",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Electroplating uses electrically charged electrodes to apply a thin layer of one metal to the surface of an object.",
+    "detail": "A thin coat of gold or silver can give a cheaper metal the appearance of a more expensive one.",
+    "source": "https://en.wikipedia.org/wiki/Metallurgy",
+    "cards": [
+     {
+      "front": "What process uses an electric current to coat a cheaper metal with a thin layer of gold?",
+      "back": "Electroplating"
+     },
+     {
+      "front": "In electroplating, what carries the thin metal coat onto an object?",
+      "back": "An electric current"
      }
     ]
    }
@@ -722,8 +795,31 @@
     "source": "https://en.wikipedia.org/wiki/Paper",
     "cards": [
      {
-      "front": "Why is used paper mixed with water and agitated at a recycling mill?",
-      "back": "To separate the fibers for reuse."
+      "front": "How do mills turn used paper back into usable fibers?",
+      "back": "They mix it with water and break it up"
+     },
+     {
+      "front": "What may a mill remove from printed wastepaper before making the recovered fibers into new paper?",
+      "back": "Ink"
+     }
+    ]
+   },
+   {
+    "id": "paper/papyrus-and-paper",
+    "title": "Papyrus and paper",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Papyrus, an older writing material made from a plant grown mainly in Egypt, was more vulnerable to damp than paper.",
+    "detail": "It was also more costly and labor-intensive to make than paper.",
+    "source": "https://en.wikipedia.org/wiki/Paper",
+    "cards": [
+     {
+      "front": "What did ancient Egyptians write on, made from a plant, before paper?",
+      "back": "Papyrus"
+     },
+     {
+      "front": "Name one way paper beat papyrus as a writing material.",
+      "back": "It was cheaper, easier to make and stood up better to damp"
      }
     ]
    }

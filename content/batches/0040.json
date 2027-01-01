@@ -170,6 +170,40 @@
       "back": "Specific acts"
      }
     ]
+   },
+   {
+    "id": "terrorism/political-aim",
+    "title": "Political aim",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In its broadest sense, terrorism is violence against noncombatants in pursuit of political or ideological goals.",
+    "detail": "Many definitions emphasize the fear created among people beyond the immediate victims.",
+    "source": "https://en.wikipedia.org/wiki/Terrorism",
+    "cards": [
+     {
+      "front": "What kind of goal distinguishes terrorism from violence for personal gain?",
+      "back": "A political or ideological goal"
+     },
+     {
+      "front": "In the broad sense of terrorism, who is the violence directed against?",
+      "back": "Noncombatants"
+     }
+    ]
+   },
+   {
+    "id": "terrorism/french-revolution",
+    "title": "French Revolution origins",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The term “terrorism” was first used for the actions of the Jacobins during the French Revolution’s Reign of Terror.",
+    "detail": "The terms “terrorism” and “terrorist” came into wider international use in the 1970s.",
+    "source": "https://en.wikipedia.org/wiki/Terrorism",
+    "cards": [
+     {
+      "front": "The word “terrorism” was first used for the Jacobins’ rule in which revolution?",
+      "back": "The French Revolution"
+     }
+    ]
    }
   ]
  },
@@ -211,6 +245,36 @@
      {
       "front": "In what century did libraries begin storing collections in stacks separate from reading rooms?",
       "back": "The 1800s"
+     }
+    ]
+   },
+   {
+    "id": "library/reference-and-lending",
+    "title": "Reference and lending",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A lending collection lets patrons take materials home, while a reference collection keeps its materials on site.",
+    "detail": "Many libraries keep both kinds of collection in the same building.",
+    "source": "https://en.wikipedia.org/wiki/Library",
+    "cards": [
+     {
+      "front": "Which library books can be read there but not taken home?",
+      "back": "Reference books"
+     }
+    ]
+   },
+   {
+    "id": "library/horseback-libraries",
+    "title": "Horseback libraries",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Early traveling libraries in eastern Kentucky delivered books on horseback.",
+    "detail": "Bookmobiles are another example of a traveling library that usually lends materials.",
+    "source": "https://en.wikipedia.org/wiki/Library",
+    "cards": [
+     {
+      "front": "How did traveling librarians bring books to people in eastern Kentucky’s mountains?",
+      "back": "On horseback"
      }
     ]
    }
@@ -417,6 +481,10 @@
      {
       "front": "Which 18th-century scholar helped launch comparative linguistics by applying the comparative method?",
       "back": "William Jones"
+     },
+     {
+      "front": "By comparing related languages, what can linguists reconstruct?",
+      "back": "Features of their common ancestor"
      }
     ]
    },
@@ -447,6 +515,25 @@
      {
       "front": "What field uses patterns in the wording of a document as evidence in a criminal case?",
       "back": "Forensic linguistics"
+     }
+    ]
+   },
+   {
+    "id": "linguistics/description-and-prescription",
+    "title": "Description and prescription",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Descriptive linguistics studies how people use language, while prescription promotes particular ways of using it.",
+    "detail": "Prescribing a standard can help people communicate across a large region.",
+    "source": "https://en.wikipedia.org/wiki/Linguistics",
+    "cards": [
+     {
+      "front": "A linguist records how people actually speak and explains the patterns. What approach is this?",
+      "back": "Descriptive linguistics"
+     },
+     {
+      "front": "“Never split an infinitive.” Is this rule descriptive or prescriptive?",
+      "back": "Prescriptive"
      }
     ]
    }
@@ -623,6 +710,21 @@
       "back": "When it crosses a boundary such as b to p"
      }
     ]
+   },
+   {
+    "id": "speech/repetition-and-vocabulary",
+    "title": "Repeating new words",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Repeating newly heard words helps children build their spoken vocabulary by turning heard sounds into movements they can make themselves.",
+    "detail": "This mapping can support imitation right away or after a delay.",
+    "source": "https://en.wikipedia.org/wiki/Speech",
+    "cards": [
+     {
+      "front": "How does repeating new words aloud help young children?",
+      "back": "It builds their vocabulary"
+     }
+    ]
    }
   ]
  },
@@ -664,6 +766,36 @@
      {
       "front": "How can Japanese convey whether a noun refers to something specific or already identifiable?",
       "back": "Through context"
+     }
+    ]
+   },
+   {
+    "id": "word/morphemes",
+    "title": "Meaningful word parts",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A morpheme is the smallest meaningful unit of language, such as “rock” or the plural ending in “rocks.”",
+    "detail": "Some words, such as “typewriter,” contain several morphemes.",
+    "source": "https://en.wikipedia.org/wiki/Word",
+    "cards": [
+     {
+      "front": "The word “rocks” has two meaningful parts, “rock” and “s.” What are such parts called?",
+      "back": "Morphemes"
+     }
+    ]
+   },
+   {
+    "id": "word/pauses-and-boundaries",
+    "title": "Pauses and word boundaries",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "When people repeat a sentence slowly, their pauses can help identify where one spoken word ends and another begins.",
+    "detail": "A speaker may still break up a long word or say a pair like “to a” without a break.",
+    "source": "https://en.wikipedia.org/wiki/Word",
+    "cards": [
+     {
+      "front": "How can you hear where one word ends and the next begins when a sentence is spoken slowly?",
+      "back": "By the pauses"
      }
     ]
    }

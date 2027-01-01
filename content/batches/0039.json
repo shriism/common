@@ -479,6 +479,36 @@
       "back": "The community as a whole"
      }
     ]
+   },
+   {
+    "id": "service-economics/goods-and-services",
+    "title": "Goods and services",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A restaurant meal combines a good, the food, with services such as setting and clearing the table.",
+    "detail": "Economists describe a spectrum from pure goods to pure services, with most products in between.",
+    "source": "https://en.wikipedia.org/wiki/Service_(economics)",
+    "cards": [
+     {
+      "front": "At a restaurant, the food is a good. What does economics call the cooking and table clearing?",
+      "back": "Services"
+     }
+    ]
+   },
+   {
+    "id": "service-economics/caseload",
+    "title": "Caseload",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A worker’s caseload is the total number of cases or clients they are responsible for.",
+    "detail": "Workers must balance the needs of each case against the demands of all the others.",
+    "source": "https://en.wikipedia.org/wiki/Service_(economics)",
+    "cards": [
+     {
+      "front": "What is the number of clients assigned to one social worker called?",
+      "back": "A caseload"
+     }
+    ]
    }
   ]
  },
@@ -654,6 +684,29 @@
      {
       "front": "Under what labor system were peasants bound to a particular piece of land under a landholder?",
       "back": "Serfdom"
+     },
+     {
+      "front": "What did medieval serfs often need their lord’s permission to leave?",
+      "back": "The land they were bound to"
+     }
+    ]
+   },
+   {
+    "id": "work-human-activity/industrial-work",
+    "title": "Factory work rhythms",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Industrialization pushed workers to keep up with the pace of machines as restrictions on working hours and workers’ ages followed.",
+    "detail": "The expectation of sustained, concentrated work carried over into modern office jobs.",
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "cards": [
+     {
+      "front": "What increasingly set the pace of work as economies industrialized?",
+      "back": "Machines"
+     },
+     {
+      "front": "Besides shorter hours, what limit did early factory laws place on who could work?",
+      "back": "A minimum age"
      }
     ]
    }
