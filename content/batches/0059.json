@@ -1,0 +1,918 @@
+[
+ {
+  "topic": "Thailand",
+  "facts": [
+   {
+    "id": "thailand/mainland-southeast-asia",
+    "title": "Mainland Southeast Asia",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Thailand is on the Southeast Asian mainland, with Myanmar to the west and Cambodia to the southeast.",
+    "detail": "Its long southern stretch reaches Malaysia and has coastlines on the Andaman Sea and the Gulf of Thailand.",
+    "source": "https://en.wikipedia.org/wiki/Thailand",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Thailand",
+      "map": {
+       "latitude": 15.4,
+       "longitude": 101,
+       "radiusKm": 570
+      }
+     },
+     {
+      "front": "Which country borders Thailand to the west and northwest?",
+      "back": "Myanmar"
+     }
+    ]
+   },
+   {
+    "id": "thailand/bangkok",
+    "title": "Capital city",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bangkok is Thailand’s capital and largest city.",
+    "detail": "King Rama I moved the capital there in 1782 when he founded the Rattanakosin Kingdom.",
+    "source": "https://en.wikipedia.org/wiki/Thailand",
+    "cards": [
+     {
+      "front": "What is the capital of Thailand?",
+      "back": "Bangkok"
+     }
+    ]
+   },
+   {
+    "id": "thailand/official-language",
+    "title": "Official language",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Thai is Thailand’s official language and the main language of government and education.",
+    "detail": "Standard Thai is based on the speech of central Thailand, and its script developed from the Khmer alphabet.",
+    "source": "https://en.wikipedia.org/wiki/Thailand",
+    "cards": [
+     {
+      "front": "What is Thailand’s official language?",
+      "back": "Thai"
+     }
+    ]
+   },
+   {
+    "id": "thailand/siam",
+    "title": "The name Siam",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Thailand was known internationally as Siam before it took the name Thailand in 1939.",
+    "detail": "The change came a few years after the country adopted a constitutional monarchy in 1932.",
+    "source": "https://en.wikipedia.org/wiki/Thailand",
+    "cards": [
+     {
+      "front": "What was Thailand known as internationally before 1939?",
+      "back": "Siam"
+     }
+    ]
+   },
+   {
+    "id": "thailand/european-colonial-era",
+    "title": "Independence during colonialism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Thailand was the only country in Southeast Asia to avoid becoming a European colony.",
+    "detail": "It preserved its independence while giving up territory and trade rights under unequal treaties.",
+    "source": "https://en.wikipedia.org/wiki/Thailand",
+    "cards": [
+     {
+      "front": "Which Southeast Asian country remained independent during European colonization of the region?",
+      "back": "Thailand"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Turkey",
+  "facts": [
+   {
+    "id": "turkey/anatolia-and-east-thrace",
+    "title": "Anatolia and East Thrace",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Most of Turkey lies in Anatolia, south of the Black Sea, with a smaller part in East Thrace.",
+    "detail": "Turkey borders Greece and Bulgaria on its European side.",
+    "source": "https://en.wikipedia.org/wiki/Turkey",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Turkey",
+      "map": {
+       "latitude": 39,
+       "longitude": 35,
+       "radiusKm": 610
+      }
+     },
+     {
+      "front": "What geographic name is commonly used for the Asian part of Turkey?",
+      "back": "Anatolia"
+     },
+     {
+      "front": "Which sea borders Turkey to the north?",
+      "back": "Black Sea"
+     }
+    ]
+   },
+   {
+    "id": "turkey/ankara-and-istanbul",
+    "title": "Capital and largest city",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ankara is Turkey’s capital, while Istanbul is its largest city.",
+    "detail": "Ankara was the new capital when the republic was proclaimed in 1923.",
+    "source": "https://en.wikipedia.org/wiki/Turkey",
+    "cards": [
+     {
+      "front": "What is the capital of Turkey?",
+      "back": "Ankara"
+     },
+     {
+      "front": "What is Turkey’s largest city?",
+      "back": "Istanbul"
+     }
+    ]
+   },
+   {
+    "id": "turkey/official-language",
+    "title": "Official language",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Turkish is Turkey’s official language and the first language of most of its population.",
+    "detail": "Kurdish speakers make up the country’s largest linguistic minority.",
+    "source": "https://en.wikipedia.org/wiki/Turkey",
+    "cards": [
+     {
+      "front": "What is the official language of Turkey?",
+      "back": "Turkish"
+     }
+    ]
+   },
+   {
+    "id": "turkey/founding-of-republic",
+    "title": "Founding of the republic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mustafa Kemal Atatürk became the first president of the Turkish Republic when it was founded in 1923.",
+    "detail": "He led the Turkish National Movement after World War I, and the Ottoman sultanate was abolished in 1922.",
+    "source": "https://en.wikipedia.org/wiki/Turkey",
+    "cards": [
+     {
+      "front": "Who founded the modern Turkish Republic and served as its first president?",
+      "back": "Mustafa Kemal Atatürk"
+     },
+     {
+      "front": "In what year was the modern Turkish Republic proclaimed?",
+      "back": "1923"
+     }
+    ]
+   },
+   {
+    "id": "turkey/turkiye-at-un",
+    "title": "Name at the UN",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The United Nations adopted Türkiye as its official English short name for Turkey in 2022.",
+    "detail": "Turkey’s government also asked other international organizations to use Republic of Türkiye in English.",
+    "source": "https://en.wikipedia.org/wiki/Turkey",
+    "cards": [
+     {
+      "front": "What name did the UN adopt for Turkey in English at the country’s request in 2022?",
+      "back": "Türkiye"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "United Kingdom",
+  "facts": [
+   {
+    "id": "united-kingdom/english-channel",
+    "title": "Across the English Channel",
+    "kind": "place",
+    "importance": 1,
+    "statement": "The United Kingdom lies off northwestern mainland Europe, across the English Channel from France.",
+    "detail": "At their closest, the southeast coast of the UK and the northern coast of France are about 22 miles apart.",
+    "source": "https://en.wikipedia.org/wiki/United_Kingdom",
+    "cards": [
+     {
+      "front": "Which sovereign country is marked on the map?",
+      "back": "United Kingdom",
+      "map": {
+       "latitude": 54.6,
+       "longitude": -2.7,
+       "radiusKm": 490
+      }
+     },
+     {
+      "front": "What body of water separates southeastern England from northern France?",
+      "back": "English Channel"
+     }
+    ]
+   },
+   {
+    "id": "united-kingdom/london",
+    "title": "Capital city",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "London is the capital and largest city of the United Kingdom.",
+    "detail": "In the 1800s it became the world’s leading financial center.",
+    "source": "https://en.wikipedia.org/wiki/United_Kingdom",
+    "cards": [
+     {
+      "front": "What is the capital of the United Kingdom?",
+      "back": "London"
+     }
+    ]
+   },
+   {
+    "id": "united-kingdom/great-britain-and-uk",
+    "title": "Great Britain and Northern Ireland",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Great Britain is the island containing England, Scotland, and Wales, and the UK also includes Northern Ireland.",
+    "detail": "The UK’s land border with the Republic of Ireland runs through the island of Ireland.",
+    "source": "https://en.wikipedia.org/wiki/United_Kingdom",
+    "cards": [
+     {
+      "front": "Which part of the UK lies on the island of Ireland?",
+      "back": "Northern Ireland"
+     },
+     {
+      "front": "Which three UK countries share the island of Great Britain?",
+      "back": "England, Scotland, and Wales"
+     }
+    ]
+   },
+   {
+    "id": "united-kingdom/english-and-celtic-languages",
+    "title": "English and Celtic languages",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "English is the most widely spoken language in the UK, where Welsh, Irish, and Scottish Gaelic are also spoken.",
+    "detail": "Cornish fell out of use as a first language in the late 1700s and is now being revived.",
+    "source": "https://en.wikipedia.org/wiki/United_Kingdom",
+    "cards": [
+     {
+      "front": "What language is most widely spoken across the United Kingdom?",
+      "back": "English"
+     },
+     {
+      "front": "What kind of languages are Welsh, Irish, and Scottish Gaelic?",
+      "back": "Celtic languages"
+     }
+    ]
+   },
+   {
+    "id": "united-kingdom/eu-withdrawal",
+    "title": "Withdrawal from the EU",
+    "kind": "date",
+    "importance": 2,
+    "statement": "The United Kingdom left the European Union in 2020 after voters backed leaving in a 2016 referendum.",
+    "detail": "About 52 percent of voters chose to leave.",
+    "source": "https://en.wikipedia.org/wiki/United_Kingdom",
+    "cards": [
+     {
+      "front": "In what year did the United Kingdom leave the European Union?",
+      "back": "2020"
+     },
+     {
+      "front": "What did UK voters decide in the 2016 referendum on EU membership?",
+      "back": "To leave the European Union"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Information Age",
+  "facts": [
+   {
+    "id": "information-age/shift-to-information",
+    "title": "An information economy",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The Information Age began in the mid-20th century as economies shifted toward information technology.",
+    "detail": "Early computers took over calculations once done by hand, and businesses later began turning paper records into digital data.",
+    "source": "https://en.wikipedia.org/wiki/Information_Age",
+    "cards": [
+     {
+      "front": "What era began in the mid-20th century as information technology became central to the economy?",
+      "back": "The Information Age"
+     }
+    ]
+   },
+   {
+    "id": "information-age/digital-copies",
+    "title": "Identical digital copies",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The shift from analog to digital technology made it possible to copy recordings exactly and to pass along signals without losing information.",
+    "detail": "Compact discs helped bring digital recordings into everyday use as they displaced vinyl records and tapes.",
+    "source": "https://en.wikipedia.org/wiki/Information_Age",
+    "cards": [
+     {
+      "front": "What advantage does copying a digital recording have over copying an analog recording?",
+      "back": "The copy can be identical to the original"
+     }
+    ]
+   },
+   {
+    "id": "information-age/home-computers",
+    "title": "Computers at home",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Home computers arrived in the 1970s and caught on with millions of buyers in the 1980s.",
+    "detail": "Apple, Commodore, and Tandy became familiar names as computers spread to homes, schools, and workplaces.",
+    "source": "https://en.wikipedia.org/wiki/Information_Age",
+    "cards": [
+     {
+      "front": "In what decade did home computers catch on with millions of buyers?",
+      "back": "The 1980s"
+     }
+    ]
+   },
+   {
+    "id": "information-age/web-inventor",
+    "title": "Inventing the Web",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Tim Berners-Lee invented the World Wide Web in 1989, and it became publicly accessible in 1991.",
+    "detail": "By the mid-1990s, businesses were already listing websites in their ads.",
+    "source": "https://en.wikipedia.org/wiki/Information_Age",
+    "cards": [
+     {
+      "front": "Who invented the World Wide Web?",
+      "back": "Tim Berners-Lee"
+     },
+     {
+      "front": "In what year did the World Wide Web become publicly accessible?",
+      "back": "1991"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mughal Empire",
+  "facts": [
+   {
+    "id": "mughal-empire/taj-mahal",
+    "title": "Taj Mahal",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mughal emperor Shah Jahan built the Taj Mahal in Agra as a tomb for his wife Mumtaz Mahal.",
+    "detail": "Shah Jahan ruled from 1628 to 1658, a high point of Mughal architecture.",
+    "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+    "cards": [
+     {
+      "front": "Which Mughal emperor built the Taj Mahal?",
+      "back": "Shah Jahan"
+     },
+     {
+      "front": "What was the Taj Mahal built to be?",
+      "back": "A tomb for Shah Jahan’s wife, Mumtaz Mahal"
+     }
+    ]
+   },
+   {
+    "id": "mughal-empire/aurangzebs-expansion",
+    "title": "Expansion under Aurangzeb",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Mughal Empire reached its greatest extent under Aurangzeb, whose conquests extended its rule over more of the Deccan.",
+    "detail": "His campaigns brought the sultanates of Bijapur and Golconda under Mughal rule.",
+    "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+    "cards": [
+     {
+      "front": "Under which emperor did the Mughal Empire reach its greatest territorial extent?",
+      "back": "Aurangzeb"
+     },
+     {
+      "front": "What plateau region did Aurangzeb’s southern campaigns bring further under Mughal rule?",
+      "back": "The Deccan"
+     }
+    ]
+   },
+   {
+    "id": "mughal-empire/persian-at-court",
+    "title": "Language of the court",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Persian served as a court and official language of the Mughal Empire and influenced the development of Hindustani.",
+    "detail": "Hindustani developed in Delhi and became a literary language at the Mughal court during Shah Jahan’s reign.",
+    "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+    "cards": [
+     {
+      "front": "What language did the Mughal Empire use for court and official business?",
+      "back": "Persian"
+     },
+     {
+      "front": "What language developed in Mughal Delhi under the influence of Persian on Old Hindi?",
+      "back": "Hindustani"
+     }
+    ]
+   },
+   {
+    "id": "mughal-empire/taxes-on-agriculture",
+    "title": "Agricultural taxes",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Agricultural taxes brought in much of the Mughal Empire’s wealth, and Akbar’s tax system collected them in silver.",
+    "detail": "The government surveyed how much land was being cultivated to help assess taxes.",
+    "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+    "cards": [
+     {
+      "front": "What activity provided the main tax base of the Mughal Empire?",
+      "back": "Farming"
+     }
+    ]
+   },
+   {
+    "id": "mughal-empire/last-emperor",
+    "title": "Last Mughal emperor",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The British deposed the last Mughal emperor, Bahadur Shah Zafar, after the 1857 rebellion.",
+    "detail": "By the time of the rebellion, the East India Company already controlled much of the empire’s former territory.",
+    "source": "https://en.wikipedia.org/wiki/Mughal_Empire",
+    "cards": [
+     {
+      "front": "Who was the last Mughal emperor?",
+      "back": "Bahadur Shah Zafar"
+     },
+     {
+      "front": "Which uprising ended with the removal of the last Mughal emperor?",
+      "back": "The Indian Rebellion of 1857"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Reformation",
+  "facts": [
+   {
+    "id": "reformation/faith-alone",
+    "title": "Justification by faith",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Many Protestant reformers taught that faith in Christ alone makes a person right with God and that good works flow from faith.",
+    "detail": "The Catholic Church reaffirmed the importance of good works in salvation at the Council of Trent.",
+    "source": "https://en.wikipedia.org/wiki/Reformation",
+    "cards": [
+     {
+      "front": "According to many Protestant reformers, what alone makes a person right with God?",
+      "back": "Faith in Jesus Christ"
+     },
+     {
+      "front": "In the teaching that faith alone makes someone right with God, where do good works fit?",
+      "back": "They follow from faith"
+     }
+    ]
+   },
+   {
+    "id": "reformation/calvin-in-geneva",
+    "title": "Calvin in Geneva",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "John Calvin helped make Geneva a center of Reformed Protestantism.",
+    "detail": "Geneva’s academy trained future ministers and drew students from across Europe.",
+    "source": "https://en.wikipedia.org/wiki/Reformation",
+    "cards": [
+     {
+      "front": "Which French reformer made Geneva a center of Reformed Protestantism?",
+      "back": "John Calvin"
+     }
+    ]
+   },
+   {
+    "id": "reformation/scottish-reformation",
+    "title": "Presbyterianism in Scotland",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Scottish Reformation, led by John Knox, gave rise to Presbyterianism.",
+    "detail": "The Scottish Reformation also marked a shift in political influence from France toward England.",
+    "source": "https://en.wikipedia.org/wiki/Reformation",
+    "cards": [
+     {
+      "front": "What Protestant tradition grew out of the Scottish Reformation led by John Knox?",
+      "back": "Presbyterianism"
+     }
+    ]
+   },
+   {
+    "id": "reformation/council-of-trent",
+    "title": "Council of Trent",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "At the Council of Trent, the Catholic Church answered the Reformation by reaffirming teachings and calling for seminaries to train priests.",
+    "detail": "The council met in several sessions between 1545 and 1563.",
+    "source": "https://en.wikipedia.org/wiki/Reformation",
+    "cards": [
+     {
+      "front": "Which Catholic council reaffirmed church teachings in response to the Protestant Reformation?",
+      "back": "Council of Trent"
+     },
+     {
+      "front": "What training institutions did the Council of Trent call for to improve the education of priests?",
+      "back": "Diocesan seminaries"
+     }
+    ]
+   },
+   {
+    "id": "reformation/peace-of-augsburg",
+    "title": "Peace of Augsburg",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Peace of Augsburg let rulers in the Holy Roman Empire choose Catholicism or Lutheranism as their territory’s official faith.",
+    "detail": "The agreement was reached in 1555, after years of religious conflict within the empire.",
+    "source": "https://en.wikipedia.org/wiki/Reformation",
+    "cards": [
+     {
+      "front": "Which 1555 agreement gave rulers in the Holy Roman Empire a choice of official faith?",
+      "back": "Peace of Augsburg"
+     },
+     {
+      "front": "Which Protestant tradition could rulers make official under the Peace of Augsburg?",
+      "back": "Lutheranism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Probability",
+  "facts": [
+   {
+    "id": "probability/zero-to-one",
+    "title": "The probability scale",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "A probability ranges from 0 for an impossible outcome to 1 for a certain one.",
+    "detail": "Probability can also be written as a percentage. A fair coin lands heads with probability 0.5, or 50 percent.",
+    "source": "https://en.wikipedia.org/wiki/Probability",
+    "cards": [
+     {
+      "front": "What probability does an impossible outcome have, on a scale from 0 to 1?",
+      "back": "0"
+     },
+     {
+      "front": "On a probability scale from 0 to 1, what value represents certainty?",
+      "back": "1"
+     }
+    ]
+   },
+   {
+    "id": "probability/independent-events",
+    "title": "Independent events",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "For independent events, the outcome of one leaves the probability of the other unchanged, and their probabilities multiply to give the chance of both.",
+    "detail": "Two separate fair coin tosses give two heads one quarter of the time in the long run.",
+    "source": "https://en.wikipedia.org/wiki/Probability",
+    "cards": [
+     {
+      "front": "How does a first toss coming up heads affect the odds of heads on the next toss of the same fair coin?",
+      "back": "It leaves them unchanged"
+     },
+     {
+      "front": "How do you combine the separate chances of two independent events to find the chance that both happen?",
+      "back": "Multiply them"
+     }
+    ]
+   },
+   {
+    "id": "probability/complement",
+    "title": "The opposite outcome",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "An event’s complement is the set of all outcomes in which the event does not happen, so their probabilities add to 100 percent.",
+    "detail": "On a standard die, rolling a six and rolling anything other than a six cover every outcome.",
+    "source": "https://en.wikipedia.org/wiki/Probability",
+    "cards": [
+     {
+      "front": "What is the complement of rolling a six on a standard die?",
+      "back": "Rolling anything other than six"
+     },
+     {
+      "front": "When tossing a coin several times, what is the complement of getting at least one head?",
+      "back": "Getting no heads"
+     }
+    ]
+   },
+   {
+    "id": "probability/conditional-probability",
+    "title": "Conditional probability",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Conditional probability measures the chance of an event given that another event is known to have occurred.",
+    "detail": "When you take a ball from a bag without putting it back, what you took changes the mix left for the next draw.",
+    "source": "https://en.wikipedia.org/wiki/Probability",
+    "cards": [
+     {
+      "front": "What kind of probability is the chance of drawing a red ball next given that you just removed a red ball from the bag?",
+      "back": "Conditional probability"
+     },
+     {
+      "front": "What does P(A | B) mean in probability notation?",
+      "back": "The probability of A given B"
+     }
+    ]
+   },
+   {
+    "id": "probability/mutually-exclusive",
+    "title": "Mutually exclusive events",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Mutually exclusive events cannot happen together, so their individual probabilities add to give the chance that either one happens.",
+    "detail": "A single roll can land on 1 or 2, but one roll cannot land on both.",
+    "source": "https://en.wikipedia.org/wiki/Probability",
+    "cards": [
+     {
+      "front": "What term describes rolling a 1 and rolling a 2 as outcomes of the same die roll?",
+      "back": "Mutually exclusive"
+     },
+     {
+      "front": "How do you combine the chances of heads and tails for the probability of either on one toss?",
+      "back": "Add them"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Michael Jackson",
+  "facts": [
+   {
+    "id": "michael-jackson/king-of-pop",
+    "title": "King of Pop",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Michael Jackson, an American singer, songwriter, and dancer, was nicknamed the King of Pop.",
+    "detail": "His solo career took off with the 1979 album Off the Wall.",
+    "source": "https://en.wikipedia.org/wiki/Michael_Jackson",
+    "cards": [
+     {
+      "front": "Which American singer and dancer was known as the King of Pop?",
+      "back": "Michael Jackson"
+     }
+    ]
+   },
+   {
+    "id": "michael-jackson/jackson-five",
+    "title": "The Jackson 5",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Michael Jackson began performing as a child with his brothers in the Jackson 5, whose first U.S. number-one single was “I Want You Back.”",
+    "detail": "The group followed its first U.S. number-one hit with three more: “ABC,” “The Love You Save,” and “I’ll Be There.”",
+    "source": "https://en.wikipedia.org/wiki/Michael_Jackson",
+    "cards": [
+     {
+      "front": "In what group did Michael Jackson become famous as a child?",
+      "back": "The Jackson 5"
+     },
+     {
+      "front": "What was the Jackson 5’s first U.S. Billboard Hot 100 number-one single?",
+      "back": "“I Want You Back”"
+     }
+    ]
+   },
+   {
+    "id": "michael-jackson/thriller",
+    "title": "Thriller",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Michael Jackson’s Thriller became the best-selling album in history and included the number-one hits “Billie Jean” and “Beat It.”",
+    "detail": "Released in 1982, it spent 37 weeks at number one on the Billboard 200.",
+    "source": "https://en.wikipedia.org/wiki/Michael_Jackson",
+    "cards": [
+     {
+      "front": "Which Michael Jackson album became the best-selling album in history?",
+      "back": "Thriller"
+     },
+     {
+      "front": "What was the other U.S. number-one single from Thriller besides “Billie Jean”?",
+      "back": "“Beat It”"
+     }
+    ]
+   },
+   {
+    "id": "michael-jackson/moonwalk",
+    "title": "The moonwalk",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Michael Jackson popularized the moonwalk when he performed it to “Billie Jean” on the Motown 25 television special.",
+    "detail": "Jackson learned the move from dancer Jeffrey Daniel.",
+    "source": "https://en.wikipedia.org/wiki/Michael_Jackson",
+    "cards": [
+     {
+      "front": "What signature dance move did Michael Jackson debut on the Motown 25 TV special?",
+      "back": "The moonwalk"
+     },
+     {
+      "front": "What song was Michael Jackson performing when he debuted the moonwalk on television?",
+      "back": "“Billie Jean”"
+     }
+    ]
+   },
+   {
+    "id": "michael-jackson/bad-chart-run",
+    "title": "Five number-one singles",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Michael Jackson’s Bad was the first album to produce five number-one singles on the U.S. Billboard Hot 100.",
+    "detail": "“Man in the Mirror” and “Dirty Diana” were among the five.",
+    "source": "https://en.wikipedia.org/wiki/Michael_Jackson",
+    "cards": [
+     {
+      "front": "Which Michael Jackson album was the first album to produce five U.S. Hot 100 number-one singles?",
+      "back": "Bad"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "The Beatles",
+  "facts": [
+   {
+    "id": "the-beatles/liverpool-roots",
+    "title": "Liverpool roots",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Beatles formed in Liverpool, England, in 1960 and built their early reputation playing clubs there and in Hamburg.",
+    "detail": "The group grew out of John Lennon’s earlier band, the Quarrymen.",
+    "source": "https://en.wikipedia.org/wiki/The_Beatles",
+    "cards": [
+     {
+      "front": "In what English city did the Beatles form?",
+      "back": "Liverpool"
+     },
+     {
+      "front": "What German city’s club circuit helped the Beatles build their early reputation?",
+      "back": "Hamburg"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles/fab-four-lineup",
+    "title": "The Fab Four",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The Beatles’ best-known lineup was John Lennon, Paul McCartney, George Harrison, and drummer Ringo Starr.",
+    "detail": "Starr replaced their previous drummer, Pete Best, in 1962.",
+    "source": "https://en.wikipedia.org/wiki/The_Beatles",
+    "cards": [
+     {
+      "front": "Who were the four members of the Beatles’ best-known lineup?",
+      "back": "John Lennon, Paul McCartney, George Harrison, and Ringo Starr"
+     },
+     {
+      "front": "Who played drums in the best-known Beatles lineup?",
+      "back": "Ringo Starr"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles/lennon-and-mccartney",
+    "title": "Main songwriting partnership",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "John Lennon and Paul McCartney were the Beatles’ main songwriting pair and shared credit even for songs they wrote separately.",
+    "detail": "Rubber Soul mixes songs they wrote together with songs each wrote on his own.",
+    "source": "https://en.wikipedia.org/wiki/The_Beatles",
+    "cards": [
+     {
+      "front": "Who were the Beatles’ two principal songwriters?",
+      "back": "John Lennon and Paul McCartney"
+     },
+     {
+      "front": "How did the Beatles’ two principal songwriters handle credits when one of them wrote a song alone?",
+      "back": "They still shared the songwriting credit"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles/studio-years",
+    "title": "The end of touring",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Beatles stopped touring in 1966 to focus on studio work, after their final commercial concert in San Francisco.",
+    "detail": "Their newer studio recordings were increasingly difficult to reproduce with four musicians onstage.",
+    "source": "https://en.wikipedia.org/wiki/The_Beatles",
+    "cards": [
+     {
+      "front": "What city hosted the Beatles’ final commercial concert in 1966?",
+      "back": "San Francisco"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles/sgt-pepper",
+    "title": "Sgt. Pepper",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Beatles’ Sgt. Pepper’s Lonely Hearts Club Band was the first rock album to win the Grammy for Album of the Year.",
+    "detail": "The cover portrays the Beatles as a fictional band surrounded by a collage of famous people.",
+    "source": "https://en.wikipedia.org/wiki/The_Beatles",
+    "cards": [
+     {
+      "front": "Which Beatles record was the first rock album to win the Grammy for Album of the Year?",
+      "back": "Sgt. Pepper’s Lonely Hearts Club Band"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Capitalism",
+  "facts": [
+   {
+    "id": "capitalism/private-ownership",
+    "title": "Private ownership and profit",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In capitalism, businesses and productive assets are primarily privately owned and used to earn a profit.",
+    "detail": "The ownership principle covers what a business uses to produce goods, such as its factory and machinery.",
+    "source": "https://en.wikipedia.org/wiki/Capitalism",
+    "cards": [
+     {
+      "front": "What economic system is based on private ownership of businesses that operate for profit?",
+      "back": "Capitalism"
+     },
+     {
+      "front": "In capitalism, what motivates owners to use assets such as machinery to produce goods for sale?",
+      "back": "Earning a profit"
+     }
+    ]
+   },
+   {
+    "id": "capitalism/mixed-economy",
+    "title": "Mixed economies",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Most economies today are mixed economies, combining private markets with government regulation or public ownership.",
+    "detail": "How much governments regulate or own varies by country.",
+    "source": "https://en.wikipedia.org/wiki/Capitalism",
+    "cards": [
+     {
+      "front": "What is the term for an economy with private markets alongside government regulation and publicly owned businesses?",
+      "back": "A mixed economy"
+     }
+    ]
+   },
+   {
+    "id": "capitalism/factory-production",
+    "title": "Rise of factory production",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Industrial Revolution made capitalism a dominant way of organizing production as factory owners and wage labor became more important.",
+    "detail": "Factory work split production into separate tasks, a more elaborate division of labor than in traditional craft work.",
+    "source": "https://en.wikipedia.org/wiki/Capitalism",
+    "cards": [
+     {
+      "front": "What historical upheaval made factory-based capitalism a dominant system of production?",
+      "back": "The Industrial Revolution"
+     }
+    ]
+   },
+   {
+    "id": "capitalism/capital-accumulation",
+    "title": "Capital accumulation",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Capital accumulates when owners invest to earn profits and reinvest those profits in further production.",
+    "detail": "Economists also use the term for investing money saved from earlier income.",
+    "source": "https://en.wikipedia.org/wiki/Capitalism",
+    "cards": [
+     {
+      "front": "What process is at work when a manufacturer keeps reinvesting its profits in more machinery to expand production?",
+      "back": "Capital accumulation"
+     }
+    ]
+   },
+   {
+    "id": "capitalism/business-cycle",
+    "title": "The business cycle",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Capitalist economies tend to go through periods of expansion and recession known as the business cycle.",
+    "detail": "Economists track measures such as production and investment to gauge economic growth.",
+    "source": "https://en.wikipedia.org/wiki/Capitalism",
+    "cards": [
+     {
+      "front": "What is the name for the pattern of expansion and recession in a market economy?",
+      "back": "The business cycle"
+     }
+    ]
+   }
+  ]
+ }
+]
