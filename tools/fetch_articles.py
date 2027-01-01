@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Save the Wikipedia article for every topic, levels 1-5, to .build/articles.sqlite.
+
+Reads Wikimedia's own English dataset file by file, keeps only our topics and deletes each file afterwards.
+About 37 GB is downloaded, but only one file per worker is on disk at a time. Safe to stop and run again.
+
+Setup: python3 -m venv .build/venv && .build/venv/bin/pip install duckdb
+Usage: .build/venv/bin/python tools/fetch_articles.py [number of files]
+"""
+import concurrent.futures, hashlib, json, pathlib, shutil, sqlite3, sys, time, urllib.request
+import duckdb
+from library import ROOT, topics
+
+REPO = "datasets/wikimedia/structured-wikipedia"
+REVISION = "693ec78d0facb1bda16ed3356728f184cf2c4c83"
+FOLDER = ROOT / ".build/wiki"
+DATABASE = ROOT / ".build/articles.sqlite"
+WORKERS = 4
+SKIPPED = {"references", "external links", "see also", "further reading", "notes", "bibliography",
+           "citations", "sources", "footnotes", "notes and references", "works cited"}
+
+def prose(part, depth=1):
+    """Plain text of a section and everything inside it, with headings."""
+    kind, name = part.get("type"), part.get("name") or ""
+    if kind == "section" and name.lower() in SKIPPED: return ""
+    lines = []
+    if kind == "section" and name != "Abstract": lines.append(f"\n{'=' * (depth + 1)} {name} {'=' * (depth + 1)}")
+    if part.get("value"): lines.append(("- " if kind == "list_item" else "") + part["value"])
+    inner = [prose(p, depth + (kind == "section" and name != "Abstract")) for p in part.get("has_parts") or []]
+    lines += [text for text in inner if text]
+    return "\n".join(lines)
+
+def fields(part):
+    """The labelled values of an infobox, one per line."""
+    if part.get("type") == "field" and part.get("name") and part.get("value"):
+        return [f"{part['name']}: {part['value']}"]
+    return [line for p in part.get("has_parts") or [] for line in fields(p)]
+
+def files():
+    url = f"https://huggingface.co/api/{REPO}/tree/{REVISION}/enwiki/data"
+    with urllib.request.urlopen(url, timeout=60) as reply: return json.load(reply)
+
+def download(file):
+    path = FOLDER / pathlib.Path(file["path"]).name
+    url = f"https://huggingface.co/{REPO}/resolve/{REVISION}/{file['path']}"
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(url, timeout=120) as reply, open(path, "wb") as out:
+                shutil.copyfileobj(reply, out, 1 << 20)
+            digest = hashlib.sha256()
+            with open(path, "rb") as f:
+                for block in iter(lambda: f.read(1 << 20), b""): digest.update(block)
+            if digest.hexdigest() == file["lfs"]["oid"]: return path
+            problem = "checksum mismatch"
+        except OSError as error: problem = error
+        print(f"  {path.name}: {problem}, trying again", flush=True)
+        time.sleep(10 * (attempt + 1))
+    raise RuntimeError(f"could not download {path.name}")
+
+def extract(file, titles):
+    path = download(file)
+    try:
+        db = duckdb.connect(config={"threads": 2, "memory_limit": "3GB"})
+        db.execute("create table wanted as select unnest(?) as title", [titles])
+        rows = db.execute("""select name, url, main_entity.identifier, description, infoboxes, sections, date_modified
+                             from read_parquet(?) where name in (select title from wanted)""", [str(path)]).fetchall()
+        db.close()
+    finally: path.unlink(missing_ok=True)
+    return [(name, url, item, about, "\n".join(line for box in json.loads(boxes or "[]") for line in fields(box)),
+             "\n".join(filter(None, map(prose, json.loads(sections or "[]")))).strip(), str(changed)[:10])
+            for name, url, item, about, boxes, sections, changed in rows]
+
+def main():
+    FOLDER.mkdir(parents=True, exist_ok=True)
+    store = sqlite3.connect(DATABASE)
+    store.execute("""create table if not exists articles
+        (title text primary key, url text, item text, description text, infobox text, body text, modified text)""")
+    store.execute("create table if not exists files (path text primary key)")
+    titles = sorted({t["title"] for t in topics()})
+    finished = {p for p, in store.execute("select path from files")}
+    queue = [f for f in files() if f["path"] not in finished]
+    if len(sys.argv) > 1: queue = queue[:int(sys.argv[1])]
+    with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
+        jobs = {pool.submit(extract, f, titles): f["path"] for f in queue}
+        for count, job in enumerate(concurrent.futures.as_completed(jobs), 1):
+            with store:
+                store.executemany("insert or replace into articles values (?,?,?,?,?,?,?)", job.result())
+                store.execute("insert into files values (?)", [jobs[job]])
+            total = store.execute("select count(*) from articles").fetchone()[0]
+            print(f"{count}/{len(queue)} files, {total}/{len(titles)} articles", flush=True)
+
+if __name__ == "__main__": main()
