@@ -54,6 +54,21 @@
       "back": "Overuse and misuse"
      }
     ]
+   },
+   {
+    "id": "antibiotic/penicillin-cell-wall",
+    "title": "Penicillin and cell walls",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Penicillins kill bacteria by targeting their cell walls.",
+    "detail": "Cephalosporins also target the bacterial cell wall.",
+    "source": "https://en.wikipedia.org/wiki/Antibiotic",
+    "cards": [
+     {
+      "front": "What structure in a bacterium is targeted by penicillin?",
+      "back": "The cell wall"
+     }
+    ]
    }
   ]
  },
@@ -93,6 +108,40 @@
       "back": "The lungs"
      }
     ]
+   },
+   {
+    "id": "drug/ketamine",
+    "title": "Ketamine",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ketamine is an anesthetic that also has dissociative and hallucinogenic effects.",
+    "detail": "Those effects have led to recreational use.",
+    "source": "https://en.wikipedia.org/wiki/Drug",
+    "cards": [
+     {
+      "front": "What is ketamine used for in medicine?",
+      "back": "As an anesthetic"
+     }
+    ]
+   },
+   {
+    "id": "drug/ayahuasca",
+    "title": "Ayahuasca in ritual",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Amazonian shamans use the hallucinogenic brew ayahuasca in religious practice to reach states of religious ecstasy.",
+    "detail": "The brew is also called yagé.",
+    "source": "https://en.wikipedia.org/wiki/Drug",
+    "cards": [
+     {
+      "front": "What hallucinogenic brew is used in Amazonian shamanic ceremonies?",
+      "back": "Ayahuasca"
+     },
+     {
+      "front": "In which region do shamans traditionally use the brew ayahuasca?",
+      "back": "The Amazon"
+     }
+    ]
    }
   ]
  },
@@ -126,6 +175,10 @@
      {
       "front": "What type of exercise includes sprinting and weight training?",
       "back": "Anaerobic exercise"
+     },
+     {
+      "front": "Besides building muscle, how does strength training help older adults’ bones?",
+      "back": "It makes them denser"
      }
     ]
    },
@@ -156,6 +209,21 @@
      {
       "front": "Which type of diabetes is linked to too little physical activity?",
       "back": "Type 2 diabetes"
+     }
+    ]
+   },
+   {
+    "id": "exercise/overtraining",
+    "title": "Overtraining",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Overtraining occurs when strenuous exercise exceeds the body's ability to recover, which can cause athletic performance to stall or decline.",
+    "detail": "Some athletes who overtrain lose strength or fitness.",
+    "source": "https://en.wikipedia.org/wiki/Exercise",
+    "cards": [
+     {
+      "front": "What is it called when an athlete's workouts exceed their capacity to recover and their performance starts to suffer?",
+      "back": "Overtraining"
      }
     ]
    }

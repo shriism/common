@@ -113,6 +113,10 @@
      {
       "front": "Which early conservative thinker backed the American Revolution but opposed the French one?",
       "back": "Edmund Burke"
+     },
+     {
+      "front": "Edmund Burke, a founder of conservative thought, opposed which 1789 revolution?",
+      "back": "The French Revolution"
      }
     ]
    },
@@ -128,6 +132,25 @@
      {
       "front": "Which British prime minister's Conservative government sold off state-owned assets in the 1980s?",
       "back": "Margaret Thatcher"
+     }
+    ]
+   },
+   {
+    "id": "conservatism/tea-party",
+    "title": "Tea Party movement",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Tea Party movement arose in 2009 and pushed for lower taxes and a smaller federal role in health care.",
+    "detail": "It helped Republicans win back the U.S. House of Representatives in 2010.",
+    "source": "https://en.wikipedia.org/wiki/Conservatism",
+    "cards": [
+     {
+      "front": "Which U.S. conservative movement arose in 2009 and called for lower taxes?",
+      "back": "The Tea Party movement"
+     },
+     {
+      "front": "Which party did the Tea Party movement help win back the House in 2010?",
+      "back": "The Republican Party"
      }
     ]
    }
@@ -187,6 +210,25 @@
      {
       "front": "What political right did campaigns for universal suffrage seek to secure for all adults?",
       "back": "Voting rights"
+     },
+     {
+      "front": "What does “universal suffrage” mean?",
+      "back": "All adults can vote"
+     }
+    ]
+   },
+   {
+    "id": "democracy/swiss-initiatives",
+    "title": "Swiss popular initiatives",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Swiss citizens can use a federal popular initiative to propose an amendment to their country's constitution.",
+    "detail": "Citizens can also request a referendum on a law that parliament has voted on.",
+    "source": "https://en.wikipedia.org/wiki/Democracy",
+    "cards": [
+     {
+      "front": "In which country can citizens force national votes on constitutional changes they propose?",
+      "back": "Switzerland"
      }
     ]
    }
@@ -222,6 +264,10 @@
      {
       "front": "What is it called when an elected leader seizes extra powers to make their own rule permanent?",
       "back": "A self-coup"
+     },
+     {
+      "front": "What is it called when the military seizes power from a government?",
+      "back": "A coup"
      }
     ]
    },
@@ -237,6 +283,25 @@
      {
       "front": "What title did the Roman Republic give a temporary leader with full executive authority in a crisis?",
       "back": "Dictator"
+     },
+     {
+      "front": "Ancient Rome’s dictators were originally appointed to deal with what?",
+      "back": "A crisis"
+     }
+    ]
+   },
+   {
+    "id": "dictatorship/noncompetitive-elections",
+    "title": "Noncompetitive elections",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Dictatorships can hold noncompetitive elections to claim legitimacy and reward members of the ruling party.",
+    "detail": "The opposition has no meaningful chance to compete in these elections.",
+    "source": "https://en.wikipedia.org/wiki/Dictatorship",
+    "cards": [
+     {
+      "front": "Why do many dictatorships still hold elections?",
+      "back": "To look legitimate"
      }
     ]
    }
@@ -272,6 +337,10 @@
      {
       "front": "What protection generally shields an ambassador from prosecution in the host country?",
       "back": "Diplomatic immunity"
+     },
+     {
+      "front": "What is a diplomat called who has been declared unwelcome by the host country?",
+      "back": "Persona non grata"
      }
     ]
    },
@@ -302,6 +371,21 @@
      {
       "front": "Which 1961 treaty sets the ground rules for diplomatic missions?",
       "back": "Vienna Convention on Diplomatic Relations"
+     }
+    ]
+   },
+   {
+    "id": "diplomacy/amarna-letters",
+    "title": "Amarna letters",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Amarna letters preserve some of the earliest known diplomatic correspondence between Egyptian pharaohs and rulers in Canaan.",
+    "detail": "The letters date to the 14th century BCE, during Egypt's Eighteenth Dynasty.",
+    "source": "https://en.wikipedia.org/wiki/Diplomacy",
+    "cards": [
+     {
+      "front": "What collection of Bronze Age records preserves exchanges between Egyptian pharaohs and rulers in Canaan?",
+      "back": "The Amarna letters"
      }
     ]
    }
@@ -384,6 +468,25 @@
       "back": "The Nobel Peace Prize"
      }
     ]
+   },
+   {
+    "id": "european-union/regulations-and-directives",
+    "title": "Regulations and directives",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "EU regulations take effect without national implementing measures, while directives require each country to implement them.",
+    "detail": "The EU's treaties determine which areas it has the power to legislate in.",
+    "source": "https://en.wikipedia.org/wiki/European_Union",
+    "cards": [
+     {
+      "front": "Which type of EU law takes effect without each member country having to implement it?",
+      "back": "An EU regulation"
+     },
+     {
+      "front": "Which type of EU law requires member countries to put its provisions into effect themselves?",
+      "back": "An EU directive"
+     }
+    ]
    }
   ]
  },
@@ -462,6 +565,25 @@
      {
       "front": "Who founded the movement that became Italy’s National Fascist Party?",
       "back": "Benito Mussolini"
+     },
+     {
+      "front": "Which country had the first fascist government?",
+      "back": "Italy"
+     }
+    ]
+   },
+   {
+    "id": "fascism/autarky",
+    "title": "Economic self-sufficiency",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Fascist movements often sought autarky, or national economic self-sufficiency, through heavy government direction of the economy.",
+    "detail": "The model still allows markets to operate under state direction.",
+    "source": "https://en.wikipedia.org/wiki/Fascism",
+    "cards": [
+     {
+      "front": "What term describes the national economic self-sufficiency often sought by fascist movements?",
+      "back": "Autarky"
      }
     ]
    }
@@ -497,6 +619,10 @@
      {
       "front": "Which branch of science helped shape the worldview of the modern environmental movement?",
       "back": "Ecology"
+     },
+     {
+      "front": "What does ecology study?",
+      "back": "How living things relate to one another and their surroundings"
      }
     ]
    },
@@ -510,8 +636,27 @@
     "source": "https://en.wikipedia.org/wiki/Ideology",
     "cards": [
      {
-      "front": "What did the French Enlightenment thinker who coined “ideology” mean by it?",
-      "back": "A science of ideas"
+      "front": "What did the word “ideology” mean when it was coined during the French Enlightenment?",
+      "back": "The science of ideas"
+     }
+    ]
+   },
+   {
+    "id": "ideology/marxist-ruling-interests",
+    "title": "Ideology and class power",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In Marxist theory, the ruling class's control over production helps it shape the dominant ideology to justify the social order.",
+    "detail": "The theory treats institutions such as law and religion as part of the superstructure built on an economic base.",
+    "source": "https://en.wikipedia.org/wiki/Ideology",
+    "cards": [
+     {
+      "front": "According to Marx, what does the ruling class control that gives it power over ideas?",
+      "back": "The means of production"
+     },
+     {
+      "front": "According to Marx, whose interests do a society’s dominant ideas serve?",
+      "back": "The ruling class"
      }
     ]
    }
@@ -577,6 +722,25 @@
      {
       "front": "What was the late-1800s European rush to claim African territory called?",
       "back": "The Scramble for Africa"
+     }
+    ]
+   },
+   {
+    "id": "imperialism/said-orientalism",
+    "title": "Said's Orientalism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In Orientalism, Edward Said argued that Western portrayals of the East helped justify imperial rule.",
+    "detail": "He criticized portrayals that cast a diverse region as uniformly backward and irrational.",
+    "source": "https://en.wikipedia.org/wiki/Imperialism",
+    "cards": [
+     {
+      "front": "Who wrote Orientalism, a study of Western portrayals of the East and their role in empire?",
+      "back": "Edward Said"
+     },
+     {
+      "front": "What did Edward Said argue that stereotyped Western portrayals of the East helped justify?",
+      "back": "Imperial rule"
      }
     ]
    }
@@ -670,6 +834,10 @@
      {
       "front": "Which political tradition puts individual liberties and equal treatment under the law at its center?",
       "back": "Liberalism"
+     },
+     {
+      "front": "Name two freedoms that liberals have traditionally defended.",
+      "back": "Any two of speech, religion and assembly"
      }
     ]
    },
@@ -700,6 +868,25 @@
      {
       "front": "What system of inherited rights and privileges did revolutionary France abolish in August 1789?",
       "back": "Feudalism"
+     },
+     {
+      "front": "What famous statement of rights did revolutionary France adopt in August 1789?",
+      "back": "The Declaration of the Rights of Man and of the Citizen"
+     }
+    ]
+   },
+   {
+    "id": "liberalism/social-liberalism",
+    "title": "Social liberalism",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Social liberalism emerged in Britain around 1900 and held that people's ability to exercise freedom depends on their social and economic circumstances.",
+    "detail": "Social liberalism helped expand the welfare state in Europe and North America.",
+    "source": "https://en.wikipedia.org/wiki/Liberalism",
+    "cards": [
+     {
+      "front": "Which branch of liberalism supports a welfare state so people can use their freedom?",
+      "back": "Social liberalism"
      }
     ]
    }
@@ -739,6 +926,40 @@
      {
       "front": "In what year did the United States suspend its military draft?",
       "back": "1973"
+     }
+    ]
+   },
+   {
+    "id": "military/reserve-service",
+    "title": "Reserve service",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Military reserve service lets people hold civilian jobs while training part-time and remaining available for active duty.",
+    "detail": "Some reserve programs schedule training on weekends.",
+    "source": "https://en.wikipedia.org/wiki/Military",
+    "cards": [
+     {
+      "front": "Members of the military who train part-time and hold civilian jobs are called what?",
+      "back": "Reservists"
+     }
+    ]
+   },
+   {
+    "id": "military/court-martial",
+    "title": "Courts-martial",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A court-martial can try service members for military offenses such as absence without leave.",
+    "detail": "Depending on the offense, penalties under military law can range from a reprimand to years in prison.",
+    "source": "https://en.wikipedia.org/wiki/Military",
+    "cards": [
+     {
+      "front": "What is a trial in a military court called?",
+      "back": "A court-martial"
+     },
+     {
+      "front": "What does AWOL stand for in the military?",
+      "back": "Absent without leave"
      }
     ]
    }
@@ -810,6 +1031,21 @@
       "back": "The College of Cardinals"
      }
     ]
+   },
+   {
+    "id": "monarchy/crowned-heirs",
+    "title": "Crowned heirs",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Some medieval European kings secured the succession by crowning an heir during their own lifetime, creating a period with a senior and a junior king.",
+    "detail": "Henry the Young King was an English example of the practice.",
+    "source": "https://en.wikipedia.org/wiki/Monarchy",
+    "cards": [
+     {
+      "front": "How did some medieval kings make sure their sons would succeed them?",
+      "back": "They crowned them while still alive"
+     }
+    ]
    }
   ]
  },
@@ -864,6 +1100,25 @@
       "back": "Cultural and religious identities"
      }
     ]
+   },
+   {
+    "id": "nation/renan-daily-consent",
+    "title": "Nationhood and consent",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Ernest Renan's description of a nation as a daily referendum treats continued consent as the basis of belonging.",
+    "detail": "He argued that what people collectively forget matters as much to nationhood as what they remember.",
+    "source": "https://en.wikipedia.org/wiki/Nation",
+    "cards": [
+     {
+      "front": "Who described a nation as a “daily referendum” in the lecture “What Is a Nation?”",
+      "back": "Ernest Renan"
+     },
+     {
+      "front": "Ernest Renan called a nation “a daily” what?",
+      "back": "Referendum"
+     }
+    ]
    }
   ]
  },
@@ -882,6 +1137,10 @@
      {
       "front": "What political goal is at the heart of nationalism?",
       "back": "Self-rule for the nation"
+     },
+     {
+      "front": "Nationalism gained strength in Europe after which 1789 revolution?",
+      "back": "The French Revolution"
      }
     ]
    },
@@ -897,6 +1156,40 @@
      {
       "front": "Which type of nationalism bases belonging on equal political rights and allegiance to common institutions?",
       "back": "Civic nationalism"
+     },
+     {
+      "front": "What kind of nationalism treats shared ancestry as the basis of national belonging?",
+      "back": "Ethnic nationalism"
+     }
+    ]
+   },
+   {
+    "id": "nationalism/gandhi-composite-nationalism",
+    "title": "Gandhi's inclusive nationalism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mahatma Gandhi and his allies argued that an independent India should include people of different faiths in a single national community.",
+    "detail": "The 1947 partition produced a Hindu-majority India and a Muslim-majority Pakistan.",
+    "source": "https://en.wikipedia.org/wiki/Nationalism",
+    "cards": [
+     {
+      "front": "Into which two countries was British India divided in 1947?",
+      "back": "India and Pakistan"
+     }
+    ]
+   },
+   {
+    "id": "nationalism/risorgimento",
+    "title": "The Risorgimento",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Risorgimento was the nineteenth-century nationalist movement that brought separate states across the Italian peninsula together in the Kingdom of Italy.",
+    "detail": "Its memory became a touchstone for later Italian nationalists.",
+    "source": "https://en.wikipedia.org/wiki/Nationalism",
+    "cards": [
+     {
+      "front": "What was the nineteenth-century movement to unite the Italian states called?",
+      "back": "The Risorgimento"
      }
     ]
    }
@@ -932,6 +1225,10 @@
      {
       "front": "What is a political party that tries to bring voters with a wide range of views under one label called?",
       "back": "A big-tent party"
+     },
+     {
+      "front": "What does it mean for a party to be a “big tent”?",
+      "back": "It welcomes people with a wide range of views"
      }
     ]
    },
@@ -947,6 +1244,25 @@
      {
       "front": "Which two early U.S. parties grew out of disagreements over federal power in the 1790s?",
       "back": "Federalists and Democratic-Republicans"
+     },
+     {
+      "front": "Which early U.S. party opposed the Federalists?",
+      "back": "The Democratic-Republicans"
+     }
+    ]
+   },
+   {
+    "id": "political-party/us-party-primaries",
+    "title": "U.S. party primaries",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Primary elections helped shift influence over U.S. party nominations from party elites to competing activists.",
+    "detail": "Both major U.S. parties had previously operated as elite parties.",
+    "source": "https://en.wikipedia.org/wiki/Political_party",
+    "cards": [
+     {
+      "front": "In the U.S., what elections let voters choose a party’s nominee?",
+      "back": "Primaries"
      }
     ]
    }
@@ -967,6 +1283,10 @@
      {
       "front": "Which field mainly asks how government ought to work and evaluates the answers through ethical reasoning?",
       "back": "Political philosophy"
+     },
+     {
+      "front": "Which field uses evidence to explain how politics actually works?",
+      "back": "Political science"
      }
     ]
    },
@@ -982,6 +1302,36 @@
      {
       "front": "What did the behavioral turn in political science in the 1950s use surveys to help explain?",
       "back": "People's political behavior"
+     }
+    ]
+   },
+   {
+    "id": "political-science/game-theory",
+    "title": "Strategic choices",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Political scientists use game theory to model situations in which each actor's choices depend on those of other actors.",
+    "detail": "Agent-based models are another formal tool political scientists use to study political systems.",
+    "source": "https://en.wikipedia.org/wiki/Political_science",
+    "cards": [
+     {
+      "front": "What formal tool can model the choices of two political actors who each have to anticipate what the other will do?",
+      "back": "Game theory"
+     }
+    ]
+   },
+   {
+    "id": "political-science/field-experiments",
+    "title": "Field experiments",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Political scientists use field experiments to test interventions in real settings, where the behavior they observe can be hard to reproduce under controlled conditions.",
+    "detail": "Political scientists also gather evidence through methods such as case studies and interviews.",
+    "source": "https://en.wikipedia.org/wiki/Political_science",
+    "cards": [
+     {
+      "front": "Researchers randomly send some households voting reminders and compare turnout with that of households that received none. What kind of study is this?",
+      "back": "A field experiment"
      }
     ]
    }
@@ -1002,6 +1352,10 @@
      {
       "front": "In a socialist economy, who can own productive resources such as factories?",
       "back": "Workers, communities or the public"
+     },
+     {
+      "front": "What is a business owned and run by its own workers called?",
+      "back": "A worker cooperative"
      }
     ]
    },
@@ -1032,6 +1386,25 @@
      {
       "front": "Which movement with socialist roots embraced a postwar capitalist mixed economy with a strong welfare state?",
       "back": "Social democracy"
+     }
+    ]
+   },
+   {
+    "id": "socialism/soviet-central-planning",
+    "title": "Soviet central planning",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Soviet model of socialism put the means of production under state ownership and directed the economy through central planning.",
+    "detail": "Communist parties associated with the Third International helped spread the Soviet model.",
+    "source": "https://en.wikipedia.org/wiki/Socialism",
+    "cards": [
+     {
+      "front": "Under the Soviet model of socialism, who owned the means of production?",
+      "back": "The state"
+     },
+     {
+      "front": "What system did the Soviet model use to direct the economy?",
+      "back": "Central planning"
      }
     ]
    }
@@ -1154,6 +1527,10 @@
      {
       "front": "Which two closely related stress hormones tend to rise when someone is angry?",
       "back": "Adrenaline and noradrenaline"
+     },
+     {
+      "front": "Which two cardiovascular measurements can rise when a person gets angry?",
+      "back": "Heart rate and blood pressure"
      }
     ]
    },
@@ -1184,6 +1561,25 @@
      {
       "front": "Which ancient thinker called anger worthless even for war and credited the Roman army's success to discipline?",
       "back": "Seneca"
+     }
+    ]
+   },
+   {
+    "id": "anger/wrath",
+    "title": "A deadly sin",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Anger, under the name wrath, is one of Christianity’s seven deadly sins.",
+    "detail": "Some Christian writers still saw value in anger at injustice.",
+    "source": "https://en.wikipedia.org/wiki/Anger",
+    "cards": [
+     {
+      "front": "What is anger called in the list of seven deadly sins?",
+      "back": "Wrath"
+     },
+     {
+      "front": "How many deadly sins are there in Christian tradition?",
+      "back": "Seven"
      }
     ]
    }

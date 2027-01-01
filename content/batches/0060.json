@@ -112,6 +112,44 @@
       "back": "Wudu"
      }
     ]
+   },
+   {
+    "id": "ritual/calendar-rites",
+    "title": "Calendar rites",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Calendar rites mark recurring points in the year, such as the start of planting or the arrival of a new year.",
+    "detail": "Lunar New Year falls on different dates on the Gregorian calendar because it follows a lunar calendar.",
+    "source": "https://en.wikipedia.org/wiki/Ritual",
+    "cards": [
+     {
+      "front": "Why does Lunar New Year fall on a different date each year?",
+      "back": "It follows a lunar calendar"
+     },
+     {
+      "front": "What do anthropologists call rituals that mark times of year, such as planting or New Year?",
+      "back": "Calendar rites"
+     }
+    ]
+   },
+   {
+    "id": "ritual/masonic-degrees",
+    "title": "Masonic degrees",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Masonic initiation uses degrees modeled on the ranks of medieval craft guilds, with Master Mason as the highest of the three.",
+    "detail": "In North America, Master Masons can join groups such as the Scottish Rite for additional degrees.",
+    "source": "https://en.wikipedia.org/wiki/Ritual",
+    "cards": [
+     {
+      "front": "Freemasonry’s ranks are modeled on what medieval organizations?",
+      "back": "Craft guilds"
+     },
+     {
+      "front": "What is the highest of the three basic degrees of Freemasonry?",
+      "back": "Master Mason"
+     }
+    ]
    }
   ]
  },
@@ -179,6 +217,25 @@
      {
       "front": "Who founded Providence Plantations as a settlement with religious freedom?",
       "back": "Roger Williams"
+     },
+     {
+      "front": "In what present-day state did Roger Williams found Providence Plantations?",
+      "back": "Rhode Island"
+     }
+    ]
+   },
+   {
+    "id": "secularism/secular-ethics",
+    "title": "Secular ethics",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Secular ethics works out questions of right and wrong without appealing to religion or the supernatural.",
+    "detail": "A secular approach can judge actions by whether they promote human flourishing and justice.",
+    "source": "https://en.wikipedia.org/wiki/Secularism",
+    "cards": [
+     {
+      "front": "What term describes a system of ethics that grounds its judgments independently of religious belief?",
+      "back": "Secular ethics"
      }
     ]
    }
@@ -460,6 +517,25 @@
      {
       "front": "Under which Chinese dynasty did the first known navigational compasses appear?",
       "back": "The Song dynasty"
+     },
+     {
+      "front": "In which country were the first compasses used for navigation?",
+      "back": "China"
+     }
+    ]
+   },
+   {
+    "id": "compass/liquid-damping",
+    "title": "Liquid damping",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Many magnetic compasses use a liquid such as mineral oil around the needle to help it settle faster.",
+    "detail": "Some older compasses left an air pocket to accommodate changes in the liquid's volume with temperature or altitude.",
+    "source": "https://en.wikipedia.org/wiki/Compass",
+    "cards": [
+     {
+      "front": "Why do many magnetic compasses enclose the needle in liquid?",
+      "back": "To help the needle settle faster"
      }
     ]
    }
@@ -606,6 +682,25 @@
      {
       "front": "What age-related eye condition blurs vision as the lens becomes cloudy?",
       "back": "Cataracts"
+     }
+    ]
+   },
+   {
+    "id": "ageing/short-lived-research-worm",
+    "title": "Short-lived research worm",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Scientists study aging in the roundworm C. elegans, which lives for only two to three weeks.",
+    "detail": "Researchers can suppress the activity of its genes to see how that affects its lifespan.",
+    "source": "https://en.wikipedia.org/wiki/Ageing",
+    "cards": [
+     {
+      "front": "Which roundworm is a standard laboratory model for studying aging?",
+      "back": "C. elegans"
+     },
+     {
+      "front": "Why do scientists who study aging like the tiny worm C. elegans?",
+      "back": "It lives only two to three weeks"
      }
     ]
    }
