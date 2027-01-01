@@ -273,6 +273,10 @@
      {
       "front": "You take someone else’s scarf at a restaurant, thinking it’s yours. Why isn’t the initial taking theft?",
       "back": "You lacked dishonest intent"
+     },
+     {
+      "front": "You take someone’s scarf by mistake, then notice. What would turn this into theft?",
+      "back": "Deciding to keep it"
      }
     ]
    },
@@ -411,6 +415,10 @@
      {
       "front": "What is an upfront payment made against an author’s future book royalties called?",
       "back": "An advance"
+     },
+     {
+      "front": "An author’s advance is paid ahead of what share of a book’s sales?",
+      "back": "Royalties"
      }
     ]
    },

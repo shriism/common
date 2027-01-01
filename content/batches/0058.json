@@ -241,6 +241,10 @@
      {
       "front": "What is the name of Zen Buddhism’s sitting meditation?",
       "back": "Zazen"
+     },
+     {
+      "front": "Zazen, or sitting meditation, is at the center of which branch of Buddhism?",
+      "back": "Zen"
      }
     ]
    },
