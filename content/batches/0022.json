@@ -1,0 +1,745 @@
+[
+ {
+  "topic": "Classical music",
+  "facts": [
+   {
+    "id": "classical-music/well-tempered-clavier",
+    "title": "The Well-Tempered Clavier",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Bach’s Well-Tempered Clavier took advantage of keyboard tunings that made it practical to play in all keys.",
+    "detail": "Bach’s tuning differed from equal temperament, which was also gaining ground at the time.",
+    "source": "https://en.wikipedia.org/wiki/Classical_music",
+    "cards": [
+     {
+      "front": "Who wrote The Well-Tempered Clavier?",
+      "back": "Johann Sebastian Bach"
+     },
+     {
+      "front": "What did the keyboard tuning behind Bach’s Well-Tempered Clavier make possible?",
+      "back": "Playing in all keys"
+     }
+    ]
+   },
+   {
+    "id": "classical-music/mozart-clarinet",
+    "title": "Mozart’s clarinet",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Wolfgang Amadeus Mozart broadened the role of the clarinet by using it in orchestral works, chamber music, and concertos.",
+    "detail": "The instrument was still relatively uncommon when Mozart began writing for it.",
+    "source": "https://en.wikipedia.org/wiki/Classical_music",
+    "cards": [
+     {
+      "front": "Which single-reed instrument gained a wider role in classical music through Mozart’s writing for it?",
+      "back": "Clarinet"
+     }
+    ]
+   },
+   {
+    "id": "classical-music/zarathustra",
+    "title": "Strauss in 2001",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The film 2001: A Space Odyssey made the opening of Richard Strauss’s Also sprach Zarathustra famous.",
+    "detail": "The opening also became a familiar sound in television commercials.",
+    "source": "https://en.wikipedia.org/wiki/Classical_music",
+    "cards": [
+     {
+      "front": "Who composed Also sprach Zarathustra, heard in 2001: A Space Odyssey?",
+      "back": "Richard Strauss"
+     },
+     {
+      "front": "Which science-fiction movie made the opening of Also sprach Zarathustra famous?",
+      "back": "2001: A Space Odyssey"
+     }
+    ]
+   },
+   {
+    "id": "classical-music/ride-of-the-valkyries",
+    "title": "Ride of the Valkyries",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Richard Wagner’s Ride of the Valkyries comes from his opera Die Walküre.",
+    "detail": "The excerpt has become a familiar piece of classical music in advertising.",
+    "source": "https://en.wikipedia.org/wiki/Classical_music",
+    "cards": [
+     {
+      "front": "Who composed Ride of the Valkyries?",
+      "back": "Richard Wagner"
+     },
+     {
+      "front": "Which Wagner opera contains Ride of the Valkyries?",
+      "back": "Die Walküre"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Folk music",
+  "facts": [
+   {
+    "id": "folk-music/carter-family",
+    "title": "The Carter Family",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Carter Family helped turn American folk songs such as Wildwood Flower and Keep On the Sunny Side into country standards.",
+    "detail": "They were the first vocal group to achieve country music stardom, and their recordings also influenced bluegrass and Southern gospel.",
+    "source": "https://en.wikipedia.org/wiki/Folk_music",
+    "cards": [
+     {
+      "front": "Which early country vocal group popularized Wildwood Flower and Keep On the Sunny Side?",
+      "back": "The Carter Family"
+     },
+     {
+      "front": "In what genre did the Carter Family’s folk recordings become standards?",
+      "back": "Country music"
+     }
+    ]
+   },
+   {
+    "id": "folk-music/cajun-roots",
+    "title": "Cajun roots",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Louisiana’s Cajun music grew from the ballads of French-speaking Acadians from Canada.",
+    "detail": "Another Louisiana tradition, zydeco, has Creole roots and draws on Cajun music.",
+    "source": "https://en.wikipedia.org/wiki/Folk_music",
+    "cards": [
+     {
+      "front": "Which Louisiana music tradition traces its roots to French Acadian ballads?",
+      "back": "Cajun music"
+     },
+     {
+      "front": "Where did the French-speaking Acadians whose ballads shaped Cajun music come from?",
+      "back": "Canada"
+     }
+    ]
+   },
+   {
+    "id": "folk-music/waltzing-matilda",
+    "title": "Waltzing Matilda",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Waltzing Matilda is an Australian bush ballad often called the country’s unofficial national anthem.",
+    "detail": "Bush ballads tell stories about life in the Australian outback, from sheep shearing to run-ins with outlaws.",
+    "source": "https://en.wikipedia.org/wiki/Folk_music",
+    "cards": [
+     {
+      "front": "Which bush ballad is often called Australia’s unofficial national anthem?",
+      "back": "Waltzing Matilda"
+     },
+     {
+      "front": "What kind of traditional Australian song is Waltzing Matilda?",
+      "back": "A bush ballad"
+     }
+    ]
+   },
+   {
+    "id": "folk-music/sea-shanties",
+    "title": "Sea shanties",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Sailors used sea shanties as work songs to coordinate their movements.",
+    "detail": "Call and response is common in work songs, with the group answering a leader and keeping time together.",
+    "source": "https://en.wikipedia.org/wiki/Folk_music",
+    "cards": [
+     {
+      "front": "What are the traditional work songs that sailors used to keep time together called?",
+      "back": "Sea shanties"
+     },
+     {
+      "front": "Why would sailors sing a shanty during a job that required them to pull together?",
+      "back": "To synchronize their movements"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Jazz",
+  "facts": [
+   {
+    "id": "jazz/armstrong-solos",
+    "title": "Armstrong’s solos",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Trumpeter Louis Armstrong helped move jazz toward featured soloists by improvising over a song’s chords.",
+    "detail": "Early New Orleans jazz often featured several musicians improvising at the same time.",
+    "source": "https://en.wikipedia.org/wiki/Jazz",
+    "cards": [
+     {
+      "front": "Which New Orleans trumpeter helped bring the improvised solo to the foreground of early jazz?",
+      "back": "Louis Armstrong"
+     },
+     {
+      "front": "What did Louis Armstrong use as the basis for his solos when he went beyond varying the tune?",
+      "back": "The song’s chords"
+     }
+    ]
+   },
+   {
+    "id": "jazz/ellington-cotton-club",
+    "title": "The Cotton Club",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Duke Ellington began performing at Harlem’s Cotton Club in 1927.",
+    "detail": "Ellington went on to become one of the leading bandleaders of the big-band swing era.",
+    "source": "https://en.wikipedia.org/wiki/Jazz",
+    "cards": [
+     {
+      "front": "Which jazz bandleader began a Cotton Club engagement in 1927?",
+      "back": "Duke Ellington"
+     },
+     {
+      "front": "Which Harlem club began featuring Duke Ellington in 1927?",
+      "back": "The Cotton Club"
+     }
+    ]
+   },
+   {
+    "id": "jazz/bebop",
+    "title": "Bebop",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bebop shifted jazz away from dance music in the 1940s, with saxophonist Charlie Parker and trumpeter Dizzy Gillespie among its leaders.",
+    "detail": "Pianist Thelonious Monk and drummer Max Roach also helped shape the style.",
+    "source": "https://en.wikipedia.org/wiki/Jazz",
+    "cards": [
+     {
+      "front": "What jazz style did Charlie Parker and Dizzy Gillespie help pioneer in the 1940s?",
+      "back": "Bebop"
+     },
+     {
+      "front": "Which instrument did bebop pioneer Charlie Parker play?",
+      "back": "Saxophone"
+     }
+    ]
+   },
+   {
+    "id": "jazz/kind-of-blue",
+    "title": "Kind of Blue",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "On Kind of Blue, Miles Davis popularized modal jazz by giving musicians scales to improvise with.",
+    "detail": "The album came out in 1959, with John Coltrane and Bill Evans among the players.",
+    "source": "https://en.wikipedia.org/wiki/Jazz",
+    "cards": [
+     {
+      "front": "Who led the recording of Kind of Blue?",
+      "back": "Miles Davis"
+     },
+     {
+      "front": "What did Miles Davis’s players improvise with on Kind of Blue, making modal jazz popular?",
+      "back": "Scales"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Musical instrument",
+  "facts": [
+   {
+    "id": "musical-instrument/piano-and-harpsichord",
+    "title": "Piano and harpsichord",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Piano keys make hammers strike strings, while harpsichord keys cause strings to be plucked.",
+    "detail": "A keyboard can control other sound sources too, such as air in an organ or electronics in a synthesizer.",
+    "source": "https://en.wikipedia.org/wiki/Musical_instrument",
+    "cards": [
+     {
+      "front": "What strikes the strings when you press a piano key?",
+      "back": "Hammers"
+     },
+     {
+      "front": "How does pressing a harpsichord key set a string vibrating?",
+      "back": "It plucks the string."
+     }
+    ]
+   },
+   {
+    "id": "musical-instrument/theremin",
+    "title": "The theremin",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A theremin player controls pitch and volume by moving their hands near two antennas.",
+    "detail": "The instrument senses how close the player’s hands are, so playing it requires no contact.",
+    "source": "https://en.wikipedia.org/wiki/Musical_instrument",
+    "cards": [
+     {
+      "front": "What electronic instrument do you play by moving your hands near two antennas?",
+      "back": "Theremin"
+     },
+     {
+      "front": "What two aspects of a theremin’s sound do the player’s hands control?",
+      "back": "Pitch and volume"
+     }
+    ]
+   },
+   {
+    "id": "musical-instrument/reeds",
+    "title": "Single and double reeds",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Clarinets and saxophones use single reeds, while oboes and bassoons use double reeds.",
+    "detail": "A reed vibrates to set the air inside the instrument in motion.",
+    "source": "https://en.wikipedia.org/wiki/Musical_instrument",
+    "cards": [
+     {
+      "front": "How many reeds vibrate in a saxophone mouthpiece?",
+      "back": "One"
+     },
+     {
+      "front": "What kind of reed does a bassoon use?",
+      "back": "A double reed"
+     }
+    ]
+   },
+   {
+    "id": "musical-instrument/electric-guitar",
+    "title": "Electric guitar pickups",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Electric guitars use pickups to turn string vibrations into signals that can be amplified.",
+    "detail": "The Hammond organ is another instrument that combines a mechanical sound source with electrical amplification.",
+    "source": "https://en.wikipedia.org/wiki/Musical_instrument",
+    "cards": [
+     {
+      "front": "Which part of an electric guitar turns string vibrations into an electrical signal?",
+      "back": "The pickups"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Orchestra",
+  "facts": [
+   {
+    "id": "orchestra/concertmaster",
+    "title": "The concertmaster",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The concertmaster leads the first violins and ranks directly below the conductor in an orchestra’s musical leadership.",
+    "detail": "The concertmaster can choose bow directions for the violin section and often leads the pre-concert tuning.",
+    "source": "https://en.wikipedia.org/wiki/Orchestra",
+    "cards": [
+     {
+      "front": "What is the principal first violinist of an orchestra called?",
+      "back": "Concertmaster"
+     },
+     {
+      "front": "Who outranks the concertmaster in an orchestra’s musical leadership?",
+      "back": "The conductor"
+     }
+    ]
+   },
+   {
+    "id": "orchestra/oboe-tuning",
+    "title": "The tuning note",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The oboe traditionally sounds the note an orchestra uses to tune before a performance.",
+    "detail": "This tuning convention goes back roughly 300 years.",
+    "source": "https://en.wikipedia.org/wiki/Orchestra",
+    "cards": [
+     {
+      "front": "Which woodwind traditionally sounds the note an orchestra tunes to?",
+      "back": "Oboe"
+     }
+    ]
+   },
+   {
+    "id": "orchestra/chamber-orchestra",
+    "title": "Chamber ensembles",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A chamber orchestra usually has at most about 50 players, while a full-size symphony or philharmonic orchestra can have 100 or more.",
+    "detail": "Some works by Wagner and Mahler call for as many as 120 players.",
+    "source": "https://en.wikipedia.org/wiki/Orchestra",
+    "cards": [
+     {
+      "front": "What kind of orchestra is usually made up of 50 or fewer players?",
+      "back": "Chamber orchestra"
+     },
+     {
+      "front": "What would you call a full-size orchestra of about 100 players?",
+      "back": "A symphony or philharmonic orchestra"
+     }
+    ]
+   },
+   {
+    "id": "orchestra/concerto",
+    "title": "Concertos",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A concerto typically pairs a featured instrumental soloist with an orchestra that accompanies them.",
+    "detail": "The orchestra can also introduce themes and play interludes by itself.",
+    "source": "https://en.wikipedia.org/wiki/Orchestra",
+    "cards": [
+     {
+      "front": "What kind of orchestral work puts a solo pianist or violinist in the spotlight?",
+      "back": "A concerto"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pop music",
+  "facts": [
+   {
+    "id": "pop-music/verse-chorus",
+    "title": "Verse and chorus",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Many pop songs alternate verses with a chorus whose words and melody repeat.",
+    "detail": "The repetition helps the chorus stick in a listener’s memory.",
+    "source": "https://en.wikipedia.org/wiki/Pop_music",
+    "cards": [
+     {
+      "front": "What section of a typical pop song returns with the same words and melody between verses?",
+      "back": "Chorus"
+     }
+    ]
+   },
+   {
+    "id": "pop-music/mtv",
+    "title": "The rise of MTV",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the early 1980s, MTV helped make visual performance central to promoting pop artists such as Michael Jackson and Madonna.",
+    "detail": "Televised performances had already made the way pop stars looked and performed on screen important in the 1950s.",
+    "source": "https://en.wikipedia.org/wiki/Pop_music",
+    "cards": [
+     {
+      "front": "Which music television channel helped artists like Michael Jackson and Madonna reach audiences visually in the early 1980s?",
+      "back": "MTV"
+     }
+    ]
+   },
+   {
+    "id": "pop-music/latin-pop-singles",
+    "title": "Latin pop hits",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Macarena by Los del Río and Despacito by Luis Fonsi became record-breaking Latin pop hits around the world.",
+    "detail": "Selena was another crossover star whose success reached both Tejano and pop audiences.",
+    "source": "https://en.wikipedia.org/wiki/Pop_music",
+    "cards": [
+     {
+      "front": "Who performed the worldwide Latin pop hit Macarena?",
+      "back": "Los del Río"
+     },
+     {
+      "front": "Which Latin pop hit by Luis Fonsi set records on charts around the world?",
+      "back": "Despacito"
+     }
+    ]
+   },
+   {
+    "id": "pop-music/wall-of-sound",
+    "title": "Wall of Sound",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Producer Phil Spector’s Wall of Sound was a prominent example of studio experimentation in 1960s pop.",
+    "detail": "Producers in that era experimented with reverb, unusual combinations of instruments, and other studio effects.",
+    "source": "https://en.wikipedia.org/wiki/Pop_music",
+    "cards": [
+     {
+      "front": "Which pop record producer developed the Wall of Sound?",
+      "back": "Phil Spector"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Rhythm",
+  "facts": [
+   {
+    "id": "rhythm/tempo",
+    "title": "Tempo",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Tempo tells you how fast a piece’s underlying beat moves, usually in beats per minute.",
+    "detail": "A tempo of 60 beats per minute gives you one beat per second.",
+    "source": "https://en.wikipedia.org/wiki/Rhythm",
+    "cards": [
+     {
+      "front": "A band plays the same song faster at its second show. What changed about the beat?",
+      "back": "Tempo"
+     },
+     {
+      "front": "What unit would you use to compare the tempo of a slow dance track with a fast one?",
+      "back": "Beats per minute"
+     }
+    ]
+   },
+   {
+    "id": "rhythm/syncopation",
+    "title": "Syncopation",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Syncopation shifts emphasis from an expected strong beat to a weaker beat or an offbeat.",
+    "detail": "The regular pulse can still be felt even when the accents go against it.",
+    "source": "https://en.wikipedia.org/wiki/Rhythm",
+    "cards": [
+     {
+      "front": "A guitarist accents the spaces between the beats. What is this rhythmic effect called?",
+      "back": "Syncopation"
+     }
+    ]
+   },
+   {
+    "id": "rhythm/polyrhythm",
+    "title": "Polyrhythm",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Polyrhythm happens when two or more distinct rhythmic patterns sound at the same time.",
+    "detail": "In West African music, a dominant rhythm can interact with independent rhythms that work against it or complement it.",
+    "source": "https://en.wikipedia.org/wiki/Rhythm",
+    "cards": [
+     {
+      "front": "A drummer plays three evenly spaced hits against another drummer’s two in the same time. What is this called?",
+      "back": "Polyrhythm"
+     }
+    ]
+   },
+   {
+    "id": "rhythm/tala",
+    "title": "Tala",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In Indian classical music, a tala is the rhythmic pattern that organizes a piece.",
+    "detail": "Tabla players traditionally learn to say complex rhythms aloud before playing them on the drums.",
+    "source": "https://en.wikipedia.org/wiki/Rhythm",
+    "cards": [
+     {
+      "front": "What is the organizing rhythmic pattern in Indian classical music called?",
+      "back": "Tala"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Rock music",
+  "facts": [
+   {
+    "id": "rock-music/rock-around-the-clock",
+    "title": "Rock Around the Clock",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bill Haley’s Rock Around the Clock was the first rock and roll song to top Billboard’s main sales and airplay charts.",
+    "detail": "Chuck Berry, Little Richard, and Fats Domino were also among the artists scoring early rock and roll hits.",
+    "source": "https://en.wikipedia.org/wiki/Rock_music",
+    "cards": [
+     {
+      "front": "Which Bill Haley record was the first rock and roll song to top Billboard’s main charts?",
+      "back": "Rock Around the Clock"
+     },
+     {
+      "front": "Who performed Rock Around the Clock, rock and roll’s first Billboard chart-topper?",
+      "back": "Bill Haley"
+     }
+    ]
+   },
+   {
+    "id": "rock-music/british-invasion",
+    "title": "British Invasion",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Beatles’ 1964 appearance on The Ed Sullivan Show was a landmark of the British Invasion in the United States.",
+    "detail": "The Beatles led a wave of British acts onto the U.S. charts that also included the Rolling Stones, the Animals, and the Kinks.",
+    "source": "https://en.wikipedia.org/wiki/Rock_music",
+    "cards": [
+     {
+      "front": "Which U.S. television show featured the Beatles in a landmark 1964 appearance?",
+      "back": "The Ed Sullivan Show"
+     },
+     {
+      "front": "What larger music trend did the Beatles’ 1964 Ed Sullivan appearance help mark?",
+      "back": "The British Invasion"
+     }
+    ]
+   },
+   {
+    "id": "rock-music/nevermind",
+    "title": "Nevermind",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Nirvana’s Nevermind helped bring Seattle-area grunge to a mainstream audience in 1991.",
+    "detail": "Grunge often relied on distorted guitars and feedback. Other bands in the scene included Soundgarden and Mudhoney.",
+    "source": "https://en.wikipedia.org/wiki/Rock_music",
+    "cards": [
+     {
+      "front": "Which Nirvana album brought grunge into the mainstream in 1991?",
+      "back": "Nevermind"
+     },
+     {
+      "front": "What rock style broke through nationally with Nirvana’s Nevermind?",
+      "back": "Grunge"
+     }
+    ]
+   },
+   {
+    "id": "rock-music/ziggy-stardust",
+    "title": "Ziggy Stardust",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "David Bowie developed the Ziggy Stardust persona as part of his glam rock act.",
+    "detail": "He incorporated theatrical makeup and mime into his performances.",
+    "source": "https://en.wikipedia.org/wiki/Rock_music",
+    "cards": [
+     {
+      "front": "Which rock musician created the Ziggy Stardust persona?",
+      "back": "David Bowie"
+     },
+     {
+      "front": "Which style of rock is associated with Bowie’s Ziggy Stardust persona?",
+      "back": "Glam rock"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Singing",
+  "facts": [
+   {
+    "id": "singing/satb",
+    "title": "Four choir parts",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The standard parts for a mixed choir are soprano, alto, tenor, and bass, abbreviated SATB.",
+    "detail": "Choirs assign these parts by range, so a baritone might sing with either the tenors or the basses.",
+    "source": "https://en.wikipedia.org/wiki/Singing",
+    "cards": [
+     {
+      "front": "What does SATB stand for on a choir score?",
+      "back": "Soprano, alto, tenor, and bass"
+     },
+     {
+      "front": "What’s the highest part in the standard four-part mixed choir?",
+      "back": "Soprano"
+     }
+    ]
+   },
+   {
+    "id": "singing/vibrato",
+    "title": "Vibrato",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Vibrato gives a sustained note a gentle quiver by varying its pitch quickly and regularly.",
+    "detail": "Singers use it for expression in classical music, jazz, and pop.",
+    "source": "https://en.wikipedia.org/wiki/Singing",
+    "cards": [
+     {
+      "front": "What is the regular quiver in pitch you hear when an opera singer holds a note?",
+      "back": "Vibrato"
+     },
+     {
+      "front": "What changes rapidly in the sound when a jazz singer adds vibrato to a held note?",
+      "back": "Pitch"
+     }
+    ]
+   },
+   {
+    "id": "singing/crooning",
+    "title": "Crooning",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Microphone amplification helped make crooning possible by letting singers use a soft, intimate delivery and still be heard.",
+    "detail": "Amplification also lets singers use sounds as quiet as whispers or hums in a live performance.",
+    "source": "https://en.wikipedia.org/wiki/Singing",
+    "cards": [
+     {
+      "front": "What style of intimate singing did microphone amplification help make possible?",
+      "back": "Crooning"
+     },
+     {
+      "front": "Why was the microphone important to crooners?",
+      "back": "It made their quiet singing audible."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Dance",
+  "facts": [
+   {
+    "id": "dance/court-ballet",
+    "title": "Court ballet",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ballet developed from court spectacles in Italy before taking hold in France, where Louis XIV helped formalize it.",
+    "detail": "Louis XIV himself danced, and the first ballet academy opened in Paris during his reign.",
+    "source": "https://en.wikipedia.org/wiki/Dance",
+    "cards": [
+     {
+      "front": "Which French king helped formalize ballet and danced himself?",
+      "back": "Louis XIV"
+     },
+     {
+      "front": "In which country did ballet first develop before taking hold at the French court?",
+      "back": "Italy"
+     }
+    ]
+   },
+   {
+    "id": "dance/tap",
+    "title": "Tap steps",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Tap dancers use the sound of their footwork as a form of percussion.",
+    "detail": "Tap is one of several African American dance forms that spread around the world.",
+    "source": "https://en.wikipedia.org/wiki/Dance",
+    "cards": [
+     {
+      "front": "Which African American dance style uses the sound of the dancer’s footwork as percussion?",
+      "back": "Tap dance"
+     }
+    ]
+   },
+   {
+    "id": "dance/bhangra",
+    "title": "Bhangra",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Bhangra is a dance and music tradition from the Punjab region of India and Pakistan, associated with harvest celebrations.",
+    "detail": "The dhol drum drives the music, and the tradition developed further through the Sikh festival of Vaisakhi.",
+    "source": "https://en.wikipedia.org/wiki/Dance",
+    "cards": [
+     {
+      "front": "Which Punjabi music and dance tradition is associated with harvest celebrations?",
+      "back": "Bhangra"
+     },
+     {
+      "front": "What region shared by India and Pakistan gave rise to bhangra?",
+      "back": "Punjab"
+     }
+    ]
+   },
+   {
+    "id": "dance/tango",
+    "title": "Tango",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Tango is a partner dance associated with Argentina whose basic walking step can be counted slow-slow.",
+    "detail": "Dancers can use a slow, quick-quick count for some other tango figures.",
+    "source": "https://en.wikipedia.org/wiki/Dance",
+    "cards": [
+     {
+      "front": "Which internationally popular partner dance is associated with Argentina?",
+      "back": "Tango"
+     }
+    ]
+   }
+  ]
+ }
+]
