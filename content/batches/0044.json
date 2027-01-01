@@ -1,0 +1,734 @@
+[
+ {
+  "topic": "Greek mythology",
+  "facts": [
+   {
+    "id": "greek-mythology/theogony",
+    "title": "Hesiod’s Theogony",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hesiod’s poem Theogony tells how the world began and traces the family lines of the Greek gods.",
+    "detail": "In Hesiod’s account, Chaos comes first. Gaia, the Earth, appears early and gives birth to Uranus, the Sky.",
+    "source": "https://en.wikipedia.org/wiki/Greek_mythology",
+    "cards": [
+     {
+      "front": "Which poem by Hesiod traces the origins of the Greek gods?",
+      "back": "Theogony"
+     }
+    ]
+   },
+   {
+    "id": "greek-mythology/zeus-and-cronus",
+    "title": "Zeus and Cronus",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Greek myth, Zeus escapes being swallowed by his father Cronus when Rhea gives Cronus a wrapped stone in his place, and Zeus later defeats him.",
+    "detail": "Cronus swallowed his other children because he feared being overthrown. Zeus makes him bring them back up, and they help Zeus defeat the Titans.",
+    "source": "https://en.wikipedia.org/wiki/Greek_mythology",
+    "cards": [
+     {
+      "front": "What does Rhea give Cronus to swallow in place of the infant Zeus?",
+      "back": "A wrapped stone"
+     },
+     {
+      "front": "Which Titan does Zeus overthrow to become king of the gods?",
+      "back": "Cronus"
+     }
+    ]
+   },
+   {
+    "id": "greek-mythology/athenas-birth",
+    "title": "Athena’s birth",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Greek myth, Athena springs from the head of Zeus as a grown woman dressed for battle.",
+    "detail": "Zeus had swallowed her mother, Metis, after hearing a prophecy that a child of hers would surpass him.",
+    "source": "https://en.wikipedia.org/wiki/Greek_mythology",
+    "cards": [
+     {
+      "front": "Which Greek goddess springs fully grown from Zeus’s head?",
+      "back": "Athena"
+     }
+    ]
+   },
+   {
+    "id": "greek-mythology/aphrodite-and-ares",
+    "title": "Love and war",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Ancient Greeks associated Aphrodite with love and beauty and Ares with war.",
+    "detail": "A god’s role could also vary by region. Cities sometimes honored famous gods with local rituals and stories.",
+    "source": "https://en.wikipedia.org/wiki/Greek_mythology",
+    "cards": [
+     {
+      "front": "Who is the Greek goddess of love and beauty?",
+      "back": "Aphrodite"
+     },
+     {
+      "front": "What was the Greek god Ares associated with?",
+      "back": "War"
+     }
+    ]
+   },
+   {
+    "id": "greek-mythology/heracles-labors",
+    "title": "The twelve labors",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Greek myth, Heracles undertakes twelve labors, including an adventure involving Cerberus.",
+    "detail": "Greek artists often depicted Heracles with a club or a bow, and his fight with a lion was a popular scene on painted vases.",
+    "source": "https://en.wikipedia.org/wiki/Greek_mythology",
+    "cards": [
+     {
+      "front": "Which Greek hero is known for his twelve labors?",
+      "back": "Heracles"
+     },
+     {
+      "front": "How many labors does Heracles undertake in Greek myth?",
+      "back": "Twelve"
+     }
+    ]
+   },
+   {
+    "id": "greek-mythology/golden-fleece",
+    "title": "The Golden Fleece",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Greek myth, Jason leads the Argonauts aboard the Argo to retrieve the Golden Fleece from Colchis.",
+    "detail": "Apollonius of Rhodes tells their story in the Argonautica. The expedition begins after King Pelias, warned about a man wearing one sandal, sees Jason arrive that way.",
+    "source": "https://en.wikipedia.org/wiki/Greek_mythology",
+    "cards": [
+     {
+      "front": "What are Jason and the Argonauts trying to retrieve?",
+      "back": "The Golden Fleece"
+     },
+     {
+      "front": "Who leads the Argonauts to Colchis?",
+      "back": "Jason"
+     }
+    ]
+   },
+   {
+    "id": "greek-mythology/trojan-horse",
+    "title": "The Trojan Horse",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Greek myth, Greek soldiers hide in the wooden Trojan Horse so they can get inside Troy and open the city gates.",
+    "detail": "The Trojans bring the horse within the walls as an offering to Athena despite Cassandra’s warning.",
+    "source": "https://en.wikipedia.org/wiki/Greek_mythology",
+    "cards": [
+     {
+      "front": "How do the Greeks smuggle soldiers into Troy near the end of the Trojan War?",
+      "back": "They hide them inside a wooden horse."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Myth",
+  "facts": [
+   {
+    "id": "myth/scholarly-and-everyday-uses",
+    "title": "Two senses of myth",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Folklorists use myth for a traditional story central to a culture, whatever its truth status, while everyday speech also uses the word for a widely held false belief.",
+    "detail": "Creation narratives are a common example of the scholarly sense. Some tell of a time before the world took its present form.",
+    "source": "https://en.wikipedia.org/wiki/Myth",
+    "cards": [
+     {
+      "front": "In everyday speech, what does someone mean by dismissing a common belief as a myth?",
+      "back": "They think the belief is false."
+     },
+     {
+      "front": "When folklorists call a creation story a myth, what are they describing?",
+      "back": "Its role as a foundational traditional story"
+     }
+    ]
+   },
+   {
+    "id": "myth/prose-edda",
+    "title": "The Prose Edda",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Prose Edda, attributed to the Icelander Snorri Sturluson, is the main surviving medieval overview of Norse mythology.",
+    "detail": "The work dates to the 13th century and is an example of mythography, the recording and description of myths.",
+    "source": "https://en.wikipedia.org/wiki/Myth",
+    "cards": [
+     {
+      "front": "What work attributed to Snorri Sturluson is a major source for Norse mythology?",
+      "back": "The Prose Edda"
+     }
+    ]
+   },
+   {
+    "id": "myth/freud-and-oedipus",
+    "title": "Freud and Oedipus",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Sigmund Freud drew on classical mythology to develop the idea of the Oedipus complex in The Interpretation of Dreams.",
+    "detail": "Carl Jung also interpreted myths through psychology, seeing common themes across cultures as expressions of shared patterns he called archetypes.",
+    "source": "https://en.wikipedia.org/wiki/Myth",
+    "cards": [
+     {
+      "front": "Which figure from classical myth gives his name to a psychological complex Freud discussed?",
+      "back": "Oedipus"
+     },
+     {
+      "front": "In which book did Freud begin developing the idea of the Oedipus complex?",
+      "back": "The Interpretation of Dreams"
+     }
+    ]
+   },
+   {
+    "id": "myth/percy-jackson",
+    "title": "Percy Jackson",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Rick Riordan brings Greek gods into the modern world in his Percy Jackson and the Olympians books.",
+    "detail": "Movies such as Thor and Clash of the Titans also use older mythologies to frame modern plots.",
+    "source": "https://en.wikipedia.org/wiki/Myth",
+    "cards": [
+     {
+      "front": "Which Rick Riordan series puts ancient gods into a modern setting?",
+      "back": "Percy Jackson and the Olympians"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "African traditional religions",
+  "facts": [
+   {
+    "id": "african-traditional-religions/oral-transmission",
+    "title": "Oral transmission",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Many traditional African religions pass teachings down orally through stories and songs and preserve them through festivals.",
+    "detail": "These traditions vary widely across communities, and family life and the local environment often help shape them.",
+    "source": "https://en.wikipedia.org/wiki/African_traditional_religions",
+    "cards": [
+     {
+      "front": "How are teachings typically passed down in traditional African religions?",
+      "back": "Orally, through stories and songs"
+     }
+    ]
+   },
+   {
+    "id": "african-traditional-religions/ancestor-guidance",
+    "title": "Guidance from ancestors",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In many traditional African religions, people honor deceased ancestors and believe their spirits can guide or bless living descendants.",
+    "detail": "Some traditions hold that ancestors expect their descendants to care for their shrines.",
+    "source": "https://en.wikipedia.org/wiki/African_traditional_religions",
+    "cards": [
+     {
+      "front": "In many African traditional religions, whose spirits are honored as a source of family guidance?",
+      "back": "Deceased ancestors"
+     },
+     {
+      "front": "What help do many practitioners of African traditional religions believe ancestors can offer their descendants?",
+      "back": "Guidance or blessings"
+     }
+    ]
+   },
+   {
+    "id": "african-traditional-religions/olokun",
+    "title": "Olokun at Ile-Ife",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In the Ile-Ife tradition, glassworkers have honored Olokun as a goddess of wealth and patron of glassmaking.",
+    "detail": "Glassworkers have made offerings to Olokun in hopes that production will go well.",
+    "source": "https://en.wikipedia.org/wiki/African_traditional_religions",
+    "cards": [
+     {
+      "front": "Which goddess is honored as the patron of glassmaking at Ile-Ife?",
+      "back": "Olokun"
+     }
+    ]
+   },
+   {
+    "id": "african-traditional-religions/serer-xooy",
+    "title": "Serer planting ceremony",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "At the Serer people’s yearly Xooy ceremony, religious leaders use divination to advise farmers on when to plant.",
+    "detail": "The ceremony takes place in Fatick and is timed in relation to Yoonir, the star known in English as Sirius.",
+    "source": "https://en.wikipedia.org/wiki/African_traditional_religions",
+    "cards": [
+     {
+      "front": "What practical decision does the Serer Xooy ceremony help farmers make?",
+      "back": "When to start planting"
+     }
+    ]
+   },
+   {
+    "id": "african-traditional-religions/yoruba-in-the-americas",
+    "title": "Across the Atlantic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Yoruba and Igbo religious traditions from West Africa are also practiced in the Caribbean and parts of Central and South America.",
+    "detail": "Trinidad Orisha is one example of an African diaspora religion in the Caribbean.",
+    "source": "https://en.wikipedia.org/wiki/African_traditional_religions",
+    "cards": [
+     {
+      "front": "Which two West African peoples have religious traditions practiced in the Caribbean and parts of Central and South America?",
+      "back": "Yoruba and Igbo"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Zoroastrianism",
+  "facts": [
+   {
+    "id": "zoroastrianism/zoroaster-and-avesta",
+    "title": "Zoroaster and the Avesta",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Zoroastrianism centers on the teachings of the Iranian religious reformer Zoroaster, also called Zarathustra, and the scriptures collected in the Avesta.",
+    "detail": "The oldest part of the Avesta is a set of hymns called the Gathas, traditionally attributed to Zoroaster.",
+    "source": "https://en.wikipedia.org/wiki/Zoroastrianism",
+    "cards": [
+     {
+      "front": "What is the main collection of Zoroastrian scriptures called?",
+      "back": "The Avesta"
+     },
+     {
+      "front": "What is the other name of the religious teacher known as Zoroaster?",
+      "back": "Zarathustra"
+     }
+    ]
+   },
+   {
+    "id": "zoroastrianism/ahura-mazda-and-fire",
+    "title": "Ahura Mazda",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Zoroastrians revere Ahura Mazda as the supreme creator and regard fire as a sacred symbol of this deity.",
+    "detail": "In Zoroastrian fire temples, clergy care for the sacred fires.",
+    "source": "https://en.wikipedia.org/wiki/Zoroastrianism",
+    "cards": [
+     {
+      "front": "Whom do Zoroastrians revere as the supreme creator?",
+      "back": "Ahura Mazda"
+     },
+     {
+      "front": "What sacred element symbolizes Ahura Mazda in Zoroastrian worship?",
+      "back": "Fire"
+     }
+    ]
+   },
+   {
+    "id": "zoroastrianism/good-thoughts-words-deeds",
+    "title": "An ethical maxim",
+    "kind": "set",
+    "importance": 1,
+    "statement": "A central Zoroastrian maxim calls for good thoughts, good words, and good deeds.",
+    "detail": "Zoroastrians recite the maxim in prayers and ceremonies. It sums up the idea that people take an active part in upholding truth and order.",
+    "source": "https://en.wikipedia.org/wiki/Zoroastrianism",
+    "cards": [
+     {
+      "front": "What three things does a central Zoroastrian maxim call on people to make good?",
+      "back": "Their thoughts, words, and deeds"
+     }
+    ]
+   },
+   {
+    "id": "zoroastrianism/sasanian-empire",
+    "title": "Under the Sasanians",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Zoroastrianism was the official religion of the Sasanian Empire, which helped standardize its teachings.",
+    "detail": "The compilation of the Avesta can be traced to this period, although the surviving manuscripts are later.",
+    "source": "https://en.wikipedia.org/wiki/Zoroastrianism",
+    "cards": [
+     {
+      "front": "What was the official religion of the Sasanian Empire?",
+      "back": "Zoroastrianism"
+     },
+     {
+      "front": "Which Iranian empire helped standardize Zoroastrian teachings before falling to the Muslim conquest?",
+      "back": "The Sasanian Empire"
+     }
+    ]
+   },
+   {
+    "id": "zoroastrianism/parsis",
+    "title": "The Parsis",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Parsis are a Zoroastrian community descended from migrants who settled in India after leaving Iran.",
+    "detail": "The community has long-standing roots in Gujarat, in western India.",
+    "source": "https://en.wikipedia.org/wiki/Zoroastrianism",
+    "cards": [
+     {
+      "front": "What are the descendants of Zoroastrian migrants who settled in India commonly called?",
+      "back": "Parsis"
+     },
+     {
+      "front": "From which country did the ancestors of India’s Parsis migrate?",
+      "back": "Iran"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Confucianism",
+  "facts": [
+   {
+    "id": "confucianism/analects",
+    "title": "The Analects",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Analects preserves sayings and exchanges associated with Confucius.",
+    "detail": "In one exchange, a student asks about serving spirits, and Confucius redirects his attention to serving people.",
+    "source": "https://en.wikipedia.org/wiki/Confucianism",
+    "cards": [
+     {
+      "front": "Which classic text records sayings and conversations associated with Confucius?",
+      "back": "The Analects"
+     }
+    ]
+   },
+   {
+    "id": "confucianism/filial-piety",
+    "title": "Filial piety",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In Confucian thought, filial piety means honoring one’s parents and ancestors, including by caring for parents and making offerings to ancestors.",
+    "detail": "The Twenty-four Filial Exemplars is a well-known collection of stories about how children practiced this virtue.",
+    "source": "https://en.wikipedia.org/wiki/Confucianism",
+    "cards": [
+     {
+      "front": "What Confucian virtue is practiced by caring for aging parents?",
+      "back": "Filial piety"
+     },
+     {
+      "front": "In Confucian thought, how can descendants show filial piety toward ancestors who have died?",
+      "back": "By making offerings to them"
+     }
+    ]
+   },
+   {
+    "id": "confucianism/ren-and-li",
+    "title": "Humaneness and propriety",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In Confucian thought, ren is humaneness or benevolence, while li is proper conduct, including the observance of rites.",
+    "detail": "Confucian thought treats proper conduct as a way to develop humaneness in everyday relationships.",
+    "source": "https://en.wikipedia.org/wiki/Confucianism",
+    "cards": [
+     {
+      "front": "What quality does ren name in Confucian thought?",
+      "back": "Humaneness or benevolence"
+     },
+     {
+      "front": "Which Confucian term covers proper conduct in a rite?",
+      "back": "Li"
+     }
+    ]
+   },
+   {
+    "id": "confucianism/mencius-and-rulers",
+    "title": "Mencius on bad rulers",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Confucian thinker Mencius argued that people have the right to overthrow a ruler who governs wickedly.",
+    "detail": "He urged rulers to see to people’s basic needs before trying to teach them how to live.",
+    "source": "https://en.wikipedia.org/wiki/Confucianism",
+    "cards": [
+     {
+      "front": "Which Confucian thinker defended the people’s right to overthrow a wicked ruler?",
+      "back": "Mencius"
+     }
+    ]
+   },
+   {
+    "id": "confucianism/end-of-imperial-exams",
+    "title": "End of imperial exams",
+    "kind": "date",
+    "importance": 2,
+    "statement": "China abolished its Confucian-based imperial examination system in 1905, ending a long-standing route into government service.",
+    "detail": "Korea had ended its Confucian exam system in 1894, while Vietnam’s continued until 1919.",
+    "source": "https://en.wikipedia.org/wiki/Confucianism",
+    "cards": [
+     {
+      "front": "In what year did China abolish its imperial examination system?",
+      "back": "1905"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Eastern philosophy",
+  "facts": [
+   {
+    "id": "eastern-philosophy/vedanta",
+    "title": "Vedanta",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Indian traditions of Vedanta draw on the Upanishads to explore the relationship between the individual self, called atman, and ultimate reality, called Brahman.",
+    "detail": "The Brahma Sutras and the Bhagavad Gita are also central texts for these schools.",
+    "source": "https://en.wikipedia.org/wiki/Eastern_philosophy",
+    "cards": [
+     {
+      "front": "Which Indian philosophical tradition draws on the Upanishads to study the relationship between atman and Brahman?",
+      "back": "Vedanta"
+     },
+     {
+      "front": "In Vedanta, what is the name for ultimate reality?",
+      "back": "Brahman"
+     }
+    ]
+   },
+   {
+    "id": "eastern-philosophy/chinese-legalism",
+    "title": "Chinese Legalism",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ancient Chinese Legalists looked to strong state authority, strict standards, and effective administration to maintain order.",
+    "detail": "The Legalist reformer Shang Yang helped make Qin the dominant state, paving the way for its conquest of the other states in 221 BCE.",
+    "source": "https://en.wikipedia.org/wiki/Eastern_philosophy",
+    "cards": [
+     {
+      "front": "Which ancient Chinese school made strong state power and clear standards central to government?",
+      "back": "Legalism"
+     },
+     {
+      "front": "What did ancient Chinese Legalists rely on to maintain order?",
+      "back": "Laws backed by strong state authority"
+     }
+    ]
+   },
+   {
+    "id": "eastern-philosophy/mozi-impartial-care",
+    "title": "Mozi’s impartial care",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Chinese thinker Mozi advocated impartial care, extending the same concern to others regardless of their relationship to you.",
+    "detail": "His school, Mohism, also called for government appointments based on people’s abilities.",
+    "source": "https://en.wikipedia.org/wiki/Eastern_philosophy",
+    "cards": [
+     {
+      "front": "Which ancient Chinese thinker taught impartial care?",
+      "back": "Mozi"
+     },
+     {
+      "front": "What did Mozi mean by impartial care?",
+      "back": "Caring equally for people regardless of personal ties"
+     }
+    ]
+   },
+   {
+    "id": "eastern-philosophy/zhuangzi",
+    "title": "The Zhuangzi",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Zhuangzi is a key Taoist text alongside the Tao Te Ching.",
+    "detail": "Centuries later, thinkers such as Wang Bi and Guo Xiang took part in an intellectual movement that made interpretation of these texts central to its work.",
+    "source": "https://en.wikipedia.org/wiki/Eastern_philosophy",
+    "cards": [
+     {
+      "front": "What major Taoist text, also known as the Nan Hua Jing, stands alongside the Tao Te Ching?",
+      "back": "The Zhuangzi"
+     }
+    ]
+   },
+   {
+    "id": "eastern-philosophy/kyoto-school",
+    "title": "The Kyoto School",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Japan’s Kyoto School brought Buddhist thought into conversation with Western philosophy, especially German philosophy.",
+    "detail": "Its thinkers included Kitaro Nishida, Hajime Tanabe, and Keiji Nishitani.",
+    "source": "https://en.wikipedia.org/wiki/Eastern_philosophy",
+    "cards": [
+     {
+      "front": "Which Japanese school brought Buddhist and Western philosophy together?",
+      "back": "The Kyoto School"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of philosophy",
+  "facts": [
+   {
+    "id": "history-of-philosophy/platos-academy",
+    "title": "Plato’s Academy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Plato founded the Academy, one of the earliest institutions of higher learning, and Aristotle studied there.",
+    "detail": "The two thinkers later differed over whether abstract forms could exist apart from the physical things that embody them.",
+    "source": "https://en.wikipedia.org/wiki/History_of_philosophy",
+    "cards": [
+     {
+      "front": "What school did Plato found?",
+      "back": "The Academy"
+     },
+     {
+      "front": "Which Greek philosopher studied at Plato’s Academy and later wrote treatises on logic, ethics, and nature?",
+      "back": "Aristotle"
+     }
+    ]
+   },
+   {
+    "id": "history-of-philosophy/greek-texts-and-translations",
+    "title": "Greek texts in translation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Arabic- and Persian-speaking scholars preserved and interpreted ancient Greek philosophy, helping make works such as Aristotle’s available again in medieval Western Europe.",
+    "detail": "The translations and commentaries also helped philosophers working in the Islamic world explore how Greek thought related to Islamic teachings.",
+    "source": "https://en.wikipedia.org/wiki/History_of_philosophy",
+    "cards": [
+     {
+      "front": "Which ancient Greek philosopher’s works returned to medieval Western Europe in part through Arabic–Persian scholarship?",
+      "back": "Aristotle"
+     },
+     {
+      "front": "How did Arabic–Persian scholars help bring Greek philosophy back into circulation in medieval Western Europe?",
+      "back": "By preserving, translating, and interpreting Greek works"
+     }
+    ]
+   },
+   {
+    "id": "history-of-philosophy/hobbes-social-contract",
+    "title": "Hobbes’s social contract",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Leviathan, Thomas Hobbes argued that people give up some rights to a powerful central authority in exchange for protection.",
+    "detail": "Hobbes pictured life without that arrangement as a war of all against all.",
+    "source": "https://en.wikipedia.org/wiki/History_of_philosophy",
+    "cards": [
+     {
+      "front": "In which book did Hobbes argue for a social contract that creates a powerful central authority?",
+      "back": "Leviathan"
+     },
+     {
+      "front": "According to Hobbes, what do people gain by giving up some rights to a central authority?",
+      "back": "Protection"
+     }
+    ]
+   },
+   {
+    "id": "history-of-philosophy/american-pragmatism",
+    "title": "American pragmatism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Charles Sanders Peirce helped launch American pragmatism, which asks what practical difference an idea makes.",
+    "detail": "For Peirce, part of what makes an object hard is that it resists being scratched. William James brought the approach to a wider audience.",
+    "source": "https://en.wikipedia.org/wiki/History_of_philosophy",
+    "cards": [
+     {
+      "front": "Which philosophical movement did Charles Sanders Peirce help launch in the United States?",
+      "back": "Pragmatism"
+     },
+     {
+      "front": "What does Peirce’s pragmatism look at to clarify what an idea means?",
+      "back": "Its practical consequences"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of religion",
+  "facts": [
+   {
+    "id": "history-of-religion/gobekli-tepe",
+    "title": "Göbekli Tepe",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Göbekli Tepe is an early site of possible religious activity with circles of massive T-shaped stone pillars built before agriculture took hold in the area.",
+    "detail": "The pillars bear carved animals and abstract markings, and researchers are still investigating what the site was used for.",
+    "source": "https://en.wikipedia.org/wiki/History_of_religion",
+    "cards": [
+     {
+      "front": "What prehistoric site of possible religious activity is known for circles of T-shaped stone pillars?",
+      "back": "Göbekli Tepe"
+     },
+     {
+      "front": "Were the stone circles at Göbekli Tepe built before or after farming took hold in the area?",
+      "back": "Before farming took hold"
+     }
+    ]
+   },
+   {
+    "id": "history-of-religion/pyramid-texts",
+    "title": "The Pyramid Texts",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Pyramid Texts of ancient Egypt are the oldest known religious texts, dating to the late third millennium BCE.",
+    "detail": "They date to about 2400–2300 BCE, less than a millennium after the emergence of writing.",
+    "source": "https://en.wikipedia.org/wiki/History_of_religion",
+    "cards": [
+     {
+      "front": "What are the oldest known religious texts called?",
+      "back": "The Pyramid Texts"
+     },
+     {
+      "front": "Which ancient civilization produced the Pyramid Texts?",
+      "back": "Ancient Egypt"
+     }
+    ]
+   },
+   {
+    "id": "history-of-religion/axial-age",
+    "title": "The Axial Age",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Karl Jaspers called the centuries when traditions such as Platonism, Buddhism, and Confucianism took shape the Axial Age.",
+    "detail": "The period is often placed roughly between 900 and 200 BCE. Jaspers saw it as an era when enduring spiritual ideas emerged independently in different regions.",
+    "source": "https://en.wikipedia.org/wiki/History_of_religion",
+    "cards": [
+     {
+      "front": "What did Karl Jaspers call the ancient period when Platonism, Buddhism, and Confucianism took shape?",
+      "back": "The Axial Age"
+     },
+     {
+      "front": "What period does the term Axial Age roughly cover?",
+      "back": "900–200 BCE"
+     }
+    ]
+   },
+   {
+    "id": "history-of-religion/print-and-reformation",
+    "title": "Printing and reform",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The printing press helped the Protestant Reformation spread rapidly in Europe.",
+    "detail": "The press was developed in Europe in the 1400s, ahead of the reform movements led by figures such as Martin Luther and John Calvin.",
+    "source": "https://en.wikipedia.org/wiki/History_of_religion",
+    "cards": [
+     {
+      "front": "What technology helped the Protestant Reformation spread rapidly?",
+      "back": "The printing press"
+     }
+    ]
+   },
+   {
+    "id": "history-of-religion/colonization-and-christianity",
+    "title": "Christianity and colonization",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "European colonization helped spread Christianity in the Americas, sub-Saharan Africa, Australia, and the Philippines from the 1400s through the 1800s.",
+    "detail": "From the 1700s, even as Christianity continued to spread overseas, Europe began a long shift toward a less religious society.",
+    "source": "https://en.wikipedia.org/wiki/History_of_religion",
+    "cards": [
+     {
+      "front": "What process helped spread Christianity to the Americas, Australia, and the Philippines between the 1400s and 1800s?",
+      "back": "European colonization"
+     }
+    ]
+   }
+  ]
+ }
+]
