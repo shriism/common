@@ -351,8 +351,12 @@
     "source": "https://en.wikipedia.org/wiki/Continent",
     "cards": [
      {
-      "front": "Name the seven continents as typically taught in the United States.",
-      "back": "Africa, Antarctica, Asia, Australia, Europe, North America and South America"
+      "front": "Which continents are missing: Africa, Asia, Australia, Europe, North America?",
+      "back": "Antarctica and South America"
+     },
+     {
+      "front": "In much of Latin America, schools teach six continents. Which two do they count as one?",
+      "back": "North and South America"
      }
     ]
    },
@@ -402,6 +406,21 @@
      {
       "front": "Which mostly submerged continent includes New Zealand and New Caledonia?",
       "back": "Zealandia"
+     }
+    ]
+   },
+   {
+    "id": "continent/continental-shelves",
+    "title": "Continental shelves",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The continental shelf is the shallow submerged edge of a continent, and it can connect offshore islands to the mainland.",
+    "detail": "Great Britain and Ireland sit on the continental shelf of Europe.",
+    "source": "https://en.wikipedia.org/wiki/Continent",
+    "cards": [
+     {
+      "front": "What is the shallow seafloor around the edge of a continent called?",
+      "back": "The continental shelf"
      }
     ]
    }

@@ -59,6 +59,10 @@
      {
       "front": "Which dynasty unified China at the end of the Warring States period?",
       "back": "Qin"
+     },
+     {
+      "front": "What did China’s Qin rulers standardize, along with weights and measures, to unite their empire?",
+      "back": "Writing"
      }
     ]
    },
@@ -74,6 +78,25 @@
      {
       "front": "Which rival fought the Roman Republic in the Punic Wars?",
       "back": "Carthage"
+     }
+    ]
+   },
+   {
+    "id": "ancient-history/ashoka-missionaries",
+    "title": "Ashoka’s Buddhist mission",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Indian emperor Ashoka sent Buddhist missionaries to Sri Lanka, whose ruler was his ally.",
+    "detail": "Ashoka's ally Devanampiya Tissa ruled Anuradhapura, outside the borders of the Maurya Empire.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_history",
+    "cards": [
+     {
+      "front": "Which religion did the Indian emperor Ashoka send missionaries to spread?",
+      "back": "Buddhism"
+     },
+     {
+      "front": "Ashoka’s missionaries carried Buddhism to which island?",
+      "back": "Sri Lanka"
      }
     ]
    }

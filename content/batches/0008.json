@@ -781,6 +781,21 @@
       "back": "The Solar System is inside the Milky Way"
      }
     ]
+   },
+   {
+    "id": "universe/first-stars",
+    "title": "First stars",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The universe's first stars, known as Population III stars, likely formed about 100 to 300 million years after the Big Bang.",
+    "detail": "These stars were probably very massive and burned out quickly.",
+    "source": "https://en.wikipedia.org/wiki/Universe",
+    "cards": [
+     {
+      "front": "How long after the Big Bang did the first stars light up?",
+      "back": "Within a few hundred million years"
+     }
+    ]
    }
   ]
  },

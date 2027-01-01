@@ -325,6 +325,21 @@
       "back": "Vacuum tube"
      }
     ]
+   },
+   {
+    "id": "electronics/early-diode",
+    "title": "Early diode",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ambrose Fleming's diode helped make it practical to detect weak electrical signals picked up by radio antennas.",
+    "detail": "Lee De Forest's early triode was another step toward making those small signals usable.",
+    "source": "https://en.wikipedia.org/wiki/Electronics",
+    "cards": [
+     {
+      "front": "John Ambrose Fleming’s 1904 diode was an early breakthrough for what technology?",
+      "back": "Radio"
+     }
+    ]
    }
   ]
  },
@@ -582,6 +597,21 @@
      {
       "front": "What common material is made from petroleum?",
       "back": "Plastic"
+     }
+    ]
+   },
+   {
+    "id": "fossil-fuel/oil-shale",
+    "title": "Oil shale",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Heating oil shale can turn its organic material, called kerogen, into synthetic crude oil.",
+    "detail": "Kerogen can form when heat and pressure act on buried organic matter.",
+    "source": "https://en.wikipedia.org/wiki/Fossil_fuel",
+    "cards": [
+     {
+      "front": "What fuel can be made by heating oil shale?",
+      "back": "Synthetic crude oil"
      }
     ]
    }

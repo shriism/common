@@ -135,6 +135,21 @@
       "back": "Peter Carl Fabergé"
      }
     ]
+   },
+   {
+    "id": "jewellery/napoleon-cameos",
+    "title": "Cameos",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Napoleon helped revive the fashion for cameos by displaying them on his crown, long after ancient Greek jewelers made cameos from sardonyx.",
+    "detail": "The Greeks used sardonyx from India, a stone striped in shades of brown, pink and cream.",
+    "source": "https://en.wikipedia.org/wiki/Jewellery",
+    "cards": [
+     {
+      "front": "What small carved portraits in jewelry did Napoleon bring back into fashion?",
+      "back": "Cameos"
+     }
+    ]
    }
   ]
  },
@@ -454,6 +469,25 @@
      {
       "front": "Name the two ingredients used to feed a traditional sourdough starter.",
       "back": "Flour and Water"
+     }
+    ]
+   },
+   {
+    "id": "bread/steamed-and-fried",
+    "title": "Steamed and fried breads",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mantou is a steamed bread and puri is a fried bread.",
+    "detail": "Tortillas are another example of bread that can be cooked outside an oven, on an ungreased pan.",
+    "source": "https://en.wikipedia.org/wiki/Bread",
+    "cards": [
+     {
+      "front": "Mantou, a soft Chinese bread, is cooked by what method?",
+      "back": "Steaming"
+     },
+     {
+      "front": "What is puri, a puffed bread from India, cooked in?",
+      "back": "Hot oil"
      }
     ]
    }

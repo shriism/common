@@ -509,6 +509,25 @@
       "back": "Aristotle"
      }
     ]
+   },
+   {
+    "id": "classical-antiquity/greco-roman-world",
+    "title": "Greco-Roman world",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Classical antiquity centers on the civilizations of ancient Greece and Rome, and historians often mark its end with the fall of the Western Roman Empire.",
+    "detail": "An often-used starting point is the earliest surviving Greek epic poetry, traditionally attributed to Homer.",
+    "source": "https://en.wikipedia.org/wiki/Classical_antiquity",
+    "cards": [
+     {
+      "front": "Which two civilizations are at the center of the period called classical antiquity?",
+      "back": "Ancient Greece and Rome"
+     },
+     {
+      "front": "Classical antiquity is often said to end with what event in 476?",
+      "back": "The fall of the Western Roman Empire"
+     }
+    ]
    }
   ]
  },
@@ -788,6 +807,21 @@
      {
       "front": "Which ancient region south of Egypt had a sustained Bronze Age and later exported iron on a large scale?",
       "back": "Nubia"
+     }
+    ]
+   },
+   {
+    "id": "iron-age/smelting-heat",
+    "title": "Smelting heat",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Iron was abundant, but early metalworkers needed much higher furnace temperatures to smelt it than to work bronze.",
+    "detail": "Smelted iron occasionally turns up in finds from as early as the middle Bronze Age.",
+    "source": "https://en.wikipedia.org/wiki/Iron_Age",
+    "cards": [
+     {
+      "front": "Iron ore is more common than copper or tin, so why did the Bronze Age come first?",
+      "back": "Smelting iron takes a much hotter furnace"
      }
     ]
    }

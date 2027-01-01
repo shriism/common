@@ -131,6 +131,25 @@
       "back": "Eugene Onegin"
      }
     ]
+   },
+   {
+    "id": "literature/selma-lagerlof",
+    "title": "Selma Lagerlöf",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Selma Lagerlöf was the first woman to win the Nobel Prize in Literature and the first woman admitted to the Swedish Academy.",
+    "detail": "She won the prize in 1909 and joined the Academy five years later.",
+    "source": "https://en.wikipedia.org/wiki/Literature",
+    "cards": [
+     {
+      "front": "Who was the first woman to win the Nobel Prize in Literature?",
+      "back": "Selma Lagerlöf"
+     },
+     {
+      "front": "In 1909 Selma Lagerlöf became the first woman to win what prize?",
+      "back": "The Nobel Prize in Literature"
+     }
+    ]
    }
   ]
  },
@@ -336,6 +355,25 @@
       "back": "Conceptual art"
      }
     ]
+   },
+   {
+    "id": "the-arts/wagner-ring",
+    "title": "Wagner’s Ring cycle",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Richard Wagner's Ring cycle exemplified his idea of combining music, literature and theater in a single work.",
+    "detail": "Wagner called his approach Gesamtkunstwerk, meaning a synthesis of the arts.",
+    "source": "https://en.wikipedia.org/wiki/The_arts",
+    "cards": [
+     {
+      "front": "Which German composer tried to fuse music, poetry and theater in his Ring cycle?",
+      "back": "Richard Wagner"
+     },
+     {
+      "front": "Richard Wagner’s Ring is a cycle of four works of what kind?",
+      "back": "Operas"
+     }
+    ]
    }
   ]
  },
@@ -414,8 +452,12 @@
     "source": "https://en.wikipedia.org/wiki/Clothing",
     "cards": [
      {
-      "front": "Name two traditional wrapped garments of the Indian subcontinent, one women's and one men's.",
-      "back": "Sari and Dhoti"
+      "front": "What draped garment do many women in India traditionally wear?",
+      "back": "The sari"
+     },
+     {
+      "front": "Why does a sari fit almost anyone?",
+      "back": "It is one long cloth, draped instead of cut to size"
      }
     ]
    },
@@ -454,6 +496,21 @@
      {
       "front": "What is the historical term for laws restricting who could wear certain fabrics, colors, or garments based on rank?",
       "back": "Sumptuary laws"
+     }
+    ]
+   },
+   {
+    "id": "clothing/spandex",
+    "title": "Spandex in sportswear",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Spandex is used in sportswear for a close fit, including in wrestling and gymnastics.",
+    "detail": "It is also used in base layers that help draw sweat away from the skin.",
+    "source": "https://en.wikipedia.org/wiki/Clothing",
+    "cards": [
+     {
+      "front": "Which stretchy fiber makes leotards and bike shorts cling?",
+      "back": "Spandex"
      }
     ]
    }

@@ -683,8 +683,12 @@
     "source": "https://en.wikipedia.org/wiki/Reproduction",
     "cards": [
      {
-      "front": "When a yeast cell grows a small outgrowth that becomes a new cell, what form of reproduction is it using?",
-      "back": "Budding"
+      "front": "How do bacteria usually reproduce?",
+      "back": "By splitting in two"
+     },
+     {
+      "front": "Some reptiles can hatch from unfertilized eggs. What is this called?",
+      "back": "Parthenogenesis, or “virgin birth”"
      }
     ]
    },
@@ -723,6 +727,21 @@
      {
       "front": "What is it called when the two reproductive cells that fuse come from the same individual?",
       "back": "Self-fertilization"
+     }
+    ]
+   },
+   {
+    "id": "reproduction/asexual-inheritance",
+    "title": "Asexual inheritance",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In asexual reproduction, offspring are genetically similar or identical to the parent because they receive no genetic material from another organism.",
+    "detail": "Some organisms, including hydras, can reproduce sexually as well as asexually.",
+    "source": "https://en.wikipedia.org/wiki/Reproduction",
+    "cards": [
+     {
+      "front": "Why are the offspring of asexual reproduction nearly identical to the parent?",
+      "back": "All their genes come from one parent"
      }
     ]
    }

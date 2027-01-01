@@ -135,6 +135,21 @@
       "back": "Le Corbusier"
      }
     ]
+   },
+   {
+    "id": "modernism/schoenberg-twelve-note-rows",
+    "title": "Twelve-note rows",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Arnold Schoenberg broke with traditional tonal harmony and organized music around rows of twelve notes.",
+    "detail": "His Second String Quartet already ended without a tonal center.",
+    "source": "https://en.wikipedia.org/wiki/Modernism",
+    "cards": [
+     {
+      "front": "Which composer abandoned traditional keys and built music from rows of 12 notes?",
+      "back": "Arnold Schoenberg"
+     }
+    ]
    }
   ]
  },
@@ -336,6 +351,25 @@
       "back": "About 40,000 years"
      }
     ]
+   },
+   {
+    "id": "art/michelangelo-last-judgment-controversy",
+    "title": "The Last Judgment",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Michelangelo's The Last Judgment drew objections for depicting Christ in a pose likened to Apollo's.",
+    "detail": "The nude figures in the work also drew objections for breaches of decorum.",
+    "source": "https://en.wikipedia.org/wiki/Art",
+    "cards": [
+     {
+      "front": "Why did Michelangelo’s The Last Judgment scandalize some viewers?",
+      "back": "Its many nude figures"
+     },
+     {
+      "front": "Who painted The Last Judgment in the Sistine Chapel?",
+      "back": "Michelangelo"
+     }
+    ]
    }
   ]
  },
@@ -373,6 +407,10 @@
      {
       "front": "Who wrote From the Earth to the Moon?",
       "back": "Jules Verne"
+     },
+     {
+      "front": "In 1865, Jules Verne imagined a trip that took more than a century to happen. Where to?",
+      "back": "The Moon"
      }
     ]
    },
@@ -392,6 +430,21 @@
      {
       "front": "Which real dictator inspired Chaplin’s Adenoid Hynkel?",
       "back": "Adolf Hitler"
+     }
+    ]
+   },
+   {
+    "id": "fiction/suspension-of-disbelief",
+    "title": "Suspension of disbelief",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Samuel Taylor Coleridge's idea of willing suspension of disbelief describes the audience's readiness to accept a story's inventions while experiencing it.",
+    "detail": "The critic James Wood saw fiction as combining invention with enough believability to draw an audience in.",
+    "source": "https://en.wikipedia.org/wiki/Fiction",
+    "cards": [
+     {
+      "front": "You know the dragon isn’t real, but you go along with the movie. What is this called?",
+      "back": "Suspension of disbelief"
      }
     ]
    }
@@ -677,6 +730,25 @@
      {
       "front": "What form of verse used by Rumi is known for a repeated refrain in its couplets?",
       "back": "Ghazal"
+     }
+    ]
+   },
+   {
+    "id": "poetry/villanelle",
+    "title": "Villanelle",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A villanelle has nineteen lines in five tercets and a final quatrain, alternating two refrains before bringing them together at the end.",
+    "detail": "Dylan Thomas, W. H. Auden and Elizabeth Bishop all wrote villanelles in English.",
+    "source": "https://en.wikipedia.org/wiki/Poetry",
+    "cards": [
+     {
+      "front": "Dylan Thomas’s “Do not go gentle into that good night” is what type of poem?",
+      "back": "A villanelle"
+     },
+     {
+      "front": "What makes a villanelle sound almost like a song?",
+      "back": "Two lines that keep repeating"
      }
     ]
    }

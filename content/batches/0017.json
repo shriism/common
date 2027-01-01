@@ -277,6 +277,21 @@
       "back": "Hypothalamus"
      }
     ]
+   },
+   {
+    "id": "brain/medulla",
+    "title": "Medulla",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The medulla, the part of the brainstem just below the pons, helps regulate heart rate and other involuntary functions.",
+    "detail": "It also helps coordinate processes such as digestion and reflexes such as vomiting.",
+    "source": "https://en.wikipedia.org/wiki/Brain",
+    "cards": [
+     {
+      "front": "The medulla, low in the brainstem, keeps what going without your thinking about it?",
+      "back": "Your heartbeat"
+     }
+    ]
    }
   ]
  },
