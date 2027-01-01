@@ -7,8 +7,8 @@ Codex drafts, using GPT-6.2 Sol at **medium** effort on the **Secondary** accoun
 1. `tools/codex_limits.py` shows the plan usage left. Check it before each round. Stop at about 90% of either limit, or if the credit balance is not 0.
 2. `tools/next_topics.py 60` shows progress and saves source text for the next topics to `.build/sources/`. Level 1 first, then 2, and so on.
 3. Delegate groups of about 10 related topics. Each follows `content/DRAFTING.md` and writes `.build/drafts/NNNN.json`.
-4. Edit each draft against its sources: wrong or unsupported facts, more than one right answer, giveaways, weak wrong answers, missing accepted answers, repeats, and facts not worth knowing.
-5. Move it to `content/batches/`, run `tools/build_content.py`, then commit and push: `Add batch NNNN: 10 topics`.
+4. Edit each draft against its sources: wrong or unsupported facts, more than one right answer, giveaways, weak wrong answers, missing accepted answers, repeats, and facts not worth knowing. `tools/show_draft.py` prints a draft compactly, `tools/find_source.py` searches the sources, and `tools/editing.py` applies edits and publishes.
+5. Run `tools/build_content.py`, then commit and push: `Add batch NNNN: 10 topics`.
 
 Progress is worked out from the batch files, so a session can stop after any commit and the next one continues.
 

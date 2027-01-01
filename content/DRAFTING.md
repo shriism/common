@@ -17,6 +17,9 @@ You write one batch of questions for Common, an app people play for fun every da
 - **Real alternatives.** Wrong answers should be what a person who half knows would pick. No jokes, no giveaways, no "all of the above". Keep the four options alike in length, grammar and detail.
 - **Fair recall.** A `type` or `list` prompt must lead to one specific answer. Accept every reasonable wording. Use `recall` only for explanations.
 - **Plain and lively.** Short prompts, everyday American English, and a detail line that is interesting enough to remember.
+- **No truisms.** If a sensible adult could answer without knowing anything about the topic, drop it. "Customs are learned from others" is a truism. "Cuneiform is the oldest known writing" is knowledge.
+- **Names and real cases.** Ask about real people, places, events and things. Concept examples should be familiar and specific ("Yoga spreads from India to American gyms"), not "a community adopts a practice".
+- **Short options.** Aim for 2-7 words, and never more than about 12. Every question must test its own fact, not its detail line.
 - Two to four questions per fact, each asking in a different way.
 
 ## Limits
