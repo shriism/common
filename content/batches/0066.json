@@ -359,6 +359,10 @@
      {
       "front": "Which branch of mechanics analyzes forces and torques in a system that is in equilibrium?",
       "back": "Statics"
+     },
+     {
+      "front": "Which branch of mechanics uses forces to explain motion, as opposed to studying forces in equilibrium?",
+      "back": "Dynamics"
      }
     ]
    },
@@ -374,6 +378,25 @@
      {
       "front": "What phenomenon makes long-term predictions unreliable even in systems governed by classical mechanics?",
       "back": "Chaos"
+     },
+     {
+      "front": "Besides predicting future motion, what can classical mechanics in principle tell us from an object’s present state?",
+      "back": "Its past motion"
+     }
+    ]
+   },
+   {
+    "id": "classical-mechanics/kinematics",
+    "title": "Describing motion",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Kinematics describes how objects move without analyzing the forces behind their motion.",
+    "detail": "It can describe the motion of a single point, a whole object or a group of objects.",
+    "source": "https://en.wikipedia.org/wiki/Classical_mechanics",
+    "cards": [
+     {
+      "front": "Which branch of mechanics describes a ball’s trajectory without analyzing the forces acting on it?",
+      "back": "Kinematics"
      }
     ]
    }
@@ -422,7 +445,7 @@
    },
    {
     "id": "color/appearance",
-    "title": "Structural color",
+    "title": "Why things have color",
     "kind": "fact",
     "importance": 1,
     "statement": "The color of an object depends largely on which wavelengths of light it reflects to the eye.",
@@ -432,6 +455,21 @@
      {
       "front": "Why does a ripe tomato look red in white light?",
       "back": "It reflects mostly red light"
+     }
+    ]
+   },
+   {
+    "id": "color/red-green-color-blindness",
+    "title": "Red–green color blindness",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The most common form of color blindness is present from birth and affects the ability to distinguish reds from greens.",
+    "detail": "Most forms of color blindness arise from cone cells whose light response differs or that are missing altogether.",
+    "source": "https://en.wikipedia.org/wiki/Color",
+    "cards": [
+     {
+      "front": "What two colors are difficult to tell apart in the most common form of color blindness?",
+      "back": "Red and green"
      }
     ]
    }
@@ -482,6 +520,29 @@
      {
       "front": "What is the main cause of the gradual lengthening of Earth's day?",
       "back": "The Moon's gravitational pull"
+     },
+     {
+      "front": "About how much longer does Earth’s solar day get per century due to the Moon’s gravitational pull?",
+      "back": "Two milliseconds"
+     }
+    ]
+   },
+   {
+    "id": "day/clock-change-days",
+    "title": "Clock-change days",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Where clocks shift by an hour for daylight saving time, one civil day lasts 23 hours and another lasts 25 hours.",
+    "detail": "The standard day used as a unit of time is exactly 86,400 seconds.",
+    "source": "https://en.wikipedia.org/wiki/Day",
+    "cards": [
+     {
+      "front": "How long is the day when clocks spring forward for daylight saving time?",
+      "back": "23 hours"
+     },
+     {
+      "front": "How long is the day when clocks fall back at the end of daylight saving time?",
+      "back": "25 hours"
      }
     ]
    }
@@ -551,6 +612,25 @@
      {
       "front": "What are the discrete packets of electromagnetic radiation called?",
       "back": "Photons"
+     }
+    ]
+   },
+   {
+    "id": "electromagnetic-radiation/herschel-infrared",
+    "title": "Discovery of infrared",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "William Herschel discovered infrared radiation by measuring a rise in temperature just beyond the red end of sunlight split by a prism.",
+    "detail": "He reported the results to the Royal Society of London in 1800.",
+    "source": "https://en.wikipedia.org/wiki/Electromagnetic_radiation",
+    "cards": [
+     {
+      "front": "Which astronomer discovered infrared radiation in 1800?",
+      "back": "William Herschel"
+     },
+     {
+      "front": "What did William Herschel measure just beyond the red end of the spectrum that revealed infrared?",
+      "back": "A rise in temperature"
      }
     ]
    }
@@ -659,6 +739,10 @@
      {
       "front": "What is an electron's electric charge in elementary units?",
       "back": "−1"
+     },
+     {
+      "front": "Which is more massive, an electron or a proton?",
+      "back": "A proton"
      }
     ]
    },
@@ -674,6 +758,25 @@
      {
       "front": "Which electrons are transferred or shared in chemical reactions?",
       "back": "Valence electrons"
+     }
+    ]
+   },
+   {
+    "id": "electron/positron",
+    "title": "Electron’s antimatter partner",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The positron is the electron’s antimatter counterpart, with the same mass and opposite electric charge.",
+    "detail": "An electron and a positron can annihilate on contact and produce gamma-ray photons.",
+    "source": "https://en.wikipedia.org/wiki/Electron",
+    "cards": [
+     {
+      "front": "What is the electron’s antimatter counterpart called?",
+      "back": "A positron"
+     },
+     {
+      "front": "What electric charge does a positron have?",
+      "back": "Positive"
      }
     ]
    }
@@ -818,6 +921,21 @@
       "back": "One"
      }
     ]
+   },
+   {
+    "id": "gas/particle-collisions",
+    "title": "Particles and pressure",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A gas exerts pressure on its container because moving particles repeatedly strike the walls.",
+    "detail": "In the particle model, collisions with other particles or the container walls change a particle’s direction.",
+    "source": "https://en.wikipedia.org/wiki/Gas",
+    "cards": [
+     {
+      "front": "At the particle level, what produces the air pressure against the inside of an inflated tire?",
+      "back": "Air particles hitting the tire walls."
+     }
+    ]
    }
   ]
  },
@@ -876,6 +994,21 @@
       "back": "Gravitational waves"
      }
     ]
+   },
+   {
+    "id": "gravity/orbits",
+    "title": "Falling in orbit",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Gravity continually pulls an orbiting body away from the path it would otherwise follow, so a satellite circling Earth is continually falling toward it.",
+    "detail": "Planets follow roughly elliptical paths around the Sun, with deviations because they also pull on one another.",
+    "source": "https://en.wikipedia.org/wiki/Gravity",
+    "cards": [
+     {
+      "front": "In what sense is a satellite falling even while it stays in orbit around Earth?",
+      "back": "Gravity keeps bending its path toward Earth."
+     }
+    ]
    }
   ]
  },
@@ -928,6 +1061,25 @@
      {
       "front": "What is the term for energy absorbed during melting at constant temperature?",
       "back": "Latent heat"
+     }
+    ]
+   },
+   {
+    "id": "heat/heat-capacity",
+    "title": "Heat capacity",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Heat capacity measures how much energy must be added as heat to raise an object’s temperature by a given amount.",
+    "detail": "Specific heat capacity expresses that property per unit of mass so it can be compared across materials.",
+    "source": "https://en.wikipedia.org/wiki/Heat",
+    "cards": [
+     {
+      "front": "What property tells you how much energy a pan needs to heat up by one degree?",
+      "back": "Heat capacity"
+     },
+     {
+      "front": "Two pans absorb the same amount of heat. How does the temperature rise of the pan with higher heat capacity compare?",
+      "back": "Its temperature rises less."
      }
     ]
    }
@@ -984,6 +1136,25 @@
       "back": "Refraction"
      }
     ]
+   },
+   {
+    "id": "light/bioluminescence",
+    "title": "Light made by animals",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Bioluminescence is light produced by living things, such as fireflies flashing to find mates.",
+    "detail": "Vampire squid use their light to hide from prey.",
+    "source": "https://en.wikipedia.org/wiki/Light",
+    "cards": [
+     {
+      "front": "What is it called when a living thing, such as a firefly, produces its own light?",
+      "back": "Bioluminescence"
+     },
+     {
+      "front": "What do fireflies use their flashes to find?",
+      "back": "Mates"
+     }
+    ]
    }
   ]
  },
@@ -1032,6 +1203,25 @@
      {
       "front": "What property of liquids makes them useful for transmitting hydraulic power?",
       "back": "Low compressibility"
+     }
+    ]
+   },
+   {
+    "id": "liquid/shape-and-volume",
+    "title": "Shape and volume",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A liquid has a definite volume but takes the shape of the part of its container it fills because its particles can move past one another while staying close together.",
+    "detail": "Particles in a solid are generally held in place and can only vibrate around their positions.",
+    "source": "https://en.wikipedia.org/wiki/Liquid",
+    "cards": [
+     {
+      "front": "When you pour a liquid into a new container its shape changes. What happens to its volume?",
+      "back": "It stays the same"
+     },
+     {
+      "front": "How can the particles in a liquid move so it takes the shape of a new container?",
+      "back": "They slide past one another."
      }
     ]
    }

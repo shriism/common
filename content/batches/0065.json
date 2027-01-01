@@ -14,6 +14,10 @@
      {
       "front": "What is the most common form of dementia?",
       "back": "Alzheimer’s disease"
+     },
+     {
+      "front": "Which two proteins linked to Alzheimer’s disease can be detected on brain scans?",
+      "back": "Amyloid beta and tau"
      }
     ]
    },
@@ -48,6 +52,21 @@
      {
       "front": "What form of dementia is linked to disease of the brain’s blood vessels?",
       "back": "Vascular dementia"
+     }
+    ]
+   },
+   {
+    "id": "dementia/cognitive-testing",
+    "title": "Ruling out other causes",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Before diagnosing dementia, doctors use blood tests to rule out other causes of memory problems, such as an underactive thyroid.",
+    "detail": "They also use memory and thinking tests, and brain scans can help show the type.",
+    "source": "https://en.wikipedia.org/wiki/Dementia",
+    "cards": [
+     {
+      "front": "An underactive version of which gland can cause memory problems that look like dementia?",
+      "back": "The thyroid"
      }
     ]
    }
@@ -145,6 +164,10 @@
      {
       "front": "What is the medical name for the illness commonly called stomach flu?",
       "back": "Gastroenteritis"
+     },
+     {
+      "front": "Which two parts of the digestive tract become inflamed in gastroenteritis?",
+      "back": "The stomach and intestine"
      }
     ]
    },
@@ -175,6 +198,25 @@
      {
       "front": "What two ingredients does oral rehydration solution add to water?",
       "back": "Salts and sugar"
+     },
+     {
+      "front": "When gastroenteritis is severe, how can fluids be given directly into the bloodstream?",
+      "back": "Intravenously"
+     }
+    ]
+   },
+   {
+    "id": "gastroenteritis/childhood-vaccination",
+    "title": "Childhood vaccination",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 2009 the World Health Organization recommended rotavirus vaccination for children worldwide.",
+    "detail": "Vaccination reduced severe rotavirus illness among infants in Africa and Asia.",
+    "source": "https://en.wikipedia.org/wiki/Gastroenteritis",
+    "cards": [
+     {
+      "front": "Which cause of childhood gastroenteritis did the World Health Organization target with its 2009 recommendation for worldwide vaccination?",
+      "back": "Rotavirus"
      }
     ]
    }
@@ -266,12 +308,16 @@
     "kind": "set",
     "importance": 1,
     "statement": "Infections can be caused by bacteria, viruses, fungi and parasites, among other agents.",
-    "detail": "Prions are another cause listed alongside those four groups.",
+    "detail": "Prions, which are misfolded proteins, are another cause.",
     "source": "https://en.wikipedia.org/wiki/Infection",
     "cards": [
      {
       "front": "Besides bacteria and viruses, what two groups of organisms commonly cause infections?",
       "back": "Fungi and parasites"
+     },
+     {
+      "front": "Which infectious agents are misfolded proteins?",
+      "back": "Prions"
      }
     ]
    },
@@ -302,6 +348,25 @@
      {
       "front": "What kind of parasite do antihelminthic drugs target?",
       "back": "Worms"
+     },
+     {
+      "front": "What class of drugs treats infections caused by fungi, such as athlete’s foot?",
+      "back": "Antifungals"
+     }
+    ]
+   },
+   {
+    "id": "infection/opportunistic-infections",
+    "title": "Opportunistic infections",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "People with suppressed immune systems are especially susceptible to opportunistic infections.",
+    "detail": "A weakened immune system can also make infections more likely to persist.",
+    "source": "https://en.wikipedia.org/wiki/Infection",
+    "cards": [
+     {
+      "front": "What are infections that take advantage of a weakened immune system called?",
+      "back": "Opportunistic infections"
      }
     ]
    }
@@ -358,6 +423,25 @@
       "back": "Neuraminidase"
      }
     ]
+   },
+   {
+    "id": "influenza/flu-season",
+    "title": "Flu season",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Flu cases peak in winter in temperate climates, while influenza can occur all year in the tropics.",
+    "detail": "Seasonal flu epidemics are caused by influenza A and B.",
+    "source": "https://en.wikipedia.org/wiki/Influenza",
+    "cards": [
+     {
+      "front": "In temperate climates, when do seasonal flu cases peak?",
+      "back": "Winter"
+     },
+     {
+      "front": "In what broad climate region can influenza occur year-round, with no single flu season?",
+      "back": "The tropics"
+     }
+    ]
    }
   ]
  },
@@ -376,6 +460,40 @@
      {
       "front": "What two problems can sealing a wound help prevent in both plants and animals?",
       "back": "Fluid loss and entry of pathogens"
+     }
+    ]
+   },
+   {
+    "id": "injury/mechanical-injuries",
+    "title": "Sharp and blunt injuries",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Sharp objects can cause mechanical injury by penetrating tissue, while blunt objects can injure tissue without piercing it.",
+    "detail": "Heat and cold can also injure living tissue.",
+    "source": "https://en.wikipedia.org/wiki/Injury",
+    "cards": [
+     {
+      "front": "What kind of mechanical trauma causes a bruise when someone bumps into the edge of a table?",
+      "back": "Blunt trauma"
+     }
+    ]
+   },
+   {
+    "id": "injury/healing-response",
+    "title": "Inflammation and healing",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In many animals, an injury triggers inflammation, followed by clotting of blood or other body fluid and wound healing.",
+    "detail": "Arthropods can repair some damage to the outer layer of their exoskeleton.",
+    "source": "https://en.wikipedia.org/wiki/Injury",
+    "cards": [
+     {
+      "front": "What early immune response to tissue injury helps start wound healing?",
+      "back": "Inflammation"
+     },
+     {
+      "front": "In the healing response of many animals, what happens to the blood at a wound before the tissue heals?",
+      "back": "It clots."
      }
     ]
    }
@@ -434,6 +552,21 @@
      {
       "front": "What drug family used in malaria combination treatments includes artesunate and artemether?",
       "back": "Artemisinin-based drugs"
+     }
+    ]
+   },
+   {
+    "id": "malaria/red-cell-damage",
+    "title": "Red blood cell damage",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Once malaria parasites reach the bloodstream, they infect and destroy red blood cells, producing symptoms.",
+    "detail": "Anemia can occur in severe malaria.",
+    "source": "https://en.wikipedia.org/wiki/Malaria",
+    "cards": [
+     {
+      "front": "What kind of blood cell do malaria parasites invade and destroy?",
+      "back": "Red blood cells"
      }
     ]
    }
@@ -576,6 +709,29 @@
      {
       "front": "What device can support a coronary artery after it is opened to restore blood flow?",
       "back": "A stent"
+     },
+     {
+      "front": "What is the term for using medication to clear a clot blocking blood flow in a heart attack?",
+      "back": "Thrombolysis"
+     }
+    ]
+   },
+   {
+    "id": "myocardial-infarction/plaque-and-clot",
+    "title": "Plaque and clot",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A heart attack commonly begins when plaque in a coronary artery ruptures and a clot blocks blood flow, causing some heart muscle to die.",
+    "detail": "Plaque can build up for decades before symptoms appear, but a clot can form in minutes.",
+    "source": "https://en.wikipedia.org/wiki/Myocardial_infarction",
+    "cards": [
+     {
+      "front": "What forms at the site of a ruptured plaque and blocks a coronary artery in a typical heart attack?",
+      "back": "A blood clot"
+     },
+     {
+      "front": "What tissue dies during a heart attack when the coronary blood supply is cut off?",
+      "back": "Heart muscle"
      }
     ]
    }
@@ -596,6 +752,10 @@
      {
       "front": "What structures fill with fluid and immune cells in bacterial pneumonia?",
       "back": "The alveoli, or air sacs"
+     },
+     {
+      "front": "On what common chest imaging test can fluid-filled air sacs show up as dense areas in pneumonia?",
+      "back": "A chest X-ray"
      }
     ]
    },
@@ -628,6 +788,21 @@
       "back": "Streptococcus pneumoniae"
      }
     ]
+   },
+   {
+    "id": "pneumonia/aspiration",
+    "title": "Aspiration pneumonia",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Aspiration pneumonia can develop when contaminated secretions enter the lower airways, and difficulty coughing increases the risk of pneumonia.",
+    "detail": "A stroke can leave someone less able to cough.",
+    "source": "https://en.wikipedia.org/wiki/Pneumonia",
+    "cards": [
+     {
+      "front": "What is pneumonia called when it comes from food, saliva or other material getting into the lungs?",
+      "back": "Aspiration pneumonia"
+     }
+    ]
    }
   ]
  },
@@ -646,6 +821,10 @@
      {
       "front": "Which three common bacterial STIs can be cured?",
       "back": "Syphilis, gonorrhea and chlamydia"
+     },
+     {
+      "front": "What type of organism causes trichomoniasis?",
+      "back": "A parasite"
      }
     ]
    },
@@ -661,6 +840,10 @@
      {
       "front": "What virus causes almost all cases of cervical cancer?",
       "back": "Human papillomavirus (HPV)"
+     },
+     {
+      "front": "What growths can HPV types other than those associated with cervical cancer cause?",
+      "back": "Genital warts"
      }
     ]
    },
@@ -676,6 +859,25 @@
      {
       "front": "How can genital herpes spread even when there are no visible sores?",
       "back": "Through skin contact"
+     }
+    ]
+   },
+   {
+    "id": "sexually-transmitted-infection/chlamydia-complications",
+    "title": "Complications of chlamydia",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Untreated chlamydia can lead to pelvic inflammatory disease, which can cause infertility.",
+    "detail": "Pelvic inflammatory disease can also lead to an ectopic pregnancy, in which the egg implants outside the uterus.",
+    "source": "https://en.wikipedia.org/wiki/Sexually_transmitted_infection",
+    "cards": [
+     {
+      "front": "What inflammatory condition in the pelvis can result from untreated chlamydia?",
+      "back": "Pelvic inflammatory disease"
+     },
+     {
+      "front": "How can pelvic inflammatory disease from untreated chlamydia affect a person’s ability to conceive?",
+      "back": "It can cause infertility."
      }
     ]
    }
@@ -696,6 +898,10 @@
      {
       "front": "Roughly how many people may have died of smallpox in the twentieth century?",
       "back": "Up to 300 million"
+     },
+     {
+      "front": "Which French king died of smallpox in 1774?",
+      "back": "Louis XV"
      }
     ]
    },
@@ -726,6 +932,25 @@
      {
       "front": "Which two countries officially hold live stocks of the smallpox virus?",
       "back": "The United States and Russia"
+     }
+    ]
+   },
+   {
+    "id": "smallpox/last-natural-case",
+    "title": "Last natural case",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The last naturally occurring smallpox case was diagnosed in Somalia in 1977.",
+    "detail": "The patient was Ali Maow Maalin, a hospital cook in Merca.",
+    "source": "https://en.wikipedia.org/wiki/Smallpox",
+    "cards": [
+     {
+      "front": "In which country was the world’s last naturally occurring case of smallpox diagnosed?",
+      "back": "Somalia"
+     },
+     {
+      "front": "In what year was the last naturally occurring smallpox case diagnosed?",
+      "back": "1977"
      }
     ]
    }
@@ -784,6 +1009,25 @@
      {
       "front": "What is the biggest risk factor for stroke?",
       "back": "High blood pressure"
+     },
+     {
+      "front": "Which irregular rhythm of the heart’s upper chambers is a risk factor for stroke?",
+      "back": "Atrial fibrillation"
+     }
+    ]
+   },
+   {
+    "id": "stroke/silent-stroke",
+    "title": "Silent stroke",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A silent stroke damages the brain without causing outward symptoms.",
+    "detail": "A silent stroke is associated with a higher risk of a future major stroke or transient ischemic attack.",
+    "source": "https://en.wikipedia.org/wiki/Stroke",
+    "cards": [
+     {
+      "front": "What is a stroke called when it injures the brain without outward symptoms?",
+      "back": "A silent stroke"
      }
     ]
    }
@@ -930,6 +1174,25 @@
      {
       "front": "What environmental factor can determine the sex of offspring in some reptiles?",
       "back": "Temperature"
+     },
+     {
+      "front": "Besides reptiles, what group that includes crabs can have temperature-dependent sex determination?",
+      "back": "Crustaceans"
+     }
+    ]
+   },
+   {
+    "id": "biological-sex/sexual-dimorphism",
+    "title": "Sexual dimorphism",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Sexual dimorphism describes physical differences between males and females of a species, such as the long ornamental tail of a male peacock.",
+    "detail": "Mate choice can speed the evolution of differences between the sexes.",
+    "source": "https://en.wikipedia.org/wiki/Biological_sex",
+    "cards": [
+     {
+      "front": "What biological term describes physical differences between males and females of a species, such as the peacock’s long tail?",
+      "back": "Sexual dimorphism"
      }
     ]
    }
@@ -1136,6 +1399,25 @@
       "back": "The energy the body uses at rest"
      }
     ]
+   },
+   {
+    "id": "metabolism/enzymes-in-pathways",
+    "title": "Enzymes in pathways",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Metabolic pathways convert one chemical into another in a series of steps, with a specific enzyme speeding up each step.",
+    "detail": "Regulating enzymes lets cells control how fast reactions go as conditions change.",
+    "source": "https://en.wikipedia.org/wiki/Metabolism",
+    "cards": [
+     {
+      "front": "What speeds up each step in a metabolic pathway?",
+      "back": "A specific enzyme"
+     },
+     {
+      "front": "How does a metabolic pathway get from its starting chemical to its end product?",
+      "back": "Through a series of reactions"
+     }
+    ]
    }
   ]
  },
@@ -1154,6 +1436,10 @@
      {
       "front": "What term describes the regulation of stable internal conditions in an organism?",
       "back": "Homeostasis"
+     },
+     {
+      "front": "Which American physiologist championed the term homeostasis?",
+      "back": "Walter Cannon"
      }
     ]
    },
@@ -1169,6 +1455,40 @@
      {
       "front": "What discovery earned Barbara McClintock the Nobel Prize in Physiology or Medicine?",
       "back": "Genetic transposition"
+     }
+    ]
+   },
+   {
+    "id": "physiology/cori-cycle",
+    "title": "Cori cycle",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Gerty and Carl Cori discovered how muscle converts glycogen into lactic acid, a step in the cycle that bears their name.",
+    "detail": "They shared the 1947 Nobel Prize in Physiology or Medicine for work on glycogen.",
+    "source": "https://en.wikipedia.org/wiki/Physiology",
+    "cards": [
+     {
+      "front": "Which married scientists discovered the lactic acid cycle that bears their name?",
+      "back": "Gerty and Carl Cori"
+     },
+     {
+      "front": "What stored carbohydrate can muscle break down to produce lactic acid?",
+      "back": "Glycogen"
+     }
+    ]
+   },
+   {
+    "id": "physiology/galvani-frogs",
+    "title": "Galvani’s frog experiments",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Luigi Galvani described the role of electricity in nerves by studying dissected frogs.",
+    "detail": "He reported his observations in 1791, decades before experiments that located a breathing center in the brain.",
+    "source": "https://en.wikipedia.org/wiki/Physiology",
+    "cards": [
+     {
+      "front": "Which Italian scientist investigated electricity in the nerves of dissected frogs?",
+      "back": "Luigi Galvani"
      }
     ]
    }
