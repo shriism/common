@@ -1,0 +1,1530 @@
+[
+ {
+  "topic": "Newton's laws of motion",
+  "facts": [
+   {
+    "id": "newtons-laws-of-motion/train-and-inertia",
+    "title": "Inertia on a train",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A passenger can feel at rest while a train carries them along a straight track at constant speed, an everyday example of Newton’s first law.",
+    "detail": "From the platform the train is moving, while from inside the passenger can be sitting still.",
+    "source": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion",
+    "cards": [
+     {
+      "front": "Why can you sip coffee on a smooth, steady train as if it were parked?",
+      "back": "Steady motion in a straight line feels the same as rest (Newton’s first law)"
+     },
+     {
+      "front": "What is an object’s tendency to keep doing what it is already doing, moving or still?",
+      "back": "Inertia"
+     }
+    ]
+   },
+   {
+    "id": "newtons-laws-of-motion/direction-of-acceleration",
+    "title": "Which way a push acts",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Newton’s second law says acceleration points in the direction of the net force, even if the object is already traveling in another direction.",
+    "detail": "On a ramp, a block can have several forces acting on it, including gravity, friction, and the push from the ramp.",
+    "source": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion",
+    "cards": [
+     {
+      "front": "A block is sliding up a ramp, but the net force points toward the foot of the ramp. Which way is the block accelerating?",
+      "back": "Downhill"
+     }
+    ]
+   },
+   {
+    "id": "newtons-laws-of-motion/gravitational-reaction",
+    "title": "The book pulls back",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "By Newton’s third law, a book on a table pulls Earth upward just as hard as Earth pulls the book downward.",
+    "detail": "Earth’s pull and the table’s upward push both act on the book. An action and reaction act on different objects.",
+    "source": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion",
+    "cards": [
+     {
+      "front": "Earth pulls a book down. What does the book pull up, just as hard?",
+      "back": "Earth"
+     },
+     {
+      "front": "Which of Newton’s laws says that Earth and a book pull on each other equally hard?",
+      "back": "Third law"
+     }
+    ]
+   },
+   {
+    "id": "newtons-laws-of-motion/principia",
+    "title": "The Principia",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Isaac Newton first published his three laws of motion in the Principia in 1687.",
+    "detail": "He used one framework to explain motion in the heavens and on Earth.",
+    "source": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion",
+    "cards": [
+     {
+      "front": "In what book did Newton first publish his three laws of motion?",
+      "back": "Principia Mathematica"
+     },
+     {
+      "front": "In what year did Newton first publish his laws of motion?",
+      "back": "1687"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Optics",
+  "facts": [
+   {
+    "id": "optics/bounce-or-bend",
+    "title": "Bounce or bend",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "At a boundary between transparent materials, reflected light bounces back while refracted light passes through and can change direction.",
+    "detail": "For a smooth surface the reflected ray leaves at the same angle at which it arrived, measured from a line perpendicular to the surface.",
+    "source": "https://en.wikipedia.org/wiki/Optics",
+    "cards": [
+     {
+      "front": "How do reflection and refraction differ when light hits a glass surface?",
+      "back": "Reflection sends light back. Refraction bends it as it passes through."
+     }
+    ]
+   },
+   {
+    "id": "optics/fiber-optics",
+    "title": "Light inside a fiber",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Optical fibers guide light by total internal reflection, repeatedly bouncing it back inside the fiber.",
+    "detail": "At a steep enough angle from the perpendicular, light can bounce completely back inside a material instead of passing into one with a lower refractive index.",
+    "source": "https://en.wikipedia.org/wiki/Optics",
+    "cards": [
+     {
+      "front": "What keeps light inside the core of an optical fiber as it travels?",
+      "back": "Total internal reflection"
+     }
+    ]
+   },
+   {
+    "id": "optics/prism-colors",
+    "title": "White light through a prism",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A prism can split white light into a spectrum because different colors bend by different amounts.",
+    "detail": "Isaac Newton used a prism to show that white light is a mixture of colors.",
+    "source": "https://en.wikipedia.org/wiki/Optics",
+    "cards": [
+     {
+      "front": "Why does a prism spread white light out into a spectrum?",
+      "back": "Different colors bend by different amounts."
+     },
+     {
+      "front": "What does a prism reveal about the makeup of white light?",
+      "back": "It contains a mixture of colors."
+     }
+    ]
+   },
+   {
+    "id": "optics/focus",
+    "title": "Focusing in the eye",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The cornea does much of the work of focusing light in the human eye, and the lens adjusts the focus further.",
+    "detail": "The image is focused onto light-sensitive cells lining the back of the eye, in a layer called the retina.",
+    "source": "https://en.wikipedia.org/wiki/Optics",
+    "cards": [
+     {
+      "front": "Which clear front part of the eye does most of the focusing?",
+      "back": "The cornea"
+     },
+     {
+      "front": "Which part of the eye fine-tunes focus, behind the pupil?",
+      "back": "The lens"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Particle physics",
+  "facts": [
+   {
+    "id": "particle-physics/field",
+    "title": "Particles and forces",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Particle physics studies the basic particles that make up matter and radiation and the forces acting between them.",
+    "detail": "The field also studies composite particles such as protons and neutrons. Their arrangement in nuclei is the domain of nuclear physics.",
+    "source": "https://en.wikipedia.org/wiki/Particle_physics",
+    "cards": [
+     {
+      "front": "Which field studies the fundamental particles of matter and radiation and the forces between them?",
+      "back": "Particle physics"
+     }
+    ]
+   },
+   {
+    "id": "particle-physics/lhc",
+    "title": "Large Hadron Collider",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Large Hadron Collider is a particle accelerator at CERN near Geneva, on the French–Swiss border.",
+    "detail": "Experiments there found the Higgs boson, linking an observed particle to a theoretical prediction.",
+    "source": "https://en.wikipedia.org/wiki/Particle_physics",
+    "cards": [
+     {
+      "front": "What large particle accelerator operates at CERN near Geneva?",
+      "back": "Large Hadron Collider"
+     },
+     {
+      "front": "Which long-predicted particle was found at the Large Hadron Collider in 2012?",
+      "back": "The Higgs boson"
+     }
+    ]
+   },
+   {
+    "id": "particle-physics/particle-zoo",
+    "title": "The particle zoo",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Experiments smashing particle beams together uncovered so many different particles in the 1950s and 1960s that physicists nicknamed the collection the particle zoo.",
+    "detail": "The Standard Model helped make sense of the collection by describing many of the particles as combinations of a small number of constituents.",
+    "source": "https://en.wikipedia.org/wiki/Particle_physics",
+    "cards": [
+     {
+      "front": "So many new particles turned up in the 1950s and 1960s that physicists gave them what nickname?",
+      "back": "The particle zoo"
+     }
+    ]
+   },
+   {
+    "id": "particle-physics/medical-isotopes",
+    "title": "Accelerators in medicine",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Particle accelerators can make radioactive isotopes used in PET scans.",
+    "detail": "Accelerators can also deliver beams directly for radiation therapy.",
+    "source": "https://en.wikipedia.org/wiki/Particle_physics",
+    "cards": [
+     {
+      "front": "What do particle accelerators make for hospital PET scans?",
+      "back": "Radioactive isotopes"
+     },
+     {
+      "front": "Besides research, what do hospitals use particle accelerators for?",
+      "back": "Radiation therapy and making isotopes for scans"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Photon",
+  "facts": [
+   {
+    "id": "photon/frequency",
+    "title": "Energy and frequency",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The higher the frequency of light, the more energy each photon carries.",
+    "detail": "Planck’s constant is the factor that converts frequency to energy per photon.",
+    "source": "https://en.wikipedia.org/wiki/Photon",
+    "cards": [
+     {
+      "front": "Which carries more energy, a photon of blue light or one of red light?",
+      "back": "Blue, because its frequency is higher"
+     },
+     {
+      "front": "What property of a light wave determines the energy of each photon?",
+      "back": "Its frequency"
+     }
+    ]
+   },
+   {
+    "id": "photon/photoelectric-effect",
+    "title": "Einstein’s light quanta",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Einstein explained the photoelectric effect by treating light as individual packets of energy that can knock electrons out of a metal.",
+    "detail": "The light must have a high enough frequency to eject electrons. The energy of the electrons that escape depends on frequency instead of brightness.",
+    "source": "https://en.wikipedia.org/wiki/Photon",
+    "cards": [
+     {
+      "front": "What effect did Einstein explain by proposing that light comes in packets of energy?",
+      "back": "Photoelectric effect"
+     },
+     {
+      "front": "In the photoelectric effect, what does light knock out of a metal?",
+      "back": "Electrons"
+     }
+    ]
+   },
+   {
+    "id": "photon/momentum",
+    "title": "Momentum without mass",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Photons carry momentum even though they have no rest mass, so a beam of light can exert pressure.",
+    "detail": "Radiation pressure depends on how much momentum the photons transfer per second over a given area.",
+    "source": "https://en.wikipedia.org/wiki/Photon",
+    "cards": [
+     {
+      "front": "Photons have no mass. How can sunlight still push on a sail in space?",
+      "back": "Photons carry momentum"
+     }
+    ]
+   },
+   {
+    "id": "photon/particle-of-light",
+    "title": "Particle of light",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A photon is the smallest possible packet of light or other electromagnetic radiation.",
+    "detail": "Radio waves and X-rays are made of photons too.",
+    "source": "https://en.wikipedia.org/wiki/Photon",
+    "cards": [
+     {
+      "front": "What is a single particle of light called?",
+      "back": "A photon"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Plasma (physics)",
+  "facts": [
+   {
+    "id": "plasma-physics/ionization",
+    "title": "Making the fourth state",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Heating a neutral gas enough to produce freely moving charged particles can turn it into plasma.",
+    "detail": "The result carries electric current and responds strongly to electric and magnetic fields.",
+    "source": "https://en.wikipedia.org/wiki/Plasma_(physics)",
+    "cards": [
+     {
+      "front": "What happens to a gas’s atoms when it turns into plasma?",
+      "back": "They lose electrons and become charged"
+     },
+     {
+      "front": "What state of matter can a gas become if enough of its particles are ionized by heating?",
+      "back": "Plasma"
+     }
+    ]
+   },
+   {
+    "id": "plasma-physics/lightning",
+    "title": "Plasma in lightning",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Lightning is a partially ionized plasma, with neutral particles mixed in among the charged ones.",
+    "detail": "A familiar human-made example of partly ionized plasma is the glowing gas in a neon sign.",
+    "source": "https://en.wikipedia.org/wiki/Plasma_(physics)",
+    "cards": [
+     {
+      "front": "What state of matter makes up a lightning channel?",
+      "back": "Plasma"
+     },
+     {
+      "front": "Besides lightning, what glowing sign contains plasma?",
+      "back": "A neon sign"
+     }
+    ]
+   },
+   {
+    "id": "plasma-physics/stars",
+    "title": "What stars are made of",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Stars consist almost entirely of plasma.",
+    "detail": "The solar wind carries plasma out from the Sun and through the space between the planets.",
+    "source": "https://en.wikipedia.org/wiki/Plasma_(physics)",
+    "cards": [
+     {
+      "front": "What state of matter makes up almost all of a star?",
+      "back": "Plasma"
+     }
+    ]
+   },
+   {
+    "id": "plasma-physics/net-charge",
+    "title": "Nearly neutral overall",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A typical plasma has an overall charge close to zero even though it contains freely moving charges.",
+    "detail": "The moving charges can generate electric currents and affect one another through the fields they produce.",
+    "source": "https://en.wikipedia.org/wiki/Plasma_(physics)",
+    "cards": [
+     {
+      "front": "Plasma is full of charged particles. Why is it still nearly neutral overall?",
+      "back": "Positive and negative charges nearly cancel out"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Proton",
+  "facts": [
+   {
+    "id": "proton/positive-charge",
+    "title": "Charge in the nucleus",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A proton carries one positive unit of electric charge and attracts negatively charged electrons in an atom.",
+    "detail": "In a neutral atom, the two kinds of charge balance because there are equal numbers of protons and electrons.",
+    "source": "https://en.wikipedia.org/wiki/Proton",
+    "cards": [
+     {
+      "front": "What particle in an atomic nucleus attracts the atom’s electrons electrically?",
+      "back": "Proton"
+     },
+     {
+      "front": "Is a proton’s electric charge positive, negative or zero?",
+      "back": "Positive"
+     }
+    ]
+   },
+   {
+    "id": "proton/valence-quarks",
+    "title": "Three valence quarks",
+    "kind": "set",
+    "importance": 2,
+    "statement": "A proton contains two up quarks and one down quark as its three valence quarks.",
+    "detail": "The quarks’ own rest masses contribute only about one percent of the proton’s mass.",
+    "source": "https://en.wikipedia.org/wiki/Proton",
+    "cards": [
+     {
+      "front": "What smaller particles make up a proton?",
+      "back": "Three quarks (two up and one down)"
+     },
+     {
+      "front": "Is a proton an elementary particle?",
+      "back": "No, it is made of quarks"
+     }
+    ]
+   },
+   {
+    "id": "proton/rutherford",
+    "title": "Rutherford’s nitrogen experiment",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ernest Rutherford showed that collisions could knock hydrogen nuclei out of nitrogen nuclei and named the hydrogen nucleus the proton.",
+    "detail": "The hydrogen nucleus is the lightest atomic nucleus.",
+    "source": "https://en.wikipedia.org/wiki/Proton",
+    "cards": [
+     {
+      "front": "Who discovered and named the proton?",
+      "back": "Ernest Rutherford"
+     }
+    ]
+   },
+   {
+    "id": "proton/proton-beams",
+    "title": "Free proton beams",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Accelerators use beams of free protons for experiments and for a form of radiation treatment called proton therapy.",
+    "detail": "At low enough speeds, free protons can pick up electrons from the material they pass through.",
+    "source": "https://en.wikipedia.org/wiki/Proton",
+    "cards": [
+     {
+      "front": "What medical use do some hospitals make of beams of free protons?",
+      "back": "Radiation therapy"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Quantum mechanics",
+  "facts": [
+   {
+    "id": "quantum-mechanics/electron-waves",
+    "title": "Electrons through two slits",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Electrons show wave–particle duality by forming a wave-like interference pattern in a double-slit experiment.",
+    "detail": "Atoms and even molecules show the same dual behavior in double-slit experiments.",
+    "source": "https://en.wikipedia.org/wiki/Quantum_mechanics",
+    "cards": [
+     {
+      "front": "When electrons pass through two slits, their pattern on a screen shows they act like what?",
+      "back": "Waves"
+     },
+     {
+      "front": "What is the idea that tiny things like electrons act as both particles and waves?",
+      "back": "Wave–particle duality"
+     }
+    ]
+   },
+   {
+    "id": "quantum-mechanics/uncertainty",
+    "title": "Position and momentum",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The uncertainty principle puts a fundamental limit on how precisely a quantum particle’s position and momentum can both be predicted.",
+    "detail": "For an electron, a wave function can tell us the probability of finding it in different places.",
+    "source": "https://en.wikipedia.org/wiki/Quantum_mechanics",
+    "cards": [
+     {
+      "front": "Under the uncertainty principle, the better you know a particle’s position, the less you can know what?",
+      "back": "Its momentum"
+     },
+     {
+      "front": "Can physicists predict exactly where an electron will be found?",
+      "back": "No, only the probability of finding it in each place"
+     }
+    ]
+   },
+   {
+    "id": "quantum-mechanics/planck",
+    "title": "Planck and hot objects",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Max Planck helped start quantum theory in 1900 by solving the problem of the radiation emitted by a black body.",
+    "detail": "Einstein’s work on the photoelectric effect was another step toward the theory, which took its modern form in the 1920s.",
+    "source": "https://en.wikipedia.org/wiki/Quantum_mechanics",
+    "cards": [
+     {
+      "front": "Whose work on the glow of hot objects launched quantum theory in 1900?",
+      "back": "Max Planck"
+     }
+    ]
+   },
+   {
+    "id": "quantum-mechanics/tunneling",
+    "title": "Quantum tunneling",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Quantum tunneling lets a particle cross an energy barrier it could not get past under classical mechanics.",
+    "detail": "This effect helps account for nuclear fusion in stars and makes scanning tunneling microscopes possible.",
+    "source": "https://en.wikipedia.org/wiki/Quantum_mechanics",
+    "cards": [
+     {
+      "front": "What lets a particle pass through a barrier it lacks the energy to get over?",
+      "back": "Quantum tunneling"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Radioactive decay",
+  "facts": [
+   {
+    "id": "radioactive-decay/decay-types",
+    "title": "Alpha, beta, and gamma",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Alpha decay emits a helium nucleus, beta decay can emit a high-speed electron, and gamma decay emits high-energy electromagnetic radiation.",
+    "detail": "Researchers identified alpha particles by trapping them and studying the light they emitted.",
+    "source": "https://en.wikipedia.org/wiki/Radioactive_decay",
+    "cards": [
+     {
+      "front": "What does an unstable nucleus emit in alpha decay?",
+      "back": "A helium nucleus"
+     },
+     {
+      "front": "What particle usually shoots out of an atom in beta decay?",
+      "back": "An electron"
+     },
+     {
+      "front": "Alpha, beta or gamma: which kind of radiation is a form of light?",
+      "back": "Gamma"
+     }
+    ]
+   },
+   {
+    "id": "radioactive-decay/half-life",
+    "title": "Half-life",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A radioactive material’s half-life is the time it takes for its activity to fall to half its starting level.",
+    "detail": "Even if the half-life is known, the moment when an individual nucleus will decay is unpredictable.",
+    "source": "https://en.wikipedia.org/wiki/Radioactive_decay",
+    "cards": [
+     {
+      "front": "What is the name for the time it takes a radioactive sample’s activity to drop by half?",
+      "back": "Half-life"
+     }
+    ]
+   },
+   {
+    "id": "radioactive-decay/carbon-source",
+    "title": "Fresh carbon-14",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Cosmic rays interacting with nitrogen in the upper atmosphere continually create the carbon-14 used in radiocarbon dating.",
+    "detail": "Growing organisms take in new carbon-14, which later decays in their remains.",
+    "source": "https://en.wikipedia.org/wiki/Radioactive_decay",
+    "cards": [
+     {
+      "front": "What creates fresh carbon-14 in Earth’s atmosphere?",
+      "back": "Cosmic rays interacting with nitrogen"
+     }
+    ]
+   },
+   {
+    "id": "radioactive-decay/becquerel",
+    "title": "Becquerel’s darkened plate",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Henri Becquerel discovered radioactivity when uranium salts darkened a photographic plate through black paper.",
+    "detail": "The unit named for him, the becquerel, represents one radioactive decay per second.",
+    "source": "https://en.wikipedia.org/wiki/Radioactive_decay",
+    "cards": [
+     {
+      "front": "Who discovered radioactivity when uranium darkened a wrapped photographic plate?",
+      "back": "Henri Becquerel"
+     }
+    ]
+   },
+   {
+    "id": "radioactive-decay/curies",
+    "title": "Two elements from ore",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Marie and Pierre Curie discovered polonium and radium in 1898 while studying the radioactivity of uranium ore.",
+    "detail": "Radium behaves so much like barium chemically that its radiation helped distinguish them.",
+    "source": "https://en.wikipedia.org/wiki/Radioactive_decay",
+    "cards": [
+     {
+      "front": "Which two radioactive elements did Marie and Pierre Curie discover in uranium ore?",
+      "back": "Polonium and radium"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Solid",
+  "facts": [
+   {
+    "id": "solid/rigidity",
+    "title": "Shape and volume",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A solid keeps its own shape and volume under ordinary conditions because its particles are packed closely and have trouble moving past one another.",
+    "detail": "A nonporous solid is particularly hard to compress because the electron clouds of neighboring particles repel one another.",
+    "source": "https://en.wikipedia.org/wiki/Solid",
+    "cards": [
+     {
+      "front": "Why does a solid usually keep its shape when moved to a new container?",
+      "back": "Its particles cannot easily slide past one another."
+     },
+     {
+      "front": "What two properties does a solid normally keep when transferred to another container?",
+      "back": "Shape and volume"
+     }
+    ]
+   },
+   {
+    "id": "solid/atomic-order",
+    "title": "Crystals and amorphous solids",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A crystalline solid has a repeating arrangement of particles, while an amorphous solid such as polystyrene lacks that long-range pattern.",
+    "detail": "A diamond can be a single crystal whose repeating pattern extends throughout the stone.",
+    "source": "https://en.wikipedia.org/wiki/Solid",
+    "cards": [
+     {
+      "front": "What sets a crystal apart from an amorphous solid such as polystyrene?",
+      "back": "Its particles are arranged in a repeating pattern"
+     },
+     {
+      "front": "Is a diamond a crystal or an amorphous solid?",
+      "back": "A crystal"
+     }
+    ]
+   },
+   {
+    "id": "solid/many-grains",
+    "title": "Crystals inside metals",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Most familiar metals are polycrystalline, meaning they are made up of many small crystals.",
+    "detail": "The individual crystals are called crystallites and vary widely in size.",
+    "source": "https://en.wikipedia.org/wiki/Solid",
+    "cards": [
+     {
+      "front": "Is a typical piece of metal one single crystal?",
+      "back": "No, it is made of many small crystals"
+     }
+    ]
+   },
+   {
+    "id": "solid/thermal-expansion",
+    "title": "Expansion with heat",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "When a solid warms, its particles generally move a little farther apart, causing it to expand.",
+    "detail": "Solids expand less than the other familiar states of matter under heating.",
+    "source": "https://en.wikipedia.org/wiki/Solid",
+    "cards": [
+     {
+      "front": "What usually happens to a solid’s size when it heats up?",
+      "back": "It expands slightly"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sound",
+  "facts": [
+   {
+    "id": "sound/traveling-vibrations",
+    "title": "A wave through matter",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Sound begins with a vibration and travels as a mechanical disturbance through matter, so it cannot cross a vacuum.",
+    "detail": "The diaphragm of a loudspeaker vibrates and makes the disturbance spread through the surrounding air.",
+    "source": "https://en.wikipedia.org/wiki/Sound",
+    "cards": [
+     {
+      "front": "Why can’t sound travel through empty space?",
+      "back": "There is no matter to carry the vibrations"
+     }
+    ]
+   },
+   {
+    "id": "sound/speed-in-air",
+    "title": "Speed in air",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "At room temperature, sound travels through air at about 343 meters per second, or 767 miles per hour.",
+    "detail": "Sound travels more than four times as fast in fresh water.",
+    "source": "https://en.wikipedia.org/wiki/Sound",
+    "cards": [
+     {
+      "front": "About how fast does sound travel through air, in miles per hour?",
+      "back": "About 767"
+     },
+     {
+      "front": "Does sound travel faster through air or water?",
+      "back": "Water, more than four times as fast"
+     }
+    ]
+   },
+   {
+    "id": "sound/pitch",
+    "title": "Pitch and frequency",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "For a simple tone, a higher vibration frequency means a higher pitch.",
+    "detail": "For complex sounds with several vibrations, listeners can sometimes disagree about what pitch they hear.",
+    "source": "https://en.wikipedia.org/wiki/Sound",
+    "cards": [
+     {
+      "front": "What property of a simple tone determines whether its pitch is high or low?",
+      "back": "Frequency"
+     },
+     {
+      "front": "When a simple tone’s vibrations slow down, what happens to its pitch?",
+      "back": "It gets lower."
+     }
+    ]
+   },
+   {
+    "id": "sound/decibels",
+    "title": "Measuring sound levels",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Sound pressure level is stated in decibels relative to a reference pressure, and that reference differs between air and water.",
+    "detail": "Measurements can be weighted by frequency so they reflect the ear’s sensitivity to different sounds.",
+    "source": "https://en.wikipedia.org/wiki/Sound",
+    "cards": [
+     {
+      "front": "What unit measures how loud a sound is?",
+      "back": "The decibel"
+     }
+    ]
+   },
+   {
+    "id": "sound/hearing-range",
+    "title": "Human hearing range",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Typical human hearing spans about 20 hertz to 20 kilohertz.",
+    "detail": "The upper limit usually falls with age, and dogs can detect frequencies above 20 kilohertz.",
+    "source": "https://en.wikipedia.org/wiki/Sound",
+    "cards": [
+     {
+      "front": "What is the approximate frequency range of human hearing?",
+      "back": "20 Hz to 20 kHz"
+     },
+     {
+      "front": "Which can hear higher-pitched sounds, people or dogs?",
+      "back": "Dogs"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Space",
+  "facts": [
+   {
+    "id": "space/dimensions",
+    "title": "Three dimensions",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Ordinary physical space has three dimensions, so it takes three independent coordinates to specify a position.",
+    "detail": "Classical physics treats those as linear dimensions.",
+    "source": "https://en.wikipedia.org/wiki/Space",
+    "cards": [
+     {
+      "front": "How many dimensions does ordinary space have, not counting time?",
+      "back": "Three"
+     }
+    ]
+   },
+   {
+    "id": "space/spacetime",
+    "title": "Space plus time",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Modern physics combines three dimensions of space and one of time into a four-dimensional structure called spacetime.",
+    "detail": "Hermann Minkowski’s name is attached to the version used in special relativity.",
+    "source": "https://en.wikipedia.org/wiki/Space",
+    "cards": [
+     {
+      "front": "What four-dimensional structure combines space and time in relativity?",
+      "back": "Spacetime"
+     },
+     {
+      "front": "Spacetime has four dimensions: three of space and one of what?",
+      "back": "Time"
+     }
+    ]
+   },
+   {
+    "id": "space/absolute-space",
+    "title": "Newton and Leibniz",
+    "kind": "distinction",
+    "importance": 3,
+    "statement": "Newton held that space exists independently of matter, while Leibniz saw it as the distances and directions among objects.",
+    "detail": "For Newton, even an empty universe would still have space.",
+    "source": "https://en.wikipedia.org/wiki/Space",
+    "cards": [
+     {
+      "front": "Which rival of Newton said space is nothing more than the relations between objects?",
+      "back": "Gottfried Leibniz"
+     },
+     {
+      "front": "Who argued that space would exist even if there were no matter?",
+      "back": "Isaac Newton"
+     }
+    ]
+   },
+   {
+    "id": "space/meter",
+    "title": "Defining the meter",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The meter is defined using the distance light travels in a vacuum in a fixed fraction of a second.",
+    "detail": "The time interval is exactly a second divided by 299,792,458.",
+    "source": "https://en.wikipedia.org/wiki/Space",
+    "cards": [
+     {
+      "front": "The length of a meter is now defined by how far what travels in a tiny fraction of a second?",
+      "back": "Light"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Speed of light",
+  "facts": [
+   {
+    "id": "speed-of-light/speed-limit",
+    "title": "The cosmic speed limit",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The speed of light in a vacuum is the speed limit for matter, energy, and information.",
+    "detail": "A particle with mass can come arbitrarily close to that limit as it accelerates but cannot reach it.",
+    "source": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "cards": [
+     {
+      "front": "What is the fastest anything can travel?",
+      "back": "The speed of light in a vacuum"
+     }
+    ]
+   },
+   {
+    "id": "speed-of-light/moonlight-delay",
+    "title": "Moonlight’s travel time",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Light takes about 1.3 seconds to travel from the Moon to Earth.",
+    "detail": "Sunlight takes a little over eight minutes to cover the much greater distance from the Sun.",
+    "source": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "cards": [
+     {
+      "front": "About how long does light take to travel from the Moon to Earth?",
+      "back": "1.3 seconds"
+     },
+     {
+      "front": "About how long does sunlight take to reach Earth?",
+      "back": "A little over eight minutes"
+     }
+    ]
+   },
+   {
+    "id": "speed-of-light/light-year",
+    "title": "Light-year",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "One light-year is the distance light travels in a year.",
+    "detail": "That distance is nearly six trillion miles.",
+    "source": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "cards": [
+     {
+      "front": "Does a light-year measure time or distance?",
+      "back": "Distance: how far light travels in a year"
+     }
+    ]
+   },
+   {
+    "id": "speed-of-light/romer",
+    "title": "Rømer and Io",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ole Rømer used the apparent motion of Jupiter’s moon Io to show that light takes time to travel.",
+    "detail": "His observations gave the first calculation of the speed of light, long before it could be measured accurately on Earth.",
+    "source": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "cards": [
+     {
+      "front": "Ole Rømer showed that light takes time to travel by watching a moon of which planet?",
+      "back": "Jupiter"
+     }
+    ]
+   },
+   {
+    "id": "speed-of-light/light-in-glass",
+    "title": "Light slows in glass",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Visible light travels in typical glass at roughly two-thirds of its speed in a vacuum.",
+    "detail": "A typical index of refraction for glass is about one and a half, the ratio of light’s speed in a vacuum to its speed in the glass.",
+    "source": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "cards": [
+     {
+      "front": "Does light travel faster through glass or through empty space?",
+      "back": "Empty space. Glass slows it by about a third"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Standard Model",
+  "facts": [
+   {
+    "id": "standard-model/gravity",
+    "title": "The missing force",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The Standard Model describes electromagnetism and the strong and weak interactions, leaving gravity to a separate theory.",
+    "detail": "Attempts to combine general relativity, the modern theory of gravity, with quantum mechanics run into contradictions.",
+    "source": "https://en.wikipedia.org/wiki/Standard_Model",
+    "cards": [
+     {
+      "front": "Which fundamental force is outside the Standard Model?",
+      "back": "Gravity"
+     },
+     {
+      "front": "What is the name of physicists’ main theory of elementary particles and the forces between them?",
+      "back": "The Standard Model"
+     }
+    ]
+   },
+   {
+    "id": "standard-model/matter-particles",
+    "title": "Quarks and leptons",
+    "kind": "set",
+    "importance": 1,
+    "statement": "In the Standard Model, elementary matter particles fall into two groups, quarks and leptons.",
+    "detail": "Electrons and neutrinos belong to the lepton group.",
+    "source": "https://en.wikipedia.org/wiki/Standard_Model",
+    "cards": [
+     {
+      "front": "In the Standard Model, all matter is built from quarks and what other group, which includes electrons?",
+      "back": "Leptons"
+     },
+     {
+      "front": "Electrons and neutrinos belong to which group of particles?",
+      "back": "Leptons"
+     }
+    ]
+   },
+   {
+    "id": "standard-model/force-carriers",
+    "title": "Force carriers",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The Standard Model describes fundamental forces in terms of particles exchanging bosons called force carriers.",
+    "detail": "For example, the photon carries the electromagnetic interaction.",
+    "source": "https://en.wikipedia.org/wiki/Standard_Model",
+    "cards": [
+     {
+      "front": "Which force is carried by the photon?",
+      "back": "Electromagnetism"
+     }
+    ]
+   },
+   {
+    "id": "standard-model/higgs-mechanism",
+    "title": "How particles get mass",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In the Standard Model, the Higgs mechanism gives mass to quarks, charged leptons, and the W and Z bosons.",
+    "detail": "The W and Z carry the weak force, while photons carry electromagnetism.",
+    "source": "https://en.wikipedia.org/wiki/Standard_Model",
+    "cards": [
+     {
+      "front": "The Higgs field gives many elementary particles what property?",
+      "back": "Mass"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "State of matter",
+  "facts": [
+   {
+    "id": "state-of-matter/classical-states",
+    "title": "Four familiar states",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The four classical states of matter are solid, liquid, gas, and plasma.",
+    "detail": "There are also states that occur only under extreme conditions, such as Bose–Einstein condensates near absolute zero.",
+    "source": "https://en.wikipedia.org/wiki/State_of_matter",
+    "cards": [
+     {
+      "front": "What are the four classical states of matter?",
+      "back": "Solid, liquid, gas, and plasma"
+     }
+    ]
+   },
+   {
+    "id": "state-of-matter/liquids-and-gases",
+    "title": "Filling a container",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A gas spreads through all the available space, while a liquid can change shape without changing its volume appreciably.",
+    "detail": "Gas particles move freely and are far apart. Liquid particles slide past one another while remaining close.",
+    "source": "https://en.wikipedia.org/wiki/State_of_matter",
+    "cards": [
+     {
+      "front": "What does a gas do in a container that a liquid doesn’t?",
+      "back": "Spreads out to fill all of it"
+     }
+    ]
+   },
+   {
+    "id": "state-of-matter/melting-freezing",
+    "title": "Melting and freezing",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Melting takes a substance from solid to liquid, and freezing reverses the change.",
+    "detail": "As a solid melts, particles that were held in place become free to slide past one another.",
+    "source": "https://en.wikipedia.org/wiki/State_of_matter",
+    "cards": [
+     {
+      "front": "When ice melts, what are its molecules newly free to do?",
+      "back": "Slide past one another"
+     },
+     {
+      "front": "What is the change from liquid to solid called?",
+      "back": "Freezing"
+     }
+    ]
+   },
+   {
+    "id": "state-of-matter/sublimation-deposition",
+    "title": "Skipping the liquid state",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Sublimation takes a solid straight to gas, while deposition takes a gas straight to solid.",
+    "detail": "Whether a substance changes state can depend on pressure as well as temperature.",
+    "source": "https://en.wikipedia.org/wiki/State_of_matter",
+    "cards": [
+     {
+      "front": "What is the name for a solid changing directly into a gas?",
+      "back": "Sublimation"
+     },
+     {
+      "front": "Frost forms when water vapor turns straight to ice. What is this change called?",
+      "back": "Deposition"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Strong interaction",
+  "facts": [
+   {
+    "id": "strong-interaction/nuclear-binding",
+    "title": "Holding nuclei together",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The residual strong force binds protons and neutrons into nuclei despite the electrical repulsion between protons.",
+    "detail": "This attraction between protons and neutrons is a side effect of the more fundamental force that binds their quarks.",
+    "source": "https://en.wikipedia.org/wiki/Strong_interaction",
+    "cards": [
+     {
+      "front": "Protons repel each other. What holds them together in a nucleus?",
+      "back": "The strong force"
+     }
+    ]
+   },
+   {
+    "id": "strong-interaction/gluons",
+    "title": "What binds quarks",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Gluons carry the strong force that holds quarks together inside protons and neutrons.",
+    "detail": "Gluons are themselves able to participate in the strong interaction because they carry a property called color charge.",
+    "source": "https://en.wikipedia.org/wiki/Strong_interaction",
+    "cards": [
+     {
+      "front": "Which aptly named particles hold quarks together?",
+      "back": "Gluons"
+     }
+    ]
+   },
+   {
+    "id": "strong-interaction/relative-strength",
+    "title": "Strongest at nuclear scales",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "The strong interaction is the strongest of the four fundamental forces at the scale of an atomic nucleus.",
+    "detail": "At a distance of one femtometer, it is roughly a hundred times as strong as electromagnetism.",
+    "source": "https://en.wikipedia.org/wiki/Strong_interaction",
+    "cards": [
+     {
+      "front": "Which of the four fundamental forces is the strongest?",
+      "back": "The strong force"
+     },
+     {
+      "front": "Within a nucleus, roughly how many times stronger than electromagnetism is the strong force?",
+      "back": "About 100"
+     }
+    ]
+   },
+   {
+    "id": "strong-interaction/confinement",
+    "title": "Why quarks stay bound",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Color confinement keeps quarks from emerging on their own because pulling them apart can create new quark pairs.",
+    "detail": "A high-energy collision can produce jets of particles made of bound quarks instead.",
+    "source": "https://en.wikipedia.org/wiki/Strong_interaction",
+    "cards": [
+     {
+      "front": "What happens if you pull hard enough to separate two quarks?",
+      "back": "New quarks form and pair up with them"
+     },
+     {
+      "front": "Can a single quark be pulled out and seen on its own?",
+      "back": "No, quarks stay bound together (color confinement)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Subatomic particle",
+  "facts": [
+   {
+    "id": "subatomic-particle/elementary-vs-composite",
+    "title": "Elementary or composite",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Electrons are elementary particles, while protons and neutrons are composite particles made of smaller constituents.",
+    "detail": "Hadrons such as protons and neutrons were once thought to be elementary because their inner structure was unknown.",
+    "source": "https://en.wikipedia.org/wiki/Subatomic_particle",
+    "cards": [
+     {
+      "front": "Proton, neutron or electron: which is not made of anything smaller, as far as we know?",
+      "back": "The electron"
+     }
+    ]
+   },
+   {
+    "id": "subatomic-particle/mass-comparison",
+    "title": "The light electron",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "A hydrogen atom’s electron accounts for only about one eighteen-hundredth of its mass, with nearly all the rest in its proton.",
+    "detail": "Neutrons are a little heavier than protons.",
+    "source": "https://en.wikipedia.org/wiki/Subatomic_particle",
+    "cards": [
+     {
+      "front": "In a hydrogen atom, which particle has nearly all the mass?",
+      "back": "The proton"
+     },
+     {
+      "front": "About how many times heavier than an electron is a proton?",
+      "back": "About 1,800"
+     }
+    ]
+   },
+   {
+    "id": "subatomic-particle/mass-number",
+    "title": "Mass number",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "An isotope’s mass number is the sum of its protons and neutrons.",
+    "detail": "The number of protons, counted separately, is the atomic number.",
+    "source": "https://en.wikipedia.org/wiki/Subatomic_particle",
+    "cards": [
+     {
+      "front": "What does the 14 in carbon-14 count?",
+      "back": "Its protons and neutrons"
+     },
+     {
+      "front": "The number of what particle decides which element an atom is?",
+      "back": "Protons"
+     }
+    ]
+   },
+   {
+    "id": "subatomic-particle/quark-charge",
+    "title": "Fractional electric charge",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Quarks have fractional electric charges in thirds of the elementary charge.",
+    "detail": "In composite particles such as baryons and mesons, the quark charges add up to whole multiples of the elementary charge.",
+    "source": "https://en.wikipedia.org/wiki/Subatomic_particle",
+    "cards": [
+     {
+      "front": "Which particles have electric charges of one third or two thirds?",
+      "back": "Quarks"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Temperature",
+  "facts": [
+   {
+    "id": "temperature/scales",
+    "title": "Three temperature scales",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Celsius, Fahrenheit, and Kelvin are the common temperature scales, with Kelvin used mainly in science.",
+    "detail": "A change of one kelvin is the same size as a change of one degree Celsius.",
+    "source": "https://en.wikipedia.org/wiki/Temperature",
+    "cards": [
+     {
+      "front": "Which temperature scale is mainly used in science and is the SI standard?",
+      "back": "Kelvin"
+     }
+    ]
+   },
+   {
+    "id": "temperature/celsius-water",
+    "title": "Water on the Celsius scale",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "At standard sea-level pressure, water freezes at about 0 °C and boils at about 100 °C.",
+    "detail": "The hundred-degree gap gave the scale its former name, centigrade.",
+    "source": "https://en.wikipedia.org/wiki/Temperature",
+    "cards": [
+     {
+      "front": "At what Celsius temperatures does water freeze and boil at sea level?",
+      "back": "0 °C and 100 °C"
+     }
+    ]
+   },
+   {
+    "id": "temperature/fahrenheit-water",
+    "title": "Water on the Fahrenheit scale",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "At standard sea-level pressure, water freezes at 32 °F and boils at 212 °F.",
+    "detail": "Fahrenheit is still widely used for everyday temperatures in the United States.",
+    "source": "https://en.wikipedia.org/wiki/Temperature",
+    "cards": [
+     {
+      "front": "At what Fahrenheit temperature does water boil at sea level?",
+      "back": "212 °F"
+     }
+    ]
+   },
+   {
+    "id": "temperature/absolute-zero",
+    "title": "Zero kelvin",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Absolute zero is the lowest thermodynamic temperature, equal to 0 kelvin or −273.15 °C.",
+    "detail": "Even at this limit, matter can retain quantum zero-point energy.",
+    "source": "https://en.wikipedia.org/wiki/Temperature",
+    "cards": [
+     {
+      "front": "What is the coldest possible temperature called?",
+      "back": "Absolute zero"
+     },
+     {
+      "front": "What is absolute zero in degrees Celsius?",
+      "back": "−273.15 °C"
+     }
+    ]
+   },
+   {
+    "id": "temperature/molecular-motion",
+    "title": "Temperature and particle motion",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In a classical gas, a higher temperature means its particles have more kinetic energy on average.",
+    "detail": "At very low temperatures, quantum effects matter and the classical description can break down.",
+    "source": "https://en.wikipedia.org/wiki/Temperature",
+    "cards": [
+     {
+      "front": "What do a gas’s particles do, on average, as it gets hotter?",
+      "back": "Move faster"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Theory of relativity",
+  "facts": [
+   {
+    "id": "theory-of-relativity/special-and-general",
+    "title": "Special and general relativity",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Einstein introduced special relativity in 1905 to describe physics without gravity and general relativity in 1915 to explain gravitation.",
+    "detail": "The two theories reshaped astronomy and made it possible to predict phenomena such as gravitational waves.",
+    "source": "https://en.wikipedia.org/wiki/Theory_of_relativity",
+    "cards": [
+     {
+      "front": "Which of Einstein’s two theories explains gravitation?",
+      "back": "General relativity"
+     },
+     {
+      "front": "In what year did Einstein introduce special relativity?",
+      "back": "1905"
+     }
+    ]
+   },
+   {
+    "id": "theory-of-relativity/curved-spacetime",
+    "title": "Gravity as curvature",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In general relativity, gravity reflects the curvature of spacetime produced by mass and energy.",
+    "detail": "One observable result is that a ray of light bends as it passes the Sun.",
+    "source": "https://en.wikipedia.org/wiki/Theory_of_relativity",
+    "cards": [
+     {
+      "front": "In Einstein’s view, what does a massive object like the Sun do to spacetime?",
+      "back": "Curves it"
+     },
+     {
+      "front": "What happens to starlight as it passes close to the Sun?",
+      "back": "It bends"
+     }
+    ]
+   },
+   {
+    "id": "theory-of-relativity/gps",
+    "title": "Timing from satellites",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "GPS needs relativity because satellite clocks are affected both by orbital motion and by the difference in gravity between orbit and the ground.",
+    "detail": "Movement makes a clock tick more slowly as measured from the ground, while a weaker gravitational field makes it tick faster.",
+    "source": "https://en.wikipedia.org/wiki/Theory_of_relativity",
+    "cards": [
+     {
+      "front": "From the ground, does a clock in weaker gravity, high in orbit, tick faster or slower because of it?",
+      "back": "Faster"
+     },
+     {
+      "front": "Which everyday navigation system has to correct for relativity?",
+      "back": "GPS"
+     }
+    ]
+   },
+   {
+    "id": "theory-of-relativity/simultaneity",
+    "title": "Agreeing on “at once”",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In special relativity, observers moving relative to one another can disagree about whether two events happened at the same time.",
+    "detail": "They can also disagree about an object’s measured length along the direction of their relative motion.",
+    "source": "https://en.wikipedia.org/wiki/Theory_of_relativity",
+    "cards": [
+     {
+      "front": "In relativity, can two events be simultaneous for one person but not for another?",
+      "back": "Yes, if they are moving relative to each other"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Thermodynamics",
+  "facts": [
+   {
+    "id": "thermodynamics/first-law",
+    "title": "Energy accounting",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The first law conserves energy by counting heat added to a closed system as energy in and work done on its surroundings as energy out.",
+    "detail": "A machine cannot keep delivering work indefinitely without a source of energy.",
+    "source": "https://en.wikipedia.org/wiki/Thermodynamics",
+    "cards": [
+     {
+      "front": "Why can’t a perpetual motion machine keep doing work with no fuel?",
+      "back": "Energy can’t be created from nothing"
+     },
+     {
+      "front": "Which law of thermodynamics says energy is conserved?",
+      "back": "The first law"
+     }
+    ]
+   },
+   {
+    "id": "thermodynamics/second-law",
+    "title": "Entropy increases",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Under the second law, an isolated system approaching equilibrium gains entropy, and heat flows spontaneously from hot to cold.",
+    "detail": "Rudolf Clausius first stated this law in a paper on heat in 1850.",
+    "source": "https://en.wikipedia.org/wiki/Thermodynamics",
+    "cards": [
+     {
+      "front": "What measure of disorder tends to rise over time in an isolated system?",
+      "back": "Entropy"
+     },
+     {
+      "front": "Left alone, does heat flow from hot to cold or cold to hot?",
+      "back": "Hot to cold"
+     }
+    ]
+   },
+   {
+    "id": "thermodynamics/third-law",
+    "title": "The limit of cooling",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The third law says that an object’s entropy tends toward a minimum as its temperature approaches absolute zero.",
+    "detail": "The law also says that no finite series of cooling steps can reach absolute zero.",
+    "source": "https://en.wikipedia.org/wiki/Thermodynamics",
+    "cards": [
+     {
+      "front": "Can anything be cooled all the way to absolute zero?",
+      "back": "No, it can only be approached"
+     }
+    ]
+   },
+   {
+    "id": "thermodynamics/zeroth-law",
+    "title": "The logic of thermometers",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The zeroth law says that if a thermometer is in thermal equilibrium with two objects in turn at the same reading, the objects are at the same temperature.",
+    "detail": "It received its unusual number after the first three laws were already named.",
+    "source": "https://en.wikipedia.org/wiki/Thermodynamics",
+    "cards": [
+     {
+      "front": "Two objects match the same thermometer reading. What does the zeroth law say about them?",
+      "back": "They are at the same temperature"
+     },
+     {
+      "front": "Which law of thermodynamics was named after the first three but numbered before them?",
+      "back": "The zeroth law"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Vacuum",
+  "facts": [
+   {
+    "id": "vacuum/partial-vacuum",
+    "title": "Perfect and partial vacuums",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A perfect vacuum contains no matter, while a partial vacuum contains some gas at a pressure far below that of the surrounding atmosphere.",
+    "detail": "The lower the gas pressure, the closer a partial vacuum is to the ideal.",
+    "source": "https://en.wikipedia.org/wiki/Vacuum",
+    "cards": [
+     {
+      "front": "Is the space between the stars a perfect vacuum?",
+      "back": "No, it holds traces of gas"
+     },
+     {
+      "front": "What is a space with no matter in it called?",
+      "back": "A vacuum"
+     }
+    ]
+   },
+   {
+    "id": "vacuum/atmosphere-to-space",
+    "title": "The atmosphere thins out",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Earth’s atmosphere thins gradually into the near vacuum of space, without a sharp outer boundary.",
+    "detail": "Even the space between stars still contains traces of hydrogen.",
+    "source": "https://en.wikipedia.org/wiki/Vacuum",
+    "cards": [
+     {
+      "front": "Does Earth’s atmosphere end at a sharp boundary?",
+      "back": "No, it thins out gradually into space"
+     }
+    ]
+   },
+   {
+    "id": "vacuum/hemispheres",
+    "title": "The Magdeburg hemispheres",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In Otto von Guericke’s Magdeburg experiment, outside air pressure held two partially evacuated hemispheres tightly together.",
+    "detail": "Even teams of horses could not pull them apart.",
+    "source": "https://en.wikipedia.org/wiki/Vacuum",
+    "cards": [
+     {
+      "front": "Teams of horses couldn’t pull apart two joined metal bowls with the air pumped out. What held them together?",
+      "back": "The pressure of the outside air"
+     },
+     {
+      "front": "In which German city’s name is Otto von Guericke’s famous vacuum experiment remembered?",
+      "back": "Magdeburg"
+     }
+    ]
+   },
+   {
+    "id": "vacuum/lightbulb",
+    "title": "Vacuum inside a bulb",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A vacuum in early incandescent light bulbs protected the hot filament from chemical damage.",
+    "detail": "The same chemical protection makes a vacuum useful in some welding processes.",
+    "source": "https://en.wikipedia.org/wiki/Vacuum",
+    "cards": [
+     {
+      "front": "Why was the air removed from early light bulbs?",
+      "back": "To keep the hot filament from burning up"
+     }
+    ]
+   }
+  ]
+ }
+]
