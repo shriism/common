@@ -1,0 +1,1418 @@
+[
+ {
+  "topic": "Atmosphere of Earth",
+  "facts": [
+   {
+    "id": "atmosphere-of-earth/weather-layer",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Above the troposphere, where most weather occurs, lie the stratosphere, mesosphere, thermosphere, and exosphere, in that order.",
+    "detail": "Nearly all the atmosphere's water vapor is in the troposphere. The layer reaches higher at the equator than at the poles.",
+    "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "In which layer of Earth's atmosphere does most weather occur?",
+      "answer": "Troposphere",
+      "wrong": [
+       "Stratosphere",
+       "Mesosphere",
+       "Thermosphere"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Arrange Earth's main atmospheric layers from the ground upward.",
+      "items": [
+       "Troposphere",
+       "Stratosphere",
+       "Mesosphere",
+       "Thermosphere",
+       "Exosphere"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "atmosphere-of-earth/ozone-shield",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The ozone layer in the stratosphere absorbs ultraviolet radiation from the Sun.",
+    "detail": "Absorbing that radiation warms the stratosphere, where temperature generally rises with altitude.",
+    "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which kind of solar radiation does the ozone layer help shield Earth's surface from?",
+      "answer": "Ultraviolet",
+      "wrong": [
+       "Visible red",
+       "Visible blue",
+       "Infrared"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which main atmospheric layer contains the ozone layer?",
+      "accepted": [
+       "Stratosphere",
+       "The stratosphere"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "atmosphere-of-earth/sky-colors",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Air scatters blue sunlight more strongly than red sunlight, making a clear sky look blue and often leaving the setting Sun looking red.",
+    "detail": "At sunset, sunlight travels through more atmosphere on its way to your eyes, so more blue light is scattered out of the direct beam.",
+    "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Why does a clear midday sky look blue?",
+      "answer": "Air scatters blue light more",
+      "wrong": [
+       "Air absorbs blue light more",
+       "Air emits blue light directly",
+       "Air reflects blue ocean light"
+      ]
+     },
+     {
+      "format": "choice",
+      "prompt": "What happens to much of the blue light in the direct beam from a setting Sun?",
+      "answer": "It scatters out of the beam",
+      "wrong": [
+       "It shifts toward red wavelengths",
+       "It passes through more easily",
+       "It is absorbed by ozone"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How can the same scattering make the sky blue and a sunset red?",
+      "answer": "Air scatters blue light more readily than red, filling the sky with scattered blue light. Near the horizon the longer path through air removes more blue from the direct sunlight, leaving it redder."
+     }
+    ]
+   },
+   {
+    "id": "atmosphere-of-earth/edge-of-space",
+    "kind": "quantity",
+    "importance": 3,
+    "statement": "The Kármán line, a commonly used boundary for outer space, is about 100 kilometers (62 miles) above Earth's surface.",
+    "detail": "The atmosphere has no sharp edge. Even the International Space Station, far above this line, experiences some atmospheric drag.",
+    "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which altitude is closest to the Kármán line?",
+      "answer": "100 kilometers",
+      "wrong": [
+       "10 kilometers",
+       "50 kilometers",
+       "400 kilometers"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "Roughly how high above Earth is the Kármán line in kilometers?",
+      "value": 100,
+      "tolerance": 10,
+      "unit": "km"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Land",
+  "facts": [
+   {
+    "id": "land/erosion-and-weathering",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Weathering breaks rock down in place, while erosion moves material away.",
+    "detail": "The Colorado River carved the Grand Canyon through erosion and continues to wear it deeper.",
+    "source": "https://en.wikipedia.org/wiki/Land",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "A river carries loose grains downstream. Which process is that?",
+      "answer": "Erosion",
+      "wrong": [
+       "Weathering",
+       "Deposition",
+       "Compaction"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Sort these actions by whether they are weathering or erosion.",
+      "groups": [
+       {
+        "name": "Weathering",
+        "items": [
+         "Exposed rock crumbles in place"
+        ]
+       },
+       {
+        "name": "Erosion",
+        "items": [
+         "The Colorado River carries sediment away",
+         "Wind blows sand out of a valley"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "land/fjord-formation",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A fjord is a valley carved by a glacier that opens into the sea.",
+    "detail": "Some of these coastal valleys are thousands of meters deep.",
+    "source": "https://en.wikipedia.org/wiki/Land",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What carved the valley that became a fjord?",
+      "answer": "A glacier",
+      "wrong": [
+       "A river",
+       "An ocean current",
+       "A lava flow"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is a glacier-carved valley that opens into the sea called?",
+      "accepted": [
+       "Fjord",
+       "A fjord",
+       "Fiord",
+       "A fiord"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "land/plateau",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A plateau is a broad, relatively flat area of land raised above its surroundings, with a steep drop on at least one side.",
+    "detail": "Plateaus can form through volcanic activity or through erosion of mountains by water, wind, or ice.",
+    "source": "https://en.wikipedia.org/wiki/Land",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which landform has a broad, flat top and rises steeply above nearby land on at least one side?",
+      "answer": "A plateau",
+      "wrong": [
+       "A lowland plain",
+       "A river valley",
+       "A volcanic cone"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What common term, also called a tableland or high plain, describes a broad, elevated stretch of flat terrain?",
+      "accepted": [
+       "Plateau",
+       "A plateau",
+       "Plateaux",
+       "Plateaus"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "land/agricultural-land",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "About a third of Earth's land is used for agriculture.",
+    "detail": "Pasture for livestock takes up roughly twice as much land as crops do.",
+    "source": "https://en.wikipedia.org/wiki/Land",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "About what share of Earth's land is used for farming and livestock together?",
+      "answer": "One-third",
+      "wrong": [
+       "One-tenth",
+       "One-half",
+       "Two-thirds"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "Roughly what percentage of Earth's land is used for agriculture?",
+      "value": 33,
+      "tolerance": 5,
+      "unit": "%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ocean",
+  "facts": [
+   {
+    "id": "ocean/oceans-by-size",
+    "kind": "set",
+    "importance": 1,
+    "statement": "From largest to smallest by surface area, the five oceans are the Pacific, Atlantic, Indian, Southern, and Arctic.",
+    "detail": "The five are connected parts of one world ocean. The Southern Ocean is also called the Antarctic Ocean.",
+    "source": "https://en.wikipedia.org/wiki/Ocean",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which ocean ranks second by surface area?",
+      "answer": "Atlantic Ocean",
+      "wrong": [
+       "Pacific Ocean",
+       "Indian Ocean",
+       "Southern Ocean"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put the five oceans in order from largest to smallest by surface area.",
+      "items": [
+       "Pacific",
+       "Atlantic",
+       "Indian",
+       "Southern",
+       "Arctic"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ocean/share-of-water",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The ocean holds about 97% of all the water on Earth.",
+    "detail": "The ocean also stores large amounts of heat, and currents carry that heat around the planet.",
+    "source": "https://en.wikipedia.org/wiki/Ocean",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which estimate is closest to the ocean's share of all Earth's water?",
+      "answer": "97%",
+      "wrong": [
+       "70%",
+       "85%",
+       "55%"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "About what percentage of all Earth's water is in the ocean?",
+      "value": 97,
+      "tolerance": 3,
+      "unit": "%"
+     }
+    ]
+   },
+   {
+    "id": "ocean/mariana-trench",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Mariana Trench in the Pacific contains Challenger Deep, the deepest known point in the ocean.",
+    "detail": "Challenger Deep is about 11 kilometers below the surface. A two-person crew reached the bottom in the Trieste in 1960.",
+    "source": "https://en.wikipedia.org/wiki/Ocean",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which ocean contains Challenger Deep, the deepest known point in the ocean?",
+      "answer": "Pacific Ocean",
+      "wrong": [
+       "Atlantic Ocean",
+       "Indian Ocean",
+       "Southern Ocean"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Challenger Deep is part of which ocean trench?",
+      "accepted": [
+       "Mariana Trench",
+       "The Mariana Trench",
+       "Marianas Trench",
+       "The Marianas Trench",
+       "Mariana",
+       "Marianas"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ocean/acidification",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ocean acidification is the drop in seawater pH caused by the ocean absorbing carbon dioxide from the air.",
+    "detail": "Dissolved carbon dioxide forms carbonic acid and lowers pH. On average, surface seawater is still slightly alkaline.",
+    "source": "https://en.wikipedia.org/wiki/Ocean",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which gas does the ocean absorb from the air in the process called ocean acidification?",
+      "answer": "Carbon dioxide",
+      "wrong": [
+       "Sulfur dioxide",
+       "Nitrogen dioxide",
+       "Carbon monoxide"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "What happens to seawater pH when the ocean absorbs more carbon dioxide, and why?",
+      "answer": "The pH falls. Dissolved carbon dioxide forms carbonic acid, which releases hydrogen ions."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Climate",
+  "facts": [
+   {
+    "id": "climate/weather-and-climate",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Weather describes short-term conditions, while climate describes the pattern and variability of those conditions over many years.",
+    "detail": "A climate normal commonly uses 30 years of observations of temperature, precipitation, or another weather variable.",
+    "source": "https://en.wikipedia.org/wiki/Climate",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which report describes climate?",
+      "answer": "Typical July rainfall over 30 years",
+      "wrong": [
+       "Rainfall forecast for next Tuesday",
+       "Measured snowfall in one storm",
+       "Highest wind gust this morning"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Which reports describe weather, and which describe climate?",
+      "groups": [
+       {
+        "name": "Weather",
+        "items": [
+         "Wind gusts during last night's storm",
+         "Rainfall totals from one weekend"
+        ]
+       },
+       {
+        "name": "Climate",
+        "items": [
+         "Average October rainfall over 30 years",
+         "Typical January winds over 30 years"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "climate/climate-proxies",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Scientists reconstruct past climates from indirect evidence such as tree rings, coral, ice cores, and lakebed sediments.",
+    "detail": "These records are called proxies. They help scientists study periods before widespread direct weather observations.",
+    "source": "https://en.wikipedia.org/wiki/Climate",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which record could help reconstruct climate from before thermometers were widely used?",
+      "answer": "Growth rings in old trees",
+      "wrong": [
+       "Weather balloon readings",
+       "Satellite temperature maps",
+       "Daily forecasts from newspapers"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Sort these clues to past climate by whether they come from living organisms or other natural materials.",
+      "groups": [
+       {
+        "name": "From organisms",
+        "items": [
+         "Tree rings",
+         "Coral growth"
+        ]
+       },
+       {
+        "name": "Other natural materials",
+        "items": [
+         "Ice cores",
+         "Lakebed sediments"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "climate/human-caused-warming",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Human emissions of greenhouse gases are driving today's global warming by increasing the heat Earth retains.",
+    "detail": "Carbon dioxide and methane are two greenhouse gases that affect how much energy the planet holds on to.",
+    "source": "https://en.wikipedia.org/wiki/Climate",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What is driving the present rate of global warming?",
+      "answer": "Human emissions of greenhouse gases",
+      "wrong": [
+       "Changes in Earth's orbit",
+       "An increase in volcanic activity",
+       "A rise in the Sun's output"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How do rising greenhouse gas levels warm the planet?",
+      "answer": "They increase how much heat the planet retains, raising global temperatures."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Geology",
+  "facts": [
+   {
+    "id": "geology/rock-types",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Igneous rock forms from solidifying magma or lava, sedimentary rock can form from hardened deposits, and metamorphic rock forms when heat and pressure alter existing rock.",
+    "detail": "A rock of any of the three types can melt and eventually solidify again as igneous rock.",
+    "source": "https://en.wikipedia.org/wiki/Geology",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What kind of rock forms when lava cools and solidifies?",
+      "answer": "Igneous",
+      "wrong": [
+       "Sedimentary",
+       "Metamorphic",
+       "Alluvial"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Match each way of forming rock to the resulting type.",
+      "groups": [
+       {
+        "name": "Igneous",
+        "items": [
+         "Lava cools into solid rock",
+         "Underground magma solidifies"
+        ]
+       },
+       {
+        "name": "Sedimentary",
+        "items": [
+         "Deposits of sand harden into rock",
+         "Deposits of fine mud harden into rock"
+        ]
+       },
+       {
+        "name": "Metamorphic",
+        "items": [
+         "Heat and pressure alter an existing rock without melting it"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "geology/rock-layer-order",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In an undisturbed stack of sedimentary rock, lower layers are older than the layers above them.",
+    "detail": "The rule is called superposition. Movement along a fault can put older rock on top of younger rock.",
+    "source": "https://en.wikipedia.org/wiki/Geology",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Where are the oldest beds in an undisturbed stack of sedimentary rock?",
+      "answer": "At the bottom",
+      "wrong": [
+       "At the top",
+       "In the middle",
+       "At both ends"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Order these layers of an undisturbed sedimentary stack from oldest to youngest.",
+      "items": [
+       "Bottom layer",
+       "Middle layer",
+       "Top layer"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "geology/dating-rocks",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Radiometric dating uses radioactive isotopes in minerals to estimate the age of rocks in years.",
+    "detail": "Dating a layer of lava or volcanic ash can help pin down the ages of nearby sedimentary layers.",
+    "source": "https://en.wikipedia.org/wiki/Geology",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which method can give a numerical age for an ancient volcanic rock from its isotope ratios?",
+      "answer": "Radiometric dating",
+      "wrong": [
+       "Comparing layer positions",
+       "Matching fossil types",
+       "Comparing grain sizes"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is the general name for dating rocks using ratios that change through radioactive decay?",
+      "accepted": [
+       "Radiometric dating",
+       "Radioisotope dating",
+       "Radioactive dating",
+       "Isotopic dating",
+       "Radiometric age dating",
+       "Radiometric"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "geology/core-layers",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Earth's outer core is liquid, while its inner core is solid.",
+    "detail": "Seismic waves revealed the difference. Shear waves cannot travel through the liquid outer core.",
+    "source": "https://en.wikipedia.org/wiki/Geology",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What are the physical states of Earth's outer and inner core, in that order?",
+      "answer": "Liquid, then solid",
+      "wrong": [
+       "Solid, then liquid",
+       "Both liquid",
+       "Both solid"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What state of matter is Earth's innermost core in?",
+      "accepted": [
+       "Solid",
+       "A solid",
+       "Solid state"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Astronomy",
+  "facts": [
+   {
+    "id": "astronomy/astronomy-and-astrology",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Astronomy studies objects and events in space, while astrology links the positions of objects in the sky to human affairs.",
+    "detail": "The two share historical roots. Modern astronomy uses physics to explain what it observes.",
+    "source": "https://en.wikipedia.org/wiki/Astronomy",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which activity belongs to astronomy?",
+      "answer": "Tracking a newly discovered comet",
+      "wrong": [
+       "Drawing up a birth horoscope",
+       "Linking zodiac signs to personality",
+       "Using planetary positions to predict romance"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Which activities belong to astronomy, and which to astrology?",
+      "groups": [
+       {
+        "name": "Astronomy",
+        "items": [
+         "Observing a supernova",
+         "Tracking the orbit of a comet"
+        ]
+       },
+       {
+        "name": "Astrology",
+        "items": [
+         "Drawing up a birth horoscope",
+         "Linking zodiac signs to personality"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "astronomy/hubble-other-galaxies",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Edwin Hubble used observations of pulsating stars to show that Andromeda was a separate galaxy outside the Milky Way.",
+    "detail": "These stars, called Cepheid variables, brighten and dim on a regular schedule that helps astronomers work out their distances.",
+    "source": "https://en.wikipedia.org/wiki/Astronomy",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Who used pulsating stars to show that Andromeda lay outside the Milky Way?",
+      "answer": "Edwin Hubble",
+      "wrong": [
+       "Henrietta Leavitt",
+       "Harlow Shapley",
+       "William Herschel"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How did observations of pulsating stars help show that Andromeda was a separate galaxy?",
+      "answer": "Hubble used the stars to estimate their distance. They were too far away to be part of the Milky Way."
+     }
+    ]
+   },
+   {
+    "id": "astronomy/galileo-venus",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Galileo saw Venus go through phases like the Moon's, supporting the idea that planets orbit the Sun.",
+    "detail": "He made the telescopic observations by 1610, only a few years after the telescope was invented.",
+    "source": "https://en.wikipedia.org/wiki/Astronomy",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which planet's Moon-like phases did Galileo observe as evidence for a Sun-centered system?",
+      "answer": "Venus",
+      "wrong": [
+       "Mars",
+       "Jupiter",
+       "Saturn"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "What did Galileo see when he watched Venus through a telescope, and what model did it support?",
+      "answer": "Venus showed phases like the Moon's. That supported the Sun-centered model of the Solar System."
+     }
+    ]
+   },
+   {
+    "id": "astronomy/infrared-telescopes",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Infrared telescopes can pick up light from young stars hidden behind dust that blocks visible light.",
+    "detail": "Earth's atmosphere absorbs much infrared radiation, so observatories often operate high in dry air or in space.",
+    "source": "https://en.wikipedia.org/wiki/Astronomy",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What kind of radiation can reveal young stars inside dust clouds that block visible light?",
+      "answer": "Infrared",
+      "wrong": [
+       "Visible blue",
+       "Visible green",
+       "Ultraviolet"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How can an infrared telescope reveal a young star hidden from a visible-light telescope?",
+      "answer": "Infrared radiation can pass through clouds of dust that block visible light."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Moon",
+  "facts": [
+   {
+    "id": "moon/same-face",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Moon keeps the same face turned toward Earth because it spins once in the time it takes to orbit Earth once.",
+    "detail": "This matching of rotation and orbit is called tidal locking. Small changes in our viewing angle let us see a little more than half of the Moon's surface over time.",
+    "source": "https://en.wikipedia.org/wiki/Moon",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "How often does the Moon turn once on its axis?",
+      "answer": "Once per orbit around Earth",
+      "wrong": [
+       "Twice per orbit around Earth",
+       "Once per orbit around the Sun",
+       "Once per Earth day"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "Why does the Moon keep the same side facing Earth even though it spins?",
+      "answer": "It turns once on its axis during each orbit around Earth, keeping the same side pointed toward us."
+     }
+    ]
+   },
+   {
+    "id": "moon/phase-cycle",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The Moon goes from new to full and back in about 29.5 days as we see different amounts of its sunlit side.",
+    "detail": "The Moon takes about 27 days to orbit relative to distant stars, but Earth and the Moon have moved around the Sun in that time, so returning to the same phase takes longer.",
+    "source": "https://en.wikipedia.org/wiki/Moon",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What causes the Moon's phases?",
+      "answer": "Our view of its sunlit side changes",
+      "wrong": [
+       "Earth's shadow sweeps across it",
+       "The Moon makes less light at times",
+       "The Sun dims on a monthly cycle"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Starting at new moon, put these phases in order through full moon.",
+      "items": [
+       "New moon",
+       "Waxing crescent",
+       "First quarter",
+       "Waxing gibbous",
+       "Full moon"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "How many days pass, on average, from one new moon to the next?",
+      "value": 29.5,
+      "tolerance": 1.5,
+      "unit": "days"
+     }
+    ]
+   },
+   {
+    "id": "moon/two-eclipses",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In a solar eclipse at new moon, the Moon blocks our view of the Sun, while in a lunar eclipse at full moon, the Moon enters Earth's shadow.",
+    "detail": "The Moon's orbit is tilted, so the Sun, Moon, and Earth rarely line up closely enough for an eclipse.",
+    "source": "https://en.wikipedia.org/wiki/Moon",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "During which Moon phase can a lunar eclipse occur?",
+      "answer": "Full moon",
+      "wrong": [
+       "New moon",
+       "First quarter",
+       "Last quarter"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Classify each alignment or effect by the kind of eclipse.",
+      "groups": [
+       {
+        "name": "Solar eclipse",
+        "items": [
+         "Can happen at new moon",
+         "The Moon blocks sunlight headed toward Earth"
+        ]
+       },
+       {
+        "name": "Lunar eclipse",
+        "items": [
+         "Can happen at full moon",
+         "Earth's shadow darkens the Moon"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "moon/first-landing",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Apollo 11 made the first crewed Moon landing in 1969.",
+    "detail": "Mission commander Neil Armstrong was the first person to step onto the lunar surface.",
+    "source": "https://en.wikipedia.org/wiki/Moon",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which mission first landed people on the Moon?",
+      "answer": "Apollo 11",
+      "wrong": [
+       "Apollo 8",
+       "Luna 9",
+       "Luna 10"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "In what year did Apollo 11 land on the Moon?",
+      "value": 1969,
+      "tolerance": 0,
+      "unit": ""
+     },
+     {
+      "format": "type",
+      "prompt": "What was the name of the first mission to land people on the Moon?",
+      "accepted": [
+       "Apollo 11",
+       "Apollo XI",
+       "Apollo Eleven"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "moon/surface-gravity",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Gravity at the Moon's surface is about one-sixth as strong as gravity at Earth's surface.",
+    "detail": "The Moon is about a quarter as wide as Earth, roughly the width of the contiguous United States.",
+    "source": "https://en.wikipedia.org/wiki/Moon",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "About how strong is the Moon's surface gravity compared with Earth's?",
+      "answer": "One-sixth as strong",
+      "wrong": [
+       "One-half as strong",
+       "One-third as strong",
+       "One-twelfth as strong"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "About what percentage of Earth's surface gravity is the Moon's surface gravity?",
+      "value": 17,
+      "tolerance": 3,
+      "unit": "%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Solar System",
+  "facts": [
+   {
+    "id": "solar-system/two-belts",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The main asteroid belt lies between Mars and Jupiter, while the icy Kuiper belt lies mostly beyond Neptune.",
+    "detail": "The dwarf planet Ceres is the largest object in the asteroid belt, and Pluto is the largest known object in the Kuiper belt.",
+    "source": "https://en.wikipedia.org/wiki/Solar_System",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Where is the main asteroid belt in the Solar System?",
+      "answer": "Between Mars and Jupiter",
+      "wrong": [
+       "Between Jupiter and Saturn",
+       "Between Earth and Mars",
+       "Beyond Neptune"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Match each clue to the belt it describes.",
+      "groups": [
+       {
+        "name": "Main asteroid belt",
+        "items": [
+         "Between Mars and Jupiter",
+         "Contains Ceres"
+        ]
+       },
+       {
+        "name": "Kuiper belt",
+        "items": [
+         "Mostly beyond Neptune",
+         "Contains Pluto"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "solar-system/mass-in-the-sun",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The Sun accounts for more than 99% of the Solar System's mass.",
+    "detail": "Jupiter and Saturn together make up most of what remains.",
+    "source": "https://en.wikipedia.org/wiki/Solar_System",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which estimate is closest to the Sun's share of the Solar System's mass?",
+      "answer": "About 99.9%",
+      "wrong": [
+       "About 90%",
+       "About 75%",
+       "About 55%"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "Roughly what percentage of the Solar System's mass is in the Sun?",
+      "value": 99.9,
+      "tolerance": 1,
+      "unit": "%"
+     }
+    ]
+   },
+   {
+    "id": "solar-system/moons-bigger-than-mercury",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Ganymede and Titan, the two largest moons in the Solar System, are wider than Mercury.",
+    "detail": "Ganymede orbits Jupiter and Titan orbits Saturn. Each is wider than Mercury but has less mass.",
+    "source": "https://en.wikipedia.org/wiki/Solar_System",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which pair of moons is wider than Mercury?",
+      "answer": "Ganymede and Titan",
+      "wrong": [
+       "Io and Europa",
+       "Titan and Callisto",
+       "Ganymede and Callisto"
+      ]
+     },
+     {
+      "format": "list",
+      "prompt": "Name the two moons that are wider than Mercury.",
+      "items": [
+       [
+        "Ganymede",
+        "Jupiter's Ganymede"
+       ],
+       [
+        "Titan",
+        "Saturn's Titan"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "solar-system/rings-on-giants",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Jupiter, Saturn, Uranus, and Neptune all have rings, with Saturn's the easiest to see from Earth.",
+    "detail": "Small moons near Saturn's rings can clear gaps by pushing dust out of their orbital paths.",
+    "source": "https://en.wikipedia.org/wiki/Solar_System",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which planets have rings besides Saturn?",
+      "answer": "Jupiter, Uranus, and Neptune",
+      "wrong": [
+       "Mars, Jupiter, and Uranus",
+       "Mars, Uranus, and Neptune",
+       "Earth, Jupiter, and Neptune"
+      ]
+     },
+     {
+      "format": "list",
+      "prompt": "Name the four planets with ring systems.",
+      "items": [
+       [
+        "Jupiter"
+       ],
+       [
+        "Saturn"
+       ],
+       [
+        "Uranus"
+       ],
+       [
+        "Neptune"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sun",
+  "facts": [
+   {
+    "id": "sun/fusion",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Sun gets its energy from nuclear fusion, which joins hydrogen nuclei to make helium in its core.",
+    "detail": "The Sun fuses about 600 billion kilograms of hydrogen every second. A small fraction of that mass becomes energy.",
+    "source": "https://en.wikipedia.org/wiki/Sun",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What process supplies the Sun's energy?",
+      "answer": "Nuclear fusion",
+      "wrong": [
+       "Nuclear fission",
+       "Chemical combustion",
+       "Radioactive decay"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What element is produced when hydrogen fuses in the Sun's core?",
+      "accepted": [
+       "Helium",
+       "He"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sun/light-travel-time",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Sunlight takes about eight minutes to reach Earth.",
+    "detail": "The average Sun–Earth distance is about 150 million kilometers, roughly one astronomical unit.",
+    "source": "https://en.wikipedia.org/wiki/Sun",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "About how long does sunlight take to travel from the Sun to Earth?",
+      "answer": "Eight minutes",
+      "wrong": [
+       "Eight seconds",
+       "One minute",
+       "One hour"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "About how many minutes does sunlight take to reach Earth?",
+      "value": 8.3,
+      "tolerance": 1,
+      "unit": "minutes"
+     }
+    ]
+   },
+   {
+    "id": "sun/future-stages",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The Sun is expected to swell into a red giant and eventually leave behind a white dwarf.",
+    "detail": "The expansion is expected billions of years from now. The white dwarf will continue to glow as it cools after fusion ends.",
+    "source": "https://en.wikipedia.org/wiki/Sun",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "After the Sun expands into a red giant and sheds its outer layers, what is expected to remain?",
+      "answer": "A white dwarf",
+      "wrong": [
+       "A neutron star",
+       "A black hole",
+       "A brown dwarf"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put these stages of the Sun's life in order, starting with its current stage.",
+      "items": [
+       "Main-sequence star",
+       "Red giant",
+       "White dwarf"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sun/solar-activity",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Solar activity can produce auroras on Earth and disrupt radio communications and electric power.",
+    "detail": "The Sun's magnetic field drives solar flares and eruptions that send plasma out into space.",
+    "source": "https://en.wikipedia.org/wiki/Sun",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Besides producing auroras, what effect can solar activity have on Earth?",
+      "answer": "Disrupt radio and power",
+      "wrong": [
+       "Trigger ocean tides",
+       "Reverse Earth's magnetic poles",
+       "Strengthen Earth's surface gravity"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What lights at moderate to high latitudes can be produced by solar activity?",
+      "accepted": [
+       "Auroras",
+       "Aurora",
+       "Aurorae",
+       "Polar lights",
+       "Northern lights",
+       "Southern lights",
+       "Aurora borealis",
+       "Aurora australis"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Universe",
+  "facts": [
+   {
+    "id": "universe/age",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The universe has been expanding and cooling since the Big Bang about 13.8 billion years ago.",
+    "detail": "In the Big Bang model, the early universe was much hotter and denser than it is today.",
+    "source": "https://en.wikipedia.org/wiki/Universe",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "About how long ago did the Big Bang occur?",
+      "answer": "14 billion years ago",
+      "wrong": [
+       "5 billion years ago",
+       "50 billion years ago",
+       "500 million years ago"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "How old is the universe, to the nearest billion years?",
+      "value": 14,
+      "tolerance": 1,
+      "unit": "billion years"
+     }
+    ]
+   },
+   {
+    "id": "universe/observable-universe",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "The observable universe is about 93 billion light-years across today.",
+    "detail": "Space expanded as light from the most distant visible regions traveled toward us. The size of the full universe is unknown.",
+    "source": "https://en.wikipedia.org/wiki/Universe",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which estimate is closest to the observable universe's present diameter?",
+      "answer": "93 billion light-years",
+      "wrong": [
+       "14 billion light-years",
+       "1 billion light-years",
+       "500 billion light-years"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "About how many billion light-years across is the observable universe today?",
+      "value": 93,
+      "tolerance": 10,
+      "unit": "billion light-years"
+     }
+    ]
+   },
+   {
+    "id": "universe/dark-matter-and-energy",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Dark matter is inferred from its gravitational pull, while dark energy is the name for what appears to be driving the universe's accelerating expansion.",
+    "detail": "The standard cosmological model puts ordinary matter at only about 5% of the universe's total matter and energy.",
+    "source": "https://en.wikipedia.org/wiki/Universe",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What is the name for the proposed cause of the universe's accelerating expansion?",
+      "answer": "Dark energy",
+      "wrong": [
+       "Dark matter",
+       "Ordinary matter",
+       "Background radiation"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Match each clue to dark matter or dark energy.",
+      "groups": [
+       {
+        "name": "Dark matter",
+        "items": [
+         "Inferred from its pull on visible matter",
+         "Accounts for most of the universe's matter"
+        ]
+       },
+       {
+        "name": "Dark energy",
+        "items": [
+         "Proposed cause of accelerating expansion",
+         "Largest share of cosmic mass and energy in the standard model"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "universe/cosmic-scale",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The Solar System is inside the Milky Way, which is one galaxy among many in the observable universe.",
+    "detail": "The Milky Way contains hundreds of billions of stars. Andromeda, a nearby galaxy, is about 2.5 million light-years away.",
+    "source": "https://en.wikipedia.org/wiki/Universe",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What is the relationship between the Solar System and the Milky Way?",
+      "answer": "The Solar System is inside the Milky Way",
+      "wrong": [
+       "The Milky Way is inside the Solar System",
+       "They are two names for one galaxy",
+       "They are two separate planetary systems"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Arrange these by size from smallest to largest.",
+      "items": [
+       "Solar System",
+       "Milky Way",
+       "Observable universe"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Time",
+  "facts": [
+   {
+    "id": "time/atomic-second",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The standard second is defined using the frequency of a particular transition in cesium-133 atoms.",
+    "detail": "Atomic clocks use such regular frequencies to keep time and can be accurate to within seconds over millions of years.",
+    "source": "https://en.wikipedia.org/wiki/Time",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which element is used to define the standard second?",
+      "answer": "Cesium",
+      "wrong": [
+       "Rubidium",
+       "Hydrogen",
+       "Strontium"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What element's isotope 133 provides the transition used to define the second?",
+      "accepted": [
+       "Cesium",
+       "Caesium",
+       "Cs",
+       "Cesium-133",
+       "Caesium-133",
+       "Cs-133",
+       "133Cs"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "time/utc",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Civil time zones are usually defined by an offset from Coordinated Universal Time, or UTC.",
+    "detail": "UTC is based on atomic time and is designed to stay close to mean solar time at zero degrees longitude.",
+    "source": "https://en.wikipedia.org/wiki/Time",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "How are most civil time zones defined?",
+      "answer": "An offset from UTC",
+      "wrong": [
+       "An offset from local noon",
+       "A reading from sidereal time",
+       "A reading from apparent solar time"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What three-letter abbreviation identifies the time standard used as the reference for most time-zone offsets?",
+      "accepted": [
+       "UTC",
+       "Coordinated Universal Time",
+       "Coordinated Universal Time (UTC)"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "time/time-dilation",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Relative to another observer, time can run slower for an object moving at high speed or in a stronger gravitational field.",
+    "detail": "These effects are known as time dilation. A person near a black hole would experience their own clock ticking normally.",
+    "source": "https://en.wikipedia.org/wiki/Time",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "How would a distant observer measure a clock held close to a black hole?",
+      "answer": "More slowly than your clock",
+      "wrong": [
+       "More quickly than your clock",
+       "At the same rate as yours",
+       "Alternating faster and slower"
+      ]
+     },
+     {
+      "format": "choice",
+      "prompt": "In a lab, how does a particle's measured lifetime change when it travels near light speed?",
+      "answer": "It lasts longer",
+      "wrong": [
+       "It lasts less time",
+       "It stays the same",
+       "It becomes zero"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How do high speed and strong gravity change measured time?",
+      "answer": "A fast-moving clock ticks more slowly as measured by an observer it moves past. A clock in stronger gravity ticks more slowly as measured by an observer in weaker gravity."
+     }
+    ]
+   }
+  ]
+ }
+]
