@@ -1,0 +1,711 @@
+[
+ {
+  "topic": "Drink",
+  "facts": [
+   {
+    "id": "drink/carbonation",
+    "title": "Carbonation",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Carbonated drinks get their fizz from carbon dioxide dissolved in the liquid.",
+    "detail": "Producers can dissolve the gas under pressure. Carbonation can also develop naturally during fermentation.",
+    "source": "https://en.wikipedia.org/wiki/Drink",
+    "cards": [
+     {
+      "front": "What gas gives sparkling water its fizz?",
+      "back": "Carbon dioxide"
+     },
+     {
+      "front": "How do soda makers get carbon dioxide into the liquid?",
+      "back": "They dissolve it under pressure."
+     }
+    ]
+   },
+   {
+    "id": "drink/early-wine",
+    "title": "Early wine in Georgia",
+    "kind": "date",
+    "importance": 2,
+    "statement": "The earliest known evidence of winemaking comes from Georgia, where wine was made around 6000 BCE.",
+    "detail": "Winemaking had reached the Balkans by about 4500 BCE.",
+    "source": "https://en.wikipedia.org/wiki/Drink",
+    "cards": [
+     {
+      "front": "Where has the earliest evidence of winemaking been found?",
+      "back": "Georgia, the country"
+     },
+     {
+      "front": "Roughly how long ago was wine being made in Georgia?",
+      "back": "About 8,000 years ago"
+     }
+    ]
+   },
+   {
+    "id": "drink/greek-symposium",
+    "title": "Greek symposium",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In ancient Greece, a symposium was a social gathering where people drank diluted wine.",
+    "detail": "Some gatherings centered on serious discussion. Others were occasions for indulgence.",
+    "source": "https://en.wikipedia.org/wiki/Drink",
+    "cards": [
+     {
+      "front": "What did ancient Greeks call a social gathering centered on drinking wine?",
+      "back": "A symposium"
+     },
+     {
+      "front": "In what form was wine served at ancient Greek symposia?",
+      "back": "Mixed with water"
+     }
+    ]
+   },
+   {
+    "id": "drink/early-drinking-chocolate",
+    "title": "Early drinking chocolate",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Maya are thought to have made the first chocolate drink roughly 2,500 to 3,000 years ago.",
+    "detail": "A cocoa drink was also important in Aztec culture. Chocolate drinking later spread to Europe from Mexico.",
+    "source": "https://en.wikipedia.org/wiki/Drink",
+    "cards": [
+     {
+      "front": "Which civilization is thought to have made the first chocolate drink?",
+      "back": "The Maya"
+     },
+     {
+      "front": "In what form did the Maya consume chocolate some 2,500 to 3,000 years ago?",
+      "back": "As a drink"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Drinking water",
+  "facts": [
+   {
+    "id": "drinking-water/broad-street-pump",
+    "title": "Broad Street pump",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "John Snow traced an 1854 cholera outbreak in London's Soho district to water from the Broad Street pump.",
+    "detail": "The investigation became a landmark in epidemiology, the study of how disease spreads in populations.",
+    "source": "https://en.wikipedia.org/wiki/Drinking_water",
+    "cards": [
+     {
+      "front": "Who traced an 1854 London cholera outbreak to the Broad Street pump?",
+      "back": "John Snow"
+     },
+     {
+      "front": "What source of drinking water did John Snow link to the 1854 cholera outbreak in Soho?",
+      "back": "The Broad Street pump"
+     }
+    ]
+   },
+   {
+    "id": "drinking-water/chlorination",
+    "title": "Chlorination",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Chlorination is the most widely used way to disinfect drinking water.",
+    "detail": "Disinfection helped bring waterborne diseases such as typhoid and cholera under control.",
+    "source": "https://en.wikipedia.org/wiki/Drinking_water",
+    "cards": [
+     {
+      "front": "What is the most widely used method of disinfecting drinking water?",
+      "back": "Chlorination"
+     },
+     {
+      "front": "What is the purpose of chlorinating a town's drinking water?",
+      "back": "To control disease-causing microbes"
+     }
+    ]
+   },
+   {
+    "id": "drinking-water/flint-water-crisis",
+    "title": "Flint water crisis",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Lead contamination was a major part of the water crisis that began in Flint, Michigan, in 2014.",
+    "detail": "The water supply was also contaminated with Legionella bacteria.",
+    "source": "https://en.wikipedia.org/wiki/Drinking_water",
+    "cards": [
+     {
+      "front": "What toxic metal was found in Flint's water during the crisis that began in 2014?",
+      "back": "Lead"
+     },
+     {
+      "front": "Which Michigan city faced a drinking water crisis involving lead starting in 2014?",
+      "back": "Flint"
+     }
+    ]
+   },
+   {
+    "id": "drinking-water/desalination",
+    "title": "Desalination",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Desalination makes fresh water by removing dissolved salts and is used mainly in dry regions with access to salt water.",
+    "detail": "Conventional sources of drinking water include groundwater, rivers, and streams.",
+    "source": "https://en.wikipedia.org/wiki/Drinking_water",
+    "cards": [
+     {
+      "front": "What process turns seawater into fresh water by removing dissolved salts?",
+      "back": "Desalination"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Meat",
+  "facts": [
+   {
+    "id": "meat/marbling",
+    "title": "Marbling",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Marbling is fat within the muscle, where it can make cooked meat juicier and more tender.",
+    "detail": "Breeding for leaner meat has reversed decades of selection for fattier animals.",
+    "source": "https://en.wikipedia.org/wiki/Meat",
+    "cards": [
+     {
+      "front": "What do butchers call the small deposits of fat within a cut of muscle?",
+      "back": "Marbling"
+     },
+     {
+      "front": "What effect can marbling have on how tender cooked meat feels?",
+      "back": "It can make the meat more tender."
+     }
+    ]
+   },
+   {
+    "id": "meat/myoglobin",
+    "title": "Myoglobin",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Meat can turn brown at the surface when the iron in its muscle pigment, myoglobin, oxidizes.",
+    "detail": "The color change can happen while meat is aging, as the structure of myoglobin changes.",
+    "source": "https://en.wikipedia.org/wiki/Meat",
+    "cards": [
+     {
+      "front": "What muscle pigment can contribute to browning at the surface of raw meat?",
+      "back": "Myoglobin"
+     },
+     {
+      "front": "What happens to the iron in myoglobin when it makes raw meat turn brown?",
+      "back": "It oxidizes."
+     }
+    ]
+   },
+   {
+    "id": "meat/pork-as-red-meat",
+    "title": "Pork in nutrition",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Nutrition research classifies pork as red meat because it comes from a mammal.",
+    "detail": "In cooking, white meat can refer more narrowly to poultry cuts such as the breast and wings.",
+    "source": "https://en.wikipedia.org/wiki/Meat",
+    "cards": [
+     {
+      "front": "How is pork classified in nutrition research?",
+      "back": "Red meat"
+     },
+     {
+      "front": "Why does pork count as red meat in nutrition research even when it looks pale?",
+      "back": "It comes from a mammal."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Milk",
+  "facts": [
+   {
+    "id": "milk/lactase-persistence",
+    "title": "Lactase persistence",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Adults with lactase persistence keep making the enzyme that breaks down lactose, the sugar in milk.",
+    "detail": "A mutation that allowed adults to keep producing the enzyme spread in northwestern Europe thousands of years ago.",
+    "source": "https://en.wikipedia.org/wiki/Milk",
+    "cards": [
+     {
+      "front": "Which enzyme breaks down the sugar in milk?",
+      "back": "Lactase"
+     },
+     {
+      "front": "What inherited trait lets people keep producing the enzyme that digests milk sugar as adults?",
+      "back": "Lactase persistence"
+     }
+    ]
+   },
+   {
+    "id": "milk/colostrum",
+    "title": "Colostrum",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Colostrum is the first milk a mammal produces after birth, and it supplies antibodies to the newborn.",
+    "detail": "It also contains nutrients and growth factors. Its composition varies by species.",
+    "source": "https://en.wikipedia.org/wiki/Milk",
+    "cards": [
+     {
+      "front": "What is the first milk a newborn mammal receives called?",
+      "back": "Colostrum"
+     },
+     {
+      "front": "What immune proteins does colostrum provide to a newborn?",
+      "back": "Antibodies"
+     }
+    ]
+   },
+   {
+    "id": "milk/homogenization",
+    "title": "Homogenization",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Homogenizing milk breaks its fat droplets into smaller ones so the cream stays mixed in.",
+    "detail": "Auguste Gaulin demonstrated milk homogenization at the 1900 World's Fair in Paris.",
+    "source": "https://en.wikipedia.org/wiki/Milk",
+    "cards": [
+     {
+      "front": "What milk processing step keeps the cream from rising to the top?",
+      "back": "Homogenization"
+     },
+     {
+      "front": "What does homogenization do to the fat droplets in milk?",
+      "back": "Breaks them into smaller droplets"
+     }
+    ]
+   },
+   {
+    "id": "milk/early-dairying",
+    "title": "Early dairying",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Milk residue on pottery from western Anatolia shows that people there were milking animals by about 6500 BCE.",
+    "detail": "Cattle, sheep, and goats, the main dairy animals, were first domesticated in Southwest Asia.",
+    "source": "https://en.wikipedia.org/wiki/Milk",
+    "cards": [
+     {
+      "front": "What evidence shows that people in western Anatolia were dairying by about 6500 BCE?",
+      "back": "Milk residue on pottery"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Salt",
+  "facts": [
+   {
+    "id": "salt/iodized-salt",
+    "title": "Iodine fortification",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Adding iodine to table salt helps prevent iodine deficiency, which can cause the thyroid gland to enlarge.",
+    "detail": "The enlargement is called a goiter. Iodized salt has been used to address deficiency since the 1920s.",
+    "source": "https://en.wikipedia.org/wiki/Salt",
+    "cards": [
+     {
+      "front": "Which nutrient is added to some table salt to protect thyroid function?",
+      "back": "Iodine"
+     },
+     {
+      "front": "Which gland can enlarge when a diet contains too little iodine?",
+      "back": "The thyroid"
+     }
+    ]
+   },
+   {
+    "id": "salt/road-deicing",
+    "title": "Road de-icing",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Road salt helps melt ice by lowering the freezing point of water.",
+    "detail": "The effect can be dramatic. A solution that's nearly a quarter salt by weight freezes at about −6°F.",
+    "source": "https://en.wikipedia.org/wiki/Salt",
+    "cards": [
+     {
+      "front": "How does road salt change the freezing point of water?",
+      "back": "It lowers it."
+     }
+    ]
+   },
+   {
+    "id": "salt/rock-salt-deposits",
+    "title": "Rock salt deposits",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Rock salt is mined from deposits left behind when ancient seas or lakes evaporated.",
+    "detail": "Another way to extract salt from a deposit is to pump in water and recover it from the resulting brine.",
+    "source": "https://en.wikipedia.org/wiki/Salt",
+    "cards": [
+     {
+      "front": "What process left behind the salt deposits mined as rock salt?",
+      "back": "Evaporation of ancient seas or lakes"
+     },
+     {
+      "front": "What is the name for salt mined directly from underground deposits?",
+      "back": "Rock salt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Spice",
+  "facts": [
+   {
+    "id": "spice/venetian-spice-trade",
+    "title": "Venetian spice trade",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Republic of Venice grew wealthy through its medieval monopoly on the spice trade with the Middle East.",
+    "detail": "Black pepper was one of the biggest imports. Saffron was prized as much for its vivid color as for its taste.",
+    "source": "https://en.wikipedia.org/wiki/Spice",
+    "cards": [
+     {
+      "front": "Which Italian maritime republic dominated medieval spice trade with the Middle East?",
+      "back": "Venice"
+     }
+    ]
+   },
+   {
+    "id": "spice/nutmeg-origin",
+    "title": "Nutmeg's origin",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Nutmeg originated in the Banda Islands in Southeast Asia.",
+    "detail": "Historians think nutmeg reached Europe as early as the sixth century BCE.",
+    "source": "https://en.wikipedia.org/wiki/Spice",
+    "cards": [
+     {
+      "front": "Which spice originated in the Banda Islands?",
+      "back": "Nutmeg"
+     },
+     {
+      "front": "Which Southeast Asian island group is the original home of nutmeg?",
+      "back": "The Banda Islands"
+     }
+    ]
+   },
+   {
+    "id": "spice/whole-versus-ground",
+    "title": "Whole versus ground",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Grinding spices exposes more surface to air, so their aromatic oils evaporate or oxidize faster.",
+    "detail": "Keeping a spice whole until use helps preserve its flavor.",
+    "source": "https://en.wikipedia.org/wiki/Spice",
+    "cards": [
+     {
+      "front": "Why do ground spices lose their aroma faster than whole spices?",
+      "back": "More surface is exposed to air."
+     },
+     {
+      "front": "What happens faster to a spice's aromatic oils once it is ground?",
+      "back": "They evaporate or oxidize."
+     }
+    ]
+   },
+   {
+    "id": "spice/medieval-pepper-price",
+    "title": "Price of medieval pepper",
+    "kind": "quantity",
+    "importance": 3,
+    "statement": "In 15th-century Oxford, a pound of black pepper cost about as much as an entire pig.",
+    "detail": "Pepper was the cheapest spice in that comparison. Salt was both less expensive and more effective at preserving food.",
+    "source": "https://en.wikipedia.org/wiki/Spice",
+    "cards": [
+     {
+      "front": "In 15th-century Oxford, a pound of pepper cost about as much as what whole farm animal?",
+      "back": "A pig"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sugar",
+  "facts": [
+   {
+    "id": "sugar/early-cane-sugar",
+    "title": "Early cane sugar",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "People first made sugar from sugarcane on the Indian subcontinent.",
+    "detail": "Chinese writings from the eighth century BCE already described the use of sugarcane as coming from India.",
+    "source": "https://en.wikipedia.org/wiki/Sugar",
+    "cards": [
+     {
+      "front": "In which part of Asia was sugar first produced from cane?",
+      "back": "The Indian subcontinent"
+     }
+    ]
+   },
+   {
+    "id": "sugar/beet-sugar-industry",
+    "title": "Early beet sugar",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1801, Prussia became the first place to make sugar from beets on an industrial scale.",
+    "detail": "Sugar beets became a major source of sugar in the nineteenth century as extraction methods spread.",
+    "source": "https://en.wikipedia.org/wiki/Sugar",
+    "cards": [
+     {
+      "front": "Where did the first industrial production of beet sugar take place?",
+      "back": "Prussia"
+     },
+     {
+      "front": "What root crop was first used to make sugar on an industrial scale in Prussia in 1801?",
+      "back": "Sugar beet"
+     }
+    ]
+   },
+   {
+    "id": "sugar/sucrose-molecule",
+    "title": "Sucrose molecule",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sucrose, the compound in table sugar, consists of one glucose molecule joined to one fructose molecule.",
+    "detail": "Digestive enzymes called sucrases split the two sugars apart.",
+    "source": "https://en.wikipedia.org/wiki/Sugar",
+    "cards": [
+     {
+      "front": "Which two simple sugars are joined in sucrose?",
+      "back": "Glucose and fructose"
+     },
+     {
+      "front": "What common sugar is made of one molecule each of glucose and fructose?",
+      "back": "Sucrose, or table sugar"
+     }
+    ]
+   },
+   {
+    "id": "sugar/high-fructose-corn-syrup",
+    "title": "High-fructose corn syrup",
+    "kind": "process",
+    "importance": 2,
+    "statement": "High-fructose corn syrup is made by using enzymes to convert some of the glucose in corn syrup into fructose.",
+    "detail": "The original corn syrup is produced from corn starch.",
+    "source": "https://en.wikipedia.org/wiki/Sugar",
+    "cards": [
+     {
+      "front": "Which sugar do enzymes convert to fructose when making high-fructose corn syrup?",
+      "back": "Glucose"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Tea",
+  "facts": [
+   {
+    "id": "tea/leaf-oxidation",
+    "title": "Leaf oxidation",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Green, oolong, and black tea come from Camellia sinensis leaves processed to leave them unoxidized, partly oxidized, or fully oxidized, respectively.",
+    "detail": "Heat stops the darkening by deactivating the enzymes that drive oxidation.",
+    "source": "https://en.wikipedia.org/wiki/Tea",
+    "cards": [
+     {
+      "front": "Which type of tea is made from partly oxidized leaves?",
+      "back": "Oolong"
+     },
+     {
+      "front": "How do green and black tea differ in leaf oxidation?",
+      "back": "Green is unoxidized. Black is fully oxidized."
+     }
+    ]
+   },
+   {
+    "id": "tea/tea-and-opium-wars",
+    "title": "Tea and the Opium Wars",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "British traders sold opium in China to earn back the silver they spent buying Chinese tea, and China's attempt to curb the opium trade led to war.",
+    "detail": "The Qing government required foreign buyers to pay for Chinese goods in silver.",
+    "source": "https://en.wikipedia.org/wiki/Tea",
+    "cards": [
+     {
+      "front": "What did British traders sell in China to recover the silver they spent on tea?",
+      "back": "Opium"
+     }
+    ]
+   },
+   {
+    "id": "tea/matcha-ceremony",
+    "title": "Matcha preparation",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In the Japanese tea ceremony, matcha is prepared by whisking powdered tea with hot water.",
+    "detail": "Zen Buddhist monks brought the whisking technique to Japan from China, where it was practiced during the Song dynasty.",
+    "source": "https://en.wikipedia.org/wiki/Tea",
+    "cards": [
+     {
+      "front": "What powdered tea is whisked with hot water in the Japanese tea ceremony?",
+      "back": "Matcha"
+     }
+    ]
+   },
+   {
+    "id": "tea/indian-tea-industry",
+    "title": "British cultivation in India",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Britain introduced Chinese small-leaf tea to India in the nineteenth century to break China's monopoly on the trade.",
+    "detail": "A different tea variety already grew in Assam. It was later crossed with the Chinese small-leaf variety.",
+    "source": "https://en.wikipedia.org/wiki/Tea",
+    "cards": [
+     {
+      "front": "Why did Britain introduce Chinese tea plants to India in the nineteenth century?",
+      "back": "To break China's tea monopoly"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Vegetable",
+  "facts": [
+   {
+    "id": "vegetable/tomato-tariff",
+    "title": "Tomato tariff ruling",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In Nix v. Hedden in 1893, the U.S. Supreme Court classified tomatoes as vegetables for a tariff on imported produce.",
+    "detail": "The justices acknowledged that tomatoes are fruits in botany. The decision was unanimous.",
+    "source": "https://en.wikipedia.org/wiki/Vegetable",
+    "cards": [
+     {
+      "front": "How did the U.S. Supreme Court classify tomatoes for import duties in 1893?",
+      "back": "As vegetables"
+     },
+     {
+      "front": "What kind of tax was at stake when the Supreme Court ruled on tomatoes in 1893?",
+      "back": "An import tariff"
+     }
+    ]
+   },
+   {
+    "id": "vegetable/blanching-before-freezing",
+    "title": "Blanching before freezing",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Blanching vegetables before freezing curbs the enzyme activity that can give them off-flavors during storage.",
+    "detail": "Freezing slows enzyme activity on its own.",
+    "source": "https://en.wikipedia.org/wiki/Vegetable",
+    "cards": [
+     {
+      "front": "Why are vegetables often blanched before freezing?",
+      "back": "To deactivate enzymes that cause off-flavors."
+     },
+     {
+      "front": "What brief heat treatment keeps frozen vegetables from developing enzyme-related off-flavors?",
+      "back": "Blanching"
+     }
+    ]
+   },
+   {
+    "id": "vegetable/leafy-greens-and-vitamin-c",
+    "title": "Vitamin loss in storage",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Leafy vegetables can lose vitamin C quickly during storage.",
+    "detail": "The leaves also lose water after harvest, which is especially noticeable when greens wilt.",
+    "source": "https://en.wikipedia.org/wiki/Vegetable",
+    "cards": [
+     {
+      "front": "Which vitamin breaks down quickly when leafy vegetables are stored?",
+      "back": "Vitamin C"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Food preservation",
+  "facts": [
+   {
+    "id": "food-preservation/appert-canning",
+    "title": "Appert's canning method",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "French confectioner Nicolas Appert invented canning, and the French Navy was using it by 1806.",
+    "detail": "The navy used it to preserve meat, fruit, vegetables, and even milk.",
+    "source": "https://en.wikipedia.org/wiki/Food_preservation",
+    "cards": [
+     {
+      "front": "Who invented canning as a method of preserving food?",
+      "back": "Nicolas Appert"
+     },
+     {
+      "front": "Which country's navy was using Appert's canning method by 1806?",
+      "back": "France"
+     }
+    ]
+   },
+   {
+    "id": "food-preservation/pasteur-wine",
+    "title": "Pasteurization and wine",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Louis Pasteur developed pasteurization to keep young wine from souring.",
+    "detail": "Today the process is associated mainly with dairy, where brief heating reduces the number of live bacteria.",
+    "source": "https://en.wikipedia.org/wiki/Food_preservation",
+    "cards": [
+     {
+      "front": "Which drink was pasteurization originally used to keep from souring?",
+      "back": "Wine"
+     },
+     {
+      "front": "Who developed pasteurization to keep young wine from souring?",
+      "back": "Louis Pasteur"
+     }
+    ]
+   },
+   {
+    "id": "food-preservation/kangina",
+    "title": "Afghan grape storage",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "In rural Afghanistan, disc-shaped mud-and-straw containers called kangina can keep grapes fresh for up to six months.",
+    "detail": "The containers limit both gas exchange and water loss.",
+    "source": "https://en.wikipedia.org/wiki/Food_preservation",
+    "cards": [
+     {
+      "front": "What fruit is traditionally stored in Afghan mud-and-straw containers called kangina?",
+      "back": "Grapes"
+     },
+     {
+      "front": "About how long can grapes stay fresh in a kangina?",
+      "back": "Up to six months"
+     }
+    ]
+   },
+   {
+    "id": "food-preservation/high-pressure-processing",
+    "title": "High-pressure processing",
+    "kind": "process",
+    "importance": 2,
+    "statement": "High-pressure processing can disable harmful microbes and spoilage enzymes while retaining the food's fresh flavor and texture.",
+    "detail": "The technique has been used on foods such as orange juice, guacamole, and deli meat.",
+    "source": "https://en.wikipedia.org/wiki/Food_preservation",
+    "cards": [
+     {
+      "front": "What preservation method uses compression to disable microbes in foods such as guacamole?",
+      "back": "High-pressure processing"
+     },
+     {
+      "front": "Besides harmful microbes, what can high-pressure processing disable in food?",
+      "back": "Spoilage enzymes"
+     }
+    ]
+   }
+  ]
+ }
+]
