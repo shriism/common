@@ -1,0 +1,1051 @@
+[
+ {
+  "topic": "Pregnancy",
+  "facts": [
+   {
+    "id": "pregnancy/gestational-clock",
+    "title": "The gestational clock",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Childbirth typically occurs about 40 weeks after the start of the last menstrual period.",
+    "detail": "Counting from fertilization instead gives a typical length of about 38 weeks.",
+    "source": "https://en.wikipedia.org/wiki/Pregnancy",
+    "cards": [
+     {
+      "front": "About how many weeks does pregnancy usually last by the standard gestational clock?",
+      "back": "40 weeks"
+     }
+    ]
+   },
+   {
+    "id": "pregnancy/trimesters",
+    "title": "Three trimesters",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Pregnancy is divided into three trimesters of about three months each.",
+    "detail": "Fetal movement may first be felt around the middle of the second trimester.",
+    "source": "https://en.wikipedia.org/wiki/Pregnancy",
+    "cards": [
+     {
+      "front": "How many trimesters make up a pregnancy?",
+      "back": "Three"
+     }
+    ]
+   },
+   {
+    "id": "pregnancy/placental-exchange",
+    "title": "Placental exchange",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The placenta links the developing embryo to the uterine wall for nutrient uptake, gas exchange, and waste removal.",
+    "detail": "The umbilical cord connects the developing baby to the placenta.",
+    "source": "https://en.wikipedia.org/wiki/Pregnancy",
+    "cards": [
+     {
+      "front": "What organ passes nutrients and oxygen from mother to baby during pregnancy?",
+      "back": "The placenta"
+     }
+    ]
+   },
+   {
+    "id": "pregnancy/folate",
+    "title": "Folic acid",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Getting enough folic acid around conception lowers the risk of neural tube defects such as spina bifida.",
+    "detail": "Leafy greens, legumes, and citrus are sources of folate.",
+    "source": "https://en.wikipedia.org/wiki/Pregnancy",
+    "cards": [
+     {
+      "front": "Which vitamin helps lower the risk of spina bifida when taken around conception?",
+      "back": "Folic acid (folate)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sleep",
+  "facts": [
+   {
+    "id": "sleep/two-modes",
+    "title": "Two alternating modes",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Sleep cycles alternate between REM and non-REM sleep.",
+    "detail": "REM stands for rapid eye movement. During this phase, most of the body is virtually paralyzed.",
+    "source": "https://en.wikipedia.org/wiki/Sleep",
+    "cards": [
+     {
+      "front": "What two broad modes alternate as you sleep?",
+      "back": "REM and non-REM sleep"
+     }
+    ]
+   },
+   {
+    "id": "sleep/circadian-clock",
+    "title": "The internal clock",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The circadian clock uses cues from the environment to maintain an internal day-night rhythm that helps time sleep.",
+    "detail": "In animals active by day, the clock counteracts the urge to sleep during daylight hours and strengthens it at night.",
+    "source": "https://en.wikipedia.org/wiki/Sleep",
+    "cards": [
+     {
+      "front": "What internal clock helps time sleep to the day-night cycle?",
+      "back": "The circadian clock"
+     }
+    ]
+   },
+   {
+    "id": "sleep/melatonin",
+    "title": "Melatonin and light",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Blue light from screens can disrupt the release of melatonin, a hormone that helps regulate sleep.",
+    "detail": "Outdoor lighting is another common source of artificial light.",
+    "source": "https://en.wikipedia.org/wiki/Sleep",
+    "cards": [
+     {
+      "front": "What sleep-regulating hormone can blue light from screens disrupt?",
+      "back": "Melatonin"
+     }
+    ]
+   },
+   {
+    "id": "sleep/adult-need",
+    "title": "How much sleep",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Adults are advised to get at least seven hours of sleep a night.",
+    "detail": "Children and teenagers need more.",
+    "source": "https://en.wikipedia.org/wiki/Sleep_deprivation",
+    "cards": [
+     {
+      "front": "About how many hours of sleep a night should adults aim for, at minimum?",
+      "back": "Seven"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Flower",
+  "facts": [
+   {
+    "id": "flower/reproduction",
+    "title": "Reproduction",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Flowers are the structures flowering plants use for sexual reproduction.",
+    "detail": "In most flowering plants, the flowers can produce reproductive cells of both sexes.",
+    "source": "https://en.wikipedia.org/wiki/Flower",
+    "cards": [
+     {
+      "front": "What biological function do flowers serve for the plant?",
+      "back": "Reproduction"
+     }
+    ]
+   },
+   {
+    "id": "flower/stamen-pistil",
+    "title": "Stamen and pistil",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The stamen is the male flower part that presents pollen, while the pistil is the female structure that receives it.",
+    "detail": "A carpel includes a pollen-receiving stigma, a stalk called the style, and an ovary that holds the ovules.",
+    "source": "https://en.wikipedia.org/wiki/Flower",
+    "cards": [
+     {
+      "front": "What is the male, pollen-producing part of a flower called?",
+      "back": "The stamen"
+     },
+     {
+      "front": "What is the female part of a flower, which receives pollen, called?",
+      "back": "The pistil"
+     }
+    ]
+   },
+   {
+    "id": "flower/pollen-transfer",
+    "title": "Pollen transfer",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Pollination transfers pollen from the male to the female parts of flowers.",
+    "detail": "Insects and birds can carry pollen, and wind or water can move it too.",
+    "source": "https://en.wikipedia.org/wiki/Flower",
+    "cards": [
+     {
+      "front": "What is the transfer of pollen to the female part of a flower called?",
+      "back": "Pollination"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Seed",
+  "facts": [
+   {
+    "id": "seed/seed-contents",
+    "title": "Parts of a seed",
+    "kind": "set",
+    "importance": 1,
+    "statement": "A seed contains a plant embryo and a food reserve inside a protective coat.",
+    "detail": "The embryo starts growing on the parent plant and then stops growing while still inside the seed.",
+    "source": "https://en.wikipedia.org/wiki/Seed",
+    "cards": [
+     {
+      "front": "What two things are inside a seed’s protective coat?",
+      "back": "An embryo and stored food"
+     }
+    ]
+   },
+   {
+    "id": "seed/germination",
+    "title": "Germination",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Germination is the process in which a seed embryo resumes growth and develops into a seedling.",
+    "detail": "The first root and shoot emerge during this process.",
+    "source": "https://en.wikipedia.org/wiki/Seed",
+    "cards": [
+     {
+      "front": "What is the process called when a seed starts growing into a seedling?",
+      "back": "Germination"
+     }
+    ]
+   },
+   {
+    "id": "seed/dispersal",
+    "title": "Hairs and hooks",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Seeds can spread on the wind or hitch a ride on animals.",
+    "detail": "Milkweed seeds have hairs that catch the wind, while burdock burs have hooks that cling to fur or feathers.",
+    "source": "https://en.wikipedia.org/wiki/Seed",
+    "cards": [
+     {
+      "front": "How do the hairs on milkweed seeds help them disperse?",
+      "back": "They catch the wind"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Intelligence",
+  "facts": [
+   {
+    "id": "intelligence/iq-testing",
+    "title": "Early IQ tests",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Early IQ tests were developed to identify children with intellectual disability, who needed extra help.",
+    "detail": "They were later used to screen military recruits and job applicants.",
+    "source": "https://en.wikipedia.org/wiki/Intelligence",
+    "cards": [
+     {
+      "front": "What were the first IQ tests designed to find among schoolchildren?",
+      "back": "Those who needed extra help"
+     }
+    ]
+   },
+   {
+    "id": "intelligence/general-factor",
+    "title": "The g factor",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The g factor summarizes how a person’s scores tend to correlate across different cognitive tests.",
+    "detail": "The theory treats that pattern as evidence of an underlying general intelligence.",
+    "source": "https://en.wikipedia.org/wiki/Intelligence",
+    "cards": [
+     {
+      "front": "What term do psychologists use for the general factor that captures correlations across cognitive tests?",
+      "back": "The g factor"
+     }
+    ]
+   },
+   {
+    "id": "intelligence/average-iq",
+    "title": "Average IQ",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Modern IQ tests are scaled so that the average score is 100.",
+    "detail": "About two-thirds of people score between 85 and 115.",
+    "source": "https://en.wikipedia.org/wiki/Intelligence_quotient",
+    "cards": [
+     {
+      "front": "What is the average score on a modern IQ test?",
+      "back": "100"
+     }
+    ]
+   },
+   {
+    "id": "intelligence/flynn-effect",
+    "title": "The Flynn effect",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Flynn effect is the rise in raw IQ test scores in many populations since the early 20th century.",
+    "detail": "Scores rose by about three points per decade.",
+    "source": "https://en.wikipedia.org/wiki/Intelligence_quotient",
+    "cards": [
+     {
+      "front": "What is the long-term rise in raw IQ scores during the 20th century called?",
+      "back": "The Flynn effect"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Intellectual disability",
+  "facts": [
+   {
+    "id": "intellectual-disability/diagnostic-criteria",
+    "title": "Diagnostic criteria",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Intellectual disability involves substantial limitations in both intellectual abilities and everyday adaptive skills that emerge during development.",
+    "detail": "Adaptive skills include communication and self-care.",
+    "source": "https://en.wikipedia.org/wiki/Intellectual_disability",
+    "cards": [
+     {
+      "front": "At what stage of life do the limitations of intellectual disability first appear?",
+      "back": "Childhood or adolescence"
+     },
+     {
+      "front": "Intellectual disability affects intellectual ability and what kind of everyday skills?",
+      "back": "Adaptive skills, such as communication and self-care"
+     }
+    ]
+   },
+   {
+    "id": "intellectual-disability/down-syndrome",
+    "title": "Down syndrome",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Down syndrome, caused by an extra copy of chromosome 21, is the most common genetic cause of intellectual disability.",
+    "detail": "It is named after the British doctor John Langdon Down.",
+    "source": "https://en.wikipedia.org/wiki/Down_syndrome",
+    "cards": [
+     {
+      "front": "What is the most common genetic cause of intellectual disability?",
+      "back": "Down syndrome"
+     },
+     {
+      "front": "An extra copy of which chromosome causes Down syndrome?",
+      "back": "Chromosome 21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Physical disability",
+  "facts": [
+   {
+    "id": "physical-disability/assistive-technology",
+    "title": "Assistive technology",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Assistive technology can help people with physical disabilities move around or use their remaining hearing.",
+    "detail": "Some people also rely on help from a caregiver for daily activities.",
+    "source": "https://en.wikipedia.org/wiki/Physical_disability",
+    "cards": [
+     {
+      "front": "What is equipment that helps people with disabilities, such as wheelchairs and hearing aids, called?",
+      "back": "Assistive technology"
+     }
+    ]
+   },
+   {
+    "id": "physical-disability/roosevelt",
+    "title": "A president with a disability",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Franklin D. Roosevelt was paralyzed from the waist down by an illness in 1921, before he became president.",
+    "detail": "Doctors diagnosed polio, though a later study favored a different illness.",
+    "source": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+    "cards": [
+     {
+      "front": "Which U.S. president was paralyzed from the waist down before he took office?",
+      "back": "Franklin D. Roosevelt"
+     }
+    ]
+   },
+   {
+    "id": "physical-disability/keller",
+    "title": "Helen Keller",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Helen Keller was the first deafblind person in the United States to earn a college degree.",
+    "detail": "Anne Sullivan taught her language, including reading and writing.",
+    "source": "https://en.wikipedia.org/wiki/Helen_Keller",
+    "cards": [
+     {
+      "front": "Who was the first deafblind American to earn a college degree?",
+      "back": "Helen Keller"
+     },
+     {
+      "front": "Which teacher taught Helen Keller language?",
+      "back": "Anne Sullivan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Algae",
+  "facts": [
+   {
+    "id": "algae/photosynthesis",
+    "title": "Aquatic photosynthesizers",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Algae are a diverse group of photosynthetic organisms distinct from land plants.",
+    "detail": "Many are microscopic and drift in water.",
+    "source": "https://en.wikipedia.org/wiki/Algae",
+    "cards": [
+     {
+      "front": "What process do most algae use to capture energy from light?",
+      "back": "Photosynthesis"
+     }
+    ]
+   },
+   {
+    "id": "algae/kelp",
+    "title": "Kelp and seaweed",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Kelps are large brown algae, a type of seaweed, and can form underwater forests.",
+    "detail": "Some grow to about 50 meters long.",
+    "source": "https://en.wikipedia.org/wiki/Kelp",
+    "cards": [
+     {
+      "front": "What is the very large brown seaweed that forms underwater forests called?",
+      "back": "Kelp"
+     }
+    ]
+   },
+   {
+    "id": "algae/blooms",
+    "title": "Algal blooms",
+    "kind": "process",
+    "importance": 2,
+    "statement": "An algal bloom is a buildup of algae dense enough in some cases to discolor the water or harm other organisms.",
+    "detail": "At ordinary densities, drifting microscopic algae form the base of most marine food chains.",
+    "source": "https://en.wikipedia.org/wiki/Algae",
+    "cards": [
+     {
+      "front": "What is a dense buildup of algae in a body of water called?",
+      "back": "An algal bloom"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Amphibian",
+  "facts": [
+   {
+    "id": "amphibian/water-land",
+    "title": "Water and land",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Amphibians are typically semiaquatic, with many species living in or around freshwater and on land.",
+    "detail": "Most start life as aquatic larvae, though some skip that stage.",
+    "source": "https://en.wikipedia.org/wiki/Amphibian",
+    "cards": [
+     {
+      "front": "What class of vertebrates usually starts life with gills and includes land-dwelling adults such as toads?",
+      "back": "Amphibians"
+     }
+    ]
+   },
+   {
+    "id": "amphibian/metamorphosis",
+    "title": "Metamorphosis",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In typical amphibian metamorphosis, an aquatic larva with gills becomes an air-breathing adult with lungs.",
+    "detail": "Some small salamanders and frogs lack lungs and breathe through their skin.",
+    "source": "https://en.wikipedia.org/wiki/Amphibian",
+    "cards": [
+     {
+      "front": "What process turns a gill-breathing tadpole into an adult frog?",
+      "back": "Metamorphosis"
+     }
+    ]
+   },
+   {
+    "id": "amphibian/living-groups",
+    "title": "Three living groups",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Living amphibians fall into three groups: frogs and toads, salamanders, and caecilians.",
+    "detail": "Frogs account for nearly nine in ten amphibian species.",
+    "source": "https://en.wikipedia.org/wiki/Amphibian",
+    "cards": [
+     {
+      "front": "Besides frogs, toads, and salamanders, what is the third living group of amphibians?",
+      "back": "Caecilians"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Archaea",
+  "facts": [
+   {
+    "id": "archaea/extreme-habitats",
+    "title": "Hot springs and salt lakes",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The first archaea scientists observed lived in extreme habitats such as hot springs and salt lakes.",
+    "detail": "Later detection methods found archaea in ordinary habitats, including soils and oceans.",
+    "source": "https://en.wikipedia.org/wiki/Archaea",
+    "cards": [
+     {
+      "front": "Archaea are known for living in what kind of places?",
+      "back": "Extreme ones, such as hot springs and salt lakes"
+     }
+    ]
+   },
+   {
+    "id": "archaea/methane",
+    "title": "Methane makers",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Some archaea in the digestive tracts of humans and ruminants make methane.",
+    "detail": "Archaea are also present in the human mouth and on skin.",
+    "source": "https://en.wikipedia.org/wiki/Archaea",
+    "cards": [
+     {
+      "front": "Which gas do archaea in the guts of cattle produce?",
+      "back": "Methane"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Arthropod",
+  "facts": [
+   {
+    "id": "arthropod/body-plan",
+    "title": "Jointed limbs and armor",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Arthropods are invertebrates with jointed appendages and an external skeleton.",
+    "detail": "Their outer covering contains chitin.",
+    "source": "https://en.wikipedia.org/wiki/Arthropod",
+    "cards": [
+     {
+      "front": "What animal group has both an exoskeleton and jointed appendages?",
+      "back": "Arthropods"
+     }
+    ]
+   },
+   {
+    "id": "arthropod/major-groups",
+    "title": "Familiar groups",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Living arthropods include insects, crustaceans, arachnids, and myriapods.",
+    "detail": "Millipedes and centipedes are examples of myriapods.",
+    "source": "https://en.wikipedia.org/wiki/Arthropod",
+    "cards": [
+     {
+      "front": "What arthropod group includes millipedes and centipedes?",
+      "back": "Myriapods"
+     }
+    ]
+   },
+   {
+    "id": "arthropod/species-diversity",
+    "title": "Most species",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Arthropods are the largest animal phylum, accounting for more than four in five known living animal species.",
+    "detail": "Insects are an arthropod group with more described species than any other animal class.",
+    "source": "https://en.wikipedia.org/wiki/Arthropod",
+    "cards": [
+     {
+      "front": "Which animal phylum has the most species?",
+      "back": "Arthropods"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Bacteria",
+  "facts": [
+   {
+    "id": "bacteria/chromosomes",
+    "title": "Circular chromosomes",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bacteria are typically single-celled organisms with circular chromosomes.",
+    "detail": "Their cells generally lack membrane-bound compartments such as a nucleus.",
+    "source": "https://en.wikipedia.org/wiki/Bacteria",
+    "cards": [
+     {
+      "front": "How many cells does a typical bacterium consist of?",
+      "back": "One"
+     }
+    ]
+   },
+   {
+    "id": "bacteria/gut-bacteria",
+    "title": "Gut bacteria",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Some bacteria in the human gut help make vitamins such as vitamin K.",
+    "detail": "Gut bacteria can also help keep potentially harmful bacteria from growing.",
+    "source": "https://en.wikipedia.org/wiki/Bacteria",
+    "cards": [
+     {
+      "front": "Name one way bacteria in the gut help people.",
+      "back": "They make vitamins such as vitamin K, or crowd out harmful bacteria"
+     }
+    ]
+   },
+   {
+    "id": "bacteria/bacterial-disease",
+    "title": "Bacterial infections",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Bacteria cause diseases such as cholera, tetanus, and bubonic plague.",
+    "detail": "Antibiotics are used to treat bacterial infections.",
+    "source": "https://en.wikipedia.org/wiki/Bacteria",
+    "cards": [
+     {
+      "front": "What kind of microorganism causes both cholera and tetanus?",
+      "back": "Bacteria"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Bird",
+  "facts": [
+   {
+    "id": "bird/feather-functions",
+    "title": "What feathers do",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Besides helping birds fly, feathers insulate the body and can help with camouflage and displays.",
+    "detail": "Goose and duck down is used to insulate clothing and bedding.",
+    "source": "https://en.wikipedia.org/wiki/Bird",
+    "cards": [
+     {
+      "front": "Besides flight, what do feathers do for birds?",
+      "back": "Keep them warm, and help with camouflage and display"
+     }
+    ]
+   },
+   {
+    "id": "bird/air-filled-bones",
+    "title": "Air-filled bones",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Birds have lightweight bones with air-filled cavities.",
+    "detail": "These cavities connect to the respiratory system.",
+    "source": "https://en.wikipedia.org/wiki/Bird",
+    "cards": [
+     {
+      "front": "What makes many bird bones light?",
+      "back": "They are hollow and filled with air"
+     }
+    ]
+   },
+   {
+    "id": "bird/size-extremes",
+    "title": "Smallest and largest",
+    "kind": "set",
+    "importance": 2,
+    "statement": "The bee hummingbird and the common ostrich represent the smallest and largest living birds, respectively.",
+    "detail": "A bee hummingbird is just over two inches long.",
+    "source": "https://en.wikipedia.org/wiki/Bird",
+    "cards": [
+     {
+      "front": "Which hummingbird is the smallest living bird?",
+      "back": "Bee hummingbird"
+     },
+     {
+      "front": "Which living bird is the largest by size?",
+      "back": "Common ostrich"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Botany",
+  "facts": [
+   {
+    "id": "botany/plant-science",
+    "title": "Plant science",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Botany is the branch of biology that studies plants.",
+    "detail": "It includes the study of plant structure, classification, and ecology.",
+    "source": "https://en.wikipedia.org/wiki/Botany",
+    "cards": [
+     {
+      "front": "What branch of biology studies plants?",
+      "back": "Botany"
+     }
+    ]
+   },
+   {
+    "id": "botany/species-plantarum",
+    "title": "Species Plantarum",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Carl Linnaeus set out a classification of plants in Species Plantarum, a standard reference for naming plants.",
+    "detail": "The scheme uses a two-part name whose first word identifies the genus.",
+    "source": "https://en.wikipedia.org/wiki/Botany",
+    "cards": [
+     {
+      "front": "What book by Carl Linnaeus became a reference point for the scientific naming of plants?",
+      "back": "Species Plantarum"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cat",
+  "facts": [
+   {
+    "id": "cat/cyprus-find",
+    "title": "An ancient grave",
+    "kind": "place",
+    "importance": 2,
+    "statement": "An ancient burial site on Cyprus preserves evidence that people had tamed a wildcat by roughly 7500 BCE.",
+    "detail": "Researchers think the islanders brought the animal from the Middle Eastern mainland.",
+    "source": "https://en.wikipedia.org/wiki/Cat",
+    "cards": [
+     {
+      "front": "On which Mediterranean island was a cat buried near a human about 9,500 years ago?",
+      "back": "Cyprus"
+     },
+     {
+      "front": "On which island was an early tamed wildcat found near a human grave?",
+      "back": "Cyprus",
+      "map": {
+       "latitude": 35,
+       "longitude": 33,
+       "radiusKm": 120
+      }
+     }
+    ]
+   },
+   {
+    "id": "cat/diet",
+    "title": "A meat-based diet",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Cats are obligate carnivores that require a predominantly meat-based diet.",
+    "detail": "Their retractable claws help them catch small prey such as mice and rats.",
+    "source": "https://en.wikipedia.org/wiki/Cat",
+    "cards": [
+     {
+      "front": "What does it mean that cats are obligate carnivores?",
+      "back": "They need to eat meat"
+     }
+    ]
+   },
+   {
+    "id": "cat/whiskers",
+    "title": "Whiskers as sensors",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Cats use their whiskers to sense the width of gaps and the location of nearby objects.",
+    "detail": "The most prominent whiskers fan out from around the nose.",
+    "source": "https://en.wikipedia.org/wiki/Cat",
+    "cards": [
+     {
+      "front": "What do cats use to sense the width of a nearby gap?",
+      "back": "Whiskers"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cattle",
+  "facts": [
+   {
+    "id": "cattle/wild-ancestor",
+    "title": "The wild ancestor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Taurine cattle were domesticated from wild aurochs in parts of western Asia.",
+    "detail": "Zebu cattle came from a separate domestication on the Indian subcontinent.",
+    "source": "https://en.wikipedia.org/wiki/Cattle",
+    "cards": [
+     {
+      "front": "What wild animal was the ancestor of taurine domestic cattle?",
+      "back": "Aurochs"
+     }
+    ]
+   },
+   {
+    "id": "cattle/stomach",
+    "title": "Four stomach compartments",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Cattle have one stomach divided into four compartments, the largest of which is the rumen.",
+    "detail": "The rumen houses much of the microbial community involved in digestion.",
+    "source": "https://en.wikipedia.org/wiki/Cattle",
+    "cards": [
+     {
+      "front": "How many compartments does a cow’s stomach have?",
+      "back": "Four"
+     },
+     {
+      "front": "What is the largest compartment in a cow’s stomach?",
+      "back": "The rumen"
+     }
+    ]
+   },
+   {
+    "id": "cattle/females",
+    "title": "Cow and heifer",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A mature female is a cow, and an immature female is a heifer.",
+    "detail": "A young animal of either sex can be called a calf.",
+    "source": "https://en.wikipedia.org/wiki/Cattle",
+    "cards": [
+     {
+      "front": "What is an immature female bovine called?",
+      "back": "A heifer"
+     }
+    ]
+   },
+   {
+    "id": "cattle/males",
+    "title": "Bull and steer",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A bull is a mature uncastrated male, and a steer is a castrated male.",
+    "detail": "Ox is another term that can apply to castrated male cattle.",
+    "source": "https://en.wikipedia.org/wiki/Cattle",
+    "cards": [
+     {
+      "front": "What distinguishes a steer from a bull?",
+      "back": "A steer has been castrated"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Chicken",
+  "facts": [
+   {
+    "id": "chicken/junglefowl",
+    "title": "Wild ancestor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Domestic chickens descend from red junglefowl originally native to Southeast Asia.",
+    "detail": "People first domesticated chickens roughly eight thousand years ago.",
+    "source": "https://en.wikipedia.org/wiki/Chicken",
+    "cards": [
+     {
+      "front": "What wild bird is the ancestor of the domestic chicken?",
+      "back": "Red junglefowl"
+     },
+     {
+      "front": "What region is the red junglefowl originally from?",
+      "back": "Southeast Asia"
+     }
+    ]
+   },
+   {
+    "id": "chicken/adult-names",
+    "title": "Hen and rooster",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An adult female chicken is a hen, and a fertile adult male is a rooster.",
+    "detail": "Some males court females by circling them with one wing lowered.",
+    "source": "https://en.wikipedia.org/wiki/Chicken",
+    "cards": [
+     {
+      "front": "What are the usual names for an adult female and a fertile adult male chicken, in that order?",
+      "back": "Hen and rooster"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Crustacean",
+  "facts": [
+   {
+    "id": "crustacean/animals",
+    "title": "Crabs to barnacles",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Crabs, lobsters, and shrimp are crustaceans, as are barnacles, which stay attached in one place as adults.",
+    "detail": "Most live in water, but woodlice are land-dwelling crustaceans.",
+    "source": "https://en.wikipedia.org/wiki/Crustacean",
+    "cards": [
+     {
+      "front": "What animal group includes barnacles as well as crabs and lobsters?",
+      "back": "Crustaceans"
+     }
+    ]
+   },
+   {
+    "id": "crustacean/krill",
+    "title": "Krill in food chains",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Krill are small crustaceans that play a major role in ocean food chains.",
+    "detail": "Blue whales feed almost exclusively on them.",
+    "source": "https://en.wikipedia.org/wiki/Blue_whale",
+    "cards": [
+     {
+      "front": "What tiny crustaceans do blue whales mainly eat?",
+      "back": "Krill"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Dinosaur",
+  "facts": [
+   {
+    "id": "dinosaur/mesozoic-periods",
+    "title": "Triassic to Cretaceous",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Dinosaurs appeared in the Triassic and dominated land vertebrate life through the Jurassic and Cretaceous.",
+    "detail": "Their dominance followed the mass extinction at the Triassic–Jurassic boundary.",
+    "source": "https://en.wikipedia.org/wiki/Dinosaur",
+    "cards": [
+     {
+      "front": "In which geologic period did dinosaurs first appear?",
+      "back": "Triassic"
+     },
+     {
+      "front": "Which two periods of dinosaur dominance followed the Triassic?",
+      "back": "Jurassic and Cretaceous"
+     }
+    ]
+   },
+   {
+    "id": "dinosaur/survivors",
+    "title": "The surviving branch",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Birds are the only dinosaur lineage known to have survived the mass extinction at the end of the Cretaceous.",
+    "detail": "The extinction about 66 million years ago wiped out most bird lineages as well.",
+    "source": "https://en.wikipedia.org/wiki/Dinosaur",
+    "cards": [
+     {
+      "front": "Which living animals belong to the only surviving dinosaur lineage?",
+      "back": "Birds"
+     }
+    ]
+   },
+   {
+    "id": "dinosaur/tyrannosaurus",
+    "title": "A giant predator",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Tyrannosaurus lived near the end of the Cretaceous, about 69 to 66 million years ago.",
+    "detail": "It was among the last non-avian dinosaurs before the mass extinction.",
+    "source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
+    "cards": [
+     {
+      "front": "In which period did Tyrannosaurus live?",
+      "back": "The Cretaceous"
+     }
+    ]
+   },
+   {
+    "id": "dinosaur/name",
+    "title": "Meaning of the name",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The word dinosaur means “terrible lizard.”",
+    "detail": "Richard Owen coined the name in 1842.",
+    "source": "https://en.wikipedia.org/wiki/Dinosaur",
+    "cards": [
+     {
+      "front": "What does the name “dinosaur” mean literally?",
+      "back": "Terrible lizard"
+     },
+     {
+      "front": "Who coined the name “dinosaur” in 1842?",
+      "back": "Richard Owen"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Dog",
+  "facts": [
+   {
+    "id": "dog/wolf-ancestry",
+    "title": "Wolf ancestry",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Hunter-gatherers domesticated dogs from wolves, and dogs share an ancestor with modern gray wolves.",
+    "detail": "The Bonn–Oberkassel dog was buried alongside humans before the development of agriculture.",
+    "source": "https://en.wikipedia.org/wiki/Dog",
+    "cards": [
+     {
+      "front": "What wild animals did domestic dogs descend from?",
+      "back": "Wolves"
+     },
+     {
+      "front": "What kind of human societies domesticated early dogs?",
+      "back": "Hunter-gatherers"
+     }
+    ]
+   },
+   {
+    "id": "dog/senses",
+    "title": "Smell and sight",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Dogs have a sharper sense of smell than humans but less sharp vision.",
+    "detail": "Their hearing is also more acute than ours.",
+    "source": "https://en.wikipedia.org/wiki/Dog",
+    "cards": [
+     {
+      "front": "Compared with humans, which two senses are sharper in dogs?",
+      "back": "Smell and hearing"
+     }
+    ]
+   },
+   {
+    "id": "dog/starch",
+    "title": "Starch-rich diets",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Domestic dogs can thrive on starch-rich diets that would be inadequate for other canids.",
+    "detail": "This ability developed over their long association with people.",
+    "source": "https://en.wikipedia.org/wiki/Dog",
+    "cards": [
+     {
+      "front": "What carbohydrate are domestic dogs better adapted to eat in large amounts than other canids?",
+      "back": "Starch"
+     }
+    ]
+   }
+  ]
+ }
+]
