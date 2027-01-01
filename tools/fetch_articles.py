@@ -7,7 +7,7 @@ About 37 GB is downloaded, but only one file per worker is on disk at a time. Sa
 Setup: python3 -m venv .build/venv && .build/venv/bin/pip install duckdb
 Usage: .build/venv/bin/python tools/fetch_articles.py [number of files]
 """
-import concurrent.futures, hashlib, json, pathlib, shutil, sqlite3, sys, time, urllib.request
+import concurrent.futures, hashlib, json, pathlib, shutil, sqlite3, sys, time, urllib.parse, urllib.request
 import duckdb
 from library import ROOT, article, topics
 
@@ -106,6 +106,7 @@ def fill(store, titles):
         if not body:
             print(f"no article: {title}", flush=True)
             continue
+        if title in PAGES: url = "https://en.wikipedia.org/wiki/" + urllib.parse.quote(PAGES[title].replace(" ", "_"), safe="(),")
         with store:
             store.execute("insert into articles values (?,?,'','','',?,?)", (title, url, body, time.strftime("%Y-%m-%d")))
     print(f"{store.execute('select count(*) from articles').fetchone()[0]}/{len(titles)} articles after filling gaps", flush=True)
