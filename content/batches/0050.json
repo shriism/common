@@ -1,0 +1,743 @@
+[
+ {
+  "topic": "Morocco",
+  "facts": [
+   {
+    "id": "morocco/location",
+    "title": "Atlantic and Mediterranean coasts",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Morocco lies in northwestern Africa, with the Atlantic Ocean to its west and the Mediterranean Sea to its north.",
+    "detail": "The Strait of Gibraltar separates Morocco from Spain and connects the two bodies of water.",
+    "source": "https://en.wikipedia.org/wiki/Morocco",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Morocco",
+      "map": {
+       "latitude": 31.63,
+       "longitude": -7.98,
+       "radiusKm": 360
+      }
+     },
+     {
+      "front": "Which ocean borders Morocco to the west?",
+      "back": "The Atlantic Ocean"
+     }
+    ]
+   },
+   {
+    "id": "morocco/capital",
+    "title": "Capital and largest city",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Rabat is Morocco's capital, and Casablanca is its largest city.",
+    "detail": "Both cities are on the Atlantic coast, with Casablanca farther south.",
+    "source": "https://en.wikipedia.org/wiki/Morocco",
+    "cards": [
+     {
+      "front": "What is the capital of Morocco?",
+      "back": "Rabat"
+     },
+     {
+      "front": "What is Morocco's largest city?",
+      "back": "Casablanca"
+     }
+    ]
+   },
+   {
+    "id": "morocco/darija",
+    "title": "Arabic and Tamazight",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Arabic and Standard Tamazight are Morocco's official languages, and Moroccan Arabic, known as Darija, is widely used in daily life.",
+    "detail": "Most Moroccans report Arabic as their first language.",
+    "source": "https://en.wikipedia.org/wiki/Morocco",
+    "cards": [
+     {
+      "front": "What is the everyday Moroccan variety of Arabic called?",
+      "back": "Darija"
+     },
+     {
+      "front": "Which language has official status in Morocco alongside Arabic?",
+      "back": "Standard Tamazight"
+     }
+    ]
+   },
+   {
+    "id": "morocco/independence",
+    "title": "End of the protectorates",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Morocco regained independence in 1956, ending the French and Spanish protectorates.",
+    "detail": "Sultan Muhammad V led Morocco to independence after returning from exile.",
+    "source": "https://en.wikipedia.org/wiki/Morocco",
+    "cards": [
+     {
+      "front": "In what year did Morocco regain independence?",
+      "back": "1956"
+     },
+     {
+      "front": "Which two countries had protectorates in Morocco before its independence in 1956?",
+      "back": "France and Spain"
+     }
+    ]
+   },
+   {
+    "id": "morocco/atlas-mountains",
+    "title": "Atlas Mountains",
+    "kind": "place",
+    "importance": 2,
+    "statement": "The Atlas Mountains run diagonally across Morocco from northeast to southwest.",
+    "detail": "The High Atlas, Middle Atlas, and Anti-Atlas are the three main ranges in Morocco's part of the mountain system.",
+    "source": "https://en.wikipedia.org/wiki/Morocco",
+    "cards": [
+     {
+      "front": "What mountain system runs diagonally across Morocco?",
+      "back": "The Atlas Mountains"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Myanmar",
+  "facts": [
+   {
+    "id": "myanmar/location",
+    "title": "Bay of Bengal and Andaman Sea",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Myanmar lies in northwestern Southeast Asia and has coasts on both the Bay of Bengal and the Andaman Sea.",
+    "detail": "It borders India and Bangladesh to the northwest and Thailand and Laos to the southeast.",
+    "source": "https://en.wikipedia.org/wiki/Myanmar",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Myanmar",
+      "map": {
+       "latitude": 21.18,
+       "longitude": 96.08,
+       "radiusKm": 530
+      }
+     },
+     {
+      "front": "Which sea borders southern Myanmar?",
+      "back": "The Andaman Sea"
+     }
+    ]
+   },
+   {
+    "id": "myanmar/capital",
+    "title": "Capital move",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Myanmar moved its capital from Yangon to Naypyidaw in 2005.",
+    "detail": "Yangon, formerly called Rangoon, remains the country's largest city.",
+    "source": "https://en.wikipedia.org/wiki/Myanmar",
+    "cards": [
+     {
+      "front": "What is the capital of Myanmar?",
+      "back": "Naypyidaw"
+     },
+     {
+      "front": "Which city did Naypyidaw replace as Myanmar's capital?",
+      "back": "Yangon (Rangoon)"
+     }
+    ]
+   },
+   {
+    "id": "myanmar/burmese",
+    "title": "Burmese",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Burmese, the first language of the Bamar people, is Myanmar's official language.",
+    "detail": "The Burmese script uses rounded letters and is also used to write some of Myanmar's minority languages.",
+    "source": "https://en.wikipedia.org/wiki/Myanmar",
+    "cards": [
+     {
+      "front": "What is the official language of Myanmar?",
+      "back": "Burmese"
+     },
+     {
+      "front": "Which ethnic group speaks Burmese as its first language?",
+      "back": "The Bamar"
+     }
+    ]
+   },
+   {
+    "id": "myanmar/burma-name",
+    "title": "English name change",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Myanmar's military government changed the country's official English name from Burma to Myanmar in 1989.",
+    "detail": "Burma is still used as an alternative name.",
+    "source": "https://en.wikipedia.org/wiki/Myanmar",
+    "cards": [
+     {
+      "front": "What was Myanmar's official English name before 1989?",
+      "back": "Burma"
+     }
+    ]
+   },
+   {
+    "id": "myanmar/military-coup",
+    "title": "Military coup",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Myanmar's armed forces seized power in a 2021 coup after the National League for Democracy won the 2020 election.",
+    "detail": "The takeover sparked widespread protests and was followed by civil war.",
+    "source": "https://en.wikipedia.org/wiki/Myanmar",
+    "cards": [
+     {
+      "front": "Who seized power in Myanmar in 2021?",
+      "back": "The military (Tatmadaw)"
+     },
+     {
+      "front": "In what year did Myanmar's military seize power after the 2020 election?",
+      "back": "2021"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Nigeria",
+  "facts": [
+   {
+    "id": "nigeria/location",
+    "title": "Border with Niger",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Nigeria is a West African country immediately south of Niger.",
+    "detail": "Benin lies on Nigeria's western border, and Cameroon lies to its east.",
+    "source": "https://en.wikipedia.org/wiki/Nigeria",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Nigeria",
+      "map": {
+       "latitude": 9.6,
+       "longitude": 8.1,
+       "radiusKm": 600
+      }
+     },
+     {
+      "front": "Which similarly named country borders Nigeria to the north?",
+      "back": "Niger"
+     }
+    ]
+   },
+   {
+    "id": "nigeria/capital",
+    "title": "Capital and largest city",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Abuja is Nigeria's capital, and Lagos is its largest city.",
+    "detail": "Abuja is in the Federal Capital Territory, separate from the country's 36 states.",
+    "source": "https://en.wikipedia.org/wiki/Nigeria",
+    "cards": [
+     {
+      "front": "What is the capital of Nigeria?",
+      "back": "Abuja"
+     },
+     {
+      "front": "What is Nigeria's largest city?",
+      "back": "Lagos"
+     }
+    ]
+   },
+   {
+    "id": "nigeria/english",
+    "title": "Official language",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "English is Nigeria's official language, a legacy of British colonial rule.",
+    "detail": "Hausa, Yoruba, and Igbo are among the many other languages spoken in Nigeria.",
+    "source": "https://en.wikipedia.org/wiki/Nigeria",
+    "cards": [
+     {
+      "front": "What is Nigeria's official language?",
+      "back": "English"
+     }
+    ]
+   },
+   {
+    "id": "nigeria/independence",
+    "title": "Independence",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Nigeria gained independence from Britain in 1960 as a federation.",
+    "detail": "Britain had brought its northern and southern Nigerian protectorates under a single administration in 1914.",
+    "source": "https://en.wikipedia.org/wiki/Nigeria",
+    "cards": [
+     {
+      "front": "In what year did Nigeria gain independence?",
+      "back": "1960"
+     },
+     {
+      "front": "From which country did Nigeria gain independence?",
+      "back": "Britain"
+     }
+    ]
+   },
+   {
+    "id": "nigeria/biafra",
+    "title": "Biafra and civil war",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Nigeria's civil war began in 1967 after its Eastern Region declared independence as the Republic of Biafra.",
+    "detail": "A blockade cut Biafra off from trade and relief supplies. The war ended in 1970.",
+    "source": "https://en.wikipedia.org/wiki/Nigeria",
+    "cards": [
+     {
+      "front": "What name did Nigeria's Eastern Region take when it declared independence in 1967?",
+      "back": "Biafra"
+     },
+     {
+      "front": "What happened in Nigeria after Biafra declared independence?",
+      "back": "Civil war broke out"
+     }
+    ]
+   },
+   {
+    "id": "nigeria/nollywood",
+    "title": "Nollywood",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Nigeria's film industry is known as Nollywood.",
+    "detail": "Affordable digital filming and editing helped the industry grow. Lagos, Kano, and Enugu are home to Nigerian film studios.",
+    "source": "https://en.wikipedia.org/wiki/Nigeria",
+    "cards": [
+     {
+      "front": "What is Nigeria's film industry known as?",
+      "back": "Nollywood"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pakistan",
+  "facts": [
+   {
+    "id": "pakistan/location",
+    "title": "Borders with Afghanistan and Iran",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Pakistan lies in South Asia, with Afghanistan to its west and Iran to its southwest.",
+    "detail": "The Arabian Sea lies off Pakistan's southern coast.",
+    "source": "https://en.wikipedia.org/wiki/Pakistan",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Pakistan",
+      "map": {
+       "latitude": 30.2,
+       "longitude": 69.3,
+       "radiusKm": 530
+      }
+     },
+     {
+      "front": "Which two countries border Pakistan on the west and southwest?",
+      "back": "Afghanistan and Iran"
+     }
+    ]
+   },
+   {
+    "id": "pakistan/capital",
+    "title": "Capital and largest city",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Islamabad is Pakistan's capital, and Karachi is its largest city.",
+    "detail": "Karachi is also the country's financial center.",
+    "source": "https://en.wikipedia.org/wiki/Pakistan",
+    "cards": [
+     {
+      "front": "What is the capital of Pakistan?",
+      "back": "Islamabad"
+     },
+     {
+      "front": "What is Pakistan's largest city?",
+      "back": "Karachi"
+     }
+    ]
+   },
+   {
+    "id": "pakistan/urdu",
+    "title": "Urdu and Punjabi",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Urdu is Pakistan's common language across communities, while Punjabi is the most widely spoken first language.",
+    "detail": "Urdu and English are both official languages.",
+    "source": "https://en.wikipedia.org/wiki/Pakistan",
+    "cards": [
+     {
+      "front": "What language commonly connects speakers of different languages in Pakistan?",
+      "back": "Urdu"
+     },
+     {
+      "front": "What is the most widely spoken first language in Pakistan?",
+      "back": "Punjabi"
+     }
+    ]
+   },
+   {
+    "id": "pakistan/indus-river",
+    "title": "Indus River",
+    "kind": "place",
+    "importance": 2,
+    "statement": "The Indus River crosses Pakistan and empties into the Arabian Sea.",
+    "detail": "The Indus and its tributaries sustain the plains of Punjab and Sindh.",
+    "source": "https://en.wikipedia.org/wiki/Pakistan",
+    "cards": [
+     {
+      "front": "Which major river crosses Pakistan and flows into the Arabian Sea?",
+      "back": "The Indus River"
+     },
+     {
+      "front": "Into which sea does the Indus River empty?",
+      "back": "The Arabian Sea"
+     }
+    ]
+   },
+   {
+    "id": "pakistan/benazir-bhutto",
+    "title": "First woman prime minister",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Benazir Bhutto became Pakistan's first woman prime minister in 1988.",
+    "detail": "She was the daughter of Zulfikar Ali Bhutto and was assassinated in 2007.",
+    "source": "https://en.wikipedia.org/wiki/Pakistan",
+    "cards": [
+     {
+      "front": "Who was Pakistan's first woman prime minister?",
+      "back": "Benazir Bhutto"
+     },
+     {
+      "front": "In what year did Benazir Bhutto first become prime minister?",
+      "back": "1988"
+     }
+    ]
+   },
+   {
+    "id": "pakistan/nuclear-tests",
+    "title": "Nuclear tests",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Pakistan conducted underground nuclear weapons tests in 1998 in response to tests by India.",
+    "detail": "Pakistan became the seventh country to possess nuclear weapons.",
+    "source": "https://en.wikipedia.org/wiki/Pakistan",
+    "cards": [
+     {
+      "front": "In what year did Pakistan conduct underground nuclear weapons tests in response to India?",
+      "back": "1998"
+     },
+     {
+      "front": "Which country tested nuclear weapons just before Pakistan did in 1998?",
+      "back": "India"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Philippines",
+  "facts": [
+   {
+    "id": "philippines/location",
+    "title": "Western Pacific islands",
+    "kind": "place",
+    "importance": 1,
+    "statement": "The Philippines is a Southeast Asian island country in the western Pacific Ocean.",
+    "detail": "Its roughly 7,600 islands are grouped into Luzon, the Visayas, and Mindanao.",
+    "source": "https://en.wikipedia.org/wiki/Philippines",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "The Philippines",
+      "map": {
+       "latitude": 12.5,
+       "longitude": 122.2,
+       "radiusKm": 650
+      }
+     },
+     {
+      "front": "In which ocean are the islands of the Philippines?",
+      "back": "The Pacific Ocean"
+     }
+    ]
+   },
+   {
+    "id": "philippines/capital",
+    "title": "Capital and largest city",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Manila is the capital of the Philippines, and Quezon City is its most populous city.",
+    "detail": "Both cities are part of Metro Manila.",
+    "source": "https://en.wikipedia.org/wiki/Philippines",
+    "cards": [
+     {
+      "front": "What is the capital of the Philippines?",
+      "back": "Manila"
+     },
+     {
+      "front": "What is the most populous city in the Philippines?",
+      "back": "Quezon City"
+     }
+    ]
+   },
+   {
+    "id": "philippines/filipino",
+    "title": "Filipino and Tagalog",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Filipino, a standardized form of Tagalog, is the national language of the Philippines and shares official status with English.",
+    "detail": "Switching between Tagalog and English in conversation is common.",
+    "source": "https://en.wikipedia.org/wiki/Philippines",
+    "cards": [
+     {
+      "front": "What is the national language of the Philippines?",
+      "back": "Filipino"
+     },
+     {
+      "front": "What language is the standard form called Filipino based on?",
+      "back": "Tagalog"
+     }
+    ]
+   },
+   {
+    "id": "philippines/independence",
+    "title": "Independence from the U.S.",
+    "kind": "date",
+    "importance": 2,
+    "statement": "The United States recognized the independence of the Philippines in 1946 under the Treaty of Manila.",
+    "detail": "Spain had ceded the Philippines to the United States following the Spanish–American War.",
+    "source": "https://en.wikipedia.org/wiki/Philippines",
+    "cards": [
+     {
+      "front": "In what year did the United States recognize Philippine independence?",
+      "back": "1946"
+     }
+    ]
+   },
+   {
+    "id": "philippines/people-power",
+    "title": "People Power Revolution",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The People Power Revolution forced Philippine president Ferdinand Marcos out of office in 1986.",
+    "detail": "Corazon Aquino became president after Marcos fled to Hawaii.",
+    "source": "https://en.wikipedia.org/wiki/Philippines",
+    "cards": [
+     {
+      "front": "What was the movement that drove Ferdinand Marcos from power in 1986?",
+      "back": "The People Power Revolution"
+     },
+     {
+      "front": "Which Philippine president was ousted by the People Power Revolution?",
+      "back": "Ferdinand Marcos"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Poland",
+  "facts": [
+   {
+    "id": "poland/location",
+    "title": "Baltic coast",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Poland lies in Central Europe, with the Baltic Sea to the north and Germany to the west.",
+    "detail": "The Sudetes and Carpathian mountains lie along its southern edge.",
+    "source": "https://en.wikipedia.org/wiki/Poland",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Poland",
+      "map": {
+       "latitude": 52.13,
+       "longitude": 19.38,
+       "radiusKm": 340
+      }
+     },
+     {
+      "front": "Which sea borders Poland to the north?",
+      "back": "The Baltic Sea"
+     }
+    ]
+   },
+   {
+    "id": "poland/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Warsaw is the capital and largest city of Poland.",
+    "detail": "Other major cities include Kraków, Wrocław, and Gdańsk.",
+    "source": "https://en.wikipedia.org/wiki/Poland",
+    "cards": [
+     {
+      "front": "What is the capital of Poland?",
+      "back": "Warsaw"
+     }
+    ]
+   },
+   {
+    "id": "poland/polish",
+    "title": "Polish",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Polish is Poland's official and most widely spoken language.",
+    "detail": "Kashubian is a recognized regional language spoken in northern Poland.",
+    "source": "https://en.wikipedia.org/wiki/Poland",
+    "cards": [
+     {
+      "front": "What is Poland's official and most widely spoken language?",
+      "back": "Polish"
+     }
+    ]
+   },
+   {
+    "id": "poland/commonwealth",
+    "title": "Union with Lithuania",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Union of Lublin brought Poland and Lithuania together in the Polish–Lithuanian Commonwealth in 1569.",
+    "detail": "The Commonwealth had an elected monarch and became one of Europe's major powers.",
+    "source": "https://en.wikipedia.org/wiki/Poland",
+    "cards": [
+     {
+      "front": "Which neighbor united with Poland to form a commonwealth in 1569?",
+      "back": "Lithuania"
+     },
+     {
+      "front": "What agreement founded the Polish–Lithuanian Commonwealth?",
+      "back": "The Union of Lublin"
+     }
+    ]
+   },
+   {
+    "id": "poland/military-alliances",
+    "title": "Warsaw Pact and NATO",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Poland belonged to the Warsaw Pact during the Cold War and joined NATO in 1999.",
+    "detail": "The country also joined the European Union in 2004.",
+    "source": "https://en.wikipedia.org/wiki/Poland",
+    "cards": [
+     {
+      "front": "Which Eastern Bloc military alliance did Poland belong to during the Cold War?",
+      "back": "The Warsaw Pact"
+     },
+     {
+      "front": "Which military alliance did Poland join in 1999?",
+      "back": "NATO"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Russia",
+  "facts": [
+   {
+    "id": "russia/location",
+    "title": "Across Europe and Asia",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Russia spans Eastern Europe and northern Asia and is the world's largest country by area.",
+    "detail": "It stretches across eleven time zones.",
+    "source": "https://en.wikipedia.org/wiki/Russia",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Russia",
+      "map": {
+       "latitude": 60,
+       "longitude": 94,
+       "radiusKm": 4200
+      }
+     },
+     {
+      "front": "Which two continents does Russia span?",
+      "back": "Europe and Asia"
+     },
+     {
+      "front": "What is the world's largest country by area?",
+      "back": "Russia"
+     }
+    ]
+   },
+   {
+    "id": "russia/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Moscow is Russia's capital and its largest city.",
+    "detail": "Saint Petersburg, the former imperial capital, is the country's second-largest city.",
+    "source": "https://en.wikipedia.org/wiki/Russia",
+    "cards": [
+     {
+      "front": "What is the capital of Russia?",
+      "back": "Moscow"
+     }
+    ]
+   },
+   {
+    "id": "russia/russian",
+    "title": "Russian and regional languages",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Russian is the official and most widely spoken language in Russia, and the country's republics can give other languages official status as well.",
+    "detail": "Tatar and Ukrainian are among the other languages spoken in Russia.",
+    "source": "https://en.wikipedia.org/wiki/Russia",
+    "cards": [
+     {
+      "front": "What is Russia's nationwide official language?",
+      "back": "Russian"
+     }
+    ]
+   },
+   {
+    "id": "russia/revolution",
+    "title": "Revolution of 1917",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In the Russian Revolution of 1917, Tsar Nicholas II abdicated and the Bolsheviks later overthrew the Provisional Government.",
+    "detail": "Vladimir Lenin led the Bolsheviks in the October Revolution.",
+    "source": "https://en.wikipedia.org/wiki/Russia",
+    "cards": [
+     {
+      "front": "Which tsar abdicated during the Russian Revolution of 1917?",
+      "back": "Nicholas II"
+     },
+     {
+      "front": "Which group overthrew Russia's Provisional Government in 1917?",
+      "back": "The Bolsheviks"
+     }
+    ]
+   },
+   {
+    "id": "russia/soviet-union",
+    "title": "Founding of the Soviet Union",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Russia helped found the Soviet Union in 1922 and was its largest republic.",
+    "detail": "The Belarusian, Transcaucasian, and Ukrainian republics were the other founding members.",
+    "source": "https://en.wikipedia.org/wiki/Russia",
+    "cards": [
+     {
+      "front": "In what year did Russia and three other republics form the Soviet Union?",
+      "back": "1922"
+     },
+     {
+      "front": "What was the largest republic in the Soviet Union?",
+      "back": "Russia"
+     }
+    ]
+   }
+  ]
+ }
+]
