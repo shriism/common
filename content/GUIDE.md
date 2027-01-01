@@ -2,11 +2,11 @@
 
 ## Each session
 
-Codex works on the **Main** account (`codex`, limits: `tools/codex_limits.py ~/.codex`) up to **80%** of either limit, as of 2027-01-01. GPT-6.2 Sol at **medium** effort drafts and runs the blind test, the same writer as the first batches. In a trial, GPT-6.1 Terra missed essentials and padded its cards, and Sol at low effort wrote thinner topics. Claude edits every batch and publishes it. Use the plan's included usage only, **never credits**.
+Codex works on the **Secondary** account first (`codex_secondary`, limits: `tools/codex_limits.py`) up to **90%** of either limit, then on **Main** (`codex`, limits: `tools/codex_limits.py ~/.codex`) up to **80%**, as of 2027-01-01. GPT-6.2 Sol at **medium** effort drafts and runs the blind test, the same writer as the first batches. In a trial, GPT-6.1 Terra missed essentials and padded its cards, and Sol at low effort wrote thinner topics. Claude edits every batch and publishes it. Use the plan's included usage only, **never credits**.
 
 Once per computer, save every topic's article: `tools/fetch_articles.py` (20-60 minutes, 1.2 GB kept). Articles date from May 2026, so check anything that may have changed since.
 
-1. `tools/codex_limits.py ~/.codex` shows the plan usage left. Stop at 80% of either limit, counting groups still running.
+1. `tools/codex_limits.py` shows the plan usage left. Stop at the percentage above, counting groups still running.
 2. `tools/prepare.py 3 20` shows progress and prepares 3 groups of 20 related topics, lowest level first.
 3. **Essentials.** Skim the briefs and write `.build/groups/NNNN/essentials.txt`: one line per topic with the few things an educated adult should know about it. This is where drafts are weakest.
 4. **Draft.** Delegate each group: follow `content/DRAFTING.md` for group NNNN.

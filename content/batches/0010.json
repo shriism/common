@@ -424,8 +424,8 @@
       "back": "Singapore, Monaco or Vatican City"
      },
      {
-      "front": "Is Hong Kong an independent city-state?",
-      "back": "No, it's part of China"
+      "front": "Hong Kong looks like a city-state. Which country is it actually part of?",
+      "back": "China"
      }
     ]
    },

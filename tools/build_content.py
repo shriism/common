@@ -15,6 +15,7 @@ def card_problems(card):
     front, back, out = card["front"], card["back"], []
     if not 8 <= len(front) <= 160: out.append(f"front is {len(front)} characters (8-160)")
     if not 1 <= len(back) <= 200: out.append(f"back is {len(back)} characters (1-200)")
+    if re.match(r"(yes|no)([,.]|$)", back, re.I): out.append("a yes-or-no card")
     if NEEDS_OPTIONS.search(front): out.append(f"front only works with options: {front}")
     if place := card.get("map"):
         if set(place) != {"latitude", "longitude", "radiusKm"}:

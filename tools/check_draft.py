@@ -48,7 +48,7 @@ for e in entries:
         for c in f["cards"] if deepens and not fresh(f) else []:
             if "new" in c and not words(c["back"]) <= words(f["statement"] + " " + f["detail"]): note(c["front"], "answer isn't worded in the fact")
         for c in f["cards"]:
-            if re.match(r"(yes|no)\b", c["back"], re.I): errors.append(f"{f['id']}: a yes-or-no card: {c['front']}")
+            if re.match(r"(yes|no)([,.]|$)", c["back"], re.I): errors.append(f"{f['id']}: a yes-or-no card: {c['front']}")
         if not fresh(f): continue
         quotes = f.get("quotes") or []
         if not quotes: errors.append(f"{f['id']}: needs quotes")

@@ -385,8 +385,8 @@
       "back": "Proton"
      },
      {
-      "front": "Is a proton’s electric charge positive, negative or zero?",
-      "back": "Positive"
+      "front": "Atoms are full of charged particles. Why are they usually neutral overall?",
+      "back": "They have equal numbers of protons and electrons"
      }
     ]
    },
@@ -404,8 +404,8 @@
       "back": "Three quarks (two up and one down)"
      },
      {
-      "front": "Is a proton an elementary particle?",
-      "back": "No, it is made of quarks"
+      "front": "Two up quarks and one down quark make up which particle?",
+      "back": "The proton"
      }
     ]
    },
@@ -477,8 +477,8 @@
       "back": "Its momentum"
      },
      {
-      "front": "Can physicists predict exactly where an electron will be found?",
-      "back": "No, only the probability of finding it in each place"
+      "front": "What can a wave function tell you about an electron’s position?",
+      "back": "The probability of finding it in each place"
      }
     ]
    },
@@ -638,7 +638,7 @@
       "back": "Its particles are arranged in a repeating pattern"
      },
      {
-      "front": "Is a diamond a crystal or an amorphous solid?",
+      "front": "What kind of solid, with a repeating pattern of atoms, is a diamond?",
       "back": "A crystal"
      }
     ]
@@ -653,8 +653,8 @@
     "source": "https://en.wikipedia.org/wiki/Solid",
     "cards": [
      {
-      "front": "Is a typical piece of metal one single crystal?",
-      "back": "No, it is made of many small crystals"
+      "front": "A typical piece of metal looks like one solid block. What is it actually made of?",
+      "back": "Many small crystals"
      }
     ]
    },
@@ -707,8 +707,8 @@
       "back": "About 767"
      },
      {
-      "front": "Does sound travel faster through air or water?",
-      "back": "Water, more than four times as fast"
+      "front": "About how many times faster does sound travel in water than in air?",
+      "back": "More than four times"
      }
     ]
    },
@@ -887,7 +887,7 @@
     "source": "https://en.wikipedia.org/wiki/Speed_of_light",
     "cards": [
      {
-      "front": "Does a light-year measure time or distance?",
+      "front": "What does a light-year measure?",
       "back": "Distance: how far light travels in a year"
      }
     ]
@@ -917,8 +917,8 @@
     "source": "https://en.wikipedia.org/wiki/Speed_of_light",
     "cards": [
      {
-      "front": "Does light travel faster through glass or through empty space?",
-      "back": "Empty space. Glass slows it by about a third"
+      "front": "By about how much does glass slow down light?",
+      "back": "About a third"
      }
     ]
    }
@@ -1136,8 +1136,8 @@
       "back": "New quarks form and pair up with them"
      },
      {
-      "front": "Can a single quark be pulled out and seen on its own?",
-      "back": "No, quarks stay bound together (color confinement)"
+      "front": "Why has no one ever seen a single quark on its own?",
+      "back": "Quarks stay bound together (color confinement)"
      }
     ]
    }
@@ -1351,8 +1351,8 @@
     "source": "https://en.wikipedia.org/wiki/Theory_of_relativity",
     "cards": [
      {
-      "front": "From the ground, does a clock in weaker gravity, high in orbit, tick faster or slower because of it?",
-      "back": "Faster"
+      "front": "Why do GPS satellite clocks tick at a different rate from clocks on the ground?",
+      "back": "Their speed and the weaker gravity in orbit"
      },
      {
       "front": "Which everyday navigation system has to correct for relativity?",
@@ -1370,8 +1370,8 @@
     "source": "https://en.wikipedia.org/wiki/Theory_of_relativity",
     "cards": [
      {
-      "front": "In relativity, can two events be simultaneous for one person but not for another?",
-      "back": "Yes, if they are moving relative to each other"
+      "front": "Two events look simultaneous to you. According to relativity, who might disagree?",
+      "back": "Someone moving relative to you"
      }
     ]
    }
@@ -1413,8 +1413,8 @@
       "back": "Entropy"
      },
      {
-      "front": "Left alone, does heat flow from hot to cold or cold to hot?",
-      "back": "Hot to cold"
+      "front": "Left alone, which way does heat flow?",
+      "back": "From hot to cold"
      }
     ]
    },
@@ -1428,8 +1428,8 @@
     "source": "https://en.wikipedia.org/wiki/Thermodynamics",
     "cards": [
      {
-      "front": "Can anything be cooled all the way to absolute zero?",
-      "back": "No, it can only be approached"
+      "front": "What temperature can be approached but never reached?",
+      "back": "Absolute zero"
      }
     ]
    },
@@ -1467,8 +1467,8 @@
     "source": "https://en.wikipedia.org/wiki/Vacuum",
     "cards": [
      {
-      "front": "Is the space between the stars a perfect vacuum?",
-      "back": "No, it holds traces of gas"
+      "front": "Why is the space between the stars not a perfect vacuum?",
+      "back": "It holds traces of gas"
      },
      {
       "front": "What is a space with no matter in it called?",
@@ -1486,8 +1486,8 @@
     "source": "https://en.wikipedia.org/wiki/Vacuum",
     "cards": [
      {
-      "front": "Does Earth’s atmosphere end at a sharp boundary?",
-      "back": "No, it thins out gradually into space"
+      "front": "How does Earth’s atmosphere end?",
+      "back": "It thins out gradually into space"
      }
     ]
    },
