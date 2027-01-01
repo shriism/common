@@ -4,8 +4,8 @@ You write one group of flashcards for Common, an app people play for fun every d
 
 1. Read `content/GUIDE.md` from "Choosing facts" on, and the first 150 lines of `content/batches/0001.json`. They set the rules, the format and the standard.
 2. Read all of `.build/groups/NNNN/brief.txt`, in parts. For each topic it has the key parts of its Wikipedia article, how many facts to write, and nearby facts that are already covered.
-3. For each topic, first ask yourself what an educated U.S. adult would most expect to know about it. Cover those essentials first, unless they're listed as already covered. If the brief lacks one, find it in the full article: `tools/read_article.py "<Topic>" "<regex>"` shows passages, and `--section "<Name>"` shows a section. Only then add the surprising or lively facts.
-4. Write `.build/drafts/NNNN.json`: a JSON list of `{"topic", "facts"}`, covering every topic in the brief. `topic` is the exact title after `#####`. `source` is the URL on its Source line.
+3. For each topic, first ask yourself what an educated U.S. adult would most expect to know about it. If `.build/groups/NNNN/essentials.txt` exists, the editor has listed essentials for each topic: cover every one that the article supports. Cover essentials first, and skip only what is listed as already covered. If the brief lacks one, find it in the full article: `tools/read_article.py "<Topic>" "<regex>"` shows passages, and `--section "<Name>"` shows a section. Only then add the surprising or lively facts.
+4. Write `.build/drafts/NNNN.json`: a JSON list of `{"topic", "facts"}`, covering **every** topic in the brief. Add topics as you go, and don't stop early: a draft with missing topics is useless. `topic` is the exact title after `#####`. `source` is the URL on its Source line.
 5. Give every fact `quotes`: 1-3 exact sentences or fact box lines, copied from that topic's article, which together support the whole statement, the detail and the answers. They are for checking only and aren't published.
 6. Run `tools/check_draft.py NNNN`. Fix every ERROR, and look again at each warning.
 7. Reread every statement, detail, front and back against its quotes, and fix problems.
@@ -17,7 +17,7 @@ The topics in a group are related. Use that: contrast neighbours, and don't writ
 - **Only the source.** Every claim, including details, must be supported by the article, never by memory alone.
 - **Worth knowing.** Pick what helps someone understand news, history, science, places and conversation. Prefer concrete knowledge (what, where, who, which, how it works, how two things differ) to dictionary definitions, word origins, academic classifications and lists of subfields.
 - **Real flashcards.** The learner sees the front alone, without the topic's name, recalls the answer, flips, and rates their own recall. It must lead to one specific, short answer.
-- **Different angles.** Two cards for a fact must ask different things. "Who wrote X?" and "What did this author of X write?" are one question. If there is no good second question, write one card.
+- **Different angles.** Two cards for a fact must ask different things. "Who wrote X?" and "What did this author of X write?" are one question. About half of your facts should have a second card, and if there is no good second question, write one.
 - **Nothing given away.** The front must not contain the answer or make it obvious.
 - **Plain and lively.** Short fronts, everyday American English, and a detail line that is interesting enough to remember.
 - **No truisms.** If a sensible adult could answer without knowing anything about the topic, drop it.

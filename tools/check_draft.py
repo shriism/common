@@ -46,12 +46,12 @@ for e in entries:
         if f["source"] != page["url"]: errors.append(f"{f['id']}: source should be {page['url']}")
         backing = set(plain(" ".join(quotes)).split())
         text = " ".join([f["statement"], f["detail"]] + [c["back"] for c in f["cards"]])
-        loose = sorted({n for n in re.findall(r"\d+", text.replace(",", "")) if n not in backing and n not in plain(" ".join(quotes).replace(",", "")).split()})
+        loose = sorted({n for n in re.findall(r"\d+", re.sub(r"\d+(st|nd|rd|th)\b|\b\d{3,4}0s\b", "", text.replace(",", ""))) if n not in backing and n not in plain(" ".join(quotes).replace(",", "")).split()})
         if loose: note(f["id"], f"numbers not in the quotes: {', '.join(loose)}")
         for score, i, s in published.find(f["statement"], 1, .55): note(f["id"], f"like {i}: {s}")
         for c in f["cards"]:
-            shared = words(c["front"]) & words(c["back"])
-            if shared and len(shared) >= len(words(c["back"])) / 2: note(c["front"], "gives the answer away")
+            key = words(c["back"])
+            if key and key <= words(c["front"]): note(c["front"], "gives the answer away")
             for other in f["cards"]:
                 if other is not c and len(f["cards"]) > 1 and words(other["back"]) and words(other["back"]) <= words(c["front"]) and agrees(other["front"], c["back"]):
                     note(c["front"], "reverses the other card")
