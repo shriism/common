@@ -1,0 +1,1278 @@
+[
+ {
+  "topic": "Lake",
+  "facts": [
+   {
+    "id": "lake/caspian",
+    "title": "Largest by area",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Caspian Sea is the world's largest lake by surface area.",
+    "detail": "It covers about 143,000 square miles.",
+    "source": "https://en.wikipedia.org/wiki/Lake",
+    "cards": [
+     {
+      "front": "What is the world's largest lake by surface area?",
+      "back": "Caspian Sea"
+     }
+    ]
+   },
+   {
+    "id": "lake/superior",
+    "title": "North American surface area",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Lake Superior has the most surface area of any North American lake when Michigan and Huron are counted separately.",
+    "detail": "If Michigan and Huron are counted together, they cover more area because they form a single body of water.",
+    "source": "https://en.wikipedia.org/wiki/Lake",
+    "cards": [
+     {
+      "front": "Which of the five Great Lakes has the largest surface area when each is counted separately?",
+      "back": "Lake Superior"
+     },
+     {
+      "front": "Which two Great Lakes form a single lake hydrologically?",
+      "back": "Michigan and Huron"
+     }
+    ]
+   },
+   {
+    "id": "lake/baikal",
+    "title": "Deepest lake",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Siberia's Lake Baikal is the world's deepest lake and holds more water than any other freshwater lake.",
+    "detail": "The Caspian Sea holds more water, but Baikal leads among freshwater lakes.",
+    "source": "https://en.wikipedia.org/wiki/Lake",
+    "cards": [
+     {
+      "front": "Which Siberian lake holds more water than any other freshwater lake?",
+      "back": "Lake Baikal"
+     },
+     {
+      "front": "What distinction does Lake Baikal hold among all lakes, including saltwater lakes?",
+      "back": "It is the deepest"
+     }
+    ]
+   },
+   {
+    "id": "lake/oxbow",
+    "title": "Cutoff bends",
+    "kind": "process",
+    "importance": 1,
+    "statement": "An oxbow lake forms when a river cuts across the narrow neck of a bend and sediment seals off the old channel.",
+    "detail": "The abandoned bend gives the lake its crescent shape.",
+    "source": "https://en.wikipedia.org/wiki/Lake",
+    "cards": [
+     {
+      "front": "What kind of lake can form when a river cuts off one of its bends?",
+      "back": "An oxbow lake"
+     },
+     {
+      "front": "What seals off the ends of a river bend after the river takes a shortcut across its neck?",
+      "back": "Sediment"
+     }
+    ]
+   },
+   {
+    "id": "lake/great-lakes-origin",
+    "title": "How the Great Lakes formed",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Retreating ice sheets left behind the basins of the Great Lakes, which filled with meltwater.",
+    "detail": "The lakes began to form about 14,000 years ago, near the end of the last glacial period.",
+    "source": "https://en.wikipedia.org/wiki/Great_Lakes",
+    "cards": [
+     {
+      "front": "What carved the basins of the Great Lakes?",
+      "back": "Ice sheets"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "River",
+  "facts": [
+   {
+    "id": "river/ends",
+    "title": "Source and mouth",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A river begins at its source and ends at its mouth or outlet.",
+    "detail": "The source can be made up of several small streams called headwaters.",
+    "source": "https://en.wikipedia.org/wiki/River",
+    "cards": [
+     {
+      "front": "What is the downstream outlet of a river called?",
+      "back": "The mouth"
+     }
+    ]
+   },
+   {
+    "id": "river/tributary",
+    "title": "Feeder streams",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A tributary is a river or stream that flows into another river at a confluence.",
+    "detail": "As streams merge downstream, they form larger rivers.",
+    "source": "https://en.wikipedia.org/wiki/River",
+    "cards": [
+     {
+      "front": "What is a river that feeds into another river called?",
+      "back": "A tributary"
+     },
+     {
+      "front": "What is the point where two rivers meet called?",
+      "back": "A confluence"
+     }
+    ]
+   },
+   {
+    "id": "river/delta",
+    "title": "Sediment at the outlet",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A delta can grow at a river's mouth as a slowing current drops sediment.",
+    "detail": "From above, the new land can look like a fan spreading out from the coastline.",
+    "source": "https://en.wikipedia.org/wiki/River",
+    "cards": [
+     {
+      "front": "What happens to a river's current where sediment builds a delta?",
+      "back": "It slows down"
+     }
+    ]
+   },
+   {
+    "id": "river/watershed",
+    "title": "Drainage basin",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A river's watershed is the land that drains into that river.",
+    "detail": "A ridge often separates neighboring watersheds.",
+    "source": "https://en.wikipedia.org/wiki/River",
+    "cards": [
+     {
+      "front": "What is the area of land that drains into a river called?",
+      "back": "Its watershed"
+     },
+     {
+      "front": "What landform typically divides neighboring river drainage basins?",
+      "back": "A ridge"
+     }
+    ]
+   },
+   {
+    "id": "river/nile",
+    "title": "Nile and Amazon",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Nile helped sustain ancient Egypt, while the Amazon is wide enough in places to separate groups of species on opposite sides.",
+    "detail": "Egypt was one of several early river civilizations, alongside societies on the Indus and the Tigris–Euphrates.",
+    "source": "https://en.wikipedia.org/wiki/River",
+    "cards": [
+     {
+      "front": "Which river sustained ancient Egypt?",
+      "back": "The Nile"
+     },
+     {
+      "front": "Which South American river is so wide in parts that different sets of species live on opposite sides?",
+      "back": "The Amazon"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sea",
+  "facts": [
+   {
+    "id": "sea/salinity",
+    "title": "Dissolved salts",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sodium chloride is the most abundant dissolved solid in seawater.",
+    "detail": "Seawater also contains salts of magnesium, calcium and potassium.",
+    "source": "https://en.wikipedia.org/wiki/Sea",
+    "cards": [
+     {
+      "front": "Which compound accounts for most of the dissolved solids in seawater?",
+      "back": "Sodium chloride"
+     }
+    ]
+   },
+   {
+    "id": "sea/seas-oceans",
+    "title": "Seas and oceans",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A named sea is usually smaller than an ocean and often partly or fully enclosed by land.",
+    "detail": "The Sargasso Sea is an exception, bounded by an Atlantic current system and with no coastline.",
+    "source": "https://en.wikipedia.org/wiki/Sea",
+    "cards": [
+     {
+      "front": "How do most named seas differ from oceans in size and enclosure?",
+      "back": "They are smaller and often enclosed by land"
+     }
+    ]
+   },
+   {
+    "id": "sea/tides",
+    "title": "Daily tidal cycle",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Sea levels generally rise and fall twice a day because of Earth's rotation and the gravity of the Moon and Sun.",
+    "detail": "In some bays and estuaries, the difference between high and low water can be especially large.",
+    "source": "https://en.wikipedia.org/wiki/Sea",
+    "cards": [
+     {
+      "front": "How many high tides do most coasts get each day?",
+      "back": "Two"
+     },
+     {
+      "front": "Which star helps drive ocean tides alongside the Moon?",
+      "back": "The Sun"
+     }
+    ]
+   },
+   {
+    "id": "sea/water-share",
+    "title": "Share of Earth's water",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "The sea contains about 97 percent of Earth's known water.",
+    "detail": "Much of the remainder is frozen in glaciers, ice caps and other ice.",
+    "source": "https://en.wikipedia.org/wiki/Sea",
+    "cards": [
+     {
+      "front": "Roughly what percentage of Earth's water is in the sea?",
+      "back": "97 percent"
+     }
+    ]
+   },
+   {
+    "id": "sea/evaporation",
+    "title": "Evaporation and salinity",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Evaporation makes seawater saltier by concentrating the salts already dissolved in it.",
+    "detail": "The Red Sea is especially salty because evaporation there is high.",
+    "source": "https://en.wikipedia.org/wiki/Sea",
+    "cards": [
+     {
+      "front": "What process concentrates dissolved salts in the Red Sea?",
+      "back": "Evaporation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Atom",
+  "facts": [
+   {
+    "id": "atom/particles",
+    "title": "Inside an atom",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Protons and usually neutrons sit in an atom's nucleus, while electrons surround it.",
+    "detail": "The attraction between positively charged protons and negatively charged electrons binds electrons to the atom.",
+    "source": "https://en.wikipedia.org/wiki/Atom",
+    "cards": [
+     {
+      "front": "Which particles make up an atomic nucleus?",
+      "back": "Protons and usually neutrons"
+     },
+     {
+      "front": "What surrounds an atomic nucleus?",
+      "back": "A cloud of electrons"
+     }
+    ]
+   },
+   {
+    "id": "atom/ions",
+    "title": "Charged atoms",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "An atom with unequal numbers of protons and electrons has a net charge and is called an ion.",
+    "detail": "Equal numbers of protons and electrons make an atom electrically neutral.",
+    "source": "https://en.wikipedia.org/wiki/Atom",
+    "cards": [
+     {
+      "front": "What is an atom with a net electric charge called?",
+      "back": "An ion"
+     },
+     {
+      "front": "What charge does an atom have if it has more electrons than protons?",
+      "back": "Negative"
+     }
+    ]
+   },
+   {
+    "id": "atom/nucleus",
+    "title": "Rutherford's model",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ernest Rutherford proposed that an atom's positive charge occupies a tiny central nucleus, with the electrons spread out around it.",
+    "detail": "His team studied how beams of alpha particles scattered after striking thin metal foils.",
+    "source": "https://en.wikipedia.org/wiki/Atom",
+    "cards": [
+     {
+      "front": "Who proposed the tiny, positively charged nucleus after experiments with metal foil?",
+      "back": "Ernest Rutherford"
+     },
+     {
+      "front": "Where did Rutherford's atomic model put the atom's positive charge?",
+      "back": "In a tiny central nucleus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Classical mechanics",
+  "facts": [
+   {
+    "id": "classical-mechanics/newton",
+    "title": "Newtonian foundations",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The earliest formulation of classical mechanics is named for Isaac Newton.",
+    "detail": "Other mathematicians, including Leibniz and Euler, also developed methods for describing how bodies move under forces.",
+    "source": "https://en.wikipedia.org/wiki/Classical_mechanics",
+    "cards": [
+     {
+      "front": "Whose foundational work gave the earliest formulation of classical mechanics its name?",
+      "back": "Isaac Newton"
+     }
+    ]
+   },
+   {
+    "id": "classical-mechanics/statics",
+    "title": "Forces in balance",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Statics studies forces and torques on systems in equilibrium.",
+    "detail": "Dynamics also looks at forces, but uses them to explain how objects move.",
+    "source": "https://en.wikipedia.org/wiki/Classical_mechanics",
+    "cards": [
+     {
+      "front": "Which branch of mechanics analyzes forces and torques in a system that is in equilibrium?",
+      "back": "Statics"
+     }
+    ]
+   },
+   {
+    "id": "classical-mechanics/chaos",
+    "title": "Limits of prediction",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Chaos makes long-term predictions unreliable even when a system follows classical laws of motion.",
+    "detail": "Under those laws, a known present state can in principle be used to work out past as well as future motion.",
+    "source": "https://en.wikipedia.org/wiki/Classical_mechanics",
+    "cards": [
+     {
+      "front": "What phenomenon makes long-term predictions unreliable even in systems governed by classical mechanics?",
+      "back": "Chaos"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Color",
+  "facts": [
+   {
+    "id": "color/cones",
+    "title": "Color receptors",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Most people see color using three types of cone cells that respond differently to wavelengths of light.",
+    "detail": "Bees can detect ultraviolet light, giving them a different range of color sensitivity.",
+    "source": "https://en.wikipedia.org/wiki/Color",
+    "cards": [
+     {
+      "front": "What retinal cells make human color vision possible?",
+      "back": "Cone cells"
+     },
+     {
+      "front": "How many types of cone cells do most people use for color vision?",
+      "back": "Three"
+     }
+    ]
+   },
+   {
+    "id": "color/mixing",
+    "title": "Screens and pigments",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Screens mix red, green and blue light additively, while pigments make colors by absorbing selected wavelengths.",
+    "detail": "Projectors use the same three additive primaries as televisions and computer screens.",
+    "source": "https://en.wikipedia.org/wiki/Color",
+    "cards": [
+     {
+      "front": "What three colors of light do typical screens mix to make other colors?",
+      "back": "Red, green and blue"
+     },
+     {
+      "front": "How do pigments change the spectrum of light coming from a surface?",
+      "back": "They absorb selected wavelengths"
+     }
+    ]
+   },
+   {
+    "id": "color/appearance",
+    "title": "Structural color",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The color of an object depends largely on which wavelengths of light it reflects to the eye.",
+    "detail": "The blue of a blue jay's feathers is an example of structural color.",
+    "source": "https://en.wikipedia.org/wiki/Color",
+    "cards": [
+     {
+      "front": "Why does a ripe tomato look red in white light?",
+      "back": "It reflects mostly red light"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Day",
+  "facts": [
+   {
+    "id": "day/rotation",
+    "title": "Earth's daily turn",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Earth's rotation relative to the Sun produces the daily cycle of daylight and darkness.",
+    "detail": "That cycle helps set the internal daily rhythms of many organisms.",
+    "source": "https://en.wikipedia.org/wiki/Day",
+    "cards": [
+     {
+      "front": "What motion of Earth produces the daily cycle of daylight and darkness?",
+      "back": "Rotation on its axis"
+     }
+    ]
+   },
+   {
+    "id": "day/sidereal",
+    "title": "Solar and sidereal days",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A solar day is measured against the Sun, while a sidereal day is measured against the distant stars.",
+    "detail": "A sidereal day is about four minutes shorter than a solar day.",
+    "source": "https://en.wikipedia.org/wiki/Day",
+    "cards": [
+     {
+      "front": "About how much shorter is a sidereal day than a solar day?",
+      "back": "Four minutes"
+     }
+    ]
+   },
+   {
+    "id": "day/lengthening",
+    "title": "A slowly lengthening day",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The Moon's gravity gradually slows Earth's rotation and lengthens the day.",
+    "detail": "The increase is only about two milliseconds per century.",
+    "source": "https://en.wikipedia.org/wiki/Day",
+    "cards": [
+     {
+      "front": "What is the main cause of the gradual lengthening of Earth's day?",
+      "back": "The Moon's gravitational pull"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Electromagnetic radiation",
+  "facts": [
+   {
+    "id": "electromagnetic-radiation/spectrum",
+    "title": "Spectrum order",
+    "kind": "set",
+    "importance": 1,
+    "statement": "From lowest to highest frequency, the electromagnetic spectrum runs from radio through microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.",
+    "detail": "Longer wavelengths go with lower frequencies.",
+    "source": "https://en.wikipedia.org/wiki/Electromagnetic_radiation",
+    "cards": [
+     {
+      "front": "What band lies between microwaves and visible light in the electromagnetic spectrum?",
+      "back": "Infrared"
+     },
+     {
+      "front": "Which named band has the highest frequency in the electromagnetic spectrum?",
+      "back": "Gamma rays"
+     }
+    ]
+   },
+   {
+    "id": "electromagnetic-radiation/vacuum",
+    "title": "Same speed in a vacuum",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Radio waves, visible light and every other form of electromagnetic radiation travel at the same speed in a vacuum.",
+    "detail": "Electromagnetic waves can carry energy through empty space without a medium.",
+    "source": "https://en.wikipedia.org/wiki/Electromagnetic_radiation",
+    "cards": [
+     {
+      "front": "How fast do radio waves travel through a vacuum relative to visible light?",
+      "back": "At the same speed"
+     }
+    ]
+   },
+   {
+    "id": "electromagnetic-radiation/ionizing",
+    "title": "Ionizing radiation",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "X-rays can eject electrons and break chemical bonds, while absorbed radio waves mainly transfer energy as heat.",
+    "detail": "The far-ultraviolet part of the spectrum can also be ionizing.",
+    "source": "https://en.wikipedia.org/wiki/Electromagnetic_radiation",
+    "cards": [
+     {
+      "front": "What kind of radiation can knock electrons out of matter, as X-rays do?",
+      "back": "Ionizing radiation"
+     }
+    ]
+   },
+   {
+    "id": "electromagnetic-radiation/photons",
+    "title": "Packets of radiation",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Electromagnetic radiation can be described as discrete packets called photons.",
+    "detail": "An atom can emit radiation when an electron drops to a lower energy level.",
+    "source": "https://en.wikipedia.org/wiki/Electromagnetic_radiation",
+    "cards": [
+     {
+      "front": "What are the discrete packets of electromagnetic radiation called?",
+      "back": "Photons"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Electromagnetism",
+  "facts": [
+   {
+    "id": "electromagnetism/light-prediction",
+    "title": "Prediction of light waves",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "James Clerk Maxwell predicted that visible light consists of self-propagating electromagnetic waves.",
+    "detail": "Michael Faraday had observed the connection between electricity and magnetism that Maxwell extended in his theory.",
+    "source": "https://en.wikipedia.org/wiki/Electromagnetism",
+    "cards": [
+     {
+      "front": "Who proposed that visible light consists of electromagnetic waves?",
+      "back": "James Clerk Maxwell"
+     }
+    ]
+   },
+   {
+    "id": "electromagnetism/compass",
+    "title": "Current and a compass",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Hans Christian Ørsted demonstrated that an electric current in a wire can deflect a compass needle.",
+    "detail": "Gian Romagnosi observed a similar effect earlier, but it did not become widely known at the time.",
+    "source": "https://en.wikipedia.org/wiki/Electromagnetism",
+    "cards": [
+     {
+      "front": "Whose 1820 experiment made the link between electric current and compass deflection widely known?",
+      "back": "Ørsted"
+     },
+     {
+      "front": "What happens to a nearby compass needle when current flows through the wire in Ørsted's experiment?",
+      "back": "It deflects"
+     }
+    ]
+   },
+   {
+    "id": "electromagnetism/charge",
+    "title": "Forces between charges",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The electric force draws opposite charges together and pushes like charges apart.",
+    "detail": "The force weakens with the square of the distance between the charges.",
+    "source": "https://en.wikipedia.org/wiki/Electromagnetism",
+    "cards": [
+     {
+      "front": "How do two negative electric charges affect each other?",
+      "back": "They repel"
+     },
+     {
+      "front": "What happens when a positive and negative electric charge are brought near each other?",
+      "back": "They attract"
+     }
+    ]
+   },
+   {
+    "id": "electromagnetism/induction",
+    "title": "Induced current",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Moving a magnet toward or away from a loop of wire can induce a current in the loop.",
+    "detail": "The direction of motion determines the direction of the induced current.",
+    "source": "https://en.wikipedia.org/wiki/Electromagnetism",
+    "cards": [
+     {
+      "front": "What can moving a magnet toward a closed loop of wire induce in the wire?",
+      "back": "An electric current"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Electron",
+  "facts": [
+   {
+    "id": "electron/thomson",
+    "title": "Discovery",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "J. J. Thomson discovered the electron in 1897.",
+    "detail": "Electrons can be focused into beams in a vacuum, as in an electron microscope.",
+    "source": "https://en.wikipedia.org/wiki/Electron",
+    "cards": [
+     {
+      "front": "Who discovered the electron?",
+      "back": "J. J. Thomson"
+     }
+    ]
+   },
+   {
+    "id": "electron/charge",
+    "title": "Negative charge",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "An electron carries one elementary unit of negative charge.",
+    "detail": "Its mass is much smaller than a proton's.",
+    "source": "https://en.wikipedia.org/wiki/Electron",
+    "cards": [
+     {
+      "front": "What is an electron's electric charge in elementary units?",
+      "back": "−1"
+     }
+    ]
+   },
+   {
+    "id": "electron/valence",
+    "title": "Electrons in bonds",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The outermost electrons, called valence electrons, are the ones involved in forming chemical bonds.",
+    "detail": "They are the least tightly bound electrons in an atom.",
+    "source": "https://en.wikipedia.org/wiki/Electron",
+    "cards": [
+     {
+      "front": "Which electrons are transferred or shared in chemical reactions?",
+      "back": "Valence electrons"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Force",
+  "facts": [
+   {
+    "id": "force/first-law",
+    "title": "First law of motion",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Newton's first law says an object keeps its velocity unless a net force acts on it.",
+    "detail": "Newton set out his laws of motion in his Principia.",
+    "source": "https://en.wikipedia.org/wiki/Force",
+    "cards": [
+     {
+      "front": "What happens to a moving object's velocity if the net force on it is zero?",
+      "back": "It stays constant"
+     },
+     {
+      "front": "Which of Newton's laws applies both to an object staying at rest and to one coasting at constant velocity?",
+      "back": "The first law"
+     }
+    ]
+   },
+   {
+    "id": "force/second-law",
+    "title": "Second law of motion",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "For an object of constant mass, Newton's second law says that the net force equals mass times acceleration.",
+    "detail": "The more general form equates net force with the rate of change of momentum.",
+    "source": "https://en.wikipedia.org/wiki/Force",
+    "cards": [
+     {
+      "front": "What does Newton's second law multiply by mass to get the net force?",
+      "back": "Acceleration"
+     }
+    ]
+   },
+   {
+    "id": "force/third-law",
+    "title": "Third law of motion",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Newton's third law says that if one object pushes on another, the second pushes back equally hard in the opposite direction.",
+    "detail": "The two forces act on different objects, so they do not cancel each other on either object.",
+    "source": "https://en.wikipedia.org/wiki/Force",
+    "cards": [
+     {
+      "front": "How does the force a wall exerts on your hand compare with the force your hand exerts on it?",
+      "back": "Equal in size and opposite in direction"
+     }
+    ]
+   },
+   {
+    "id": "force/fundamental",
+    "title": "Four fundamental forces",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The four fundamental forces are gravity, electromagnetism, the strong force and the weak force.",
+    "detail": "Even friction between two surfaces ultimately comes from electromagnetic interactions between their atoms.",
+    "source": "https://en.wikipedia.org/wiki/Force",
+    "cards": [
+     {
+      "front": "What are the four fundamental forces?",
+      "back": "Gravity, electromagnetism, strong and weak"
+     }
+    ]
+   },
+   {
+    "id": "force/newton",
+    "title": "Unit of force",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The newton is the SI unit of force.",
+    "detail": "One newton accelerates a kilogram at one meter per second squared.",
+    "source": "https://en.wikipedia.org/wiki/Force",
+    "cards": [
+     {
+      "front": "What is the SI unit of force?",
+      "back": "The newton"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Gas",
+  "facts": [
+   {
+    "id": "gas/boyle",
+    "title": "Boyle's law",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Boyle's law says that pressure rises as a fixed amount of gas is squeezed into a smaller volume at constant temperature.",
+    "detail": "Boyle adjusted the pressure on trapped gas by adding mercury to a glass tube.",
+    "source": "https://en.wikipedia.org/wiki/Gas",
+    "cards": [
+     {
+      "front": "What happens to the pressure when a sealed gas sample is compressed at constant temperature?",
+      "back": "It rises"
+     },
+     {
+      "front": "Which gas law links pressure and volume at constant temperature?",
+      "back": "Boyle's law"
+     }
+    ]
+   },
+   {
+    "id": "gas/charles",
+    "title": "Expansion when heated",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Heating an ideal gas at constant pressure makes it expand.",
+    "detail": "Jacques Charles found that oxygen and hydrogen expanded by the same amount over the same temperature interval.",
+    "source": "https://en.wikipedia.org/wiki/Gas",
+    "cards": [
+     {
+      "front": "What happens to a gas's volume when it is heated at constant pressure?",
+      "back": "It expands"
+     }
+    ]
+   },
+   {
+    "id": "gas/noble",
+    "title": "Single-atom gases",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Noble gases such as helium and neon consist of individual atoms rather than paired atoms.",
+    "detail": "Elemental gases such as nitrogen or oxygen typically consist of two-atom molecules at standard conditions.",
+    "source": "https://en.wikipedia.org/wiki/Gas",
+    "cards": [
+     {
+      "front": "What group includes helium, neon and argon?",
+      "back": "The noble gases"
+     },
+     {
+      "front": "How many atoms typically make up each free particle in neon gas?",
+      "back": "One"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Gravity",
+  "facts": [
+   {
+    "id": "gravity/newton-einstein",
+    "title": "Force and curvature",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Newton modeled gravity as attraction between masses, while Einstein explained it as curvature of spacetime.",
+    "detail": "Newton's model is still a good approximation for most applications.",
+    "source": "https://en.wikipedia.org/wiki/Gravity",
+    "cards": [
+     {
+      "front": "In Einstein's general relativity, what bends in the presence of mass?",
+      "back": "Spacetime"
+     },
+     {
+      "front": "In Newton's law of gravitation, how does the force depend on the distance between the two masses?",
+      "back": "It is inversely proportional to distance squared"
+     }
+    ]
+   },
+   {
+    "id": "gravity/falling",
+    "title": "Equal free fall",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Without air resistance, objects at the same place fall with the same acceleration regardless of mass.",
+    "detail": "Galileo established this by measuring balls rolling down slopes. A given gravitational field produces the same acceleration in objects despite their different masses.",
+    "source": "https://en.wikipedia.org/wiki/Gravity",
+    "cards": [
+     {
+      "front": "In a vacuum, how does a heavier object's acceleration compare with a lighter object's when they are dropped side by side?",
+      "back": "It is the same"
+     }
+    ]
+   },
+   {
+    "id": "gravity/waves",
+    "title": "Gravitational waves",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "LIGO first directly detected gravitational waves from the collision of two black holes in 2015.",
+    "detail": "General relativity had predicted that these waves could carry energy away from a system.",
+    "source": "https://en.wikipedia.org/wiki/Gravity",
+    "cards": [
+     {
+      "front": "What event produced the first gravitational waves directly detected by LIGO?",
+      "back": "A collision of two black holes"
+     },
+     {
+      "front": "What did LIGO first directly detect in 2015?",
+      "back": "Gravitational waves"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Heat",
+  "facts": [
+   {
+    "id": "heat/transfer-temperature",
+    "title": "Heat and temperature",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Heat is energy transferred because of a temperature difference, while temperature measures how hot or cold a system is.",
+    "detail": "Heat flows from the hotter body to the colder body.",
+    "source": "https://en.wikipedia.org/wiki/Heat",
+    "cards": [
+     {
+      "front": "In thermodynamics, what makes an energy transfer count as heat?",
+      "back": "A temperature difference"
+     }
+    ]
+   },
+   {
+    "id": "heat/transfer-modes",
+    "title": "Three transfer mechanisms",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The three standard mechanisms of heat transfer are conduction, convection and thermal radiation.",
+    "detail": "Convection combines conduction with the motion of a fluid.",
+    "source": "https://en.wikipedia.org/wiki/Heat",
+    "cards": [
+     {
+      "front": "What are the three standard mechanisms of heat transfer?",
+      "back": "Conduction, convection and radiation"
+     },
+     {
+      "front": "Which heat transfer mechanism combines conduction and fluid flow?",
+      "back": "Convection"
+     }
+    ]
+   },
+   {
+    "id": "heat/latent",
+    "title": "Energy during melting",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Latent heat changes a substance's phase without changing its temperature.",
+    "detail": "One way to measure a transfer of heat is to see how much ice it melts.",
+    "source": "https://en.wikipedia.org/wiki/Heat",
+    "cards": [
+     {
+      "front": "What is the term for energy absorbed during melting at constant temperature?",
+      "back": "Latent heat"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Light",
+  "facts": [
+   {
+    "id": "light/speed",
+    "title": "Speed in a vacuum",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Light travels approximately 186,282 miles per second in a vacuum.",
+    "detail": "The meter is defined using the fixed speed of light.",
+    "source": "https://en.wikipedia.org/wiki/Light",
+    "cards": [
+     {
+      "front": "About how fast does light travel through a vacuum, in miles per second?",
+      "back": "About 186,000 miles per second"
+     }
+    ]
+   },
+   {
+    "id": "light/wave-particle",
+    "title": "Interference and pressure",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Light shows wave behavior when it interferes and particle behavior when photons transfer momentum to an object.",
+    "detail": "Light exerts too little pressure to matter for most everyday objects.",
+    "source": "https://en.wikipedia.org/wiki/Light",
+    "cards": [
+     {
+      "front": "What property of light explains its ability to produce interference patterns?",
+      "back": "Its wave behavior"
+     },
+     {
+      "front": "What do individual photons transfer to an object that produces light pressure?",
+      "back": "Momentum"
+     }
+    ]
+   },
+   {
+    "id": "light/refraction",
+    "title": "Bending at boundaries",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Refraction is the bending of light as it crosses between transparent materials.",
+    "detail": "A change in wavelength accompanies the passage from one medium to another.",
+    "source": "https://en.wikipedia.org/wiki/Light",
+    "cards": [
+     {
+      "front": "What is the bending of light as it crosses between transparent materials called?",
+      "back": "Refraction"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Liquid",
+  "facts": [
+   {
+    "id": "liquid/surface-tension",
+    "title": "Round droplets",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Surface tension makes a free liquid droplet tend toward a sphere, which minimizes its surface area.",
+    "detail": "Liquids with stronger attractions between their molecules tend to have greater surface tension.",
+    "source": "https://en.wikipedia.org/wiki/Liquid",
+    "cards": [
+     {
+      "front": "What property draws an unconstrained liquid droplet into a sphere?",
+      "back": "Surface tension"
+     }
+    ]
+   },
+   {
+    "id": "liquid/viscosity",
+    "title": "Resistance to flow",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Viscosity measures how much a liquid resists flowing.",
+    "detail": "Lubricating oils are chosen to have suitable flow properties across the temperatures they will encounter.",
+    "source": "https://en.wikipedia.org/wiki/Liquid",
+    "cards": [
+     {
+      "front": "What property measures a liquid's resistance to flow?",
+      "back": "Viscosity"
+     }
+    ]
+   },
+   {
+    "id": "liquid/hydraulics",
+    "title": "Hydraulic pressure",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Liquids can transmit hydraulic pressure effectively because compressing them changes their volume very little.",
+    "detail": "A change in pressure at one point is transmitted throughout the liquid.",
+    "source": "https://en.wikipedia.org/wiki/Liquid",
+    "cards": [
+     {
+      "front": "What property of liquids makes them useful for transmitting hydraulic power?",
+      "back": "Low compressibility"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Magnetism",
+  "facts": [
+   {
+    "id": "magnetism/poles",
+    "title": "North and south poles",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A magnet has a north and south pole, and opposite poles attract each other.",
+    "detail": "The pole names refer to the regions toward which Earth's magnetic field points them.",
+    "source": "https://en.wikipedia.org/wiki/Magnetism",
+    "cards": [
+     {
+      "front": "Which pole of a bar magnet attracts the south pole of another magnet?",
+      "back": "The north pole"
+     }
+    ]
+   },
+   {
+    "id": "magnetism/ferromagnets",
+    "title": "Everyday magnetic metals",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Iron, cobalt and nickel are common ferromagnetic elements that can become permanent magnets.",
+    "detail": "Aluminum is only weakly attracted by a magnetic field.",
+    "source": "https://en.wikipedia.org/wiki/Magnetism",
+    "cards": [
+     {
+      "front": "Which three common metallic elements are ferromagnetic?",
+      "back": "Iron, cobalt and nickel"
+     }
+    ]
+   },
+   {
+    "id": "magnetism/electromagnet",
+    "title": "Magnets driven by current",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In an electromagnet, electric current creates a magnetic field that vanishes when the current is switched off.",
+    "detail": "An iron core inside the coil can strengthen the field.",
+    "source": "https://en.wikipedia.org/wiki/Magnetism",
+    "cards": [
+     {
+      "front": "What creates the magnetic field in an electromagnet?",
+      "back": "Electric current"
+     },
+     {
+      "front": "How can you switch off the magnetic field of an electromagnet?",
+      "back": "Turn off the current"
+     }
+    ]
+   },
+   {
+    "id": "magnetism/earth",
+    "title": "Earth as a magnet",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "William Gilbert described Earth as a great magnet in his work De Magnete.",
+    "detail": "The work appeared in 1600.",
+    "source": "https://en.wikipedia.org/wiki/Magnetism",
+    "cards": [
+     {
+      "front": "Who described Earth as a great magnet in De Magnete?",
+      "back": "William Gilbert"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mass",
+  "facts": [
+   {
+    "id": "mass/weight",
+    "title": "Mass and weight",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Weight is the force of gravity on an object, while its mass stays the same when it moves to a place with different gravity.",
+    "detail": "A spring scale measures weight, whereas a balance compares an object with known masses.",
+    "source": "https://en.wikipedia.org/wiki/Mass",
+    "cards": [
+     {
+      "front": "Which property decreases when you take an object from Earth to the Moon?",
+      "back": "Its weight"
+     }
+    ]
+   },
+   {
+    "id": "mass/equivalence",
+    "title": "Rest energy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The equation E = mc² says an object's rest energy equals its mass times the speed of light squared.",
+    "detail": "Rest mass is the mass measured by an observer moving along with the object.",
+    "source": "https://en.wikipedia.org/wiki/Mass",
+    "cards": [
+     {
+      "front": "What equation relates an object's rest energy to its mass?",
+      "back": "E = mc²"
+     },
+     {
+      "front": "What physical constant does c stand for in E = mc²?",
+      "back": "The speed of light"
+     }
+    ]
+   },
+   {
+    "id": "mass/kilogram",
+    "title": "Redefining the kilogram",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Since 2019 the kilogram has been defined using fundamental constants of nature instead of a physical object.",
+    "detail": "An earlier definition used a cubic decimeter of water at its melting point.",
+    "source": "https://en.wikipedia.org/wiki/Mass",
+    "cards": [
+     {
+      "front": "What replaced a physical object as the basis for defining the kilogram in 2019?",
+      "back": "Fundamental constants of nature"
+     }
+    ]
+   },
+   {
+    "id": "mass/inertia",
+    "title": "Inertial mass",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Mass measures how strongly an object resists acceleration under a net force.",
+    "detail": "Experiments agree on an object's mass whether measured through inertia or gravitational effects.",
+    "source": "https://en.wikipedia.org/wiki/Mass",
+    "cards": [
+     {
+      "front": "What property measures an object's resistance to acceleration?",
+      "back": "Inertial mass"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Motion",
+  "facts": [
+   {
+    "id": "motion/acceleration",
+    "title": "Changing velocity",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Acceleration measures how quickly velocity changes.",
+    "detail": "For an object of constant mass, Newton's second law links acceleration to the net force.",
+    "source": "https://en.wikipedia.org/wiki/Motion",
+    "cards": [
+     {
+      "front": "What quantity describes how quickly velocity changes?",
+      "back": "Acceleration"
+     }
+    ]
+   },
+   {
+    "id": "motion/reference",
+    "title": "Motion depends on the observer",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Something at rest in one reference frame can be moving in another.",
+    "detail": "The Milky Way's measured speed depends on whether the reference is nearby galaxies or the cosmic microwave background.",
+    "source": "https://en.wikipedia.org/wiki/Motion",
+    "cards": [
+     {
+      "front": "Why can a seated passenger be at rest relative to a train but moving relative to a platform?",
+      "back": "The reference frames differ"
+     }
+    ]
+   },
+   {
+    "id": "motion/velocity",
+    "title": "Speed and velocity",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Speed tells how fast something moves, while velocity also gives its direction.",
+    "detail": "“5 meters per second” is a speed, and “5 meters per second east” is a velocity.",
+    "source": "https://en.wikipedia.org/wiki/Velocity",
+    "cards": [
+     {
+      "front": "What does velocity tell you that speed does not?",
+      "back": "Direction"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Neutron",
+  "facts": [
+   {
+    "id": "neutron/chadwick",
+    "title": "Discovery",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "James Chadwick discovered the neutron in 1932.",
+    "detail": "Ernest Rutherford had proposed the existence of a neutral particle before the discovery.",
+    "source": "https://en.wikipedia.org/wiki/Neutron",
+    "cards": [
+     {
+      "front": "Who discovered the neutron?",
+      "back": "James Chadwick"
+     }
+    ]
+   },
+   {
+    "id": "neutron/chain-reaction",
+    "title": "Fission chain reactions",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Neutrons released in one fission event can trigger further fission events, sustaining a chain reaction.",
+    "detail": "When a heavy nucleus splits, it leaves lighter nuclei as well as releasing neutrons.",
+    "source": "https://en.wikipedia.org/wiki/Neutron",
+    "cards": [
+     {
+      "front": "What particles released when a heavy nucleus splits can trigger further fission?",
+      "back": "Neutrons"
+     }
+    ]
+   },
+   {
+    "id": "neutron/neutron-stars",
+    "title": "Collapsed stellar cores",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A neutron star is a dense remnant of a massive collapsing star.",
+    "detail": "It can pack more than the Sun's mass into matter as dense as an atomic nucleus.",
+    "source": "https://en.wikipedia.org/wiki/Neutron",
+    "cards": [
+     {
+      "front": "What stellar remnant formed by the collapse of a massive star consists of matter at roughly the density of an atomic nucleus?",
+      "back": "A neutron star"
+     }
+    ]
+   }
+  ]
+ }
+]
