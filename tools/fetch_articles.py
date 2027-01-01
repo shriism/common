@@ -9,7 +9,7 @@ Usage: .build/venv/bin/python tools/fetch_articles.py [number of files]
 """
 import concurrent.futures, hashlib, json, pathlib, shutil, sqlite3, sys, time, urllib.request
 import duckdb
-from library import ROOT, topics
+from library import ROOT, article, topics
 
 REPO = "datasets/wikimedia/structured-wikipedia"
 REVISION = "693ec78d0facb1bda16ed3356728f184cf2c4c83"
@@ -88,5 +88,18 @@ def main():
                 store.execute("insert into files values (?)", [jobs[job]])
             total = store.execute("select count(*) from articles").fetchone()[0]
             print(f"{count}/{len(queue)} files, {total}/{len(titles)} articles", flush=True)
+    if len(sys.argv) == 1: fill(store, titles)
+
+def fill(store, titles):
+    """Topics renamed since the dataset was made come from Wikipedia itself, which follows redirects."""
+    saved = {t for t, in store.execute("select title from articles")}
+    for title in (t for t in titles if t not in saved):
+        body, url = article(title)
+        if not body:
+            print(f"no article: {title}", flush=True)
+            continue
+        with store:
+            store.execute("insert into articles values (?,?,'','','',?,?)", (title, url, body, time.strftime("%Y-%m-%d")))
+    print(f"{store.execute('select count(*) from articles').fetchone()[0]}/{len(titles)} articles after filling gaps", flush=True)
 
 if __name__ == "__main__": main()
