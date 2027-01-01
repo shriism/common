@@ -50,6 +50,25 @@
       "back": "Availability heuristic"
      }
     ]
+   },
+   {
+    "id": "cognition/cocktail-party",
+    "title": "The cocktail party effect",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The cocktail party effect illustrates how selective attention filters out surrounding noise so a listener can follow one conversation.",
+    "detail": "Attention also helps prioritize information when people remember or think.",
+    "source": "https://en.wikipedia.org/wiki/Cognition",
+    "cards": [
+     {
+      "front": "What effect lets you follow one conversation amid the chatter in a crowded room?",
+      "back": "The cocktail party effect"
+     },
+     {
+      "front": "What mental process filters competing signals in the cocktail party effect?",
+      "back": "Selective attention"
+     }
+    ]
    }
   ]
  },
@@ -104,6 +123,25 @@
       "back": "William James"
      }
     ]
+   },
+   {
+    "id": "consciousness/mirror-test",
+    "title": "The mirror test",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In the mirror test, an animal that uses its reflection to investigate a mark on its own body shows evidence of self-recognition.",
+    "detail": "Gordon Gallup developed the test in the 1970s, and animals as different as elephants and magpies have passed it.",
+    "source": "https://en.wikipedia.org/wiki/Consciousness",
+    "cards": [
+     {
+      "front": "What does an animal show if it uses a mirror to inspect a mark on its own body?",
+      "back": "Self-recognition"
+     },
+     {
+      "front": "Name an animal other than a great ape that has passed the mirror test.",
+      "back": "Elephants or magpies"
+     }
+    ]
    }
   ]
  },
@@ -156,6 +194,25 @@
      {
       "front": "What is it called when you realize you’re dreaming before you wake up?",
       "back": "Lucid dreaming"
+     }
+    ]
+   },
+   {
+    "id": "dream/recall",
+    "title": "Remembering dreams",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "People are more likely to remember vivid or unusual dreams and dreams they wake up during or just after.",
+    "detail": "Keeping a dream journal can help with recall.",
+    "source": "https://en.wikipedia.org/wiki/Dream",
+    "cards": [
+     {
+      "front": "Which dreams are people most likely to remember?",
+      "back": "Vivid or unusual ones, and ones they wake up from"
+     },
+     {
+      "front": "What can you keep by your bed to help you remember your dreams?",
+      "back": "A dream journal"
      }
     ]
    }
@@ -279,6 +336,25 @@
      {
       "front": "What pursuit does the Declaration of Independence place alongside life and liberty?",
       "back": "The pursuit of happiness"
+     },
+     {
+      "front": "Which founder wrote “life, liberty, and the pursuit of happiness”?",
+      "back": "Thomas Jefferson"
+     }
+    ]
+   },
+   {
+    "id": "happiness/affective-forecasting",
+    "title": "Predicting our happiness",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Research on affective forecasting finds that people are poor at predicting how happy they will feel in the future.",
+    "detail": "People can also misremember the emotions they felt in the past.",
+    "source": "https://en.wikipedia.org/wiki/Happiness",
+    "cards": [
+     {
+      "front": "How good are people at predicting how happy something will make them?",
+      "back": "Poor; they often guess wrong"
      }
     ]
    }
@@ -320,6 +396,36 @@
       "back": "Theory of mind"
      }
     ]
+   },
+   {
+    "id": "human-behavior/attachment-theory",
+    "title": "Early attachment",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Attachment theory proposes that infants' relationships with their primary caregivers shape how they relate to others later in life.",
+    "detail": "Adults with secure attachment styles tend to be more satisfied with their relationships.",
+    "source": "https://en.wikipedia.org/wiki/Human_behavior",
+    "cards": [
+     {
+      "front": "What theory links early caregiving to later relationship patterns?",
+      "back": "Attachment theory"
+     }
+    ]
+   },
+   {
+    "id": "human-behavior/kohlberg",
+    "title": "Kohlberg’s moral stages",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Lawrence Kohlberg proposed that moral reasoning develops from obedience to authority to reasoning grounded in principles such as justice and human rights.",
+    "detail": "He divided that progression into six stages.",
+    "source": "https://en.wikipedia.org/wiki/Human_behavior",
+    "cards": [
+     {
+      "front": "Which psychologist described six stages of moral development?",
+      "back": "Lawrence Kohlberg"
+     }
+    ]
    }
   ]
  },
@@ -336,8 +442,8 @@
     "source": "https://en.wikipedia.org/wiki/Humour",
     "cards": [
      {
-      "front": "What did the humors in ancient Greek medicine refer to?",
-      "back": "Bodily fluids"
+      "front": "The word “humor” comes from an ancient Greek theory about what in the body?",
+      "back": "Its four fluids, or humors"
      }
     ]
    },
@@ -353,6 +459,40 @@
      {
       "front": "What does incongruity mean in an explanation of why a joke works?",
       "back": "A mismatch between expectation and reality"
+     }
+    ]
+   },
+   {
+    "id": "humour/slapstick-and-satire",
+    "title": "Slapstick and satire",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Slapstick uses physical action for laughs, while appreciating satire often depends on understanding its social context.",
+    "detail": "The Punch and Judy puppet shows use slapstick too.",
+    "source": "https://en.wikipedia.org/wiki/Humour",
+    "cards": [
+     {
+      "front": "What style of physical comedy is typical of Tom and Jerry cartoons?",
+      "back": "Slapstick"
+     },
+     {
+      "front": "Which kind of comedy depends on knowing the people or society it mocks?",
+      "back": "Satire"
+     }
+    ]
+   },
+   {
+    "id": "humour/white-frog",
+    "title": "Dissecting a joke",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "E. B. White compared taking a joke apart to dissecting a frog because the subject dies in the process.",
+    "detail": "He quipped that only a scientific mind would enjoy examining what was left.",
+    "source": "https://en.wikipedia.org/wiki/Humour",
+    "cards": [
+     {
+      "front": "What animal did E. B. White compare a joke to when he warned against dissecting humor?",
+      "back": "A frog"
      }
     ]
    }
@@ -388,6 +528,25 @@
      {
       "front": "What two mental activities have been shown to activate overlapping brain regions in fMRI studies of imagination?",
       "back": "Remembering and imagining"
+     }
+    ]
+   },
+   {
+    "id": "imagination/pretend-play",
+    "title": "Pretend play",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In pretend play, children use objects to stand for other things and act out imagined roles, which can help them understand other perspectives.",
+    "detail": "Acting out a story can also help children make sense of what they read.",
+    "source": "https://en.wikipedia.org/wiki/Imagination",
+    "cards": [
+     {
+      "front": "What kind of play uses make-believe roles and objects that stand for something else?",
+      "back": "Pretend play"
+     },
+     {
+      "front": "How can pretend play help children get along with others?",
+      "back": "It helps them understand other points of view"
      }
     ]
    }
@@ -532,6 +691,25 @@
       "back": "Intimacy, passion, and commitment"
      }
     ]
+   },
+   {
+    "id": "love/passion-and-companionship",
+    "title": "Passion and companionship",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Psychologists distinguish passionate love, marked by intense longing and physical arousal, from companionate love, marked by affection and closeness.",
+    "detail": "Passionate love can make the heart race and leave someone short of breath.",
+    "source": "https://en.wikipedia.org/wiki/Love",
+    "cards": [
+     {
+      "front": "What kind of love is marked by intense longing and physical arousal?",
+      "back": "Passionate love"
+     },
+     {
+      "front": "What do psychologists call the calmer love marked by affection and closeness?",
+      "back": "Companionate love"
+     }
+    ]
    }
   ]
  },
@@ -586,6 +764,25 @@
       "back": "Retrograde amnesia"
      }
     ]
+   },
+   {
+    "id": "memory/recognition-and-recall",
+    "title": "Recognition and recall",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Recognition means identifying something you encountered before, while recall means bringing the information to mind yourself.",
+    "detail": "In recall experiments, researchers may ask participants to reproduce a series of actions they saw earlier.",
+    "source": "https://en.wikipedia.org/wiki/Memory",
+    "cards": [
+     {
+      "front": "Is a multiple-choice test closer to recognition or recall?",
+      "back": "Recognition"
+     },
+     {
+      "front": "What is it called when you bring a memory to mind without being shown the answer?",
+      "back": "Recall"
+     }
+    ]
    }
   ]
  },
@@ -623,6 +820,40 @@
      {
       "front": "What can change when an ambiguous image seems to flip even though the picture stays fixed?",
       "back": "Your interpretation of the image"
+     }
+    ]
+   },
+   {
+    "id": "perception/constancy",
+    "title": "Perceptual constancy",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Perceptual constancy lets the brain recognize the same person from different angles and see a stable color in changing light.",
+    "detail": "A round coin projects an oval image onto the retina when viewed at an angle.",
+    "source": "https://en.wikipedia.org/wiki/Perception",
+    "cards": [
+     {
+      "front": "Why does a round plate still look round when you see it at an angle?",
+      "back": "Perceptual constancy: the brain corrects for the angle"
+     },
+     {
+      "front": "What keeps a banana looking yellow in both sunlight and lamplight?",
+      "back": "Color constancy"
+     }
+    ]
+   },
+   {
+    "id": "perception/haptic",
+    "title": "Recognizing by touch",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Haptic perception identifies objects by combining what the skin feels with information about the position and shape of the hand.",
+    "detail": "People can gather those cues by running their fingers over an object or holding it in their hand.",
+    "source": "https://en.wikipedia.org/wiki/Perception",
+    "cards": [
+     {
+      "front": "What kind of perception lets you identify a three-dimensional object by feeling it with your hands?",
+      "back": "Haptic perception"
      }
     ]
    }
@@ -668,6 +899,36 @@
       "back": "Carl Jung"
      }
     ]
+   },
+   {
+    "id": "personality/peer-groups",
+    "title": "Peer groups and personality",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Judith Rich Harris argued that childhood peer groups shape adult personality and behavior more than parents do.",
+    "detail": "Her theory also gives groups a central role in passing on culture.",
+    "source": "https://en.wikipedia.org/wiki/Personality",
+    "cards": [
+     {
+      "front": "According to Judith Rich Harris, who shapes a child’s adult personality more than parents do?",
+      "back": "Their peers"
+     }
+    ]
+   },
+   {
+    "id": "personality/twins",
+    "title": "Identical twins",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Identical twins have similar personalities largely because they share the same genes, not because they share a home.",
+    "detail": "Some studies find that growing up in the same family shapes siblings less than their individual experiences do.",
+    "source": "https://en.wikipedia.org/wiki/Personality",
+    "cards": [
+     {
+      "front": "What mainly explains why identical twins have similar personalities, their genes or their home?",
+      "back": "Their genes"
+     }
+    ]
    }
   ]
  },
@@ -701,6 +962,36 @@
      {
       "front": "According to a functional theory of emotion, what kind of mental adjustment can sadness prompt after loss?",
       "back": "Reconsidering beliefs and goals"
+     }
+    ]
+   },
+   {
+    "id": "sadness/vocal-cues",
+    "title": "Sadness in the voice",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Sadness tends to lower both the pitch of the voice and the rate of speech.",
+    "detail": "Sad speech also tends to be quieter and to vary less in pitch.",
+    "source": "https://en.wikipedia.org/wiki/Sadness",
+    "cards": [
+     {
+      "front": "How does a person’s voice tend to change when they are sad?",
+      "back": "It gets lower, slower and quieter"
+     }
+    ]
+   },
+   {
+    "id": "sadness/basic-emotion",
+    "title": "One of six basic emotions",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Sadness is one of Paul Ekman’s six basic emotions, along with happiness, anger, surprise, fear and disgust.",
+    "detail": "Crying is a common sign of it.",
+    "source": "https://en.wikipedia.org/wiki/Sadness",
+    "cards": [
+     {
+      "front": "Happiness, anger, surprise, fear and disgust are five of Paul Ekman’s basic emotions. What is the sixth?",
+      "back": "Sadness"
      }
     ]
    }
@@ -757,6 +1048,25 @@
       "back": "Counterfactual thinking"
      }
     ]
+   },
+   {
+    "id": "thought/divergent-and-convergent",
+    "title": "Generating and narrowing options",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Divergent thinking generates many possible solutions, while convergent thinking narrows them to the most promising options.",
+    "detail": "A solver may also need to decide which criteria matter most before evaluating the options.",
+    "source": "https://en.wikipedia.org/wiki/Thought",
+    "cards": [
+     {
+      "front": "What kind of thinking is involved in brainstorming as many solutions as possible?",
+      "back": "Divergent thinking"
+     },
+     {
+      "front": "What kind of thinking is involved in reviewing a list of possible solutions to find the strongest ones?",
+      "back": "Convergent thinking"
+     }
+    ]
    }
   ]
  },
@@ -809,6 +1119,25 @@
      {
       "front": "What sporting event grew out of rehabilitation for British war veterans with spinal injuries?",
       "back": "The Paralympic Games"
+     },
+     {
+      "front": "When are the Summer Paralympics held relative to the Summer Olympics?",
+      "back": "After the Summer Olympics"
+     }
+    ]
+   },
+   {
+    "id": "disability/un-convention",
+    "title": "UN disability rights treaty",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The United Nations adopted the Convention on the Rights of Persons with Disabilities in 2006 to protect disabled people’s rights and opportunities.",
+    "detail": "It was the first human rights treaty of the 21st century.",
+    "source": "https://en.wikipedia.org/wiki/Disability",
+    "cards": [
+     {
+      "front": "Which international disability rights treaty did the UN adopt in 2006?",
+      "back": "Convention on the Rights of Persons with Disabilities"
      }
     ]
    }
@@ -844,6 +1173,10 @@
      {
       "front": "What kind of discrimination is built into laws, policies and established practices?",
       "back": "Institutional discrimination"
+     },
+     {
+      "front": "Which mostly Muslim minority in Myanmar has faced discrimination in law and policy?",
+      "back": "The Rohingya"
      }
     ]
    },
@@ -859,6 +1192,21 @@
      {
       "front": "What term describes policies intended to remedy past discrimination and address underrepresentation?",
       "back": "Affirmative action"
+     }
+    ]
+   },
+   {
+    "id": "discrimination/ageism",
+    "title": "Ageism in hiring",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Ageism is stereotyping or discriminating against people because of their age, such as giving older job applicants fewer interviews.",
+    "detail": "Older people are frequent targets, but ageism also affects children and teenagers.",
+    "source": "https://en.wikipedia.org/wiki/Discrimination",
+    "cards": [
+     {
+      "front": "What is prejudice against people for being too old or too young called?",
+      "back": "Ageism"
      }
     ]
    }
@@ -924,6 +1272,25 @@
      {
       "front": "About how many people died in Ireland’s Great Famine of 1845–1852?",
       "back": "One million"
+     },
+     {
+      "front": "By about what share did Ireland’s population fall because of the Great Famine?",
+      "back": "A fifth to a quarter"
+     }
+    ]
+   },
+   {
+    "id": "famine/access-to-food",
+    "title": "Losing access to food",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Famine can occur when people lose the income or goods they can trade for food, even when some food is available.",
+    "detail": "One example is a farm worker who can no longer earn enough to buy rice when jobs dry up.",
+    "source": "https://en.wikipedia.org/wiki/Famine",
+    "cards": [
+     {
+      "front": "How can people starve in a famine when there is still food for sale?",
+      "back": "They have lost the income to buy it"
      }
     ]
    }
@@ -1032,6 +1399,10 @@
      {
       "front": "What distinguishes refugees from people migrating for employment?",
       "back": "Refugees flee violence or persecution."
+     },
+     {
+      "front": "What are people who have fled persecution called while their request for refuge in another country is pending?",
+      "back": "Asylum seekers"
      }
     ]
    },
@@ -1081,6 +1452,21 @@
      {
       "front": "What was the 20th-century movement of millions of Black Americans out of the rural South called?",
       "back": "The Great Migration"
+     }
+    ]
+   },
+   {
+    "id": "human-migration/remittances",
+    "title": "Remittances",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Remittances are payments migrant workers send back to their home countries, often to support relatives.",
+    "detail": "In some countries those payments make up a substantial share of the economy.",
+    "source": "https://en.wikipedia.org/wiki/Human_migration",
+    "cards": [
+     {
+      "front": "What are payments that migrant workers send to relatives back home called?",
+      "back": "Remittances"
      }
     ]
    }

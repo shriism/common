@@ -666,6 +666,25 @@
       "back": "Sandstone"
      }
     ]
+   },
+   {
+    "id": "rock-geology/crust-rocks",
+    "title": "Rocks of the crust",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Basalt dominates oceanic crust, while granite and related rocks dominate continental crust.",
+    "detail": "Geologists call granite and its close relatives granitoids.",
+    "source": "https://en.wikipedia.org/wiki/Rock_(geology)",
+    "cards": [
+     {
+      "front": "What rock makes up most of the crust beneath the oceans?",
+      "back": "Basalt"
+     },
+     {
+      "front": "Which type of crust is dominated by granite and its close relatives?",
+      "back": "Continental crust"
+     }
+    ]
    }
   ]
  },
@@ -724,6 +743,25 @@
       "back": "The equator"
      }
     ]
+   },
+   {
+    "id": "season/seasonal-lag",
+    "title": "Seasonal lag",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In the midlatitudes, the hottest and coldest parts of the year come after the solstices because the oceans take time to absorb and release heat.",
+    "detail": "The delay can stretch to seven weeks.",
+    "source": "https://en.wikipedia.org/wiki/Season",
+    "cards": [
+     {
+      "front": "Why does the coldest weather usually come weeks after the shortest day?",
+      "back": "The oceans are slow to cool"
+     },
+     {
+      "front": "What is the delay between the solstices and the hottest or coldest weather called?",
+      "back": "Seasonal lag"
+     }
+    ]
    }
   ]
  },
@@ -772,6 +810,29 @@
      {
       "front": "What is a rapid flow of snow down a slope called?",
       "back": "An avalanche"
+     },
+     {
+      "front": "What kind of avalanche starts when a whole block of snow breaks loose?",
+      "back": "A slab avalanche"
+     }
+    ]
+   },
+   {
+    "id": "snow/lake-effect",
+    "title": "Lake-effect snow",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Lake-effect snow falls downwind of a lake after cold air passes over warmer water and picks up moisture.",
+    "detail": "The snowbelts east of the Great Lakes are a familiar example.",
+    "source": "https://en.wikipedia.org/wiki/Snow",
+    "cards": [
+     {
+      "front": "What kind of snow forms when cold air picks up moisture over a warmer lake?",
+      "back": "Lake-effect snow"
+     },
+     {
+      "front": "Which U.S. lakes are famous for causing heavy lake-effect snow?",
+      "back": "The Great Lakes"
      }
     ]
    }
@@ -826,6 +887,21 @@
      {
       "front": "Which decade saw the Dust Bowl?",
       "back": "The 1930s"
+     }
+    ]
+   },
+   {
+    "id": "soil/compaction",
+    "title": "Soil compaction",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Heavy machinery can compact soil, shrinking the pores that let air and water reach plant roots.",
+    "detail": "In typical soil, pores take up about half the volume.",
+    "source": "https://en.wikipedia.org/wiki/Soil",
+    "cards": [
+     {
+      "front": "How does heavy machinery harm farm soil?",
+      "back": "It packs the soil down, keeping air and water from roots"
      }
     ]
    }
@@ -895,6 +971,25 @@
      {
       "front": "What is the calm center of a hurricane called?",
       "back": "The eye"
+     },
+     {
+      "front": "What ring of violent weather surrounds the calm center of a hurricane?",
+      "back": "The eyewall"
+     }
+    ]
+   },
+   {
+    "id": "storm/derecho",
+    "title": "Derechos",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A derecho is a widespread, long-lived storm with straight-line winds that accompanies a fast-moving group of severe thunderstorms.",
+    "detail": "Strong wind can leave structures exposed to further damage from water and debris.",
+    "source": "https://en.wikipedia.org/wiki/Storm",
+    "cards": [
+     {
+      "front": "What kind of widespread, long-lived windstorm can accompany a fast-moving group of severe thunderstorms?",
+      "back": "A derecho"
      }
     ]
    }
@@ -1033,6 +1128,29 @@
      {
       "front": "What is the boundary between two different air masses called?",
       "back": "A front"
+     },
+     {
+      "front": "Which moves faster, a cold front or a warm front?",
+      "back": "A cold front"
+     }
+    ]
+   },
+   {
+    "id": "weather/cloud-seeding",
+    "title": "Cloud seeding",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "People use cloud seeding to try to alter the weather, including dispersing fog at airports and increasing winter precipitation in the mountains.",
+    "detail": "Beijing tried to keep rain away from the opening ceremony of the 2008 Summer Olympics.",
+    "source": "https://en.wikipedia.org/wiki/Weather",
+    "cards": [
+     {
+      "front": "What is it called when people try to make rain or snow fall by treating clouds?",
+      "back": "Cloud seeding"
+     },
+     {
+      "front": "Which Olympic host city tried to keep rain away from its 2008 opening ceremony?",
+      "back": "Beijing"
      }
     ]
    }
@@ -1186,6 +1304,25 @@
      {
       "front": "What two jobs can semiconductor devices do to control or boost electrical signals?",
       "back": "Switching and amplification"
+     }
+    ]
+   },
+   {
+    "id": "semiconductor/electrons-and-holes",
+    "title": "Electrons and holes",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "N-type doping supplies free electrons to a semiconductor, while p-type doping creates holes.",
+    "detail": "A single chip can have multiple regions of each type.",
+    "source": "https://en.wikipedia.org/wiki/Semiconductor",
+    "cards": [
+     {
+      "front": "What kind of charge carrier does n-type doping add to a semiconductor?",
+      "back": "Free electrons"
+     },
+     {
+      "front": "What kind of charge carrier does p-type doping create in a semiconductor?",
+      "back": "Holes"
      }
     ]
    }
