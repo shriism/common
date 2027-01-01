@@ -1,0 +1,466 @@
+[
+ {
+  "topic": "Gender",
+  "facts": [
+   {
+    "id": "gender/sex-and-gender",
+    "title": "Sex and gender",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Biological sex describes traits such as chromosomes and reproductive anatomy, while gender encompasses identity, expression, and social roles.",
+    "detail": "Expectations about which clothes or jobs are considered masculine or feminine vary across cultures.",
+    "source": "https://en.wikipedia.org/wiki/Gender",
+    "cards": [
+     {
+      "front": "In the distinction between sex and gender, which refers to traits such as chromosomes and reproductive anatomy?",
+      "back": "Biological sex"
+     },
+     {
+      "front": "In the distinction between sex and gender, which covers social roles tied to being a man or woman?",
+      "back": "Gender"
+     }
+    ]
+   },
+   {
+    "id": "gender/identity-and-expression",
+    "title": "Identity and expression",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Gender identity is a person's internal sense of their gender, while gender expression is how they present it outwardly.",
+    "detail": "Clothing and speech can be part of gender expression, and cultural norms can shape how people express themselves.",
+    "source": "https://en.wikipedia.org/wiki/Gender",
+    "cards": [
+     {
+      "front": "When talking about gender, what term means someone's internal sense of who they are?",
+      "back": "Gender identity"
+     },
+     {
+      "front": "When someone presents their gender through clothing or speech, what is that called?",
+      "back": "Gender expression"
+     }
+    ]
+   },
+   {
+    "id": "gender/cultural-gender-categories",
+    "title": "Cultural gender categories",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Some societies recognize gender categories beyond man and woman, such as hijras in India and Pakistan and muxe in Oaxaca, Mexico.",
+    "detail": "Hawaiian culture also has a traditional gender role known as māhū.",
+    "source": "https://en.wikipedia.org/wiki/Gender",
+    "cards": [
+     {
+      "front": "What traditional gender category beyond man and woman is found in India and Pakistan?",
+      "back": "Hijras"
+     },
+     {
+      "front": "In which Mexican state is the traditional muxe gender category found?",
+      "back": "Oaxaca"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Human sexuality",
+  "facts": [
+   {
+    "id": "human-sexuality/masters-and-johnson",
+    "title": "Masters and Johnson",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "William Masters and Virginia Johnson pioneered laboratory research that directly recorded people's physical responses during sexual activity.",
+    "detail": "They used this research to develop approaches to sex therapy, which they described in their 1970 book Human Sexual Inadequacy.",
+    "source": "https://en.wikipedia.org/wiki/Human_sexuality",
+    "cards": [
+     {
+      "front": "Which research pair pioneered direct laboratory observation of human sexual response?",
+      "back": "William Masters and Virginia Johnson"
+     }
+    ]
+   },
+   {
+    "id": "human-sexuality/dsm-removal",
+    "title": "A change in diagnosis",
+    "kind": "date",
+    "importance": 1,
+    "statement": "In 1973, the American Psychiatric Association removed homosexuality from its list of mental disorder diagnoses.",
+    "detail": "Psychologist Evelyn Hooker's research helped change scientific views by finding no link between homosexuality and psychological maladjustment in the men she studied.",
+    "source": "https://en.wikipedia.org/wiki/Human_sexuality",
+    "cards": [
+     {
+      "front": "In what year did the American Psychiatric Association drop homosexuality as a mental disorder diagnosis?",
+      "back": "1973"
+     },
+     {
+      "front": "Which U.S. professional association removed homosexuality from its diagnostic manual in 1973?",
+      "back": "American Psychiatric Association"
+     }
+    ]
+   },
+   {
+    "id": "human-sexuality/reproductive-autonomy",
+    "title": "Reproductive autonomy",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Reproductive rights include the freedom to decide whether to have children and, if so, when to have them.",
+    "detail": "Access to contraception is one issue tied to these rights, and access varies across societies.",
+    "source": "https://en.wikipedia.org/wiki/Human_sexuality",
+    "cards": [
+     {
+      "front": "Which area of human rights includes deciding whether and when to have children?",
+      "back": "Reproductive rights"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Man",
+  "facts": [
+   {
+    "id": "man/sry",
+    "title": "The SRY gene",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The SRY gene, usually found on the Y chromosome, triggers the development of testes in a human embryo.",
+    "detail": "The developing testes then help direct other aspects of male reproductive development.",
+    "source": "https://en.wikipedia.org/wiki/Man",
+    "cards": [
+     {
+      "front": "On which chromosome is the SRY gene usually found?",
+      "back": "The Y chromosome"
+     },
+     {
+      "front": "What organs does the SRY gene trigger the development of in a human embryo?",
+      "back": "Testes"
+     }
+    ]
+   },
+   {
+    "id": "man/voice-at-puberty",
+    "title": "The voice at puberty",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In typical male puberty, the larynx enlarges and the voice deepens.",
+    "detail": "The prominence at the front of the larynx is commonly called the Adam's apple.",
+    "source": "https://en.wikipedia.org/wiki/Man",
+    "cards": [
+     {
+      "front": "What structure in the throat enlarges during typical male puberty as the voice deepens?",
+      "back": "The larynx"
+     },
+     {
+      "front": "How does the pitch of the voice typically change as the larynx grows during male puberty?",
+      "back": "It gets lower"
+     }
+    ]
+   },
+   {
+    "id": "man/life-expectancy",
+    "title": "Life expectancy gap",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Men generally have a shorter life expectancy than women do.",
+    "detail": "Men are overrepresented in dangerous occupations and account for most workplace deaths.",
+    "source": "https://en.wikipedia.org/wiki/Man",
+    "cards": [
+     {
+      "front": "How does men's life expectancy generally compare with women's?",
+      "back": "Men generally live fewer years"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Woman",
+  "facts": [
+   {
+    "id": "woman/menopause",
+    "title": "Menopause",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Menopause marks the permanent end of menstrual periods and typically occurs around age 50.",
+    "detail": "Hot flashes and night sweats are among the symptoms that can accompany this transition.",
+    "source": "https://en.wikipedia.org/wiki/Woman",
+    "cards": [
+     {
+      "front": "What is the permanent end of menstrual periods around midlife called?",
+      "back": "Menopause"
+     },
+     {
+      "front": "Around what age does menopause typically occur?",
+      "back": "Around 50"
+     }
+    ]
+   },
+   {
+    "id": "woman/gulf-suffrage",
+    "title": "Voting rights in the Gulf",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Women gained the right to vote in Kuwait in 2005 and in Saudi Arabia in 2015.",
+    "detail": "In some districts of Friesland, in the Netherlands, women were already voting in the late 1600s.",
+    "source": "https://en.wikipedia.org/wiki/Woman",
+    "cards": [
+     {
+      "front": "Which Gulf country granted women voting rights in 2005, a decade before Saudi Arabia?",
+      "back": "Kuwait"
+     },
+     {
+      "front": "In what year did Saudi Arabia grant women voting rights?",
+      "back": "2015"
+     }
+    ]
+   },
+   {
+    "id": "woman/enheduanna",
+    "title": "Enheduanna",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The earliest author known by name is Enheduanna, an Akkadian woman who wrote in the 23rd century BCE.",
+    "detail": "Ancient literature also includes early female poets such as Duchess Mu of Xu, the first recorded female poet in China.",
+    "source": "https://en.wikipedia.org/wiki/Woman",
+    "cards": [
+     {
+      "front": "Which Akkadian woman is the earliest author known by name?",
+      "back": "Enheduanna"
+     },
+     {
+      "front": "What distinction does the Akkadian writer Enheduanna hold in literary history?",
+      "back": "Earliest author known by name"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sexual intercourse",
+  "facts": [
+   {
+    "id": "sexual-intercourse/fertilization-and-implantation",
+    "title": "Fertilization and implantation",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In human reproduction, fertilization usually takes place in a fallopian tube, and pregnancy begins when the resulting embryo implants in the uterine lining.",
+    "detail": "The lining of the uterus is also called the endometrium.",
+    "source": "https://en.wikipedia.org/wiki/Sexual_intercourse",
+    "cards": [
+     {
+      "front": "Where does a sperm cell usually fertilize a human egg?",
+      "back": "In a fallopian tube"
+     },
+     {
+      "front": "What event marks the beginning of pregnancy after fertilization?",
+      "back": "Implantation in the uterine lining"
+     }
+    ]
+   },
+   {
+    "id": "sexual-intercourse/fertile-window",
+    "title": "The fertile window",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Pregnancy is most likely from intercourse during the fertile window, which starts about five days before ovulation and ends roughly a day after it.",
+    "detail": "Some people trying to conceive time intercourse around this window.",
+    "source": "https://en.wikipedia.org/wiki/Sexual_intercourse",
+    "cards": [
+     {
+      "front": "What is the time around ovulation when intercourse is most likely to lead to pregnancy called?",
+      "back": "The fertile window"
+     },
+     {
+      "front": "About how many days before ovulation does the fertile window start?",
+      "back": "About five days"
+     }
+    ]
+   },
+   {
+    "id": "sexual-intercourse/fbi-reporting-definition",
+    "title": "U.S. crime reporting",
+    "kind": "date",
+    "importance": 2,
+    "statement": "In 2012, the FBI broadened its definition of rape for crime reporting to include victims of any sex.",
+    "detail": "The FBI uses the definition to count cases in national crime statistics.",
+    "source": "https://en.wikipedia.org/wiki/Sexual_intercourse",
+    "cards": [
+     {
+      "front": "Which U.S. agency broadened its crime-reporting definition of rape in 2012 to include victims of any sex?",
+      "back": "The FBI"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sexual orientation",
+  "facts": [
+   {
+    "id": "sexual-orientation/attraction-and-behavior",
+    "title": "Attraction and behavior",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Sexual orientation describes a lasting pattern of romantic or sexual attraction, while sexual behavior refers to what a person does.",
+    "detail": "A person's attractions may differ from what their dating or sexual history might suggest.",
+    "source": "https://en.wikipedia.org/wiki/Sexual_orientation",
+    "cards": [
+     {
+      "front": "In sexuality research, which describes a person's pattern of attraction?",
+      "back": "Sexual orientation"
+     },
+     {
+      "front": "In sexuality research, what term covers a person's actions with sexual partners?",
+      "back": "Sexual behavior"
+     }
+    ]
+   },
+   {
+    "id": "sexual-orientation/asexuality",
+    "title": "Asexuality",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "People who identify as asexual generally experience little or no sexual attraction.",
+    "detail": "Sexual attraction and romantic attraction are distinct aspects of how people experience attraction.",
+    "source": "https://en.wikipedia.org/wiki/Sexual_orientation",
+    "cards": [
+     {
+      "front": "What term describes experiencing little or no sexual attraction to other people?",
+      "back": "Asexuality"
+     }
+    ]
+   },
+   {
+    "id": "sexual-orientation/kinsey-scale",
+    "title": "The Kinsey scale",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Kinsey scale, first published in 1948, describes heterosexual and homosexual experience and responses along a continuum.",
+    "detail": "Researchers later criticized the scale for combining a person's experiences and responses into a single rating.",
+    "source": "https://en.wikipedia.org/wiki/Sexual_orientation",
+    "cards": [
+     {
+      "front": "Which scale introduced in 1948 described heterosexual and homosexual experience along a continuum?",
+      "back": "The Kinsey scale"
+     },
+     {
+      "front": "What are the two ends of the continuum used in the Kinsey scale?",
+      "back": "Exclusively heterosexual and exclusively homosexual"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Adolescence",
+  "facts": [
+   {
+    "id": "adolescence/who-age-range",
+    "title": "WHO age range",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The World Health Organization defines adolescence as ages 10 through 19.",
+    "detail": "The range begins before the teenage years, and the timing of physical and psychological changes varies from person to person.",
+    "source": "https://en.wikipedia.org/wiki/Adolescence",
+    "cards": [
+     {
+      "front": "What age range does the World Health Organization use for adolescence?",
+      "back": "10 through 19"
+     }
+    ]
+   },
+   {
+    "id": "adolescence/growth-spurt-timing",
+    "title": "Growth spurt timing",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The adolescent growth spurt occurs about two years later in boys than in girls, on average.",
+    "detail": "The spurt involves rapid gains in both height and weight during puberty.",
+    "source": "https://en.wikipedia.org/wiki/Adolescence",
+    "cards": [
+     {
+      "front": "About how much later do boys have their adolescent growth spurt than girls, on average?",
+      "back": "About two years"
+     }
+    ]
+   },
+   {
+    "id": "adolescence/prefrontal-development",
+    "title": "Prefrontal cortex",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The prefrontal cortex continues developing during adolescence, supporting gains in planning and impulse control.",
+    "detail": "During this period, some neural connections are pruned and connections with other brain regions strengthen.",
+    "source": "https://en.wikipedia.org/wiki/Adolescence",
+    "cards": [
+     {
+      "front": "Which part of the brain keeps developing in adolescence and helps with planning and impulse control?",
+      "back": "The prefrontal cortex"
+     },
+     {
+      "front": "What two skills improve as the prefrontal cortex develops in adolescence?",
+      "back": "Planning and impulse control"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Suicide",
+  "facts": [
+   {
+    "id": "suicide/warning-signs",
+    "title": "Warning signs",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Hopelessness and withdrawal from others can be warning signs of suicide risk.",
+    "detail": "Feeling trapped is another sign that can be considered when assessing risk.",
+    "source": "https://en.wikipedia.org/wiki/Suicide",
+    "cards": [
+     {
+      "front": "Besides hopelessness, what change in social contact can be a warning sign of suicide risk?",
+      "back": "Withdrawing from others"
+     }
+    ]
+   },
+   {
+    "id": "suicide/caring-letters",
+    "title": "Caring Letters",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A randomized trial of Caring Letters found fewer suicide deaths among people sent brief, supportive notes after a suicidal crisis.",
+    "detail": "The notes were personally signed and expressed care without asking recipients to do anything.",
+    "source": "https://en.wikipedia.org/wiki/Suicide",
+    "cards": [
+     {
+      "front": "What suicide prevention program used short, supportive mail after a suicidal crisis?",
+      "back": "Caring Letters"
+     },
+     {
+      "front": "What outcome did the randomized trial of Caring Letters find?",
+      "back": "Fewer deaths by suicide"
+     }
+    ]
+   },
+   {
+    "id": "suicide/988-lifeline",
+    "title": "988 Lifeline",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the United States, anyone in a suicidal or emotional crisis can call or text 988 to reach the 988 Suicide & Crisis Lifeline.",
+    "detail": "The three-digit number launched nationwide in 2022, replacing a longer phone number that had been harder to remember.",
+    "source": "https://en.wikipedia.org/wiki/Suicide_and_Crisis_Lifeline",
+    "cards": [
+     {
+      "front": "What number can you call or text in the U.S. to reach the Suicide & Crisis Lifeline?",
+      "back": "988"
+     },
+     {
+      "front": "A friend in the U.S. is in emotional crisis. What does calling or texting 988 connect them to?",
+      "back": "The Suicide & Crisis Lifeline"
+     }
+    ]
+   }
+  ]
+ }
+]
