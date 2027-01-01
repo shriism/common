@@ -321,6 +321,10 @@
      {
       "front": "What Greek term did Aristotle use for human flourishing?",
       "back": "Eudaimonia"
+     },
+     {
+      "front": "Which Greek philosopher saw happiness as living well rather than a passing feeling?",
+      "back": "Aristotle"
      }
     ]
    },
@@ -394,6 +398,10 @@
      {
       "front": "What ability lets a child understand that someone else can believe something different from what they believe?",
       "back": "Theory of mind"
+     },
+     {
+      "front": "At about what age do children grasp that others can hold false beliefs?",
+      "back": "Four or five"
      }
     ]
    },
@@ -493,6 +501,10 @@
      {
       "front": "What animal did E. B. White compare a joke to when he warned against dissecting humor?",
       "back": "A frog"
+     },
+     {
+      "front": "Who said that taking a joke apart is like dissecting a frog?",
+      "back": "E. B. White"
      }
     ]
    }
@@ -547,6 +559,21 @@
      {
       "front": "How can pretend play help children get along with others?",
       "back": "It helps them understand other points of view"
+     }
+    ]
+   },
+   {
+    "id": "imagination/aphantasia",
+    "title": "No mind’s eye",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "People with aphantasia cannot deliberately picture things in their mind.",
+    "detail": "Francis Galton first described it in 1880, but the name dates only from 2015.",
+    "source": "https://en.wikipedia.org/wiki/Aphantasia",
+    "cards": [
+     {
+      "front": "What is the inability to picture things in your mind called?",
+      "back": "Aphantasia"
      }
     ]
    }
@@ -992,6 +1019,10 @@
      {
       "front": "Happiness, anger, surprise, fear and disgust are five of Paul Ekman’s basic emotions. What is the sixth?",
       "back": "Sadness"
+     },
+     {
+      "front": "Which psychologist listed six basic emotions, including sadness and fear?",
+      "back": "Paul Ekman"
      }
     ]
    }
@@ -1192,6 +1223,10 @@
      {
       "front": "What term describes policies intended to remedy past discrimination and address underrepresentation?",
       "back": "Affirmative action"
+     },
+     {
+      "front": "Affirmative action tries to make up for the effects of what?",
+      "back": "Past discrimination"
      }
     ]
    },

@@ -555,6 +555,10 @@
      {
       "front": "What 1970 cyclone was the deadliest ever recorded, striking what is now Bangladesh?",
       "back": "The Bhola cyclone"
+     },
+     {
+      "front": "About how many people did the deadliest cyclone on record kill in 1970?",
+      "back": "At least 300,000"
      }
     ]
    },
@@ -570,6 +574,10 @@
      {
       "front": "Which 2005 hurricane flooded most of New Orleans?",
       "back": "Hurricane Katrina"
+     },
+     {
+      "front": "What failed in New Orleans during Hurricane Katrina and let the city flood?",
+      "back": "The levees"
      }
     ]
    },
@@ -605,6 +613,10 @@
      {
       "front": "How are sunlight and wind classified by whether nature can keep supplying them?",
       "back": "Renewable resources"
+     },
+     {
+      "front": "How can a renewable resource still run out?",
+      "back": "If people use it faster than it recovers"
      }
     ]
    },
@@ -693,6 +705,10 @@
      {
       "front": "What process is widening the ocean basin at the Mid-Atlantic Ridge?",
       "back": "Seafloor spreading"
+     },
+     {
+      "front": "About how fast do tectonic plates spread apart in the Atlantic?",
+      "back": "About as fast as fingernails grow"
      }
     ]
    },
@@ -1092,6 +1108,10 @@
      {
       "front": "How does heavy machinery harm farm soil?",
       "back": "It packs the soil down, keeping air and water from roots"
+     },
+     {
+      "front": "About how much of typical soil is empty space filled by air and water?",
+      "back": "About half"
      }
     ]
    }

@@ -253,6 +253,10 @@
      {
       "front": "Besides a physician assistant, what kind of advanced nursing clinician can provide primary care?",
       "back": "A nurse practitioner"
+     },
+     {
+      "front": "What is the everyday care you get from a family doctor called, as opposed to a specialist’s care?",
+      "back": "Primary care"
      }
     ]
    },
@@ -352,6 +356,10 @@
      {
       "front": "Which Greek god’s temples served as centers for medical advice and healing?",
       "back": "Asclepius"
+     },
+     {
+      "front": "In which ancient civilization did sick people seek cures at temples of Asclepius?",
+      "back": "Ancient Greece"
      }
     ]
    },
@@ -427,6 +435,25 @@
       "back": "Food poisoning"
      }
     ]
+   },
+   {
+    "id": "hygiene/hygieia",
+    "title": "Where the word comes from",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The word hygiene comes from Hygieia, the Greek goddess of health.",
+    "detail": "She was the daughter of Asclepius, the god of medicine.",
+    "source": "https://en.wikipedia.org/wiki/Hygieia",
+    "cards": [
+     {
+      "front": "The word “hygiene” comes from the Greek goddess of what?",
+      "back": "Health"
+     },
+     {
+      "front": "Which Greek goddess of health gave us a word for cleanliness?",
+      "back": "Hygieia"
+     }
+    ]
    }
   ]
  },
@@ -479,6 +506,10 @@
      {
       "front": "What is an inactive medication used in a research study called?",
       "back": "A placebo"
+     },
+     {
+      "front": "What active ingredient does a placebo contain?",
+      "back": "None"
      }
     ]
    },
@@ -529,6 +560,10 @@
      {
       "front": "Which schoolteacher became a 19th-century reformer and advocated for state psychiatric hospitals?",
       "back": "Dorothea Dix"
+     },
+     {
+      "front": "What kind of hospitals did Dorothea Dix campaign for in the 1800s?",
+      "back": "Psychiatric hospitals"
      }
     ]
    },
@@ -544,6 +579,10 @@
      {
       "front": "What type of mental health treatment includes cognitive behavioral therapy and psychoanalysis?",
       "back": "Psychotherapy"
+     },
+     {
+      "front": "What does CBT stand for in mental health care?",
+      "back": "Cognitive behavioral therapy"
      }
     ]
    },
@@ -628,6 +667,10 @@
      {
       "front": "Which Jamaican healer cared for soldiers in the Crimean War?",
       "back": "Mary Seacole"
+     },
+     {
+      "front": "During which war did both Florence Nightingale and Mary Seacole care for soldiers?",
+      "back": "The Crimean War"
      }
     ]
    }
@@ -682,6 +725,10 @@
      {
       "front": "Which macronutrient supplies no energy?",
       "back": "Water"
+     },
+     {
+      "front": "Besides carbohydrates, which two nutrients give the body energy?",
+      "back": "Protein and fat"
      }
     ]
    },
@@ -717,6 +764,10 @@
      {
       "front": "At what adult BMI does the World Health Organization’s obesity category begin?",
       "back": "30"
+     },
+     {
+      "front": "At what BMI are adults classed as overweight?",
+      "back": "25"
      }
     ]
    },
@@ -835,6 +886,10 @@
      {
       "front": "What is smoke from someone else’s tobacco use called?",
       "back": "Secondhand smoke"
+     },
+     {
+      "front": "Why do many places ban smoking indoors?",
+      "back": "To protect other people from secondhand smoke"
      }
     ]
    }
@@ -855,6 +910,10 @@
      {
       "front": "Why is anesthesia used when tissue is cut or moved during surgery?",
       "back": "To prevent pain"
+     },
+     {
+      "front": "Which types of anesthesia let a patient stay awake during surgery?",
+      "back": "Local and spinal"
      }
     ]
    },
@@ -1220,6 +1279,10 @@
      {
       "front": "Which broad category of diseases caused about one in three deaths worldwide in 2015?",
       "back": "Cardiovascular disease"
+     },
+     {
+      "front": "What is the leading cause of death in the world?",
+      "back": "Heart and blood vessel disease"
      }
     ]
    },
@@ -1308,6 +1371,10 @@
      {
       "front": "Why do antibiotics have no effect on the infection that causes a cold?",
       "back": "Colds are caused by viruses."
+     },
+     {
+      "front": "What is the cure for the common cold?",
+      "back": "There is none; treatment only eases symptoms"
      }
     ]
    },
