@@ -242,6 +242,36 @@
       "back": "Zero"
      }
     ]
+   },
+   {
+    "id": "natural-number/arithmetic-closure",
+    "title": "Staying within the set",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Adding or multiplying two natural numbers always gives another natural number, but subtracting or dividing them can take you outside the set.",
+    "detail": "Subtracting the larger of two natural numbers from the smaller gives a negative number.",
+    "source": "https://en.wikipedia.org/wiki/Natural_number",
+    "cards": [
+     {
+      "front": "Adding two counting numbers always gives another counting number. Why doesn’t subtracting?",
+      "back": "The result can be negative"
+     }
+    ]
+   },
+   {
+    "id": "natural-number/peano-successors",
+    "title": "The next number",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The Peano axioms describe the natural numbers using a successor rule, in which each number is followed by another natural number.",
+    "detail": "The axioms are named for Giuseppe Peano. One formalizes induction, the process of proving a statement at the starting number and showing that it carries from each number to the next.",
+    "source": "https://en.wikipedia.org/wiki/Natural_number",
+    "cards": [
+     {
+      "front": "What proof method starts by proving a statement for the first natural number and then shows it carries from each number to the next?",
+      "back": "Mathematical induction"
+     }
+    ]
    }
   ]
  },
@@ -285,6 +315,36 @@
       "back": "The Babylonians"
      }
     ]
+   },
+   {
+    "id": "number-theory/integers-and-divisibility",
+    "title": "Integers and divisibility",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Number theory studies the properties and relationships of integers, including which integers divide each other evenly.",
+    "detail": "An older name for the field is higher arithmetic.",
+    "source": "https://en.wikipedia.org/wiki/Number_theory",
+    "cards": [
+     {
+      "front": "Which branch of math studies whole numbers and how they divide each other?",
+      "back": "Number theory"
+     }
+    ]
+   },
+   {
+    "id": "number-theory/gauss-queen",
+    "title": "The queen of mathematics",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Carl Friedrich Gauss called number theory the queen of mathematics.",
+    "detail": "His 1801 book Disquisitiones Arithmeticae helped set the direction of number theory for much of the 19th century.",
+    "source": "https://en.wikipedia.org/wiki/Number_theory",
+    "cards": [
+     {
+      "front": "Which branch of math did Gauss call the “queen of mathematics”?",
+      "back": "Number theory"
+     }
+    ]
    }
   ]
  },
@@ -301,8 +361,8 @@
     "source": "https://en.wikipedia.org/wiki/Prime_number",
     "cards": [
      {
-      "front": "What theorem says every whole number above one has just one set of prime factors, counting repeats?",
-      "back": "The fundamental theorem of arithmetic"
+      "front": "How many different ways can a whole number be broken into primes, ignoring order?",
+      "back": "Only one"
      }
     ]
    },
@@ -322,6 +382,40 @@
      {
       "front": "What does the sieve of Eratosthenes cross out after it reaches a prime?",
       "back": "The prime’s larger multiples"
+     }
+    ]
+   },
+   {
+    "id": "prime-number/twin-primes",
+    "title": "Twin primes",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The twin prime conjecture says there are infinitely many pairs of prime numbers exactly two apart.",
+    "detail": "The primes 3 and 5 are an early example.",
+    "source": "https://en.wikipedia.org/wiki/Prime_number",
+    "cards": [
+     {
+      "front": "Primes two apart, like 11 and 13, are called what?",
+      "back": "Twin primes"
+     },
+     {
+      "front": "The twin prime conjecture guesses there are how many twin prime pairs?",
+      "back": "Infinitely many"
+     }
+    ]
+   },
+   {
+    "id": "prime-number/gear-wear",
+    "title": "Gear teeth",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Gears can use a prime number of teeth to spread wear evenly.",
+    "detail": "For a long time, this was one of the few practical uses cited for number theory.",
+    "source": "https://en.wikipedia.org/wiki/Prime_number",
+    "cards": [
+     {
+      "front": "Why might an engineer give a gear a prime number of teeth?",
+      "back": "To spread wear evenly"
      }
     ]
    }
@@ -361,6 +455,40 @@
      {
       "front": "Why are the real numbers called uncountable?",
       "back": "They can’t all be put in a numbered list"
+     }
+    ]
+   },
+   {
+    "id": "real-number/transcendental",
+    "title": "Algebraic and transcendental",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The square root of two is irrational but algebraic, because it solves a simple equation, while a transcendental number solves no such equation.",
+    "detail": "Squaring the square root of two gives two, so it solves x² = 2.",
+    "source": "https://en.wikipedia.org/wiki/Real_number",
+    "cards": [
+     {
+      "front": "Is the square root of two rational or irrational?",
+      "back": "Irrational"
+     },
+     {
+      "front": "What are numbers called that solve no polynomial equation with whole-number coefficients?",
+      "back": "Transcendental numbers"
+     }
+    ]
+   },
+   {
+    "id": "real-number/fractions-between-reals",
+    "title": "Fractions in every interval",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "However close two different real numbers are, there is always a rational number between them.",
+    "detail": "Irrational numbers are packed just as densely along the number line.",
+    "source": "https://en.wikipedia.org/wiki/Real_number",
+    "cards": [
+     {
+      "front": "Between any two different points on the number line, no matter how close, how many fractions are there?",
+      "back": "Infinitely many"
      }
     ]
    }
@@ -406,6 +534,44 @@
       "back": "Its volume"
      }
     ]
+   },
+   {
+    "id": "exponentiation/zero-and-negative",
+    "title": "Zero and negative powers",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "For a nonzero base, raising it to zero gives one, and a negative integer power gives the reciprocal of the corresponding positive power.",
+    "detail": "In particular, raising a number to the power of negative one gives its reciprocal.",
+    "source": "https://en.wikipedia.org/wiki/Exponentiation",
+    "cards": [
+     {
+      "front": "What is any number except zero raised to the power of zero?",
+      "back": "One"
+     },
+     {
+      "front": "What is 2 to the power of −1?",
+      "back": "One half"
+     }
+    ]
+   },
+   {
+    "id": "exponentiation/archimedes-sand",
+    "title": "Archimedes and sand",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "In The Sand Reckoner, Archimedes used powers of ten to estimate how many grains of sand could fit inside the universe.",
+    "detail": "He showed that multiplying powers of ten works by adding their exponents.",
+    "source": "https://en.wikipedia.org/wiki/Exponentiation",
+    "cards": [
+     {
+      "front": "Who used powers of ten to estimate how many grains of sand could fill the universe?",
+      "back": "Archimedes"
+     },
+     {
+      "front": "What did Archimedes try to count in The Sand Reckoner?",
+      "back": "The grains of sand that would fill the universe"
+     }
+    ]
    }
   ]
  },
@@ -449,6 +615,36 @@
       "back": "Equal ratios"
      }
     ]
+   },
+   {
+    "id": "logarithm/common-logarithm",
+    "title": "Common logarithms",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A common logarithm uses base ten, the same base as the usual decimal number system.",
+    "detail": "Base-ten logarithms are convenient for doing decimal calculations by hand.",
+    "source": "https://en.wikipedia.org/wiki/Logarithm",
+    "cards": [
+     {
+      "front": "What is the common (base ten) logarithm of 1,000?",
+      "back": "3"
+     }
+    ]
+   },
+   {
+    "id": "logarithm/nautilus-spiral",
+    "title": "A nautilus spiral",
+    "kind": "concept",
+    "importance": 3,
+    "statement": "A nautilus shell follows a logarithmic spiral because its successive chambers are approximately scaled copies of one another.",
+    "detail": "This is a natural example of scale invariance, where changing the scale preserves the overall shape.",
+    "source": "https://en.wikipedia.org/wiki/Logarithm",
+    "cards": [
+     {
+      "front": "Which sea animal’s shell roughly follows a logarithmic spiral?",
+      "back": "The nautilus"
+     }
+    ]
    }
   ]
  },
@@ -482,6 +678,44 @@
      {
       "front": "Which mathematician helped establish modern ring theory with her 1921 work on ideals?",
       "back": "Emmy Noether"
+     }
+    ]
+   },
+   {
+    "id": "abstract-algebra/identity-and-inverse",
+    "title": "Identity and inverse",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A group has an identity element that leaves every element unchanged, and each element has an inverse that combines with it to give the identity.",
+    "detail": "A group operation is also associative, so regrouping three successive elements leaves the result unchanged.",
+    "source": "https://en.wikipedia.org/wiki/Abstract_algebra",
+    "cards": [
+     {
+      "front": "Adding zero changes nothing. What do mathematicians call an element like this?",
+      "back": "The identity"
+     },
+     {
+      "front": "Adding −5 undoes adding 5. What is −5 called in relation to 5?",
+      "back": "Its inverse"
+     }
+    ]
+   },
+   {
+    "id": "abstract-algebra/wiles-proof",
+    "title": "Wiles’s proof",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Andrew Wiles proved Fermat's Last Theorem using tools from algebraic number theory.",
+    "detail": "This field studies number rings that generalize the integers.",
+    "source": "https://en.wikipedia.org/wiki/Abstract_algebra",
+    "cards": [
+     {
+      "front": "Who proved Fermat's Last Theorem?",
+      "back": "Andrew Wiles"
+     },
+     {
+      "front": "Which famous problem did Andrew Wiles finally prove?",
+      "back": "Fermat’s Last Theorem"
      }
     ]
    }
@@ -521,6 +755,40 @@
      {
       "front": "What kind of equation relates a quantity to a rate at which it changes?",
       "back": "A differential equation"
+     },
+     {
+      "front": "What process involving the movement of thermal energy is commonly modeled with differential equations?",
+      "back": "Heat flow"
+     }
+    ]
+   },
+   {
+    "id": "equation/identities",
+    "title": "Identities",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "An algebraic identity is an equation that holds for every allowed value of its variables.",
+    "detail": "The difference-of-squares formula is an identity that can help simplify equations.",
+    "source": "https://en.wikipedia.org/wiki/Equation",
+    "cards": [
+     {
+      "front": "What is an equation called if it is true whatever number you put in?",
+      "back": "An identity"
+     }
+    ]
+   },
+   {
+    "id": "equation/extraneous-solutions",
+    "title": "Extraneous solutions",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Squaring both sides of an equation can introduce extraneous solutions that satisfy the new equation but fail to satisfy the original.",
+    "detail": "Squaring both sides of x = 1 gives x² = 1, which also allows negative one.",
+    "source": "https://en.wikipedia.org/wiki/Equation",
+    "cards": [
+     {
+      "front": "Solving an equation can produce a false answer that doesn’t work in the original. What is it called?",
+      "back": "An extraneous solution"
      }
     ]
    }
@@ -566,6 +834,40 @@
       "back": "Ancient China"
      }
     ]
+   },
+   {
+    "id": "linear-algebra/eigenvectors",
+    "title": "Eigenvectors and eigenvalues",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "An eigenvector is a nonzero vector that a linear transformation sends to a scalar multiple of itself, with the scalar called its eigenvalue.",
+    "detail": "With a basis of eigenvectors, the transformation has a diagonal matrix with the eigenvalues on that diagonal.",
+    "source": "https://en.wikipedia.org/wiki/Linear_algebra",
+    "cards": [
+     {
+      "front": "A matrix stretches a certain arrow without turning it. What is that arrow called?",
+      "back": "An eigenvector"
+     },
+     {
+      "front": "What do you call the amount by which a matrix stretches its eigenvector?",
+      "back": "The eigenvalue"
+     }
+    ]
+   },
+   {
+    "id": "linear-algebra/cramers-rule",
+    "title": "Cramer's rule",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Cramer's rule uses determinants to give explicit solutions to systems of linear equations with a unique solution.",
+    "detail": "Leibniz had already explored using determinants to solve linear systems before Gabriel Cramer published his rule.",
+    "source": "https://en.wikipedia.org/wiki/Linear_algebra",
+    "cards": [
+     {
+      "front": "What does Cramer’s rule help you solve?",
+      "back": "Systems of linear equations"
+     }
+    ]
    }
   ]
  },
@@ -607,6 +909,40 @@
      {
       "front": "When a formula gives an output for each input, what is the input variable called?",
       "back": "Independent variable"
+     }
+    ]
+   },
+   {
+    "id": "variable-mathematics/parameters",
+    "title": "Parameters and unknowns",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "When you solve an equation, a parameter stays fixed while you find the unknown.",
+    "detail": "In the usual quadratic equation ax² + bx + c = 0, a, b, and c play this role while x is the unknown.",
+    "source": "https://en.wikipedia.org/wiki/Variable_(mathematics)",
+    "cards": [
+     {
+      "front": "In y = mx + b, m and b stay fixed for a given line. What are such symbols called?",
+      "back": "Parameters"
+     },
+     {
+      "front": "In ax² + bx + c = 0, which letter is the unknown to solve for?",
+      "back": "x"
+     }
+    ]
+   },
+   {
+    "id": "variable-mathematics/egyptian-unknowns",
+    "title": "Egyptian word problems",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "The ancient Egyptian Moscow Mathematical Papyrus posed word problems about unknown quantities long before modern algebraic notation.",
+    "detail": "The problems are called aha problems, after the Egyptian word for a heap or stack.",
+    "source": "https://en.wikipedia.org/wiki/Variable_(mathematics)",
+    "cards": [
+     {
+      "front": "Which ancient civilization wrote word problems about an unknown “heap”?",
+      "back": "Ancient Egypt"
      }
     ]
    }

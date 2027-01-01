@@ -128,7 +128,11 @@
     "source": "https://en.wikipedia.org/wiki/Limit_(mathematics)",
     "cards": [
      {
-      "front": "In mathematics, what is the name for the value that the sequence 0.3, 0.33, 0.333, and so on approaches?",
+      "front": "What number do 0.3, 0.33, 0.333 and so on get ever closer to?",
+      "back": "One third"
+     },
+     {
+      "front": "In math, what is the value that a sequence gets ever closer to called?",
       "back": "Its limit"
      }
     ]
@@ -160,6 +164,21 @@
      {
       "front": "At a jump in a step graph, how do the left-hand and right-hand limits compare?",
       "back": "They are different"
+     }
+    ]
+   },
+   {
+    "id": "limit-mathematics/repeating-nines",
+    "title": "Repeating nines",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The number written 0.999… is exactly one because it denotes the limit of the successive finite decimals 0.9, 0.99, 0.999, and so on.",
+    "detail": "Each finite truncation is smaller than one, even though the infinite decimal equals one.",
+    "source": "https://en.wikipedia.org/wiki/Limit_(mathematics)",
+    "cards": [
+     {
+      "front": "What number is exactly equal to 0.999… with nines repeating forever?",
+      "back": "One"
      }
     ]
    }
@@ -214,6 +233,21 @@
      {
       "front": "What can fail to exist at every point on a continuous graph, even when it has no breaks?",
       "back": "A well-defined slope"
+     }
+    ]
+   },
+   {
+    "id": "mathematical-analysis/complex-functions",
+    "title": "Complex analysis",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Complex analysis studies functions of complex numbers and has applications to two-dimensional problems in physics.",
+    "detail": "The real and imaginary parts of an analytic function each satisfy Laplace's equation.",
+    "source": "https://en.wikipedia.org/wiki/Mathematical_analysis",
+    "cards": [
+     {
+      "front": "Which branch of mathematics studies functions that can take numbers like 2 + 3i as inputs?",
+      "back": "Complex analysis"
      }
     ]
    }
@@ -328,6 +362,25 @@
       "back": "Half a degree"
      }
     ]
+   },
+   {
+    "id": "angle/acute-and-obtuse",
+    "title": "Acute and obtuse",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An acute angle is smaller than a right angle, while an obtuse angle is larger than a right angle and smaller than a straight angle.",
+    "detail": "A right angle is a quarter turn, and a straight angle is a half turn.",
+    "source": "https://en.wikipedia.org/wiki/Angle",
+    "cards": [
+     {
+      "front": "What kind of angle measures 60 degrees?",
+      "back": "An acute angle"
+     },
+     {
+      "front": "What kind of angle measures 120 degrees?",
+      "back": "An obtuse angle"
+     }
+    ]
    }
   ]
  },
@@ -380,6 +433,25 @@
      {
       "front": "What happens if you try to flatten a spherical surface onto a plane?",
       "back": "The surface must be distorted"
+     }
+    ]
+   },
+   {
+    "id": "area/triangle-base-and-height",
+    "title": "A triangle’s area",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A triangle's area is half its base times its perpendicular height.",
+    "detail": "The Indian mathematician Aryabhata gave this rule in the Aryabhatiya in 499 CE.",
+    "source": "https://en.wikipedia.org/wiki/Area",
+    "cards": [
+     {
+      "front": "What formula gives a triangle's area from its base and height?",
+      "back": "Half the base times the height"
+     },
+     {
+      "front": "In which country did Aryabhata write down the rule for a triangle’s area in 499 CE?",
+      "back": "India"
      }
     ]
    }
@@ -490,8 +562,27 @@
     "source": "https://en.wikipedia.org/wiki/Line_(geometry)",
     "cards": [
      {
-      "front": "What name do geometers give a path that plays the role of a straight line on a curved surface?",
+      "front": "What is the shortest path between two points on a curved surface called?",
       "back": "A geodesic"
+     },
+     {
+      "front": "Why do flights from New York to Tokyo curve toward the Arctic on a flat map?",
+      "back": "They follow a great circle, the shortest path on a globe"
+     }
+    ]
+   },
+   {
+    "id": "line-geometry/ray",
+    "title": "A ray",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A ray has one endpoint and continues indefinitely in one direction along a straight line.",
+    "detail": "Any point on a line splits it into two opposite rays with that point as their common endpoint.",
+    "source": "https://en.wikipedia.org/wiki/Line_(geometry)",
+    "cards": [
+     {
+      "front": "What geometric figure starts at one point and extends forever in just one direction?",
+      "back": "A ray"
      }
     ]
    }

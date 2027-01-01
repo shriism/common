@@ -178,6 +178,44 @@
       "back": "General Motors"
      }
     ]
+   },
+   {
+    "id": "management/front-line-supervision",
+    "title": "Front-line managers",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Front-line managers supervise employees directly, while middle managers guide those supervisors and pass along senior management's goals.",
+    "detail": "Branch managers and regional managers are examples of middle managers.",
+    "source": "https://en.wikipedia.org/wiki/Management",
+    "cards": [
+     {
+      "front": "What are managers who directly supervise workers called?",
+      "back": "Front-line managers"
+     },
+     {
+      "front": "Is a regional manager a front-line, middle or senior manager?",
+      "back": "Middle"
+     }
+    ]
+   },
+   {
+    "id": "management/taylor-scientific-management",
+    "title": "Scientific management",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Frederick Winslow Taylor published The Principles of Scientific Management as part of an early effort to put management on a scientific footing.",
+    "detail": "The book appeared in 1911, in the same decade that Frank and Lillian Gilbreth published their work on motion study.",
+    "source": "https://en.wikipedia.org/wiki/Management",
+    "cards": [
+     {
+      "front": "Who wrote The Principles of Scientific Management?",
+      "back": "Frederick Winslow Taylor"
+     },
+     {
+      "front": "In the early 1900s, Frederick Winslow Taylor tried to put what on a scientific footing?",
+      "back": "Management"
+     }
+    ]
    }
   ]
  },
@@ -436,8 +474,46 @@
     "source": "https://en.wikipedia.org/wiki/Retail",
     "cards": [
      {
-      "front": "Which 18th-century English potter sold his wares with money-back guarantees and buy-one-get-one-free offers?",
+      "front": "Josiah Wedgwood offered refunds to unhappy buyers. What is this promise called?",
+      "back": "A money-back guarantee"
+     },
+     {
+      "front": "Which 18th-century potter used “buy one, get one free” offers?",
       "back": "Josiah Wedgwood"
+     }
+    ]
+   },
+   {
+    "id": "retail/private-labels",
+    "title": "Store brands",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Large retail chains often sell private labels, their own brands that compete with brands sold by manufacturers.",
+    "detail": "Chains can use their purchasing power to get lower prices and pass the savings on to shoppers.",
+    "source": "https://en.wikipedia.org/wiki/Retail",
+    "cards": [
+     {
+      "front": "Costco’s Kirkland is an example of what kind of brand?",
+      "back": "A store brand, or private label"
+     }
+    ]
+   },
+   {
+    "id": "retail/ancient-marketplaces",
+    "title": "Greek and Roman markets",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Markets in ancient Greece commonly operated in the agora, while in ancient Rome trade took place in the forum.",
+    "detail": "On Greek market days, sellers laid out goods on mats or put up temporary stalls.",
+    "source": "https://en.wikipedia.org/wiki/Retail",
+    "cards": [
+     {
+      "front": "In ancient Athens, people shopped and met in what open space?",
+      "back": "The agora"
+     },
+     {
+      "front": "What was the public square and marketplace of an ancient Roman city called?",
+      "back": "The forum"
      }
     ]
    }
@@ -477,6 +553,10 @@
      {
       "front": "Who pays for a public library in economic terms?",
       "back": "The community as a whole"
+     },
+     {
+      "front": "Besides public libraries, name a service paid for by the whole community.",
+      "back": "Public schools"
      }
     ]
    },

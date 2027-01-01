@@ -112,6 +112,25 @@
       "back": "Sodium hydroxide"
      }
     ]
+   },
+   {
+    "id": "base-chemistry/lewis-donors",
+    "title": "Electron-pair donors",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A Lewis base donates an electron pair to form a bond with a Lewis acid.",
+    "detail": "Ammonia can use its unshared pair of electrons to bond with a hydrogen ion, which acts as the Lewis acid.",
+    "source": "https://en.wikipedia.org/wiki/Base_(chemistry)",
+    "cards": [
+     {
+      "front": "In Gilbert Lewis’s definition, what does a base donate to an acid?",
+      "back": "A pair of electrons"
+     },
+     {
+      "front": "Which common cleaning chemical is a base that bonds with hydrogen ions?",
+      "back": "Ammonia"
+     }
+    ]
    }
   ]
  },
@@ -302,7 +321,11 @@
     "source": "https://en.wikipedia.org/wiki/Inorganic_chemistry",
     "cards": [
      {
-      "front": "Which branch of chemistry studies mineral compounds such as gypsum and pyrite?",
+      "front": "Which shiny mineral, also called fool’s gold, is made of iron and sulfur?",
+      "back": "Pyrite"
+     },
+     {
+      "front": "Gypsum and pyrite contain no carbon. Which branch of chemistry studies them?",
       "back": "Inorganic chemistry"
      }
     ]
@@ -319,6 +342,36 @@
      {
       "front": "Which metal is used in some MRI contrast agents?",
       "back": "Gadolinium"
+     }
+    ]
+   },
+   {
+    "id": "inorganic-chemistry/metal-carbon-bonds",
+    "title": "Metal–carbon bonds",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Organometallic chemistry studies compounds with bonds between metals and carbon, bridging inorganic and organic chemistry.",
+    "detail": "Ferrocene, an iron compound, is one example.",
+    "source": "https://en.wikipedia.org/wiki/Inorganic_chemistry",
+    "cards": [
+     {
+      "front": "What kind of bond makes a compound “organometallic”?",
+      "back": "A bond between a metal and carbon"
+     }
+    ]
+   },
+   {
+    "id": "inorganic-chemistry/color-and-structure",
+    "title": "Color and structure",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The colors of many inorganic compounds give chemists clues about how their atoms are bonded and arranged.",
+    "detail": "Ultraviolet-visible spectroscopy is especially useful because many inorganic compounds are strongly colored.",
+    "source": "https://en.wikipedia.org/wiki/Inorganic_chemistry",
+    "cards": [
+     {
+      "front": "What clue do chemists use to work out the structure of many brightly tinted compounds?",
+      "back": "Their color"
      }
     ]
    }
@@ -437,6 +490,25 @@
       "back": "Infrared radiation"
      }
     ]
+   },
+   {
+    "id": "carbon-dioxide/molecular-shape",
+    "title": "A straight molecule",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A carbon dioxide molecule is linear, with a carbon atom double-bonded to an oxygen atom on each side.",
+    "detail": "The symmetrical arrangement gives the molecule no overall electric dipole.",
+    "source": "https://en.wikipedia.org/wiki/Carbon_dioxide",
+    "cards": [
+     {
+      "front": "Is a carbon dioxide molecule straight or bent?",
+      "back": "Straight"
+     },
+     {
+      "front": "In carbon dioxide, how many oxygen atoms are joined to each carbon atom?",
+      "back": "Two"
+     }
+    ]
    }
   ]
  },
@@ -453,8 +525,12 @@
     "source": "https://en.wikipedia.org/wiki/Catalysis",
     "cards": [
      {
-      "front": "Manganese dioxide speeds up hydrogen peroxide breakdown without being consumed. What is its role?",
-      "back": "Catalyst"
+      "front": "What happens to a catalyst itself during a reaction?",
+      "back": "It isn’t used up"
+     },
+     {
+      "front": "When hydrogen peroxide fizzes, what gas is bubbling off?",
+      "back": "Oxygen"
      }
     ]
    },
@@ -489,6 +565,21 @@
      {
       "front": "What refinery process uses a catalyst to split long hydrocarbon chains?",
       "back": "Catalytic cracking"
+     }
+    ]
+   },
+   {
+    "id": "catalysis/lower-energy-path",
+    "title": "A lower energy barrier",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A catalyst speeds a reaction by providing a pathway with a lower activation energy.",
+    "detail": "A lower barrier lets more molecular collisions have enough energy for the reaction to proceed.",
+    "source": "https://en.wikipedia.org/wiki/Catalysis",
+    "cards": [
+     {
+      "front": "How does a catalyst make a reaction go faster?",
+      "back": "It lowers the energy needed to start"
      }
     ]
    }
@@ -543,6 +634,25 @@
      {
       "front": "What attraction between water molecules helps explain water's relatively high boiling point?",
       "back": "Hydrogen bonding"
+     }
+    ]
+   },
+   {
+    "id": "chemical-bond/ionic-and-covalent",
+    "title": "Two bonds in one salt",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "In sodium cyanide, ionic attraction holds sodium ions near cyanide ions, while a covalent bond holds carbon and nitrogen together within each cyanide ion.",
+    "detail": "The carbon–nitrogen bond stays intact when the salt dissolves in water.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_bond",
+    "cards": [
+     {
+      "front": "What holds positive sodium ions next to negative ions in a salt?",
+      "back": "Ionic bonds (opposite charges attract)"
+     },
+     {
+      "front": "In cyanide, carbon and nitrogen share electrons. What kind of bond is that?",
+      "back": "Covalent"
      }
     ]
    }

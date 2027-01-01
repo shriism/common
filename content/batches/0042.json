@@ -749,7 +749,7 @@
     "kind": "fact",
     "importance": 2,
     "statement": "Ancient Egyptian and Mesopotamian art from around 3000 BCE shows belt wrestling.",
-    "detail": "The sport also appears in the Sumerian Epic of Gilgamesh.",
+    "detail": "The sport also appears in the Epic of Gilgamesh, from ancient Mesopotamia.",
     "source": "https://en.wikipedia.org/wiki/Martial_arts",
     "cards": [
      {
@@ -757,7 +757,7 @@
       "back": "Wrestling"
      },
      {
-      "front": "In which ancient epic does the Sumerian hero wrestle?",
+      "front": "Which ancient Mesopotamian epic has a famous wrestling match between its hero and a wild man?",
       "back": "The Epic of Gilgamesh"
      }
     ]

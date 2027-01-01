@@ -164,6 +164,10 @@
      {
       "front": "What is the method of revising a prior probability in light of new evidence called?",
       "back": "Bayesian updating"
+     },
+     {
+      "front": "In Bayesian thinking, what should change how confident you are in a belief?",
+      "back": "New evidence"
      }
     ]
    },
@@ -514,6 +518,10 @@
      {
       "front": "Who established the ethics of care approach to moral development?",
       "back": "Carol Gilligan"
+     },
+     {
+      "front": "What does Carol Gilligan’s “ethics of care” put at the center of morality?",
+      "back": "Caring relationships"
      }
     ]
    },

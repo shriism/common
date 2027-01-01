@@ -674,6 +674,10 @@
      {
       "front": "Why might a child say “Yesterday I singed a song”?",
       "back": "They applied the regular past-tense rule to “sing.”"
+     },
+     {
+      "front": "What mistake do children make when they say “goed” or “singed”?",
+      "back": "They add the regular “-ed” ending to an irregular verb"
      }
     ]
    },
