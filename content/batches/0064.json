@@ -1,0 +1,1089 @@
+[
+ {
+  "topic": "Cognition",
+  "facts": [
+   {
+    "id": "cognition/mental-processes",
+    "title": "Handling information",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Cognition covers how the mind takes in, stores, retrieves, and uses information.",
+    "detail": "Reading draws on knowledge of language to turn marks on a page into meaning.",
+    "source": "https://en.wikipedia.org/wiki/Cognition",
+    "cards": [
+     {
+      "front": "What umbrella term covers mental processes such as perceiving, remembering, and reasoning?",
+      "back": "Cognition"
+     }
+    ]
+   },
+   {
+    "id": "cognition/piaget",
+    "title": "Piaget’s stages",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Jean Piaget proposed four stages of cognitive development: sensorimotor, preoperational, concrete operational, and formal operational.",
+    "detail": "In his account, reasoning about abstract ideas starts around age twelve.",
+    "source": "https://en.wikipedia.org/wiki/Cognition",
+    "cards": [
+     {
+      "front": "Who proposed four stages of cognitive development, starting in infancy?",
+      "back": "Jean Piaget"
+     },
+     {
+      "front": "Which of Piaget’s stages goes beyond reasoning about concrete objects to reasoning about abstract ideas?",
+      "back": "Formal operational"
+     }
+    ]
+   },
+   {
+    "id": "cognition/mental-shortcuts",
+    "title": "Availability heuristic",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The availability heuristic is the habit of judging likelihood by how easily relevant information comes to mind.",
+    "detail": "This shortcut can make us overlook better information that takes more effort to recall.",
+    "source": "https://en.wikipedia.org/wiki/Cognition",
+    "cards": [
+     {
+      "front": "What mental shortcut makes an event seem more likely when examples come to mind easily?",
+      "back": "Availability heuristic"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Consciousness",
+  "facts": [
+   {
+    "id": "consciousness/hard-problem",
+    "title": "The hard problem",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The hard problem of consciousness asks how subjective experience can arise from physical processes.",
+    "detail": "Philosopher David Chalmers distinguished this question from explaining what the mind can do in mechanical terms.",
+    "source": "https://en.wikipedia.org/wiki/Consciousness",
+    "cards": [
+     {
+      "front": "What does the hard problem of consciousness ask?",
+      "back": "How physical processes give rise to subjective experience"
+     },
+     {
+      "front": "Who called the challenge of explaining subjective experience in physical terms the hard problem?",
+      "back": "David Chalmers"
+     }
+    ]
+   },
+   {
+    "id": "consciousness/coma-scale",
+    "title": "Glasgow Coma Scale",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Clinicians use the Glasgow Coma Scale to rate a person’s level of consciousness, with coma at the low end.",
+    "detail": "It runs from 3 to 15, with 15 indicating full consciousness.",
+    "source": "https://en.wikipedia.org/wiki/Consciousness",
+    "cards": [
+     {
+      "front": "What clinical scale rates a person’s level of consciousness?",
+      "back": "Glasgow Coma Scale"
+     }
+    ]
+   },
+   {
+    "id": "consciousness/stream",
+    "title": "A stream of experience",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "William James popularized the idea that consciousness flows like a stream.",
+    "detail": "He presented the idea in his 1890 book Principles of Psychology.",
+    "source": "https://en.wikipedia.org/wiki/Consciousness",
+    "cards": [
+     {
+      "front": "Who popularized the idea of a stream of consciousness in Principles of Psychology?",
+      "back": "William James"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Dream",
+  "facts": [
+   {
+    "id": "dream/rem",
+    "title": "REM sleep",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Dreams occur mainly during REM sleep, when brain activity resembles wakefulness.",
+    "detail": "Dreams can occur outside REM sleep too.",
+    "source": "https://en.wikipedia.org/wiki/Dream",
+    "cards": [
+     {
+      "front": "During which stage of sleep do most dreams occur?",
+      "back": "REM sleep"
+     },
+     {
+      "front": "What does brain activity during REM sleep resemble?",
+      "back": "Brain activity during wakefulness"
+     }
+    ]
+   },
+   {
+    "id": "dream/wish-fulfillment",
+    "title": "Wish fulfillment",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Sigmund Freud argued that dreams express unconscious wishes.",
+    "detail": "He tied some important unconscious desires to early childhood experiences.",
+    "source": "https://en.wikipedia.org/wiki/Dream",
+    "cards": [
+     {
+      "front": "In Freud’s account, what shapes the content of our dreams?",
+      "back": "Unconscious wishes"
+     }
+    ]
+   },
+   {
+    "id": "dream/lucid",
+    "title": "Lucid dreaming",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "During a lucid dream, you realize you are dreaming while it is still happening.",
+    "detail": "Some lucid dreamers can influence their actions or even the dream setting.",
+    "source": "https://en.wikipedia.org/wiki/Dream",
+    "cards": [
+     {
+      "front": "What is it called when you realize you’re dreaming before you wake up?",
+      "back": "Lucid dreaming"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Fear",
+  "facts": [
+   {
+    "id": "fear/fight-flight",
+    "title": "Fight or flight",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The fight-or-flight response helps the body cope with danger by speeding up breathing and heart rate.",
+    "detail": "The pupils can also widen and muscles tense.",
+    "source": "https://en.wikipedia.org/wiki/Fear",
+    "cards": [
+     {
+      "front": "What happens to breathing and heart rate in the fight-or-flight response?",
+      "back": "Both speed up"
+     }
+    ]
+   },
+   {
+    "id": "fear/amygdala",
+    "title": "The amygdala",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The amygdala plays a role in learned fear, including fear acquired by watching someone else.",
+    "detail": "Researchers observed its response both when people saw someone else face an unpleasant event and when they faced a fear-provoking situation themselves.",
+    "source": "https://en.wikipedia.org/wiki/Fear",
+    "cards": [
+     {
+      "front": "What brain structure has been implicated in learning fear by watching other people?",
+      "back": "Amygdala"
+     }
+    ]
+   },
+   {
+    "id": "fear/common-fears",
+    "title": "Common fears",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Fear of heights (acrophobia) and fear of enclosed spaces (claustrophobia) are among the most commonly reported fears.",
+    "detail": "Surveys also identify public speaking and social rejection as common fears.",
+    "source": "https://en.wikipedia.org/wiki/Fear",
+    "cards": [
+     {
+      "front": "What is the term for an intense fear of heights?",
+      "back": "Acrophobia"
+     },
+     {
+      "front": "What is the term for an intense fear of enclosed spaces?",
+      "back": "Claustrophobia"
+     }
+    ]
+   },
+   {
+    "id": "fear/little-albert",
+    "title": "Little Albert",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the Little Albert experiment, John B. Watson conditioned an infant to fear a white rat, and the fear spread to other white, furry objects.",
+    "detail": "Even a Santa Claus mask with a white cotton beard elicited the fear.",
+    "source": "https://en.wikipedia.org/wiki/Fear",
+    "cards": [
+     {
+      "front": "What animal was Little Albert conditioned to fear?",
+      "back": "A white rat"
+     },
+     {
+      "front": "After Little Albert was conditioned to fear one animal, what other kinds of objects triggered his fear?",
+      "back": "Other white, furry objects"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Happiness",
+  "facts": [
+   {
+    "id": "happiness/cantril",
+    "title": "The Cantril ladder",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The World Happiness Report uses the Cantril ladder, which asks people to rate their lives from worst to best possible.",
+    "detail": "The imaginary ladder runs from zero at the bottom to ten at the top.",
+    "source": "https://en.wikipedia.org/wiki/Happiness",
+    "cards": [
+     {
+      "front": "What scale asks people to picture their best possible life at the top of a ladder and rate where they stand?",
+      "back": "Cantril ladder"
+     }
+    ]
+   },
+   {
+    "id": "happiness/flourishing",
+    "title": "Living well",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Aristotle used eudaimonia, often translated as flourishing, for the goal of human thought and action.",
+    "detail": "He treated it as something people do through living well, rather than a passing emotion.",
+    "source": "https://en.wikipedia.org/wiki/Happiness",
+    "cards": [
+     {
+      "front": "What Greek term did Aristotle use for human flourishing?",
+      "back": "Eudaimonia"
+     }
+    ]
+   },
+   {
+    "id": "happiness/declaration",
+    "title": "Pursuit of happiness",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The U.S. Declaration of Independence places the pursuit of happiness alongside life and liberty.",
+    "detail": "Thomas Jefferson included that language in the Declaration.",
+    "source": "https://en.wikipedia.org/wiki/Happiness",
+    "cards": [
+     {
+      "front": "What pursuit does the Declaration of Independence place alongside life and liberty?",
+      "back": "The pursuit of happiness"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Human behavior",
+  "facts": [
+   {
+    "id": "human-behavior/nature-nurture",
+    "title": "Nature and nurture",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In the nature–nurture debate, nature refers to genetic predispositions and nurture to environmental influences.",
+    "detail": "The debate concerns how much each contributes to differences in behavior.",
+    "source": "https://en.wikipedia.org/wiki/Human_behavior",
+    "cards": [
+     {
+      "front": "What does nurture refer to in the debate about what shapes human behavior?",
+      "back": "Environmental influences"
+     },
+     {
+      "front": "In the nature–nurture debate, what does nature refer to?",
+      "back": "Genes and inherited traits"
+     }
+    ]
+   },
+   {
+    "id": "human-behavior/theory-of-mind",
+    "title": "Reading other minds",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Theory of mind lets people recognize that others can have beliefs and intentions different from their own.",
+    "detail": "This ability typically emerges around ages four to five.",
+    "source": "https://en.wikipedia.org/wiki/Human_behavior",
+    "cards": [
+     {
+      "front": "What ability lets a child understand that someone else can believe something different from what they believe?",
+      "back": "Theory of mind"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Humour",
+  "facts": [
+   {
+    "id": "humour/humoral-medicine",
+    "title": "The bodily humors",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The word humor comes from the ancient Greek medical theory of the four bodily humors.",
+    "detail": "The theory held that the fluids influenced both health and emotion.",
+    "source": "https://en.wikipedia.org/wiki/Humour",
+    "cards": [
+     {
+      "front": "What did the humors in ancient Greek medicine refer to?",
+      "back": "Bodily fluids"
+     }
+    ]
+   },
+   {
+    "id": "humour/incongruity",
+    "title": "Broken expectations",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Incongruity in humor is a mismatch between what someone expects and what they encounter.",
+    "detail": "Brain research links humor to areas that detect and resolve that mismatch.",
+    "source": "https://en.wikipedia.org/wiki/Humour",
+    "cards": [
+     {
+      "front": "What does incongruity mean in an explanation of why a joke works?",
+      "back": "A mismatch between expectation and reality"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Imagination",
+  "facts": [
+   {
+    "id": "imagination/recombining",
+    "title": "Building new ideas",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Imagination can draw on past perceptions and memories to generate new ideas.",
+    "detail": "It recruits memory for both general knowledge and personal experiences.",
+    "source": "https://en.wikipedia.org/wiki/Imagination",
+    "cards": [
+     {
+      "front": "Imagination builds new ideas partly out of what?",
+      "back": "Past perceptions and memories"
+     }
+    ]
+   },
+   {
+    "id": "imagination/brain-overlap",
+    "title": "Remembering and imagining",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Brain imaging has found overlap between regions active during remembering and imagining.",
+    "detail": "The technique used to observe the overlap is functional MRI.",
+    "source": "https://en.wikipedia.org/wiki/Imagination",
+    "cards": [
+     {
+      "front": "What two mental activities have been shown to activate overlapping brain regions in fMRI studies of imagination?",
+      "back": "Remembering and imagining"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Learning",
+  "facts": [
+   {
+    "id": "learning/pavlov-dogs",
+    "title": "Pavlov’s dogs",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ivan Pavlov repeatedly rang a bell before giving dogs food until they began salivating at the sound.",
+    "detail": "He used meat powder, which already made the dogs salivate.",
+    "source": "https://en.wikipedia.org/wiki/Learning",
+    "cards": [
+     {
+      "front": "Whose dogs learned to salivate at the sound of a bell?",
+      "back": "Ivan Pavlov’s"
+     }
+    ]
+   },
+   {
+    "id": "learning/habituation",
+    "title": "Habituation",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Habituation occurs when a repeated stimulus elicits a weaker response over time.",
+    "detail": "The change can show up as a shorter response or as responding less often.",
+    "source": "https://en.wikipedia.org/wiki/Learning",
+    "cards": [
+     {
+      "front": "What kind of learning occurs when repeated exposure makes an animal respond less to a stimulus?",
+      "back": "Habituation"
+     }
+    ]
+   },
+   {
+    "id": "learning/imprinting",
+    "title": "Imprinting",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Imprinting is rapid learning that happens during a particular stage of life, as when young birds learn what to follow.",
+    "detail": "In his work with birds, Konrad Lorenz found that sounds could help an object elicit following and bonding.",
+    "source": "https://en.wikipedia.org/wiki/Learning",
+    "cards": [
+     {
+      "front": "What kind of learning lets a young bird rapidly form an attachment to something it will follow?",
+      "back": "Imprinting"
+     },
+     {
+      "front": "Which scientist is known for studying imprinting in young birds?",
+      "back": "Konrad Lorenz"
+     }
+    ]
+   },
+   {
+    "id": "learning/spacing",
+    "title": "Spacing out study",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The spacing effect is the advantage of spreading study sessions over time instead of cramming.",
+    "detail": "The effect concerns what learners remember over the long term.",
+    "source": "https://en.wikipedia.org/wiki/Learning",
+    "cards": [
+     {
+      "front": "What study effect explains why several sessions spread over time help you remember more than cramming?",
+      "back": "The spacing effect"
+     }
+    ]
+   },
+   {
+    "id": "learning/skinner",
+    "title": "The Skinner box",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "B. F. Skinner studied operant conditioning with a chamber now called the Skinner box.",
+    "detail": "In operant conditioning, reinforcement or punishment makes a behavior more or less likely.",
+    "source": "https://en.wikipedia.org/wiki/B._F._Skinner",
+    "cards": [
+     {
+      "front": "Which psychologist is known for studying operant conditioning with a special box?",
+      "back": "B. F. Skinner"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Love",
+  "facts": [
+   {
+    "id": "love/greek-kinds",
+    "title": "Greek kinds of love",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Ancient Greeks used eros for romantic love, philia for affection between friends, and agape for divine or unconditional love.",
+    "detail": "Their vocabulary also included storge for family affection and xenia for hospitality toward guests.",
+    "source": "https://en.wikipedia.org/wiki/Love",
+    "cards": [
+     {
+      "front": "What Greek term refers to romantic love?",
+      "back": "Eros"
+     },
+     {
+      "front": "What Greek term refers to love between friends?",
+      "back": "Philia"
+     },
+     {
+      "front": "What Greek term refers to divine or unconditional love?",
+      "back": "Agape"
+     }
+    ]
+   },
+   {
+    "id": "love/oxytocin",
+    "title": "Hormones and attachment",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Oxytocin and vasopressin have been linked to the long-term attachment that can sustain loving relationships.",
+    "detail": "Both chemicals have been reported at higher levels in long-term relationships than in short-term ones.",
+    "source": "https://en.wikipedia.org/wiki/Love",
+    "cards": [
+     {
+      "front": "What two chemicals have been linked to long-term romantic attachment?",
+      "back": "Oxytocin and vasopressin"
+     }
+    ]
+   },
+   {
+    "id": "love/triangle",
+    "title": "Sternberg’s triangle",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Robert Sternberg’s triangular theory of love has three components: intimacy, passion, and commitment.",
+    "detail": "He calls love that combines all three consummate love.",
+    "source": "https://en.wikipedia.org/wiki/Love",
+    "cards": [
+     {
+      "front": "What are the three components of love in Robert Sternberg’s triangular theory?",
+      "back": "Intimacy, passion, and commitment"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Memory",
+  "facts": [
+   {
+    "id": "memory/short-long",
+    "title": "Short and long term",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Short-term memory holds a small amount of information briefly, while long-term memory can hold more information for much longer.",
+    "detail": "Without rehearsal, information in short-term memory typically lasts from several seconds to about a minute.",
+    "source": "https://en.wikipedia.org/wiki/Memory",
+    "cards": [
+     {
+      "front": "How do short-term and long-term memory differ in capacity and duration?",
+      "back": "Long-term memory holds more for longer."
+     },
+     {
+      "front": "What type of memory holds information for seconds when you aren’t rehearsing it?",
+      "back": "Short-term memory"
+     }
+    ]
+   },
+   {
+    "id": "memory/false-memories",
+    "title": "Imagining false memories",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Repeatedly imagining events that never happened or actions you never took can create false memories.",
+    "detail": "Some studies have linked sleep deprivation to false memories as well.",
+    "source": "https://en.wikipedia.org/wiki/Memory",
+    "cards": [
+     {
+      "front": "What can repeated imagination of an event that never happened produce?",
+      "back": "A false memory"
+     }
+    ]
+   },
+   {
+    "id": "memory/retrograde",
+    "title": "Retrograde amnesia",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Retrograde amnesia is the loss of memories from before an injury to the brain.",
+    "detail": "Damage to the hippocampus can cause this kind of memory loss.",
+    "source": "https://en.wikipedia.org/wiki/Memory",
+    "cards": [
+     {
+      "front": "What type of amnesia involves losing memories from before a brain injury?",
+      "back": "Retrograde amnesia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Perception",
+  "facts": [
+   {
+    "id": "perception/gestalt",
+    "title": "Gestalt grouping",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Two Gestalt principles are proximity, which groups nearby elements, and closure, which fills in gaps to see complete forms.",
+    "detail": "Closure can work even when one object hides part of another.",
+    "source": "https://en.wikipedia.org/wiki/Perception",
+    "cards": [
+     {
+      "front": "Which Gestalt principle explains why nearby dots look like a group?",
+      "back": "Proximity"
+     },
+     {
+      "front": "Which Gestalt principle explains why a broken outline can look like a whole shape?",
+      "back": "Closure"
+     }
+    ]
+   },
+   {
+    "id": "perception/illusions",
+    "title": "Ambiguous images",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Ambiguous images can produce more than one interpretation even when the image stays the same.",
+    "detail": "Such images help show that the brain actively interprets what the eyes take in.",
+    "source": "https://en.wikipedia.org/wiki/Perception",
+    "cards": [
+     {
+      "front": "What can change when an ambiguous image seems to flip even though the picture stays fixed?",
+      "back": "Your interpretation of the image"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Personality",
+  "facts": [
+   {
+    "id": "personality/big-five",
+    "title": "The Big Five",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The Big Five personality traits are openness, conscientiousness, extraversion, agreeableness, and neuroticism.",
+    "detail": "Their initials spell OCEAN, a common mnemonic.",
+    "source": "https://en.wikipedia.org/wiki/Personality",
+    "cards": [
+     {
+      "front": "What are the five personality traits in the Big Five model?",
+      "back": "Openness, conscientiousness, extraversion, agreeableness, and neuroticism"
+     },
+     {
+      "front": "What mnemonic helps people remember the Big Five personality traits?",
+      "back": "OCEAN"
+     }
+    ]
+   },
+   {
+    "id": "personality/extraversion",
+    "title": "Introversion and extraversion",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Introversion and extraversion describe opposite ends of a personality dimension, with more outgoing and talkative behavior at the extraverted end.",
+    "detail": "Carl Jung introduced the terms into psychology.",
+    "source": "https://en.wikipedia.org/wiki/Extraversion_and_introversion",
+    "cards": [
+     {
+      "front": "What personality trait describes outgoing, talkative people?",
+      "back": "Extraversion"
+     },
+     {
+      "front": "Who introduced the terms introversion and extraversion into psychology?",
+      "back": "Carl Jung"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sadness",
+  "facts": [
+   {
+    "id": "sadness/depression",
+    "title": "Sadness and depression",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Sadness is an emotion associated with experiences such as loss or disappointment, while a depressed mood can be part of a depressive disorder.",
+    "detail": "Sadness can come with low energy and withdrawal from others.",
+    "source": "https://en.wikipedia.org/wiki/Sadness",
+    "cards": [
+     {
+      "front": "Which is a normal emotion, and which can be part of a disorder: sadness or depressed mood?",
+      "back": "Sadness is the normal emotion; depressed mood can be part of a disorder"
+     }
+    ]
+   },
+   {
+    "id": "sadness/coping",
+    "title": "Adjusting to loss",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "One proposed function of sadness is to help people reconsider their beliefs and goals after a loss.",
+    "detail": "This is one of two ways the theory proposes that sadness helps people cope with loss.",
+    "source": "https://en.wikipedia.org/wiki/Sadness",
+    "cards": [
+     {
+      "front": "According to a functional theory of emotion, what kind of mental adjustment can sadness prompt after loss?",
+      "back": "Reconsidering beliefs and goals"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Thought",
+  "facts": [
+   {
+    "id": "thought/induction-deduction",
+    "title": "Induction and deduction",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Deduction guarantees its conclusion if the reasoning is valid and the premises are true, while induction draws conclusions that the evidence supports without guaranteeing.",
+    "detail": "Predicting tomorrow’s sunrise from past sunrises is an example of induction.",
+    "source": "https://en.wikipedia.org/wiki/Thought",
+    "cards": [
+     {
+      "front": "What kind of reasoning uses past observations to predict that the sun will rise tomorrow?",
+      "back": "Inductive reasoning"
+     },
+     {
+      "front": "Which kind of reasoning guarantees the conclusion when the premises are true and the inference is valid?",
+      "back": "Deductive reasoning"
+     }
+    ]
+   },
+   {
+    "id": "thought/critical-thinking",
+    "title": "Critical thinking",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Critical thinking checks the reasoning and evidence behind a belief or decision.",
+    "detail": "John Dewey illustrated it with someone testing possible explanations for bubbles that moved in an unexpected direction.",
+    "source": "https://en.wikipedia.org/wiki/Thought",
+    "cards": [
+     {
+      "front": "What is it called when you weigh the reasoning and evidence behind a claim before believing it?",
+      "back": "Critical thinking"
+     }
+    ]
+   },
+   {
+    "id": "thought/counterfactuals",
+    "title": "Counterfactual thinking",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Counterfactual thinking imagines how events could have unfolded differently.",
+    "detail": "Often the imagined scenario changes only one or a few circumstances while holding the rest fixed.",
+    "source": "https://en.wikipedia.org/wiki/Thought",
+    "cards": [
+     {
+      "front": "What kind of thinking asks how things might have turned out if one past decision had been different?",
+      "back": "Counterfactual thinking"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Disability",
+  "facts": [
+   {
+    "id": "disability/ada",
+    "title": "Americans with Disabilities Act",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Americans with Disabilities Act of 1990 is a major U.S. disability rights law.",
+    "detail": "Federal regulations implementing the law identify conditions that readily qualify, including blindness and deafness.",
+    "source": "https://en.wikipedia.org/wiki/Disability",
+    "cards": [
+     {
+      "front": "Which federal disability rights law was enacted in 1990?",
+      "back": "Americans with Disabilities Act"
+     }
+    ]
+   },
+   {
+    "id": "disability/models",
+    "title": "Medical and social models",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The medical model focuses on treating an individual’s condition, while the social model focuses on barriers society creates.",
+    "detail": "The medical model looks for the causes of impairments as well as possible treatments.",
+    "source": "https://en.wikipedia.org/wiki/Disability",
+    "cards": [
+     {
+      "front": "Which model of disability focuses on barriers created by society?",
+      "back": "The social model"
+     },
+     {
+      "front": "Which model of disability focuses on the condition and its treatment?",
+      "back": "The medical model"
+     }
+    ]
+   },
+   {
+    "id": "disability/paralympics",
+    "title": "Paralympic origins",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Paralympic Games grew out of a rehabilitation program for British veterans with spinal injuries.",
+    "detail": "The summer and winter Paralympics follow their corresponding Olympic Games.",
+    "source": "https://en.wikipedia.org/wiki/Disability",
+    "cards": [
+     {
+      "front": "What sporting event grew out of rehabilitation for British war veterans with spinal injuries?",
+      "back": "The Paralympic Games"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Discrimination",
+  "facts": [
+   {
+    "id": "discrimination/civil-rights-act",
+    "title": "Civil Rights Act",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Civil Rights Act of 1964 broadly prohibits discrimination in U.S. workplaces.",
+    "detail": "Its employment provisions cover decisions about hiring, firing, and benefits.",
+    "source": "https://en.wikipedia.org/wiki/Discrimination",
+    "cards": [
+     {
+      "front": "What landmark 1964 U.S. law broadly prohibits employment discrimination?",
+      "back": "The Civil Rights Act of 1964"
+     }
+    ]
+   },
+   {
+    "id": "discrimination/institutional",
+    "title": "Institutional discrimination",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Institutional discrimination can operate through laws, official policies, and established practices.",
+    "detail": "Discrimination against the Rohingya in Myanmar has taken all three forms.",
+    "source": "https://en.wikipedia.org/wiki/Discrimination",
+    "cards": [
+     {
+      "front": "What kind of discrimination is built into laws, policies and established practices?",
+      "back": "Institutional discrimination"
+     }
+    ]
+   },
+   {
+    "id": "discrimination/affirmative-action",
+    "title": "Affirmative action",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Affirmative action policies have sought to remedy the effects of past discrimination and address underrepresentation.",
+    "detail": "These aims received particular attention in government and business in the early 1970s.",
+    "source": "https://en.wikipedia.org/wiki/Discrimination",
+    "cards": [
+     {
+      "front": "What term describes policies intended to remedy past discrimination and address underrepresentation?",
+      "back": "Affirmative action"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Famine",
+  "facts": [
+   {
+    "id": "famine/sen",
+    "title": "Politics and famine",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Amartya Sen argued that political instability and repression have caused sustained famines.",
+    "detail": "He also argued that functioning multiparty democracies had avoided famine.",
+    "source": "https://en.wikipedia.org/wiki/Famine",
+    "cards": [
+     {
+      "front": "What political conditions did Amartya Sen identify as historical causes of sustained famines?",
+      "back": "Instability and repression"
+     }
+    ]
+   },
+   {
+    "id": "famine/bengal",
+    "title": "Bengal famine",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Japanese occupation of Burma contributed to the Bengal famine of 1943 by cutting off grain imports.",
+    "detail": "The occupation also brought an influx of refugees into Bengal.",
+    "source": "https://en.wikipedia.org/wiki/Famine",
+    "cards": [
+     {
+      "front": "Which famine was worsened when the Japanese occupation of Burma cut off grain imports?",
+      "back": "The Bengal famine of 1943"
+     }
+    ]
+   },
+   {
+    "id": "famine/chinese-deaths",
+    "title": "Great Chinese Famine",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The Great Chinese Famine of 1959–1961 killed tens of millions of people.",
+    "detail": "Estimates range from 15 million to 55 million deaths.",
+    "source": "https://en.wikipedia.org/wiki/Great_Chinese_Famine",
+    "cards": [
+     {
+      "front": "Which country suffered a famine that killed tens of millions of people from 1959 to 1961?",
+      "back": "China"
+     }
+    ]
+   },
+   {
+    "id": "famine/irish-toll",
+    "title": "Ireland’s losses",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "In the Great Famine of 1845–1852, about one million people in Ireland died and more than one million left.",
+    "detail": "Ireland’s population fell by 20 to 25 percent.",
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+    "cards": [
+     {
+      "front": "About how many people died in Ireland’s Great Famine of 1845–1852?",
+      "back": "One million"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Feminism",
+  "facts": [
+   {
+    "id": "feminism/first-wave",
+    "title": "First wave",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the United States, first-wave feminism culminated in the Nineteenth Amendment, which secured women’s right to vote.",
+    "detail": "The label first wave came into use after second-wave feminism was named.",
+    "source": "https://en.wikipedia.org/wiki/Feminism",
+    "cards": [
+     {
+      "front": "What constitutional amendment marked a milestone for first-wave feminism in the United States?",
+      "back": "Nineteenth Amendment"
+     }
+    ]
+   },
+   {
+    "id": "feminism/second-wave",
+    "title": "Second wave",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Second-wave feminism emerged in the 1960s as a movement for women’s legal and social equality.",
+    "detail": "Carol Hanisch coined the phrase “the personal is political,” which became associated with the movement.",
+    "source": "https://en.wikipedia.org/wiki/Feminism",
+    "cards": [
+     {
+      "front": "Which wave of feminism became associated with the slogan “the personal is political”?",
+      "back": "Second wave"
+     },
+     {
+      "front": "In which decade did second-wave feminism begin?",
+      "back": "The 1960s"
+     }
+    ]
+   },
+   {
+    "id": "feminism/third-wave",
+    "title": "Third wave",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Third-wave feminism emerged around 1992 with an emphasis on individuality and diversity.",
+    "detail": "Rebecca Walker is credited with naming it.",
+    "source": "https://en.wikipedia.org/wiki/Feminism",
+    "cards": [
+     {
+      "front": "Which wave of feminism emerged in the early 1990s with an emphasis on individuality and diversity?",
+      "back": "Third wave"
+     },
+     {
+      "front": "Who is credited with naming third-wave feminism?",
+      "back": "Rebecca Walker"
+     }
+    ]
+   },
+   {
+    "id": "feminism/feminine-mystique",
+    "title": "The Feminine Mystique",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Betty Friedan gave voice to the discontent of American women in The Feminine Mystique.",
+    "detail": "The book appeared in 1963.",
+    "source": "https://en.wikipedia.org/wiki/Feminism",
+    "cards": [
+     {
+      "front": "Who wrote The Feminine Mystique?",
+      "back": "Betty Friedan"
+     }
+    ]
+   },
+   {
+    "id": "feminism/seneca-falls",
+    "title": "Seneca Falls",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Seneca Falls Convention of 1848 was an early U.S. women’s rights convention.",
+    "detail": "It was held in Seneca Falls, New York, and issued the Declaration of Sentiments.",
+    "source": "https://en.wikipedia.org/wiki/Seneca_Falls_Convention",
+    "cards": [
+     {
+      "front": "What 1848 women’s rights convention in New York issued the Declaration of Sentiments?",
+      "back": "Seneca Falls Convention"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Human migration",
+  "facts": [
+   {
+    "id": "human-migration/refugees",
+    "title": "Refugees and other migrants",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Refugees are forced to leave their countries by persecution or violence, while other migrants may move for opportunities such as work or better health care.",
+    "detail": "An asylum seeker whose application is approved is classified as a refugee.",
+    "source": "https://en.wikipedia.org/wiki/Human_migration",
+    "cards": [
+     {
+      "front": "What distinguishes refugees from people migrating for employment?",
+      "back": "Refugees flee violence or persecution."
+     }
+    ]
+   },
+   {
+    "id": "human-migration/push-pull",
+    "title": "Push and pull factors",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Push factors drive people away from where they live, while pull factors attract them to a destination.",
+    "detail": "War is an example of a push factor.",
+    "source": "https://en.wikipedia.org/wiki/Human_migration",
+    "cards": [
+     {
+      "front": "What kind of migration factor is war in a person’s home country?",
+      "back": "Push factor"
+     },
+     {
+      "front": "What kind of migration factor is a job opportunity in a destination country?",
+      "back": "Pull factor"
+     }
+    ]
+   },
+   {
+    "id": "human-migration/transit",
+    "title": "Transit migration",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Transit migration describes movement through an intermediate country on the way to another destination.",
+    "detail": "An example is Central Americans traveling through Mexico to settle in the United States.",
+    "source": "https://en.wikipedia.org/wiki/Human_migration",
+    "cards": [
+     {
+      "front": "What term describes the journey of people crossing Mexico on their way to settle in the United States?",
+      "back": "Transit migration"
+     }
+    ]
+   },
+   {
+    "id": "human-migration/great-migration",
+    "title": "The Great Migration",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the Great Migration, millions of Black Americans left the rural South for cities in the North, Midwest and West.",
+    "detail": "It lasted from about 1910 to 1970.",
+    "source": "https://en.wikipedia.org/wiki/Great_Migration_(African_American)",
+    "cards": [
+     {
+      "front": "What was the 20th-century movement of millions of Black Americans out of the rural South called?",
+      "back": "The Great Migration"
+     }
+    ]
+   }
+  ]
+ }
+]
