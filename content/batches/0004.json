@@ -1,0 +1,1196 @@
+[
+ {
+  "topic": "Animal",
+  "facts": [
+   {
+    "id": "animal/blue-whale",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The blue whale is the heaviest animal known to have lived.",
+    "detail": "It can reach about 110 feet in length, although some long-necked dinosaurs grew longer.",
+    "source": "https://en.wikipedia.org/wiki/Animal",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which animal reached the greatest weight?",
+      "answer": "Blue whale",
+      "wrong": [
+       "Supersaurus",
+       "African bush elephant",
+       "Argentinosaurus"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which whale is the heaviest animal ever known?",
+      "accepted": [
+       "Blue whale",
+       "Balaenoptera musculus"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "animal/sponges",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Sea sponges are animals that usually feed by filtering particles from water.",
+    "detail": "Water flowing through a sponge supplies oxygen and carries away waste as well.",
+    "source": "https://en.wikipedia.org/wiki/Animal",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which animal typically feeds by drawing water through pores in its body?",
+      "answer": "Sea sponge",
+      "wrong": [
+       "Sea anemone",
+       "Comb jelly",
+       "Hawksbill sea turtle"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What porous marine animal takes in food and oxygen from water flowing through its body?",
+      "accepted": [
+       "Sea sponge",
+       "Sponge",
+       "Marine sponge",
+       "Poriferan",
+       "Porifera"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "animal/cambrian-explosion",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Many major animal groups first appear in the fossil record during the Cambrian explosion, which began about 540 million years ago.",
+    "detail": "The Burgess Shale preserves fossils from this interval, including early arthropods and the extinct predator Anomalocaris.",
+    "source": "https://en.wikipedia.org/wiki/Animal",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "When did the Cambrian explosion begin?",
+      "answer": "About 540 million years ago",
+      "wrong": [
+       "About 250 million years ago",
+       "About 65 million years ago",
+       "About 1.5 billion years ago"
+      ]
+     },
+     {
+      "format": "number",
+      "prompt": "About how many million years ago did the Cambrian explosion begin?",
+      "value": 540,
+      "tolerance": 25,
+      "unit": "million years ago"
+     }
+    ]
+   },
+   {
+    "id": "animal/first-domesticated-animal",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Dogs were the first animals humans domesticated.",
+    "detail": "People have worked with dogs in hunting, security, and warfare.",
+    "source": "https://en.wikipedia.org/wiki/Animal",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which animal did humans domesticate first?",
+      "answer": "Dog",
+      "wrong": [
+       "Horse",
+       "Goat",
+       "Sheep"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What was the first animal humans domesticated?",
+      "accepted": [
+       "Dog",
+       "Dogs",
+       "Domestic dog",
+       "Domestic dogs"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Biology",
+  "facts": [
+   {
+    "id": "biology/mendel-inheritance",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Gregor Mendel’s work on how traits pass from parents to offspring laid the foundation for modern genetics.",
+    "detail": "Decades later, scientists brought Mendel’s principles of inheritance together with Darwin’s theory of evolution.",
+    "source": "https://en.wikipedia.org/wiki/Biology",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Whose work on inherited traits laid the foundation for modern genetics?",
+      "answer": "Gregor Mendel",
+      "wrong": [
+       "Carl Linnaeus",
+       "Alfred Russel Wallace",
+       "Antonie van Leeuwenhoek"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which scientist outlined principles of inheritance in the 1860s that became the basis of modern genetics?",
+      "accepted": [
+       "Gregor Mendel",
+       "Mendel"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "biology/linnaeus-naming",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Carl Linnaeus introduced a system of scientific names for the species he classified in the 1700s.",
+    "detail": "Modern biological classification organizes species into broader groups, including genera and families.",
+    "source": "https://en.wikipedia.org/wiki/Biology",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Who introduced a system for naming the species he classified in the 1700s?",
+      "answer": "Carl Linnaeus",
+      "wrong": [
+       "Jean-Baptiste Lamarck",
+       "Georges-Louis Leclerc",
+       "Aristotle"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which naturalist published a classification of the natural world in 1735 and went on to introduce scientific names for his species?",
+      "accepted": [
+       "Carl Linnaeus",
+       "Linnaeus"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "biology/human-genome-project",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Human Genome Project was launched in 1990 to map the human genome.",
+    "detail": "The project released its first draft in 2001, about a decade after it started.",
+    "source": "https://en.wikipedia.org/wiki/Biology",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What did the Human Genome Project set out to map?",
+      "answer": "The full set of human DNA",
+      "wrong": [
+       "The proteins in human blood",
+       "The wiring of the human brain",
+       "The microbes in the human gut"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What project launched in 1990 to map the full set of human DNA?",
+      "accepted": [
+       "Human Genome Project",
+       "The Human Genome Project",
+       "HGP"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cell (biology)",
+  "facts": [
+   {
+    "id": "cell-biology/nucleus",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Eukaryotic cells typically enclose their chromosomes in a nucleus, while bacteria and archaea lack a nucleus.",
+    "detail": "In bacteria and archaea, the main DNA-containing region is called the nucleoid.",
+    "source": "https://en.wikipedia.org/wiki/Cell_(biology)",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What usually encloses the main set of chromosomes in a eukaryotic cell?",
+      "answer": "The membrane around the nucleus",
+      "wrong": [
+       "The wall around the cell",
+       "The membrane around the mitochondrion",
+       "The membrane around the vacuole"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Sort these organisms by whether their cells typically have a nucleus.",
+      "groups": [
+       {
+        "name": "Have a nucleus",
+        "items": [
+         "Plants",
+         "Animals",
+         "Fungi"
+        ]
+       },
+       {
+        "name": "Lack a nucleus",
+        "items": [
+         "Bacteria",
+         "Archaea"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cell-biology/cell-membrane",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The cell membrane regulates which substances can enter or leave a cell.",
+    "detail": "Channels and pumps in the membrane help move substances across it.",
+    "source": "https://en.wikipedia.org/wiki/Cell_(biology)",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What controls which substances cross into or out of an animal cell?",
+      "answer": "Cell membrane",
+      "wrong": [
+       "Nuclear envelope",
+       "Golgi apparatus",
+       "Cytoskeleton"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What selectively permeable boundary encloses the cytoplasm of an animal cell?",
+      "accepted": [
+       "Cell membrane",
+       "Plasma membrane",
+       "Cell surface membrane",
+       "Plasmalemma"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cell-biology/mitochondria",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mitochondria use oxygen to make ATP, a molecule cells use to power their activities.",
+    "detail": "Mitochondria carry their own DNA, a legacy of their descent from bacteria.",
+    "source": "https://en.wikipedia.org/wiki/Cell_(biology)",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which structures make ATP using energy released from nutrients during aerobic respiration?",
+      "answer": "Mitochondria",
+      "wrong": [
+       "Ribosomes",
+       "Lysosomes",
+       "Golgi bodies"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What organelles do most of the ATP production during aerobic respiration in animal cells?",
+      "accepted": [
+       "Mitochondria",
+       "Mitochondrion"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cell-biology/ribosomes",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ribosomes build proteins by linking amino acids in the order specified by messenger RNA.",
+    "detail": "Some ribosomes float freely in the cytoplasm, while others sit on the rough endoplasmic reticulum.",
+    "source": "https://en.wikipedia.org/wiki/Cell_(biology)",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What does a ribosome assemble from amino acids?",
+      "answer": "A protein",
+      "wrong": [
+       "A DNA strand",
+       "A fatty acid",
+       "A carbohydrate"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What cell structures read messenger RNA to build proteins?",
+      "accepted": [
+       "Ribosomes",
+       "Ribosome"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cell-biology/hooke-cork",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Robert Hooke named cells after seeing tiny compartments in cork under a microscope in 1665.",
+    "detail": "The compartments reminded him of the small rooms in a monastery.",
+    "source": "https://en.wikipedia.org/wiki/Cell_(biology)",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What material was Robert Hooke examining when he first observed cells?",
+      "answer": "Cork",
+      "wrong": [
+       "Pond water",
+       "Blood",
+       "Onion skin"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Who coined the term “cell” after examining cork in 1665?",
+      "accepted": [
+       "Robert Hooke",
+       "Hooke"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Death",
+  "facts": [
+   {
+    "id": "death/autopsy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "An autopsy examines a body after death to determine how the person died.",
+    "detail": "A forensic autopsy may investigate a possible crime, while a clinical autopsy can help resolve an uncertain medical cause.",
+    "source": "https://en.wikipedia.org/wiki/Death",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Why is an autopsy performed after an unexplained death?",
+      "answer": "To determine how the person died",
+      "wrong": [
+       "To record the time of discovery",
+       "To estimate the person’s age",
+       "To prepare the body for burial"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is the medical examination of a body after death to investigate the cause called?",
+      "accepted": [
+       "Autopsy",
+       "Postmortem",
+       "Postmortem exam",
+       "Postmortem examination",
+       "Post mortem",
+       "Post mortem exam",
+       "Post mortem examination",
+       "Necropsy",
+       "Obduction"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "death/postmortem-changes",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Rigor mortis is stiffening after death, algor mortis is cooling, and livor mortis is blood settling in the body.",
+    "detail": "As the body cools, its temperature generally moves toward the temperature of its surroundings.",
+    "source": "https://en.wikipedia.org/wiki/Death",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What is the stiffening of the limbs after death called?",
+      "answer": "Rigor mortis",
+      "wrong": [
+       "Algor mortis",
+       "Livor mortis",
+       "Pallor mortis"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Match each change after death to its name.",
+      "groups": [
+       {
+        "name": "Rigor mortis",
+        "items": [
+         "Limbs become stiff"
+        ]
+       },
+       {
+        "name": "Algor mortis",
+        "items": [
+         "The body cools"
+        ]
+       },
+       {
+        "name": "Livor mortis",
+        "items": [
+         "Blood settles by gravity"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "death/cryonics",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cryonics preserves people at very low temperatures after death in the hope that future technology can revive them.",
+    "detail": "Current technology cannot reverse the process in humans.",
+    "source": "https://en.wikipedia.org/wiki/Death",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What is the aim of cryonics?",
+      "answer": "Preservation for possible future revival",
+      "wrong": [
+       "Preservation for anatomical study",
+       "Preservation for organ transplantation",
+       "Preservation for forensic examination"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is the practice of preserving a person at very low temperatures after death in hopes of eventual revival?",
+      "accepted": [
+       "Cryonics",
+       "Human cryonics",
+       "Cryopreservation",
+       "Human cryopreservation"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Disease",
+  "facts": [
+   {
+    "id": "disease/acute-and-chronic",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An acute illness is short-lived, while a chronic illness persists over a long period.",
+    "detail": "A chronic illness may go into remission and flare up again later.",
+    "source": "https://en.wikipedia.org/wiki/Disease",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What does the label “chronic” tell you about a disease?",
+      "answer": "It persists over a long period",
+      "wrong": [
+       "It came on very suddenly",
+       "It always gets worse over time",
+       "It has no known cause"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Sort these descriptions by how long the illness lasts.",
+      "groups": [
+       {
+        "name": "Acute",
+        "items": [
+         "A common cold",
+         "An illness that clears within days"
+        ]
+       },
+       {
+        "name": "Chronic",
+        "items": [
+         "An illness that persists for years",
+         "A lifelong illness"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "disease/incubation",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In an infectious disease, the incubation period runs from infection to the first symptoms.",
+    "detail": "The time from infection to when someone can spread the disease is called the latency period, and the two periods can differ.",
+    "source": "https://en.wikipedia.org/wiki/Disease",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which event defines the end of an infectious disease’s incubation period?",
+      "answer": "The first symptoms appear",
+      "wrong": [
+       "The person is first infected",
+       "The person first becomes contagious",
+       "The last symptoms clear up"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is the time from infection to the onset of symptoms called?",
+      "accepted": [
+       "Incubation period",
+       "Incubation",
+       "Incubation time"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "disease/chickenpox-and-shingles",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Shingles can develop when the virus that caused chickenpox becomes active again.",
+    "detail": "After chickenpox clears up, the virus can remain dormant in nerve cells for years.",
+    "source": "https://en.wikipedia.org/wiki/Disease",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which earlier illness is caused by the same virus as shingles?",
+      "answer": "Chickenpox",
+      "wrong": [
+       "Measles",
+       "Mumps",
+       "Rubella"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What illness can develop if the chickenpox virus reactivates?",
+      "accepted": [
+       "Shingles",
+       "Herpes zoster",
+       "Zoster"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "disease/congenital-and-hereditary",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A congenital condition is present at birth, while a hereditary condition is caused by a genetic change passed down from a parent.",
+    "detail": "The categories can overlap, but a condition present at birth can also result from an infection passed from mother to child.",
+    "source": "https://en.wikipedia.org/wiki/Disease",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "A baby is born with a condition caused by an infection passed from its mother. Which label applies?",
+      "answer": "Congenital",
+      "wrong": [
+       "Hereditary",
+       "Acquired after birth",
+       "Caused by a new mutation"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How do “congenital” and “hereditary” describe different things about a condition?",
+      "answer": "Congenital describes when it was present, at birth. Hereditary describes how it arose, from an inherited genetic change."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ecology",
+  "facts": [
+   {
+    "id": "ecology/otters-and-kelp",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Sea otters help protect kelp beds by keeping down the number of sea urchins that eat kelp.",
+    "detail": "Sea otters are an example of a keystone species because their presence helps maintain the structure of the community.",
+    "source": "https://en.wikipedia.org/wiki/Ecology",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "How do sea otters help maintain kelp beds?",
+      "answer": "They eat sea urchins",
+      "wrong": [
+       "They spread kelp spores",
+       "They loosen the seabed",
+       "They shade young kelp"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put these steps in order after sea otters disappear from a kelp forest.",
+      "items": [
+       "Fewer sea urchins are eaten",
+       "More urchins graze on kelp",
+       "Kelp beds shrink or disappear"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ecology/chain-and-web",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A food chain traces one feeding path, while a food web shows how multiple feeding paths connect.",
+    "detail": "Ecologists use these connections to track how energy and materials move through a community.",
+    "source": "https://en.wikipedia.org/wiki/Ecology",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "A diagram links kelp to urchins, urchins to otters, and several other feeding paths. What does the full diagram show?",
+      "answer": "A food web",
+      "wrong": [
+       "A food chain",
+       "An ecological pyramid",
+       "A population map"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How does a food web differ from a food chain?",
+      "answer": "A food chain follows one path of who eats whom. A food web shows multiple paths and how they connect."
+     }
+    ]
+   },
+   {
+    "id": "ecology/mutualism",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Mutualism is a relationship between species in which both benefit.",
+    "detail": "Fungi in the roots of many plants trade mineral nutrients for carbohydrates the plant makes.",
+    "source": "https://en.wikipedia.org/wiki/Ecology",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "A fungus helps a plant get minerals, and the plant supplies the fungus with sugars. What relationship is this?",
+      "answer": "Mutualism",
+      "wrong": [
+       "Parasitism",
+       "Predation",
+       "Competition"
+      ]
+     },
+     {
+      "format": "choice",
+      "prompt": "The fungus and alga in a lichen have a mutualistic relationship. What would rule out calling it mutualism?",
+      "answer": "The fungus benefits and the alga is harmed",
+      "wrong": [
+       "Both benefit and are physically joined",
+       "Both benefit in different ways",
+       "Both benefit and belong to different species"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "What makes a partnership between two species mutualistic?",
+      "answer": "Each species benefits from the relationship."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Evolution",
+  "facts": [
+   {
+    "id": "evolution/natural-selection",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Natural selection favors inherited traits that help their bearers leave more offspring in a given environment.",
+    "detail": "A trait that helps in one environment can lose its advantage when conditions change.",
+    "source": "https://en.wikipedia.org/wiki/Evolution",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Bacteria with inherited drug resistance leave more descendants when exposed to an antibiotic. What favors resistance in that setting?",
+      "answer": "Natural selection",
+      "wrong": [
+       "Genetic drift",
+       "Gene flow",
+       "Random mating"
+      ]
+     },
+     {
+      "format": "choice",
+      "prompt": "Garter snakes vary in their inherited tolerance to newt toxin. When would selection favor greater tolerance?",
+      "answer": "When tolerant snakes leave more offspring",
+      "wrong": [
+       "When tolerant snakes leave fewer offspring",
+       "When all snakes leave equal numbers of offspring",
+       "When tolerance is independent of reproductive success"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How can natural selection make a trait more common over generations?",
+      "answer": "If the trait is inherited and its bearers leave more offspring, they tend to pass it on more often."
+     }
+    ]
+   },
+   {
+    "id": "evolution/darwin-and-wallace",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Charles Darwin and Alfred Russel Wallace independently developed the theory of evolution by natural selection.",
+    "detail": "Their papers were presented together in 1858, a year before Darwin published On the Origin of Species.",
+    "source": "https://en.wikipedia.org/wiki/Evolution",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Who independently reached much the same theory of natural selection as Charles Darwin?",
+      "answer": "Alfred Russel Wallace",
+      "wrong": [
+       "Jean-Baptiste Lamarck",
+       "Thomas Henry Huxley",
+       "Thomas Robert Malthus"
+      ]
+     },
+     {
+      "format": "list",
+      "prompt": "Name the two naturalists who independently developed the theory of evolution by natural selection.",
+      "items": [
+       [
+        "Charles Darwin",
+        "Darwin"
+       ],
+       [
+        "Alfred Russel Wallace",
+        "Alfred Russell Wallace",
+        "Alfred Wallace",
+        "A. R. Wallace",
+        "Wallace"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "evolution/genetic-drift",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Genetic drift changes how common a gene variant is through chance, while natural selection favors variants that help their bearers reproduce.",
+    "detail": "In a small population, chance alone can quickly leave a variant as the only version of a gene.",
+    "source": "https://en.wikipedia.org/wiki/Evolution",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "By chance, none of the carriers of a harmless gene variant in a small population have offspring. What explains its disappearance?",
+      "answer": "Genetic drift",
+      "wrong": [
+       "Natural selection",
+       "Gene flow",
+       "Mutation bias"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How can a gene variant become more common through genetic drift even if it gives no advantage?",
+      "answer": "Its carriers may leave more descendants just by chance, so a larger share of the next generation inherits it."
+     }
+    ]
+   },
+   {
+    "id": "evolution/shared-limb-bones",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Bat wings and human hands share a basic bone pattern inherited from a common ancestor.",
+    "detail": "The same pattern appears in a mouse’s foot, even though a mouse uses its limbs very differently from a bat.",
+    "source": "https://en.wikipedia.org/wiki/Evolution",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Why do bat wings and human hands have a similar arrangement of bones?",
+      "answer": "They inherited it from a common ancestor",
+      "wrong": [
+       "Their bones evolved for the same purpose",
+       "They evolved it independently under similar pressures",
+       "Their bones respond to the same movements"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "What does the similar arrangement of bones in a bat’s wing and a human hand tell us about their origin?",
+      "answer": "Both structures descend from the same ancestral limb, which changed in different ways in the two lineages."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Medicine",
+  "facts": [
+   {
+    "id": "medicine/levels-of-care",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Primary care is usually a patient’s first contact, secondary care typically involves specialists, and tertiary care handles complex cases with advanced resources.",
+    "detail": "Regional centers may provide tertiary services such as organ transplants that smaller hospitals generally lack.",
+    "source": "https://en.wikipedia.org/wiki/Medicine",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What level of care is a first visit with a family doctor about a new non-emergency problem?",
+      "answer": "Primary care",
+      "wrong": [
+       "Secondary care",
+       "Tertiary care",
+       "Inpatient care"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Sort these visits by the level of care they illustrate.",
+      "groups": [
+       {
+        "name": "Primary care",
+        "items": [
+         "First visit with a family doctor",
+         "Preventive visit with a family doctor"
+        ]
+       },
+       {
+        "name": "Secondary care",
+        "items": [
+         "Referral to a local specialist"
+        ]
+       },
+       {
+        "name": "Tertiary care",
+        "items": [
+         "Organ transplant at a regional center",
+         "Advanced care at a regional burn center"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "medicine/palliative-care",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Palliative care aims to relieve suffering and improve quality of life for people with serious illnesses.",
+    "detail": "Palliative care can begin early in the course of an illness and can include remote follow-ups.",
+    "source": "https://en.wikipedia.org/wiki/Medicine",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What is the main goal of palliative care?",
+      "answer": "Relieve suffering during serious illness",
+      "wrong": [
+       "Screen for illness before symptoms",
+       "Establish the cause of symptoms",
+       "Determine how long illness will last"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What type of care focuses on comfort and quality of life during a serious illness, even early on?",
+      "accepted": [
+       "Palliative care",
+       "Palliative medicine",
+       "Palliation",
+       "Supportive care",
+       "Comfort care"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "medicine/evidence-based-medicine",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Evidence-based medicine uses systematically gathered research to help decide which treatments and practices to use.",
+    "detail": "Systematic reviews can bring together results from multiple studies so that treatment decisions can draw on a broader body of evidence.",
+    "source": "https://en.wikipedia.org/wiki/Medicine",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What is the basis for choosing treatments in evidence-based medicine?",
+      "answer": "Clinical research gathered and assessed systematically",
+      "wrong": [
+       "Treatments used longest in clinical practice",
+       "Cases a doctor remembers from practice",
+       "Theories about how treatments should work"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "What makes a treatment decision evidence-based?",
+      "answer": "It is informed by systematically gathered and assessed research about the treatment."
+     }
+    ]
+   },
+   {
+    "id": "medicine/koch-and-bacteria",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Robert Koch’s work around 1880 helped establish that bacteria can transmit disease.",
+    "detail": "This research was part of a shift toward medical explanations that could be tested and reproduced.",
+    "source": "https://en.wikipedia.org/wiki/Medicine",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What did Robert Koch’s work around 1880 help show?",
+      "answer": "Bacteria can transmit disease",
+      "wrong": [
+       "Vaccines can prevent smallpox",
+       "Sulfa drugs act as antibiotics",
+       "Genes can cause inherited disorders"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "Which researcher helped show around 1880 that bacteria could transmit disease?",
+      "accepted": [
+       "Robert Koch",
+       "Koch"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Plant",
+  "facts": [
+   {
+    "id": "plant/fruit-from-ovary",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A flower’s ovary can develop into a fruit after an egg inside an ovule is fertilized.",
+    "detail": "The fruit holds the seeds, which can be dispersed with the whole fruit or released when the fruit splits open.",
+    "source": "https://en.wikipedia.org/wiki/Plant",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which part of a flower usually develops into the seed-bearing fruit?",
+      "answer": "The ovary",
+      "wrong": [
+       "The stamen",
+       "The petal",
+       "The stigma"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put these steps in order as a flower forms a fruit.",
+      "items": [
+       "Stamens produce pollen",
+       "An egg inside an ovule is fertilized",
+       "The ovary develops into a fruit"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "plant/seed-dispersal",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Fruit-eating animals can spread seeds that survive digestion and pass out of the body.",
+    "detail": "Some plants spread their seeds on the outside of an animal instead, using hooks that catch in its fur.",
+    "source": "https://en.wikipedia.org/wiki/Plant",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "How can eating a fruit help a plant spread its seeds?",
+      "answer": "Seeds can pass through digestion intact",
+      "wrong": [
+       "Seeds attach to the animal’s fur",
+       "Seeds germinate inside the animal",
+       "Seeds dissolve and release pollen"
+      ]
+     },
+     {
+      "format": "order",
+      "prompt": "Put these steps in order for a seed dispersed by a fruit-eating animal.",
+      "items": [
+       "An animal eats fruit containing a seed",
+       "The seed survives digestion",
+       "The animal passes the seed"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "plant/legumes-and-nitrogen",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Bacteria in the roots of legumes such as beans turn nitrogen from the air into a form plants can use.",
+    "detail": "A farmer can grow beans before wheat so the next crop needs less nitrogen fertilizer.",
+    "source": "https://en.wikipedia.org/wiki/Plant",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What do bacteria in legume roots make available to the plant?",
+      "answer": "Nitrogen from the air",
+      "wrong": [
+       "Carbon from the soil",
+       "Sugar from the air",
+       "Oxygen from the soil"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How do bacteria in bean roots help supply the plant with nitrogen?",
+      "answer": "They take nitrogen from the air and convert it into a form the plant can use."
+     }
+    ]
+   },
+   {
+    "id": "plant/carnivorous-plants",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Carnivorous plants such as Venus flytraps digest small animals to obtain mineral nutrients.",
+    "detail": "The nutrients they obtain from prey include nitrogen and phosphorus.",
+    "source": "https://en.wikipedia.org/wiki/Plant",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "What do Venus flytraps get from digesting small animals?",
+      "answer": "Mineral nutrients",
+      "wrong": [
+       "Energy from sunlight",
+       "Carbon dioxide from air",
+       "Pollen from other plants"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What famous carnivorous plant snaps shut on insects?",
+      "accepted": [
+       "Venus flytrap",
+       "Venus fly trap",
+       "Flytrap",
+       "Dionaea muscipula"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Reproduction",
+  "facts": [
+   {
+    "id": "reproduction/asexual-methods",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Asexual reproduction can take the form of splitting in bacteria, budding in yeast, or development from an unfertilized egg in some animals.",
+    "detail": "Development from an unfertilized egg is called parthenogenesis and occurs in animals such as water fleas and some reptiles.",
+    "source": "https://en.wikipedia.org/wiki/Reproduction",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "When a yeast cell grows a small outgrowth that becomes a new cell, what form of reproduction is it using?",
+      "answer": "Budding",
+      "wrong": [
+       "Binary fission",
+       "Fragmentation",
+       "Parthenogenesis"
+      ]
+     },
+     {
+      "format": "sort",
+      "prompt": "Match each example of asexual reproduction to its method.",
+      "groups": [
+       {
+        "name": "Binary fission",
+        "items": [
+         "A bacterium divides into two"
+        ]
+       },
+       {
+        "name": "Budding",
+        "items": [
+         "An outgrowth on a yeast cell becomes a new cell",
+         "An outgrowth on a hydra becomes a new animal"
+        ]
+       },
+       {
+        "name": "Parthenogenesis",
+        "items": [
+         "An unfertilized water flea egg develops"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "reproduction/meiosis",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Meiosis halves the number of chromosomes in the resulting cells, while mitosis preserves the chromosome count.",
+    "detail": "In animals, meiosis is involved in making sperm and eggs.",
+    "source": "https://en.wikipedia.org/wiki/Reproduction",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Which process halves the number of chromosomes as sperm or eggs are formed?",
+      "answer": "Meiosis",
+      "wrong": [
+       "Mitosis",
+       "Fertilization",
+       "Binary fission"
+      ]
+     },
+     {
+      "format": "recall",
+      "prompt": "How do meiosis and mitosis differ in what happens to the chromosome count?",
+      "answer": "Meiosis produces cells with half the original number. Mitosis produces cells with the original number."
+     }
+    ]
+   },
+   {
+    "id": "reproduction/self-fertilization",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Self-fertilization is sexual reproduction in which both reproductive cells come from the same individual.",
+    "detail": "It can occur in many vascular plants, as well as in some single-celled organisms such as ciliates.",
+    "source": "https://en.wikipedia.org/wiki/Reproduction",
+    "questions": [
+     {
+      "format": "choice",
+      "prompt": "Why is self-fertilization a form of sexual reproduction?",
+      "answer": "Two reproductive cells fuse",
+      "wrong": [
+       "Two original cells split",
+       "The offspring grows from a bud",
+       "An egg develops without fertilization"
+      ]
+     },
+     {
+      "format": "type",
+      "prompt": "What is it called when the two reproductive cells that fuse come from the same individual?",
+      "accepted": [
+       "Self-fertilization",
+       "Self fertilization",
+       "Self-fertilisation",
+       "Self fertilisation",
+       "Autogamy",
+       "Selfing"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
