@@ -1,0 +1,613 @@
+[
+ {
+  "topic": "Aesthetics",
+  "facts": [
+   {
+    "id": "aesthetics/catharsis-in-tragedy",
+    "title": "Tragedy and catharsis",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In his Poetics, Aristotle suggested that the imitation of painful events in tragedy can give pleasure and bring about catharsis.",
+    "detail": "He also thought that art could reveal general truths through imitation.",
+    "source": "https://en.wikipedia.org/wiki/Aesthetics",
+    "cards": [
+     {
+      "front": "In which work did Aristotle examine the appeal of tragedy?",
+      "back": "Poetics"
+     },
+     {
+      "front": "What therapeutic effect did Aristotle associate with tragedy?",
+      "back": "Catharsis"
+     }
+    ]
+   },
+   {
+    "id": "aesthetics/art-for-arts-sake",
+    "title": "Art for art’s sake",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Oscar Wilde and Walter Pater championed the idea that art is worth making and appreciating for its own sake.",
+    "detail": "The slogan captures the aestheticist view that art has value independent of any purpose it might serve.",
+    "source": "https://en.wikipedia.org/wiki/Aesthetics",
+    "cards": [
+     {
+      "front": "What slogan expresses Wilde and Pater’s view that art has value in itself?",
+      "back": "Art for art’s sake"
+     }
+    ]
+   },
+   {
+    "id": "aesthetics/institutional-theory",
+    "title": "The art world",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Arthur Danto and George Dickie argued that the conventions of the art world help determine what counts as art.",
+    "detail": "This helps explain why an ordinary manufactured object can be treated as an artwork in one setting.",
+    "source": "https://en.wikipedia.org/wiki/Aesthetics",
+    "cards": [
+     {
+      "front": "What theory of art did Arthur Danto and George Dickie propose?",
+      "back": "The institutional theory of art"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Beauty",
+  "facts": [
+   {
+    "id": "beauty/diotima-in-symposium",
+    "title": "Diotima’s ascent",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Plato’s Symposium, Diotima describes love as an ascent from attraction to a body to appreciation of beauty itself.",
+    "detail": "Along the way, the lover learns to appreciate beauty in souls, customs, and knowledge.",
+    "source": "https://en.wikipedia.org/wiki/Beauty",
+    "cards": [
+     {
+      "front": "Who teaches Socrates about the ascent from physical attraction to beauty itself in Plato’s Symposium?",
+      "back": "Diotima"
+     },
+     {
+      "front": "What is the final object of love in Diotima’s account in the Symposium?",
+      "back": "Beauty itself"
+     }
+    ]
+   },
+   {
+    "id": "beauty/aquinas-three-conditions",
+    "title": "Aquinas’s three conditions",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Thomas Aquinas identified wholeness, proportion, and clarity as three conditions of beauty.",
+    "detail": "For Aquinas, clarity has a kind of radiance that makes the form of a thing apparent to the mind.",
+    "source": "https://en.wikipedia.org/wiki/Beauty",
+    "cards": [
+     {
+      "front": "Which medieval thinker listed wholeness, proportion, and clarity as conditions of beauty in the Summa Theologica?",
+      "back": "Thomas Aquinas"
+     },
+     {
+      "front": "What three conditions did Aquinas associate with beauty?",
+      "back": "Wholeness, proportion, and clarity"
+     }
+    ]
+   },
+   {
+    "id": "beauty/free-and-adherent",
+    "title": "Free and adherent",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Immanuel Kant distinguished free beauty, which can be appreciated on its own, from adherent beauty, which depends on what the thing is meant to be.",
+    "detail": "His distinction applies to seashells and wordless music on one side, and buildings and human bodies on the other.",
+    "source": "https://en.wikipedia.org/wiki/Beauty",
+    "cards": [
+     {
+      "front": "Which kind of beauty, in Kant’s terms, can a seashell have without being judged as fulfilling a purpose?",
+      "back": "Free beauty"
+     },
+     {
+      "front": "Why does the function of a building matter when judging its adherent beauty in Kant’s terms?",
+      "back": "The judgment depends on what the building is meant to be"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Belief",
+  "facts": [
+   {
+    "id": "belief/dispositional-belief",
+    "title": "Beliefs in the background",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A dispositional belief is one you hold in the background, while an occurrent belief is one that is active in your thinking.",
+    "detail": "Most beliefs stay in the background until they come up in thought or guide an action.",
+    "source": "https://en.wikipedia.org/wiki/Belief",
+    "cards": [
+     {
+      "front": "You believe the Grand Canyon is in Arizona even while thinking about dinner. What kind of belief is that at the time?",
+      "back": "A dispositional belief"
+     }
+    ]
+   },
+   {
+    "id": "belief/bayesian-updating",
+    "title": "Bayesian updating",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Bayesian updating uses new evidence to revise the probability assigned to a belief.",
+    "detail": "This approach treats confidence as a matter of degree, which may be hard to express for some beliefs.",
+    "source": "https://en.wikipedia.org/wiki/Belief",
+    "cards": [
+     {
+      "front": "What is the method of revising a prior probability in light of new evidence called?",
+      "back": "Bayesian updating"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Epistemology",
+  "facts": [
+   {
+    "id": "epistemology/descartes-cogito",
+    "title": "Descartes’s starting point",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "René Descartes took the fact that he was thinking as a starting point for being certain of his own existence.",
+    "detail": "He was looking for a claim that could survive doubt and serve as a foundation for the rest of his philosophy.",
+    "source": "https://en.wikipedia.org/wiki/Epistemology",
+    "cards": [
+     {
+      "front": "Who made “I think, therefore I am” a starting point for his philosophy?",
+      "back": "René Descartes"
+     }
+    ]
+   },
+   {
+    "id": "epistemology/locke-blank-slate",
+    "title": "Locke’s blank slate",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "John Locke held that the mind begins as a blank slate and acquires its ideas through experience.",
+    "detail": "He identified sensation and reflection on the mind’s own activities as two sources of ideas.",
+    "source": "https://en.wikipedia.org/wiki/Epistemology",
+    "cards": [
+     {
+      "front": "Which English philosopher described the mind at birth as a blank slate?",
+      "back": "John Locke"
+     },
+     {
+      "front": "On Locke’s blank-slate view, what is the ultimate source of our ideas?",
+      "back": "Experience"
+     }
+    ]
+   },
+   {
+    "id": "epistemology/defeaters",
+    "title": "Defeating evidence",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In epistemology, a defeater is evidence that counts against a belief or weakens the evidence for it.",
+    "detail": "An alibi can undercut a witness’s testimony tying a suspect to a crime.",
+    "source": "https://en.wikipedia.org/wiki/Epistemology",
+    "cards": [
+     {
+      "front": "What is the term in epistemology for evidence like an alibi that weakens the case for a belief?",
+      "back": "A defeater"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Free will",
+  "facts": [
+   {
+    "id": "free-will/compatibilism",
+    "title": "Freedom under determinism",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Compatibilism holds that a person can act freely even if prior events and the laws of nature determine what they do.",
+    "detail": "Classical compatibilists often focus on whether a person can act on what they want without being coerced.",
+    "source": "https://en.wikipedia.org/wiki/Free_will",
+    "cards": [
+     {
+      "front": "What view holds that someone can act freely even in a world where prior events determine every action?",
+      "back": "Compatibilism"
+     }
+    ]
+   },
+   {
+    "id": "free-will/frankfurt-hierarchy",
+    "title": "Frankfurt’s competing desires",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Harry Frankfurt argued that the will is free when the desire a person acts on is the one they want to guide their actions.",
+    "detail": "His example compares a person who willingly takes a drug they are addicted to with someone who takes it while wishing they could resist.",
+    "source": "https://en.wikipedia.org/wiki/Free_will",
+    "cards": [
+     {
+      "front": "Which philosopher used willing and unwilling addicts to explain his account of freedom of will?",
+      "back": "Harry Frankfurt"
+     }
+    ]
+   },
+   {
+    "id": "free-will/libet-wrist",
+    "title": "Libet’s wrist experiment",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Benjamin Libet found that brain activity preparing a voluntary wrist movement began before participants reported deciding to move.",
+    "detail": "The buildup began about half a second before the reported intention. Libet still thought people could veto the movement.",
+    "source": "https://en.wikipedia.org/wiki/Free_will",
+    "cards": [
+     {
+      "front": "In Libet’s wrist experiment, what came first, the buildup of brain activity or the reported intention to move?",
+      "back": "The buildup of brain activity"
+     },
+     {
+      "front": "Which researcher compared the brain’s preparation for a wrist flick with the reported timing of the decision to move?",
+      "back": "Benjamin Libet"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Good and evil",
+  "facts": [
+   {
+    "id": "good-and-evil/privation-of-good",
+    "title": "Evil as absence",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Thomas Aquinas understood evil as a lack of goodness.",
+    "detail": "His account of evil as a privation appears in the Summa Theologica and informs Catholic teaching.",
+    "source": "https://en.wikipedia.org/wiki/Good_and_evil",
+    "cards": [
+     {
+      "front": "Which theologian treated evil as a privation in the Summa Theologica?",
+      "back": "Thomas Aquinas"
+     }
+    ]
+   },
+   {
+    "id": "good-and-evil/nietzsche-resentment",
+    "title": "Nietzsche on resentment",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Friedrich Nietzsche argued that resentment of the powerful helped turn the idea of what was bad into a moral concept of evil.",
+    "detail": "He developed this critique in Beyond Good and Evil and On the Genealogy of Morals.",
+    "source": "https://en.wikipedia.org/wiki/Good_and_evil",
+    "cards": [
+     {
+      "front": "Whose On the Genealogy of Morals traces the moral idea of evil to resentment of the powerful?",
+      "back": "Friedrich Nietzsche"
+     },
+     {
+      "front": "What feeling toward the powerful helped produce the moral concept of evil in Nietzsche’s account?",
+      "back": "Resentment"
+     }
+    ]
+   },
+   {
+    "id": "good-and-evil/epicurus-moderation",
+    "title": "Epicurus on pleasure",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Epicurus regarded moderation as the surest path to happiness and prized pleasures of the mind above bodily pleasures.",
+    "detail": "He used pleasure broadly enough to include contentment and relief.",
+    "source": "https://en.wikipedia.org/wiki/Good_and_evil",
+    "cards": [
+     {
+      "front": "Which ancient philosopher prized mental pleasures and advocated moderation as the surest path to happiness?",
+      "back": "Epicurus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Metaphysics",
+  "facts": [
+   {
+    "id": "metaphysics/numerical-identity",
+    "title": "Venus under two names",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The Morning Star and the Evening Star illustrate numerical identity because both names refer to the same planet, Venus.",
+    "detail": "Qualitative identity concerns exact likeness, as in the example of perfectly identical twins.",
+    "source": "https://en.wikipedia.org/wiki/Metaphysics",
+    "cards": [
+     {
+      "front": "What planet illustrates numerical identity by being both the Morning Star and the Evening Star?",
+      "back": "Venus"
+     },
+     {
+      "front": "Why are the Morning Star and the Evening Star an example of numerical identity?",
+      "back": "Both names refer to the same object"
+     }
+    ]
+   },
+   {
+    "id": "metaphysics/leibniz-monads",
+    "title": "Leibniz’s monads",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Gottfried Wilhelm Leibniz’s monadology pictures the universe as made up of simple substances whose states stay in sync without causal interaction.",
+    "detail": "Leibniz called these basic substances monads.",
+    "source": "https://en.wikipedia.org/wiki/Metaphysics",
+    "cards": [
+     {
+      "front": "Whose metaphysical system pictured the universe as made up of monads?",
+      "back": "Gottfried Wilhelm Leibniz"
+     }
+    ]
+   },
+   {
+    "id": "metaphysics/lewis-modal-realism",
+    "title": "Lewis’s possible worlds",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "David Lewis’s modal realism holds that other possible worlds are as concrete as the actual world.",
+    "detail": "A world in which dinosaurs survived would, on this view, be a concrete world in its own right.",
+    "source": "https://en.wikipedia.org/wiki/Metaphysics",
+    "cards": [
+     {
+      "front": "Who argued for modal realism, the view that other possible worlds are as concrete as ours?",
+      "back": "David Lewis"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Morality",
+  "facts": [
+   {
+    "id": "morality/gilligan-care",
+    "title": "Gilligan’s ethics of care",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Carol Gilligan’s ethics of care places caring, mutually responsive relationships at the center of moral development.",
+    "detail": "Parenting is one context for this kind of interdependence.",
+    "source": "https://en.wikipedia.org/wiki/Morality",
+    "cards": [
+     {
+      "front": "Who established the ethics of care approach to moral development?",
+      "back": "Carol Gilligan"
+     }
+    ]
+   },
+   {
+    "id": "morality/haidt-intuition",
+    "title": "Intuition comes first",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Jonathan Haidt argued that an immediate moral feeling often comes first and conscious reasoning then supports that judgment.",
+    "detail": "Haidt suggested that seeing a situation from a new angle can prompt a different intuition.",
+    "source": "https://en.wikipedia.org/wiki/Morality",
+    "cards": [
+     {
+      "front": "Which moral psychologist argued that people often reason in support of a moral judgment they reached intuitively?",
+      "back": "Jonathan Haidt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ontology",
+  "facts": [
+   {
+    "id": "ontology/universals",
+    "title": "Universals and their instances",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Platonic realists hold that universals such as redness can exist independently, while Aristotelian realists hold that they exist only in things that have those features.",
+    "detail": "A universal is a feature that different things can share, such as the roundness of different circles.",
+    "source": "https://en.wikipedia.org/wiki/Ontology",
+    "cards": [
+     {
+      "front": "Which view says that redness could exist even if there were no red objects?",
+      "back": "Platonic realism"
+     },
+     {
+      "front": "On the Aristotelian view of universals, what must exist for roundness to exist?",
+      "back": "At least one round thing"
+     }
+    ]
+   },
+   {
+    "id": "ontology/quine-putnam-argument",
+    "title": "Indispensable numbers",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Quine–Putnam indispensability argument says we have reason to believe numbers exist because our best scientific theories rely on them.",
+    "detail": "Philosophers call what a theory assumes to exist its ontological commitments.",
+    "source": "https://en.wikipedia.org/wiki/Ontology",
+    "cards": [
+     {
+      "front": "What argument defends the existence of numbers by pointing to the role they play in our best scientific theories?",
+      "back": "The Quine–Putnam indispensability argument"
+     }
+    ]
+   },
+   {
+    "id": "ontology/ockhams-razor",
+    "title": "Ockham’s razor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ockham’s razor favors simpler theories, which in ontology can mean preferring a theory that needs fewer basic kinds of things.",
+    "detail": "Ontologists also consider how much a theory can explain.",
+    "source": "https://en.wikipedia.org/wiki/Ontology",
+    "cards": [
+     {
+      "front": "Which principle favors simpler theories when philosophers decide what kinds of things to posit?",
+      "back": "Ockham’s razor"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Reality",
+  "facts": [
+   {
+    "id": "reality/locke-primary-qualities",
+    "title": "Shape, color, and smell",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "John Locke treated size and shape as features of objects themselves, while colors and smells are powers to produce experiences in observers.",
+    "detail": "Locke called the first group primary qualities and the second secondary qualities.",
+    "source": "https://en.wikipedia.org/wiki/Reality",
+    "cards": [
+     {
+      "front": "In Locke’s account, are an object’s size and shape primary or secondary qualities?",
+      "back": "Primary qualities"
+     },
+     {
+      "front": "According to Locke, what do secondary qualities such as colors and smells have the power to do?",
+      "back": "Produce experiences in observers"
+     }
+    ]
+   },
+   {
+    "id": "reality/simulation-hypothesis",
+    "title": "A simulated world",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The simulation hypothesis proposes that our entire world, including the people in it, is a computer simulation.",
+    "detail": "Philosophers use simulated-world scenarios to ask how much our experiences can tell us about the world behind them.",
+    "source": "https://en.wikipedia.org/wiki/Reality",
+    "cards": [
+     {
+      "front": "What hypothesis proposes that the world around us and the people in it are running inside a computer simulation?",
+      "back": "The simulation hypothesis"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Reason",
+  "facts": [
+   {
+    "id": "reason/hume-and-passions",
+    "title": "Hume on the passions",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "David Hume argued that reason serves our passions and desires.",
+    "detail": "He also attributed a less complex form of reasoning to other animals.",
+    "source": "https://en.wikipedia.org/wiki/Reason",
+    "cards": [
+     {
+      "front": "Which Scottish philosopher described reason as the “slave of the passions”?",
+      "back": "David Hume"
+     },
+     {
+      "front": "In Hume’s account, what does reasoning ultimately serve?",
+      "back": "Our passions and desires"
+     }
+    ]
+   },
+   {
+    "id": "reason/kant-universal-law",
+    "title": "Kant’s universal law",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "One formulation of Immanuel Kant’s categorical imperative asks whether you could will the rule behind your action to become a universal law.",
+    "detail": "Kant saw reason as a way for people to give themselves moral rules.",
+    "source": "https://en.wikipedia.org/wiki/Reason",
+    "cards": [
+     {
+      "front": "Which Kantian principle asks whether the rule behind your action could become a law for everyone?",
+      "back": "The categorical imperative"
+     },
+     {
+      "front": "In Kant’s universal-law formulation, what must you be willing to have everyone follow?",
+      "back": "The rule behind your action"
+     }
+    ]
+   },
+   {
+    "id": "reason/argumentative-theory",
+    "title": "Reasoning in arguments",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hugo Mercier and Dan Sperber proposed that the ability to make and defend arguments helped drive the evolution of human reasoning.",
+    "detail": "They suggested that reasoning works best in groups, as it does in collective projects like science.",
+    "source": "https://en.wikipedia.org/wiki/Reason",
+    "cards": [
+     {
+      "front": "On Mercier and Sperber’s theory, what social activity helps explain why human reasoning evolved?",
+      "back": "Arguing with other people"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Truth",
+  "facts": [
+   {
+    "id": "truth/liar-paradox",
+    "title": "The liar paradox",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The liar paradox arises because a sentence like “This statement is false” implies its own falsity if true and its own truth if false.",
+    "detail": "It challenges theories that let a language freely refer to the truth of its own sentences.",
+    "source": "https://en.wikipedia.org/wiki/Truth",
+    "cards": [
+     {
+      "front": "What paradox does “This statement is false” illustrate?",
+      "back": "The liar paradox"
+     },
+     {
+      "front": "If “This statement is false” really is false, what does that imply about the statement?",
+      "back": "It is true"
+     }
+    ]
+   },
+   {
+    "id": "truth/tarski-meta-language",
+    "title": "Tarski’s two languages",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Alfred Tarski analyzed truth in a formal language by using a separate metalanguage to state when its sentences are true.",
+    "detail": "For instance, English can specify that the Spanish sentence “La nieve es blanca” is true if and only if snow is white.",
+    "source": "https://en.wikipedia.org/wiki/Truth",
+    "cards": [
+     {
+      "front": "Which logician formulated the semantic theory of truth using a separate language to describe truth conditions?",
+      "back": "Alfred Tarski"
+     }
+    ]
+   },
+   {
+    "id": "truth/protagoras-measure",
+    "title": "Protagoras’s measure",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "With the saying “Man is the measure of all things,” the Greek thinker Protagoras expressed a view that ties truth to human perspectives.",
+    "detail": "This is an early example of relativism about truth.",
+    "source": "https://en.wikipedia.org/wiki/Truth",
+    "cards": [
+     {
+      "front": "Which ancient Greek thinker said “Man is the measure of all things”?",
+      "back": "Protagoras"
+     },
+     {
+      "front": "What does Protagoras’s saying “Man is the measure of all things” make truth relative to?",
+      "back": "Human perspectives"
+     }
+    ]
+   }
+  ]
+ }
+]
