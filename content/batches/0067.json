@@ -1,0 +1,1066 @@
+[
+ {
+  "topic": "Wolfgang Amadeus Mozart",
+  "facts": [
+   {
+    "id": "wolfgang-amadeus-mozart/child-prodigy",
+    "title": "Child prodigy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mozart was a child prodigy from Salzburg who performed for European royalty by age five.",
+    "detail": "His father Leopold trained him and took him on tour across Europe.",
+    "source": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "cards": [
+     {
+      "front": "Which future composer from Salzburg performed for European royalty by age five?",
+      "back": "Wolfgang Amadeus Mozart"
+     },
+     {
+      "front": "Which city was Mozart's childhood home?",
+      "back": "Salzburg"
+     }
+    ]
+   },
+   {
+    "id": "wolfgang-amadeus-mozart/famous-operas",
+    "title": "Famous operas",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Mozart composed The Marriage of Figaro, Don Giovanni and The Magic Flute among his late works.",
+    "detail": "Così fan tutte was another opera he wrote in this period.",
+    "source": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "cards": [
+     {
+      "front": "Who composed the operas The Marriage of Figaro, Don Giovanni and The Magic Flute?",
+      "back": "Wolfgang Amadeus Mozart"
+     }
+    ]
+   },
+   {
+    "id": "wolfgang-amadeus-mozart/unfinished-requiem",
+    "title": "Unfinished Requiem",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mozart died before he could finish his Requiem.",
+    "detail": "He was only 35 when he died.",
+    "source": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "cards": [
+     {
+      "front": "What mass for the dead was Mozart still writing when he died?",
+      "back": "His Requiem"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Adam Smith",
+  "facts": [
+   {
+    "id": "adam-smith/the-wealth-of-nations",
+    "title": "The Wealth of Nations",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Adam Smith published The Wealth of Nations in 1776, helping lay the foundations of modern economics.",
+    "detail": "Its full title is An Inquiry into the Nature and Causes of the Wealth of Nations.",
+    "source": "https://en.wikipedia.org/wiki/Adam_Smith",
+    "cards": [
+     {
+      "front": "Which landmark economics book did Adam Smith publish in 1776?",
+      "back": "The Wealth of Nations"
+     }
+    ]
+   },
+   {
+    "id": "adam-smith/invisible-hand",
+    "title": "Invisible hand",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Smith used the invisible hand to describe how people seeking their own gain can unintentionally benefit society.",
+    "detail": "The phrase appears in both The Wealth of Nations and The Theory of Moral Sentiments.",
+    "source": "https://en.wikipedia.org/wiki/Adam_Smith",
+    "cards": [
+     {
+      "front": "What metaphor did Adam Smith use for the unintended public benefits of pursuing private gain?",
+      "back": "The invisible hand"
+     }
+    ]
+   },
+   {
+    "id": "adam-smith/division-of-labor",
+    "title": "Division of labor",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Adam Smith argued that deepening the division of labor under competition raises productivity.",
+    "detail": "Smith argued that higher productivity could lower prices and raise living standards.",
+    "source": "https://en.wikipedia.org/wiki/Adam_Smith",
+    "cards": [
+     {
+      "front": "What did Adam Smith argue would happen to productivity if competing businesses divided work into more specialized tasks?",
+      "back": "Productivity would rise."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Aristotle",
+  "facts": [
+   {
+    "id": "aristotle/virtuous-mean",
+    "title": "Virtuous mean",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Aristotle described virtuous activity as a mean between excess and deficiency.",
+    "detail": "He tied this balance to eudaimonia, often translated as happiness or well-being.",
+    "source": "https://en.wikipedia.org/wiki/Aristotle",
+    "cards": [
+     {
+      "front": "In Aristotle’s ethics, what two extremes does the virtuous mean fall between?",
+      "back": "Excess and deficiency"
+     }
+    ]
+   },
+   {
+    "id": "aristotle/syllogisms",
+    "title": "Syllogisms",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Aristotle analyzed syllogisms as a form of logical argument in his Analytics.",
+    "detail": "He called this branch of inquiry analytics and used the term logic for dialectic.",
+    "source": "https://en.wikipedia.org/wiki/Aristotle",
+    "cards": [
+     {
+      "front": "What form of logical argument did Aristotle study in his Analytics?",
+      "back": "Syllogisms"
+     }
+    ]
+   },
+   {
+    "id": "aristotle/the-lyceum",
+    "title": "The Lyceum",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Aristotle founded his Peripatetic school at the Lyceum in Athens and set up a library there.",
+    "detail": "The library helped him produce many of his works on papyrus scrolls.",
+    "source": "https://en.wikipedia.org/wiki/Aristotle",
+    "cards": [
+     {
+      "front": "At what site in Athens did Aristotle establish his school and library?",
+      "back": "The Lyceum"
+     },
+     {
+      "front": "Who founded the Peripatetic school in Athens?",
+      "back": "Aristotle"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cicero",
+  "facts": [
+   {
+    "id": "cicero/roman-oratory",
+    "title": "Roman oratory",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cicero was a Roman statesman whose speeches and prose made him a model of Latin rhetoric.",
+    "detail": "His writings also included works on philosophy and politics.",
+    "source": "https://en.wikipedia.org/wiki/Cicero",
+    "cards": [
+     {
+      "front": "Which Roman statesman’s speeches became the classic model of Latin oratory?",
+      "back": "Cicero"
+     }
+    ]
+   },
+   {
+    "id": "cicero/catiline-s-conspiracy",
+    "title": "Catiline’s conspiracy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "As consul, Cicero spoke against Catiline and suppressed the conspiracy associated with him.",
+    "detail": "Cicero later went into exile after having five conspirators executed without trial.",
+    "source": "https://en.wikipedia.org/wiki/Cicero",
+    "cards": [
+     {
+      "front": "What office did Cicero hold when he put down Catiline’s conspiracy?",
+      "back": "Consul"
+     }
+    ]
+   },
+   {
+    "id": "cicero/the-philippics",
+    "title": "The Philippics",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cicero attacked Mark Antony in the speeches known as the Philippics and was executed after Antony reconciled with Octavian.",
+    "detail": "Cicero had backed Octavian as a way to rally opposition to Antony.",
+    "source": "https://en.wikipedia.org/wiki/Cicero",
+    "cards": [
+     {
+      "front": "Whom did Cicero attack in his Philippics?",
+      "back": "Mark Antony"
+     },
+     {
+      "front": "Which ally of Cicero reconciled with Mark Antony before Cicero was executed?",
+      "back": "Octavian"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Confucius",
+  "facts": [
+   {
+    "id": "confucius/family-and-government",
+    "title": "Family and government",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Confucius saw a strong family as the foundation of an ideal government.",
+    "detail": "His teachings asked rulers to lead through their own virtue.",
+    "source": "https://en.wikipedia.org/wiki/Confucius",
+    "cards": [
+     {
+      "front": "What social unit did Confucius see as the foundation of an ideal government?",
+      "back": "The family"
+     }
+    ]
+   },
+   {
+    "id": "confucius/the-silver-rule",
+    "title": "The Silver Rule",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Confucius taught a version of the Golden Rule that asks people to avoid treating others in ways they would dislike themselves.",
+    "detail": "This negative formulation is sometimes called the Silver Rule.",
+    "source": "https://en.wikipedia.org/wiki/Confucius",
+    "cards": [
+     {
+      "front": "How did Confucius express the Golden Rule as something to avoid?",
+      "back": "Don’t do to others what you wouldn’t want done to you."
+     }
+    ]
+   },
+   {
+    "id": "confucius/confucian-revival",
+    "title": "Confucian revival",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Confucianism developed into Neo-Confucianism during the Tang and Song dynasties.",
+    "detail": "In the 20th century, a movement called New Confucianism sought to apply Confucian ideas to modern life.",
+    "source": "https://en.wikipedia.org/wiki/Confucius",
+    "cards": [
+     {
+      "front": "What name is given in the West to the form of Confucianism that developed during the Tang and Song dynasties?",
+      "back": "Neo-Confucianism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ibn Khaldun",
+  "facts": [
+   {
+    "id": "ibn-khaldun/the-muqaddimah",
+    "title": "The Muqaddimah",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ibn Khaldun’s best-known book is the Muqaddimah, also known as the Prolegomena.",
+    "detail": "Later Ottoman historians used its theories to explain the rise and decline of their empire.",
+    "source": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+    "cards": [
+     {
+      "front": "What is Ibn Khaldun’s best-known work, also called the Prolegomena?",
+      "back": "The Muqaddimah"
+     },
+     {
+      "front": "Which empire did later historians study using theories from the Muqaddimah?",
+      "back": "Ottoman Empire"
+     }
+    ]
+   },
+   {
+    "id": "ibn-khaldun/social-cohesion",
+    "title": "Social cohesion",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Ibn Khaldun used the concept of asabiyyah, or social solidarity, to explain what underlies the division of labor.",
+    "detail": "Adam Smith instead emphasized self-interest and markets in his account of what drives the division of labor.",
+    "source": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+    "cards": [
+     {
+      "front": "What does asabiyyah mean in Ibn Khaldun’s social thought?",
+      "back": "Social solidarity"
+     }
+    ]
+   },
+   {
+    "id": "ibn-khaldun/forerunner-of-sociology",
+    "title": "Forerunner of sociology",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Scholars often regard the medieval Arab historian Ibn Khaldun as a forerunner of sociology.",
+    "detail": "His historical method had few precedents or followers during his lifetime.",
+    "source": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+    "cards": [
+     {
+      "front": "Which medieval Arab historian is widely seen as a forerunner of sociology?",
+      "back": "Ibn Khaldun"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Immanuel Kant",
+  "facts": [
+   {
+    "id": "immanuel-kant/people-as-ends",
+    "title": "People as ends",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Kant’s categorical imperative requires treating people as ends in themselves rather than merely as means to one’s own goals.",
+    "detail": "For Kant, respecting humanity meant respecting the capacity for rational choice in yourself as well as in others.",
+    "source": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+    "cards": [
+     {
+      "front": "In Kant’s ethics, how should you regard people instead of treating them merely as tools for your goals?",
+      "back": "As ends in themselves"
+     }
+    ]
+   },
+   {
+    "id": "immanuel-kant/critique-of-pure-reason",
+    "title": "Critique of Pure Reason",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the Critique of Pure Reason, Kant argued that space and time structure how we experience the world.",
+    "detail": "He compared his shift in perspective to the Copernican Revolution.",
+    "source": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+    "cards": [
+     {
+      "front": "In which book did Kant argue that space and time structure experience?",
+      "back": "Critique of Pure Reason"
+     }
+    ]
+   },
+   {
+    "id": "immanuel-kant/konigsberg",
+    "title": "Königsberg",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Kant was born and taught in the Prussian city of Königsberg, now Kaliningrad, Russia.",
+    "detail": "His mausoleum stands beside the city’s cathedral.",
+    "source": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+    "cards": [
+     {
+      "front": "In which Prussian city was Immanuel Kant born?",
+      "back": "Königsberg"
+     },
+     {
+      "front": "What is the Russian name of the city where Kant’s mausoleum stands?",
+      "back": "Kaliningrad"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "John Locke",
+  "facts": [
+   {
+    "id": "john-locke/declaration-of-independence",
+    "title": "Declaration of Independence",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Locke’s Two Treatises of Government are widely believed to have influenced Jefferson’s wording in the Declaration of Independence.",
+    "detail": "Locke argued that people could resist a tyrannical government that had lost their consent.",
+    "source": "https://en.wikipedia.org/wiki/John_Locke",
+    "cards": [
+     {
+      "front": "Which work by Locke is believed to have influenced Jefferson’s wording in the Declaration of Independence?",
+      "back": "Two Treatises of Government"
+     }
+    ]
+   },
+   {
+    "id": "john-locke/religious-toleration",
+    "title": "Religious toleration",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In A Letter Concerning Toleration, Locke argued that religious belief is a matter for individuals and churches should be voluntary associations.",
+    "detail": "This position helped lead to the idea of separating church and state.",
+    "source": "https://en.wikipedia.org/wiki/John_Locke",
+    "cards": [
+     {
+      "front": "In which work did Locke argue for voluntary membership in churches?",
+      "back": "A Letter Concerning Toleration"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Karl Marx",
+  "facts": [
+   {
+    "id": "karl-marx/das-kapital",
+    "title": "Das Kapital",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Marx wrote Das Kapital, his major study of capitalism, while living in London.",
+    "detail": "He moved there after being expelled from Belgium and Germany.",
+    "source": "https://en.wikipedia.org/wiki/Karl_Marx",
+    "cards": [
+     {
+      "front": "Which major work on capitalism did Karl Marx write in London?",
+      "back": "Das Kapital"
+     }
+    ]
+   },
+   {
+    "id": "karl-marx/class-struggle",
+    "title": "Class struggle",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Marx’s historical materialism examined class struggle under capitalism and predicted that workers would overthrow the system.",
+    "detail": "He expected that overthrow to lead to communism.",
+    "source": "https://en.wikipedia.org/wiki/Karl_Marx",
+    "cards": [
+     {
+      "front": "Which class did Marx expect to overthrow capitalism?",
+      "back": "The proletariat"
+     },
+     {
+      "front": "What theory did Marx develop to analyze class struggle and predict capitalism’s overthrow?",
+      "back": "Historical materialism"
+     }
+    ]
+   },
+   {
+    "id": "karl-marx/engels-and-capital",
+    "title": "Engels and Capital",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Friedrich Engels published the second and third volumes of Das Kapital after Marx died.",
+    "detail": "They had become close collaborators after meeting in Paris.",
+    "source": "https://en.wikipedia.org/wiki/Karl_Marx",
+    "cards": [
+     {
+      "front": "Who published the second and third volumes of Das Kapital after Marx died?",
+      "back": "Friedrich Engels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Laozi",
+  "facts": [
+   {
+    "id": "laozi/taoist-founder",
+    "title": "Taoist founder",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Laozi is traditionally regarded as a founder of Taoism.",
+    "detail": "China’s Tang dynasty claimed him as an ancestor and honored him.",
+    "source": "https://en.wikipedia.org/wiki/Laozi",
+    "cards": [
+     {
+      "front": "Which Chinese sage is traditionally credited as a founder of Taoism and was claimed as an ancestor by the Tang dynasty?",
+      "back": "Laozi"
+     }
+    ]
+   },
+   {
+    "id": "laozi/disputed-identity",
+    "title": "Disputed identity",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Many modern scholars doubt that Laozi was a single historical person and see the Tao Te Ching as the work of multiple hands.",
+    "detail": "Western scholars had reached this view by the mid-20th century.",
+    "source": "https://en.wikipedia.org/wiki/Laozi",
+    "cards": [
+     {
+      "front": "How do many scholars explain the authorship of the Tao Te Ching if Laozi was a legendary figure?",
+      "back": "It was compiled from multiple authors’ sayings."
+     }
+    ]
+   },
+   {
+    "id": "laozi/religious-veneration",
+    "title": "Religious veneration",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Some Taoist traditions worship Laozi as a god.",
+    "detail": "Belief in revelations from Laozi led to the Way of the Celestial Masters, the first organized religious Taoist sect.",
+    "source": "https://en.wikipedia.org/wiki/Laozi",
+    "cards": [
+     {
+      "front": "Which Chinese sage was worshipped as a god by the Taoist Celestial Masters?",
+      "back": "Laozi"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mary Wollstonecraft",
+  "facts": [
+   {
+    "id": "mary-wollstonecraft/women-s-education",
+    "title": "Women’s education",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Wollstonecraft argued that unequal education made women appear less capable than men.",
+    "detail": "She made this argument in A Vindication of the Rights of Woman while imagining a society grounded in reason.",
+    "source": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+    "cards": [
+     {
+      "front": "What did Mary Wollstonecraft blame for women’s apparent inferiority in A Vindication of the Rights of Woman?",
+      "back": "Lack of education"
+     }
+    ]
+   },
+   {
+    "id": "mary-wollstonecraft/mary-shelley-s-mother",
+    "title": "Mary Shelley’s mother",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mary Wollstonecraft was the mother of Mary Shelley, the author of Frankenstein.",
+    "detail": "Wollstonecraft died 11 days after giving birth to her.",
+    "source": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+    "cards": [
+     {
+      "front": "Which early feminist writer was the mother of the author of Frankenstein?",
+      "back": "Mary Wollstonecraft"
+     }
+    ]
+   },
+   {
+    "id": "mary-wollstonecraft/reply-to-burke",
+    "title": "Reply to Burke",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Wollstonecraft wrote A Vindication of the Rights of Men in response to Edmund Burke’s critique of the French Revolution.",
+    "detail": "The first edition was anonymous, and her name appeared on the second.",
+    "source": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+    "cards": [
+     {
+      "front": "Whose critique of the French Revolution prompted Wollstonecraft to write A Vindication of the Rights of Men?",
+      "back": "Edmund Burke"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Niccolò Machiavelli",
+  "facts": [
+   {
+    "id": "niccolo-machiavelli/the-prince",
+    "title": "The Prince",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Machiavelli’s best-known work, The Prince, examines how rulers gain and hold power.",
+    "detail": "He wrote it around 1513, and it appeared in print five years after his death.",
+    "source": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli",
+    "cards": [
+     {
+      "front": "Which political treatise by Machiavelli examines how rulers acquire and hold power?",
+      "back": "The Prince"
+     }
+    ]
+   },
+   {
+    "id": "niccolo-machiavelli/fear-and-love",
+    "title": "Fear and love",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Machiavelli advised rulers forced to choose between being feared and loved to choose fear.",
+    "detail": "He argued that fear of punishment gave rulers a more reliable hold on power than a sense of obligation.",
+    "source": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli",
+    "cards": [
+     {
+      "front": "If a ruler cannot be both loved and feared, which did Machiavelli consider safer?",
+      "back": "Being feared"
+     }
+    ]
+   },
+   {
+    "id": "niccolo-machiavelli/service-in-florence",
+    "title": "Service in Florence",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Machiavelli served as a secretary in the Republic of Florence when the Medici were out of power.",
+    "detail": "His office prepared official documents for the Florentine government.",
+    "source": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli",
+    "cards": [
+     {
+      "front": "Which Italian republic did Machiavelli serve as a secretary?",
+      "back": "Florence"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Plato",
+  "facts": [
+   {
+    "id": "plato/philosopher-kings",
+    "title": "Philosopher kings",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In the Republic, Plato assigns governing to philosopher kings, people who love wisdom and are suited to making decisions for the community.",
+    "detail": "Plato links these rulers to the reasoning part of the soul.",
+    "source": "https://en.wikipedia.org/wiki/Plato",
+    "cards": [
+     {
+      "front": "In which dialogue does Plato describe an ideal state governed by philosopher kings?",
+      "back": "The Republic"
+     },
+     {
+      "front": "What kind of ruler does Plato think should govern his ideal state?",
+      "back": "Philosopher kings"
+     }
+    ]
+   },
+   {
+    "id": "plato/theory-of-forms",
+    "title": "Theory of Forms",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Plato’s theory of Forms distinguishes the changing world we sense from unchanging Forms we grasp by reason.",
+    "detail": "These Forms can represent types of things as well as properties and relationships.",
+    "source": "https://en.wikipedia.org/wiki/Plato",
+    "cards": [
+     {
+      "front": "What did Plato call the unchanging realities we grasp through reasoning?",
+      "back": "Forms"
+     },
+     {
+      "front": "In Plato’s view, how do we come to know the unchanging Forms?",
+      "back": "Through reason, not the senses"
+     }
+    ]
+   },
+   {
+    "id": "plato/allegory-of-the-cave",
+    "title": "Allegory of the Cave",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In Plato’s Allegory of the Cave, prisoners who have only ever seen shadows on a wall mistake them for reality.",
+    "detail": "A prisoner who escapes and sees the sun stands for the philosopher, who comes to understand what is real.",
+    "source": "https://en.wikipedia.org/wiki/Allegory_of_the_cave",
+    "cards": [
+     {
+      "front": "In Plato’s Allegory of the Cave, what do the prisoners mistake for reality?",
+      "back": "Shadows on the cave wall"
+     },
+     {
+      "front": "Which Plato story uses prisoners watching shadows to show the limits of what we perceive?",
+      "back": "The Allegory of the Cave"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "René Descartes",
+  "facts": [
+   {
+    "id": "rene-descartes/cartesian-coordinates",
+    "title": "Cartesian coordinates",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The Cartesian coordinate system is named after René Descartes, who helped develop the use of algebra to describe geometric objects.",
+    "detail": "Pierre de Fermat also helped develop this approach, called analytic geometry.",
+    "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+    "cards": [
+     {
+      "front": "Who gave his name to the Cartesian coordinate system?",
+      "back": "René Descartes"
+     },
+     {
+      "front": "Which mathematician besides Descartes helped develop analytic geometry?",
+      "back": "Pierre de Fermat"
+     }
+    ]
+   },
+   {
+    "id": "rene-descartes/mind-and-body",
+    "title": "Mind and body",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Descartes taught a form of dualism that treats mind and body as distinct.",
+    "detail": "He proposed that the pineal gland was the point where the two interacted.",
+    "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+    "cards": [
+     {
+      "front": "What two things did Descartes treat as distinct in Cartesian dualism?",
+      "back": "Mind and body"
+     }
+    ]
+   },
+   {
+    "id": "rene-descartes/method-of-doubt",
+    "title": "Method of doubt",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Descartes used methodical doubt to search for knowledge he could be certain about.",
+    "detail": "He explored the method in the first two of his Meditations on First Philosophy.",
+    "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+    "cards": [
+     {
+      "front": "What method did Descartes use to set aside questionable beliefs before looking for certain knowledge?",
+      "back": "Methodical doubt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sigmund Freud",
+  "facts": [
+   {
+    "id": "sigmund-freud/free-association",
+    "title": "Free association",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Freud used free association in psychoanalysis, asking patients to say whatever thoughts or memories came to mind without censoring themselves.",
+    "detail": "He hoped this way of talking could relieve symptoms.",
+    "source": "https://en.wikipedia.org/wiki/Sigmund_Freud",
+    "cards": [
+     {
+      "front": "What psychoanalytic technique asks patients to say whatever comes to mind?",
+      "back": "Free association"
+     }
+    ]
+   },
+   {
+    "id": "sigmund-freud/three-parts-of-mind",
+    "title": "Three parts of mind",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Freud proposed that the mind has three parts, the id, ego and superego.",
+    "detail": "He developed this model as he expanded his theory of the unconscious.",
+    "source": "https://en.wikipedia.org/wiki/Sigmund_Freud",
+    "cards": [
+     {
+      "front": "What three parts make up Freud’s model of the mind?",
+      "back": "Id, ego and superego"
+     }
+    ]
+   },
+   {
+    "id": "sigmund-freud/the-interpretation-of-dreams",
+    "title": "The Interpretation of Dreams",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In The Interpretation of Dreams, Freud read dreams as expressions of wishes.",
+    "detail": "To make his case, he examined his own dreams and those of his patients.",
+    "source": "https://en.wikipedia.org/wiki/Sigmund_Freud",
+    "cards": [
+     {
+      "front": "Which book by Freud develops his theory that dreams express wishes?",
+      "back": "The Interpretation of Dreams"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Socrates",
+  "facts": [
+   {
+    "id": "socrates/socratic-method",
+    "title": "Socratic method",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The Socratic method uses short questions and answers to test understanding, sometimes revealing that a person cannot define an idea they thought they understood.",
+    "detail": "Plato’s dialogues often use this kind of questioning to examine virtues.",
+    "source": "https://en.wikipedia.org/wiki/Socrates",
+    "cards": [
+     {
+      "front": "What method associated with an Athenian philosopher tests ideas through a series of questions and answers?",
+      "back": "The Socratic method"
+     }
+    ]
+   },
+   {
+    "id": "socrates/the-clouds",
+    "title": "The Clouds",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Athenian playwright Aristophanes made Socrates a central character in his comedy The Clouds.",
+    "detail": "Aristophanes’ comedy portrays him as a sophist.",
+    "source": "https://en.wikipedia.org/wiki/Socrates",
+    "cards": [
+     {
+      "front": "Which comedy by Aristophanes makes Socrates a central character?",
+      "back": "The Clouds"
+     }
+    ]
+   },
+   {
+    "id": "socrates/accounts-by-others",
+    "title": "Accounts by others",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Socrates left no writings, so much of what we know of him comes from his students Plato and Xenophon.",
+    "detail": "Conflicts between ancient accounts make it difficult to reconstruct his own philosophy.",
+    "source": "https://en.wikipedia.org/wiki/Socrates",
+    "cards": [
+     {
+      "front": "Which two students wrote major surviving accounts of Socrates?",
+      "back": "Plato and Xenophon"
+     },
+     {
+      "front": "Why do historians rely on other ancient writers for accounts of Socrates’ philosophy?",
+      "back": "Socrates left no writings."
+     }
+    ]
+   },
+   {
+    "id": "socrates/hemlock",
+    "title": "Death by hemlock",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Socrates carried out his death sentence in 399 BCE by drinking poison hemlock.",
+    "detail": "His friends offered to help him escape from prison, but he refused.",
+    "source": "https://en.wikipedia.org/wiki/Socrates",
+    "cards": [
+     {
+      "front": "What poison did Socrates drink to carry out his death sentence?",
+      "back": "Hemlock"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Adi Shankara",
+  "facts": [
+   {
+    "id": "adi-shankara/advaita-vedanta",
+    "title": "Advaita Vedanta",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Adi Shankara taught Advaita Vedanta, emphasizing that the true self, atman, is Brahman.",
+    "detail": "He regarded knowledge of this identity as liberating and treated the Upanishads as authoritative.",
+    "source": "https://en.wikipedia.org/wiki/Adi_Shankara",
+    "cards": [
+     {
+      "front": "What tradition of Hindu philosophy did Adi Shankara teach?",
+      "back": "Advaita Vedanta"
+     },
+     {
+      "front": "In Shankara’s teaching, what is the true self, atman, identical with?",
+      "back": "Brahman"
+     }
+    ]
+   },
+   {
+    "id": "adi-shankara/monastic-tradition",
+    "title": "Monastic tradition",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Traditional biographies credit Shankara with founding four mathas, or monasteries.",
+    "detail": "Heads of certain monasteries in India bear the title Shankaracharya, which comes from his name.",
+    "source": "https://en.wikipedia.org/wiki/Adi_Shankara",
+    "cards": [
+     {
+      "front": "Whom do traditional accounts credit with founding four Hindu mathas?",
+      "back": "Adi Shankara"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ali",
+  "facts": [
+   {
+    "id": "ali/muhammad-s-family",
+    "title": "Muhammad’s family",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ali was Muhammad’s cousin and became his son-in-law by marrying Muhammad’s daughter Fatima.",
+    "detail": "Ali had grown up in Muhammad’s household and was among the first to accept his teachings.",
+    "source": "https://en.wikipedia.org/wiki/Ali",
+    "cards": [
+     {
+      "front": "How was Ali related to Muhammad before marrying into his immediate family?",
+      "back": "He was Muhammad’s cousin."
+     },
+     {
+      "front": "Which daughter of Muhammad married Ali?",
+      "back": "Fatima"
+     }
+    ]
+   },
+   {
+    "id": "ali/following-uthman",
+    "title": "Following Uthman",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ali became caliph after the assassination of Uthman.",
+    "detail": "He was elected in Medina.",
+    "source": "https://en.wikipedia.org/wiki/Ali",
+    "cards": [
+     {
+      "front": "Whom did Ali succeed as caliph?",
+      "back": "Uthman"
+     }
+    ]
+   },
+   {
+    "id": "ali/ali-s-place-in-islam",
+    "title": "Ali’s place in Islam",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Shia Muslims regard Ali as the first Imam and Muhammad’s rightful successor, while Sunni Muslims honor him as the last of the four rightly guided caliphs.",
+    "detail": "The shrine associated with Ali in Najaf, Iraq, is a major Shia pilgrimage destination.",
+    "source": "https://en.wikipedia.org/wiki/Ali",
+    "cards": [
+     {
+      "front": "What position do Shia Muslims recognize Ali as the first to hold?",
+      "back": "Imam"
+     },
+     {
+      "front": "In Shia belief, whose rightful religious and political successor was Ali?",
+      "back": "Muhammad"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Jesus",
+  "facts": [
+   {
+    "id": "jesus/sermon-on-the-mount",
+    "title": "Sermon on the Mount",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Matthew presents the Sermon on the Mount as a major discourse by Jesus.",
+    "detail": "Luke records a parallel teaching session called the Sermon on the Plain.",
+    "source": "https://en.wikipedia.org/wiki/Jesus",
+    "cards": [
+     {
+      "front": "Which Gospel contains Jesus’ Sermon on the Mount?",
+      "back": "Matthew"
+     }
+    ]
+   },
+   {
+    "id": "jesus/crucifixion-under-pilate",
+    "title": "Crucifixion under Pilate",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Jesus was crucified under Pontius Pilate, the Roman prefect of Judaea.",
+    "detail": "The New Testament places Jesus’ arrest in Jerusalem.",
+    "source": "https://en.wikipedia.org/wiki/Jesus",
+    "cards": [
+     {
+      "front": "Which Roman prefect ordered Jesus’ crucifixion?",
+      "back": "Pontius Pilate"
+     },
+     {
+      "front": "What Roman province did Pontius Pilate govern when Jesus was crucified?",
+      "back": "Judaea"
+     }
+    ]
+   },
+   {
+    "id": "jesus/jesus-in-christianity",
+    "title": "Christ and Son",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Most Christians believe Jesus is both the incarnation of God the Son and the promised Messiah.",
+    "detail": "Christians commonly understand Jesus as making reconciliation with God possible.",
+    "source": "https://en.wikipedia.org/wiki/Jesus",
+    "cards": [
+     {
+      "front": "In mainstream Christianity, which person of the Trinity is incarnate in Jesus?",
+      "back": "God the Son"
+     },
+     {
+      "front": "What title do Christians use for Jesus to identify him as the promised Messiah?",
+      "back": "Christ"
+     }
+    ]
+   },
+   {
+    "id": "jesus/jesus-in-islam-and-judaism",
+    "title": "Jesus in Islam and Judaism",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Muslims believe Jesus was a prophet and the Messiah but was not divine, while mainstream Judaism does not recognize him as the Messiah.",
+    "detail": "Muslims also believe Jesus was born to the Virgin Mary.",
+    "source": "https://en.wikipedia.org/wiki/Jesus",
+    "cards": [
+     {
+      "front": "Muslims don’t believe Jesus was divine. What do they believe he was?",
+      "back": "A prophet and the Messiah"
+     }
+    ]
+   },
+   {
+    "id": "jesus/historical-jesus",
+    "title": "Historical Jesus",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Historians overwhelmingly agree that Jesus existed and was a Jew in first-century Judaea.",
+    "detail": "Most scholars place his ministry in Galilee and Judaea.",
+    "source": "https://en.wikipedia.org/wiki/Jesus",
+    "cards": [
+     {
+      "front": "What was Jesus’ religious background according to modern historians?",
+      "back": "Jewish"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Martin Luther",
+  "facts": [
+   {
+    "id": "martin-luther/german-bible",
+    "title": "German Bible",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Martin Luther translated the Bible into German, giving more lay readers access to it.",
+    "detail": "The translation helped shape a standard written form of German.",
+    "source": "https://en.wikipedia.org/wiki/Martin_Luther",
+    "cards": [
+     {
+      "front": "Which Reformation figure translated the Bible into German in a version that influenced standard German?",
+      "back": "Martin Luther"
+     }
+    ]
+   },
+   {
+    "id": "martin-luther/diet-of-worms",
+    "title": "Diet of Worms",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Holy Roman Emperor Charles V condemned Luther as an outlaw at the Diet of Worms.",
+    "detail": "Pope Leo X had already excommunicated Luther earlier that year after he refused to renounce his writings.",
+    "source": "https://en.wikipedia.org/wiki/Martin_Luther",
+    "cards": [
+     {
+      "front": "At which imperial assembly did Charles V condemn Luther as an outlaw?",
+      "back": "Diet of Worms"
+     }
+    ]
+   }
+  ]
+ }
+]
