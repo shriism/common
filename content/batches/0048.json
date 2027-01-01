@@ -1,0 +1,580 @@
+[
+ {
+  "topic": "Theatre",
+  "facts": [
+   {
+    "id": "theatre/city-dionysia",
+    "title": "City Dionysia",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ancient Athens held competitions in tragedy at the City Dionysia, a festival honoring Dionysus.",
+    "detail": "A playwright typically entered three tragedies and a satyr play.",
+    "source": "https://en.wikipedia.org/wiki/Theatre",
+    "cards": [
+     {
+      "front": "Which god did Athens honor at the festival where playwrights competed in tragedy?",
+      "back": "Dionysus"
+     },
+     {
+      "front": "Which ancient Greek city held the City Dionysia drama competition?",
+      "back": "Athens"
+     }
+    ]
+   },
+   {
+    "id": "theatre/oedipus-rex",
+    "title": "Oedipus Rex",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sophocles wrote Oedipus Rex, a classical Athenian tragedy.",
+    "detail": "Sophocles is one of just three fifth-century BCE Athenian tragedians whose complete plays survive.",
+    "source": "https://en.wikipedia.org/wiki/Theatre",
+    "cards": [
+     {
+      "front": "Who wrote Oedipus Rex?",
+      "back": "Sophocles"
+     },
+     {
+      "front": "What kind of ancient Greek play is Oedipus Rex?",
+      "back": "A tragedy"
+     }
+    ]
+   },
+   {
+    "id": "theatre/oklahoma",
+    "title": "Oklahoma!",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Oklahoma! marked a move toward more dramatic musical theater in the 1940s.",
+    "detail": "West Side Story and Hair were among the landmark musicals of the following decades.",
+    "source": "https://en.wikipedia.org/wiki/Theatre",
+    "cards": [
+     {
+      "front": "Which 1943 show marked a shift toward more dramatic musicals?",
+      "back": "Oklahoma!"
+     }
+    ]
+   },
+   {
+    "id": "theatre/wayang-kulit",
+    "title": "Wayang kulit",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Wayang kulit is the Javanese and Balinese form of shadow theater performed with leather puppets.",
+    "detail": "Many stories come from local versions of the Indian epics Ramayana and Mahabharata.",
+    "source": "https://en.wikipedia.org/wiki/Theatre",
+    "cards": [
+     {
+      "front": "What is the Javanese and Balinese leather shadow-puppet tradition called?",
+      "back": "Wayang kulit"
+     },
+     {
+      "front": "What are wayang kulit shadow puppets made of?",
+      "back": "Leather"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Animation",
+  "facts": [
+   {
+    "id": "animation/toy-story",
+    "title": "Toy Story",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Pixar’s Toy Story was the first feature made in the 3D computer animation style that later became dominant.",
+    "detail": "Earlier, Pixar and Disney worked together on digital tools that let The Rescuers Down Under keep the look of hand-drawn animation.",
+    "source": "https://en.wikipedia.org/wiki/Animation",
+    "cards": [
+     {
+      "front": "Which Pixar film was the first 3D computer-animated feature?",
+      "back": "Toy Story"
+     },
+     {
+      "front": "What kind of animation did Toy Story help make dominant?",
+      "back": "3D computer animation"
+     }
+    ]
+   },
+   {
+    "id": "animation/flintstones",
+    "title": "The Flintstones",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Hanna-Barbera’s The Flintstones was the first prime-time animated TV series and pioneered the animated sitcom.",
+    "detail": "The show ran from 1960 to 1966. Hanna-Barbera went on to produce Scooby-Doo.",
+    "source": "https://en.wikipedia.org/wiki/Animation",
+    "cards": [
+     {
+      "front": "Which Hanna-Barbera sitcom was the first animated series in prime time?",
+      "back": "The Flintstones"
+     },
+     {
+      "front": "Which studio brought The Flintstones to prime-time TV?",
+      "back": "Hanna-Barbera"
+     }
+    ]
+   },
+   {
+    "id": "animation/beauty-and-the-beast",
+    "title": "Beauty and the Beast",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Beauty and the Beast became the first animated film nominated for the Academy Award for Best Picture.",
+    "detail": "Up and Toy Story 3 later competed for Best Picture after the Academy increased the number of nominees.",
+    "source": "https://en.wikipedia.org/wiki/Animation",
+    "cards": [
+     {
+      "front": "Which animated film first received an Oscar nomination for Best Picture?",
+      "back": "Beauty and the Beast"
+     },
+     {
+      "front": "In which Oscar category did Beauty and the Beast earn a first for animated films?",
+      "back": "Best Picture"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Calligraphy",
+  "facts": [
+   {
+    "id": "calligraphy/blackletter",
+    "title": "Blackletter",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Johannes Gutenberg used blackletter, also known as Gothic script, for his early movable-type printing in Europe.",
+    "detail": "Blackletter grew out of Carolingian script. Its compact letters let scribes fit more words on a page.",
+    "source": "https://en.wikipedia.org/wiki/Calligraphy",
+    "cards": [
+     {
+      "front": "What style of lettering did Gutenberg use in his early European printing?",
+      "back": "Blackletter"
+     }
+    ]
+   },
+   {
+    "id": "calligraphy/london-underground",
+    "title": "London Underground lettering",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Edward Johnston, a leading figure in the modern revival of calligraphy, designed a typeface for the London Underground.",
+    "detail": "Studying old manuscripts at the British Museum helped spark his interest in writing with a broad-edged pen.",
+    "source": "https://en.wikipedia.org/wiki/Calligraphy",
+    "cards": [
+     {
+      "front": "Which calligrapher designed the London Underground typeface?",
+      "back": "Edward Johnston"
+     }
+    ]
+   },
+   {
+    "id": "calligraphy/book-of-kells",
+    "title": "Book of Kells",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Book of Kells is a Celtic illuminated manuscript from the early Middle Ages.",
+    "detail": "The Book of Durrow and the Lindisfarne Gospels belong to the same flowering of manuscript art in northern Europe.",
+    "source": "https://en.wikipedia.org/wiki/Calligraphy",
+    "cards": [
+     {
+      "front": "What kind of medieval Celtic work is the Book of Kells?",
+      "back": "An illuminated manuscript"
+     }
+    ]
+   },
+   {
+    "id": "calligraphy/nastaliq",
+    "title": "Nasta’liq",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Nasta’liq is a classical Persian calligraphic style widely used for writing Urdu in South Asia.",
+    "detail": "The style was common under Mughal rule and remains popular in India and Pakistan.",
+    "source": "https://en.wikipedia.org/wiki/Calligraphy",
+    "cards": [
+     {
+      "front": "Which Persian calligraphic style is widely used for Urdu?",
+      "back": "Nasta’liq"
+     },
+     {
+      "front": "Nasta’liq is used mainly for which South Asian language?",
+      "back": "Urdu"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Comics",
+  "facts": [
+   {
+    "id": "comics/superman",
+    "title": "Superman",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Superman’s 1938 debut in Action Comics helped launch the Golden Age of Comic Books.",
+    "detail": "Costumed heroes defined much of the era. After World War II, genres such as romance, crime, and horror gained ground.",
+    "source": "https://en.wikipedia.org/wiki/Comics",
+    "cards": [
+     {
+      "front": "Which superhero helped launch the Golden Age of Comic Books in 1938?",
+      "back": "Superman"
+     },
+     {
+      "front": "In which comic book series did Superman debut?",
+      "back": "Action Comics"
+     }
+    ]
+   },
+   {
+    "id": "comics/comics-code-authority",
+    "title": "Comics Code Authority",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The American comic book industry set up the Comics Code Authority to police its own content after U.S. Senate hearings.",
+    "detail": "Crime and horror comics had drawn particular scrutiny. Underground cartoonists later challenged the code with work aimed at adults.",
+    "source": "https://en.wikipedia.org/wiki/Comics",
+    "cards": [
+     {
+      "front": "What body did the U.S. comic book industry set up to censor its own content?",
+      "back": "The Comics Code Authority"
+     },
+     {
+      "front": "Hearings in which chamber of Congress preceded the creation of the Comics Code Authority?",
+      "back": "The U.S. Senate"
+     }
+    ]
+   },
+   {
+    "id": "comics/graphic-novel",
+    "title": "The graphic novel",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Will Eisner used A Contract with God to popularize the term graphic novel for book-length comics.",
+    "detail": "Maus, Watchmen, and The Dark Knight Returns helped bring the term to a wider public in the 1980s.",
+    "source": "https://en.wikipedia.org/wiki/Comics",
+    "cards": [
+     {
+      "front": "Which cartoonist helped popularize the term graphic novel with A Contract with God?",
+      "back": "Will Eisner"
+     },
+     {
+      "front": "What term for book-length comics did A Contract with God help popularize?",
+      "back": "Graphic novel"
+     }
+    ]
+   },
+   {
+    "id": "comics/asterix",
+    "title": "Asterix",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "René Goscinny and Albert Uderzo’s The Adventures of Asterix appeared in the magazine Pilote and became a French-language bestseller.",
+    "detail": "Its creators helped start Pilote in 1959 to give comics artists more freedom.",
+    "source": "https://en.wikipedia.org/wiki/Comics",
+    "cards": [
+     {
+      "front": "Which hit French-language comic did René Goscinny and Albert Uderzo create?",
+      "back": "The Adventures of Asterix"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Design",
+  "facts": [
+   {
+    "id": "design/risd",
+    "title": "Rhode Island School of Design",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Rhode Island School of Design was founded in 1877, during the century that saw design schools emerge in Western Europe.",
+    "detail": "Britain’s Government School of Design and Sweden’s Konstfack opened earlier in the century.",
+    "source": "https://en.wikipedia.org/wiki/Design",
+    "cards": [
+     {
+      "front": "Which American art and design school founded in 1877 is known as RISD?",
+      "back": "Rhode Island School of Design"
+     }
+    ]
+   },
+   {
+    "id": "design/co-design",
+    "title": "Co-design",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Participatory design, also called co-design, gives people affected by a design an active role in creating it.",
+    "detail": "That can include the people who use a service and the employees who provide it.",
+    "source": "https://en.wikipedia.org/wiki/Design",
+    "cards": [
+     {
+      "front": "What design approach brings customers and front-line employees into the work of creating a service?",
+      "back": "Participatory design (co-design)"
+     },
+     {
+      "front": "In co-design, what role do the people affected by the result have?",
+      "back": "They help create the design."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Drawing",
+  "facts": [
+   {
+    "id": "drawing/paper-spread",
+    "title": "The spread of paper",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Drawing became more common in European art after paper became widely available in the 14th century.",
+    "detail": "Artists had previously used wooden tablets that they could reuse. Drawings on paper helped artists work out ideas for finished pieces.",
+    "source": "https://en.wikipedia.org/wiki/Drawing",
+    "cards": [
+     {
+      "front": "What material became widely available in the 14th century and helped drawing spread in European art?",
+      "back": "Paper"
+     }
+    ]
+   },
+   {
+    "id": "drawing/basquiat",
+    "title": "Basquiat’s everyday surfaces",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Jean-Michel Basquiat drew on everyday objects such as doors, refrigerators, and baseball helmets.",
+    "detail": "He worked with materials including ink, markers, and oil sticks.",
+    "source": "https://en.wikipedia.org/wiki/Drawing",
+    "cards": [
+     {
+      "front": "Which artist drew on refrigerators, doors, and even baseball helmets?",
+      "back": "Jean-Michel Basquiat"
+     }
+    ]
+   },
+   {
+    "id": "drawing/photography-shift",
+    "title": "The arrival of photography",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Photography reduced the importance of drawing as a way for Western artists to record what things looked like.",
+    "detail": "Drawing had long served as a foundation for artistic training and as a way to plan finished works.",
+    "source": "https://en.wikipedia.org/wiki/Drawing",
+    "cards": [
+     {
+      "front": "What invention made accurate drawing less essential in Western art?",
+      "back": "Photography"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Film",
+  "facts": [
+   {
+    "id": "film/lumiere-screenings",
+    "title": "Lumière screenings",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Auguste and Louis Lumière were among the pioneers who held paid public film screenings in 1895.",
+    "detail": "Their early films included Workers Leaving the Lumière Factory, an unedited shot of workers walking out through a gate.",
+    "source": "https://en.wikipedia.org/wiki/Film",
+    "cards": [
+     {
+      "front": "Which French brothers gave some of the first paid public movie screenings in 1895?",
+      "back": "Auguste and Louis Lumière"
+     }
+    ]
+   },
+   {
+    "id": "film/jazz-singer",
+    "title": "The Jazz Singer",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Warner Bros.’ The Jazz Singer helped win acceptance for films with synchronized sound in 1927.",
+    "detail": "Silent movie screenings often had live musical accompaniment from a pianist, organist, or orchestra.",
+    "source": "https://en.wikipedia.org/wiki/Film",
+    "cards": [
+     {
+      "front": "Which 1927 Warner Bros. film helped popularize synchronized sound?",
+      "back": "The Jazz Singer"
+     }
+    ]
+   },
+   {
+    "id": "film/three-strip-technicolor",
+    "title": "Three-strip Technicolor",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Becky Sharp was the first feature filmed entirely in three-strip Technicolor.",
+    "detail": "The process reached theaters in animated shorts before it was used for a full-length movie in 1935.",
+    "source": "https://en.wikipedia.org/wiki/Film",
+    "cards": [
+     {
+      "front": "Which feature was the first shot entirely in three-strip Technicolor?",
+      "back": "Becky Sharp"
+     }
+    ]
+   },
+   {
+    "id": "film/horse-in-motion",
+    "title": "The Horse in Motion",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Eadweard Muybridge used a row of cameras to photograph a running horse in sequence for his 1878 study The Horse in Motion.",
+    "detail": "Muybridge later traced the outlines of subjects in his motion studies onto glass disks so he could project the images during lectures.",
+    "source": "https://en.wikipedia.org/wiki/Film",
+    "cards": [
+     {
+      "front": "Who photographed a running horse in the 1878 study The Horse in Motion?",
+      "back": "Eadweard Muybridge"
+     },
+     {
+      "front": "How did Muybridge capture the sequence for The Horse in Motion?",
+      "back": "With a row of cameras"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Painting",
+  "facts": [
+   {
+    "id": "painting/orange-shot-marilyn",
+    "title": "Orange Shot Marilyn",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Andy Warhol painted Marilyn Monroe in the 1960s portrait Orange Shot Marilyn.",
+    "detail": "Warhol also painted a portrait of the singer Prince in a distinctive graphic style.",
+    "source": "https://en.wikipedia.org/wiki/Painting",
+    "cards": [
+     {
+      "front": "Who painted the 1960s portrait Orange Shot Marilyn?",
+      "back": "Andy Warhol"
+     }
+    ]
+   },
+   {
+    "id": "painting/surrealism",
+    "title": "Surrealism",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Surrealism grew out of Dada in the early 1920s and brought together unexpected images to evoke the unconscious.",
+    "detail": "Paris was its main center. The movement spread into writing, film, and music.",
+    "source": "https://en.wikipedia.org/wiki/Painting",
+    "cards": [
+     {
+      "front": "Which art movement emerged from Dada and used unexpected imagery to explore the unconscious?",
+      "back": "Surrealism"
+     },
+     {
+      "front": "Which earlier movement did Surrealism grow out of?",
+      "back": "Dada"
+     }
+    ]
+   },
+   {
+    "id": "painting/pichwai",
+    "title": "Pichwai",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Pichwai paintings are large cloth paintings from India that typically show scenes from the life of Krishna.",
+    "detail": "In temples these paintings can hang behind the main idol and be changed for festivals.",
+    "source": "https://en.wikipedia.org/wiki/Painting",
+    "cards": [
+     {
+      "front": "What are the large Indian cloth paintings that tell stories of Krishna called?",
+      "back": "Pichwai paintings"
+     },
+     {
+      "front": "Which Hindu deity is typically depicted in pichwai paintings?",
+      "back": "Krishna"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Photography",
+  "facts": [
+   {
+    "id": "photography/niepce",
+    "title": "View from the Window",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "French inventor Nicéphore Niépce made the earliest surviving camera photograph of a real-world scene, View from the Window at Le Gras.",
+    "detail": "Niépce’s camera process needed an exposure of at least several hours.",
+    "source": "https://en.wikipedia.org/wiki/Photography",
+    "cards": [
+     {
+      "front": "Who made the earliest surviving camera photograph of a real-world scene?",
+      "back": "Nicéphore Niépce"
+     },
+     {
+      "front": "What is the title of Niépce’s earliest surviving camera photograph?",
+      "back": "View from the Window at Le Gras"
+     }
+    ]
+   },
+   {
+    "id": "photography/daguerreotype",
+    "title": "Daguerreotype",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Louis Daguerre developed the daguerreotype, an early photographic process that recorded an image on a silver-plated surface.",
+    "detail": "One of his early Paris street scenes captured a man getting his boots polished. Other people on the street had moved too much to register.",
+    "source": "https://en.wikipedia.org/wiki/Photography",
+    "cards": [
+     {
+      "front": "Who developed the daguerreotype process?",
+      "back": "Louis Daguerre"
+     },
+     {
+      "front": "What kind of surface records a daguerreotype image?",
+      "back": "A silver-plated surface"
+     }
+    ]
+   },
+   {
+    "id": "photography/roll-film",
+    "title": "Flexible roll film",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Kodak founder George Eastman marketed the first flexible photographic roll film.",
+    "detail": "His early roll film used paper as a base. Transparent plastic roll film followed later.",
+    "source": "https://en.wikipedia.org/wiki/Photography",
+    "cards": [
+     {
+      "front": "Which founder of Kodak marketed the first flexible photographic roll film?",
+      "back": "George Eastman"
+     }
+    ]
+   },
+   {
+    "id": "photography/maxwell-color",
+    "title": "Early color photography",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first permanent color photograph used James Clerk Maxwell’s idea of recording an image through red, green, and blue filters.",
+    "detail": "Each filter produced a separate black-and-white image. Projecting the three through matching filters combined them into a single color image.",
+    "source": "https://en.wikipedia.org/wiki/Photography",
+    "cards": [
+     {
+      "front": "Whose three-filter idea was used to make the first permanent color photograph?",
+      "back": "James Clerk Maxwell"
+     },
+     {
+      "front": "What three filter colors did Maxwell propose for color photography?",
+      "back": "Red, green, and blue"
+     }
+    ]
+   }
+  ]
+ }
+]
