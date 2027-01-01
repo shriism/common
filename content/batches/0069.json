@@ -1,0 +1,1158 @@
+[
+ {
+  "topic": "Human rights",
+  "facts": [
+   {
+    "id": "human-rights/universal-declaration",
+    "title": "Universal Declaration",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The Universal Declaration of Human Rights, adopted in 1948, set out international principles in a nonbinding document.",
+    "detail": "The UN General Assembly adopted the declaration in part in response to World War II.",
+    "source": "https://en.wikipedia.org/wiki/Human_rights",
+    "cards": [
+     {
+      "front": "In what year did the UN adopt the Universal Declaration of Human Rights?",
+      "back": "1948"
+     }
+    ]
+   },
+   {
+    "id": "human-rights/drafting-chair",
+    "title": "Drafting chair",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Eleanor Roosevelt chaired the UN commission that drafted the Universal Declaration of Human Rights.",
+    "detail": "The commission began discussing an international bill of rights in 1947.",
+    "source": "https://en.wikipedia.org/wiki/Human_rights",
+    "cards": [
+     {
+      "front": "Who chaired the UN commission that drafted the Universal Declaration of Human Rights?",
+      "back": "Eleanor Roosevelt"
+     }
+    ]
+   },
+   {
+    "id": "human-rights/magna-carta",
+    "title": "Magna Carta",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "England's Magna Carta dates to 1215 and influenced later constitutional documents.",
+    "detail": "Its influence reached the U.S. Constitution and Bill of Rights.",
+    "source": "https://en.wikipedia.org/wiki/Human_rights",
+    "cards": [
+     {
+      "front": "Which medieval English charter influenced the U.S. Constitution and Bill of Rights?",
+      "back": "Magna Carta"
+     },
+     {
+      "front": "When was Magna Carta first issued?",
+      "back": "1215"
+     }
+    ]
+   },
+   {
+    "id": "human-rights/rights-categories",
+    "title": "Two categories of rights",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Freedom of speech is a civil and political right, while the right to work is an economic and social right.",
+    "detail": "The Universal Declaration includes both categories on the premise that they are inseparable.",
+    "source": "https://en.wikipedia.org/wiki/Human_rights",
+    "cards": [
+     {
+      "front": "Which category of rights includes freedom of speech and freedom of association?",
+      "back": "Civil and political rights"
+     },
+     {
+      "front": "The right to work and the right to join a union belong to which category of human rights?",
+      "back": "Economic and social rights"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Liberty",
+  "facts": [
+   {
+    "id": "liberty/berlin-distinction",
+    "title": "Two kinds of freedom",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Isaiah Berlin distinguished negative liberty, freedom from arbitrary interference, from positive liberty, the freedom that comes from self-mastery.",
+    "detail": "He set out the distinction in a 1958 lecture called Two Concepts of Liberty.",
+    "source": "https://en.wikipedia.org/wiki/Liberty",
+    "cards": [
+     {
+      "front": "In Isaiah Berlin’s two kinds of liberty, which one means freedom from interference?",
+      "back": "Negative liberty"
+     },
+     {
+      "front": "In Isaiah Berlin’s two kinds of liberty, which one means being your own master?",
+      "back": "Positive liberty"
+     }
+    ]
+   },
+   {
+    "id": "liberty/on-liberty",
+    "title": "On Liberty",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "John Stuart Mill's On Liberty examines when society may legitimately exert power over an individual.",
+    "detail": "Mill also drew a distinction between being able to act and being free from coercion.",
+    "source": "https://en.wikipedia.org/wiki/Liberty",
+    "cards": [
+     {
+      "front": "Who wrote the 1859 essay On Liberty?",
+      "back": "John Stuart Mill"
+     }
+    ]
+   },
+   {
+    "id": "liberty/harm-principle",
+    "title": "The harm principle",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "John Stuart Mill argued that society may restrict a person’s freedom only to prevent harm to others.",
+    "detail": "In his view, a person’s own good was not reason enough.",
+    "source": "https://en.wikipedia.org/wiki/On_Liberty",
+    "cards": [
+     {
+      "front": "According to John Stuart Mill, what is the only good reason to restrict someone’s freedom?",
+      "back": "To prevent harm to others"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pollution",
+  "facts": [
+   {
+    "id": "pollution/forms",
+    "title": "Noise and light",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Traffic noise and excessive lighting are forms of pollution alongside contamination of air, water and soil.",
+    "detail": "Light pollution can interfere with astronomical observation, and noise pollution can come from sources such as aircraft and sonar.",
+    "source": "https://en.wikipedia.org/wiki/Pollution",
+    "cards": [
+     {
+      "front": "What kind of pollution do loud traffic and aircraft cause?",
+      "back": "Noise pollution"
+     },
+     {
+      "front": "What kind of pollution can interfere with astronomy by brightening the night sky?",
+      "back": "Light pollution"
+     }
+    ]
+   },
+   {
+    "id": "pollution/london-smog",
+    "title": "Great Smog",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "London's Great Smog of 1952 killed at least 4,000 people.",
+    "detail": "It prompted Britain to pass the Clean Air Act of 1956.",
+    "source": "https://en.wikipedia.org/wiki/Pollution",
+    "cards": [
+     {
+      "front": "Which city suffered the deadly Great Smog that spurred Britain’s Clean Air Act?",
+      "back": "London"
+     },
+     {
+      "front": "What year did the Great Smog kill thousands of people in London?",
+      "back": "1952"
+     }
+    ]
+   },
+   {
+    "id": "pollution/microplastics",
+    "title": "Microplastics at sea",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Researchers found microplastics in the waters of the Great Pacific Garbage Patch.",
+    "detail": "Textile production is one source of microplastic pollution.",
+    "source": "https://en.wikipedia.org/wiki/Pollution",
+    "cards": [
+     {
+      "front": "What tiny plastic particles have researchers found in the Great Pacific Garbage Patch?",
+      "back": "Microplastics"
+     }
+    ]
+   },
+   {
+    "id": "pollution/point-sources",
+    "title": "Point and nonpoint sources",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Point-source pollution comes from an identifiable site, while nonpoint pollution comes from dispersed sources.",
+    "detail": "A mine is an example of a concentrated source.",
+    "source": "https://en.wikipedia.org/wiki/Pollution",
+    "cards": [
+     {
+      "front": "What kind of pollution comes from one identifiable factory site?",
+      "back": "Point-source pollution"
+     },
+     {
+      "front": "How is pollution from widespread agricultural runoff classified by source?",
+      "back": "Nonpoint-source pollution"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Poverty",
+  "facts": [
+   {
+    "id": "poverty/absolute-relative",
+    "title": "Absolute and relative measures",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Absolute poverty uses a fixed standard, while relative poverty is typically measured against the middle income in a society.",
+    "detail": "Relative measures are particularly useful in wealthy countries, where fewer people fall below an absolute threshold.",
+    "source": "https://en.wikipedia.org/wiki/Poverty",
+    "cards": [
+     {
+      "front": "Which kind of poverty is measured against a fixed standard across countries?",
+      "back": "Absolute poverty"
+     },
+     {
+      "front": "Which kind of poverty is often measured against a fraction of a country's median income?",
+      "back": "Relative poverty"
+     }
+    ]
+   },
+   {
+    "id": "poverty/world-bank-line",
+    "title": "World Bank threshold",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "In 2015 the World Bank revised its extreme poverty line to about two dollars per person per day.",
+    "detail": "The measure adjusts for how much money buys locally compared with the United States.",
+    "source": "https://en.wikipedia.org/wiki/Poverty",
+    "cards": [
+     {
+      "front": "About how much per day was the World Bank’s extreme poverty line in 2015?",
+      "back": "About two dollars"
+     }
+    ]
+   },
+   {
+    "id": "poverty/china-reduction",
+    "title": "China's poverty decline",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "China accounted for more than three quarters of global poverty reduction from 1990 to 2005.",
+    "detail": "The World Bank described the scale of the change as historically unprecedented.",
+    "source": "https://en.wikipedia.org/wiki/Poverty",
+    "cards": [
+     {
+      "front": "Which country accounted for more than three quarters of global poverty reduction from 1990 to 2005?",
+      "back": "China"
+     }
+    ]
+   },
+   {
+    "id": "poverty/cycle",
+    "title": "Cycle of poverty",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A cycle of poverty occurs when the consequences of being poor help keep people poor.",
+    "detail": "The feedback can occur at scales ranging from individuals to whole countries.",
+    "source": "https://en.wikipedia.org/wiki/Poverty",
+    "cards": [
+     {
+      "front": "What term describes the feedback loop in which the effects of being poor help perpetuate it?",
+      "back": "Cycle of poverty"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Privacy",
+  "facts": [
+   {
+    "id": "privacy/let-alone",
+    "title": "The right to be let alone",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Samuel Warren and Louis Brandeis argued for a right to be let alone in their 1890 article The Right to Privacy.",
+    "detail": "The spread of newspapers and photography helped prompt the article.",
+    "source": "https://en.wikipedia.org/wiki/Privacy",
+    "cards": [
+     {
+      "front": "Who wrote the 1890 article The Right to Privacy?",
+      "back": "Samuel Warren and Louis Brandeis"
+     },
+     {
+      "front": "What phrase did Warren and Brandeis use to define privacy?",
+      "back": "The right to be let alone"
+     }
+    ]
+   },
+   {
+    "id": "privacy/gdpr",
+    "title": "European data protection",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The European Union adopted the General Data Protection Regulation in 2016 to protect personal data.",
+    "detail": "One aim was to curb misuse of information companies collect from users.",
+    "source": "https://en.wikipedia.org/wiki/Privacy",
+    "cards": [
+     {
+      "front": "What is the name of the EU's broad personal-data protection regulation adopted in 2016?",
+      "back": "General Data Protection Regulation (GDPR)"
+     }
+    ]
+   },
+   {
+    "id": "privacy/fourth-amendment",
+    "title": "Searches and seizures",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Fourth Amendment protects against unreasonable searches and seizures, and the Supreme Court applied it to cell phone records in Carpenter’s case.",
+    "detail": "The Court found that the FBI’s warrantless search violated the amendment even though the records were held by third parties.",
+    "source": "https://en.wikipedia.org/wiki/Privacy",
+    "cards": [
+     {
+      "front": "Which U.S. constitutional amendment protects against unreasonable searches and seizures?",
+      "back": "Fourth Amendment"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Racism",
+  "facts": [
+   {
+    "id": "racism/scientific-racism",
+    "title": "Scientific racism",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Scientific racism uses claims presented as science to justify racial prejudice.",
+    "detail": "One strand held that different races had been created separately.",
+    "source": "https://en.wikipedia.org/wiki/Racism",
+    "cards": [
+     {
+      "front": "What term describes attempts to give racist beliefs a veneer of scientific legitimacy?",
+      "back": "Scientific racism"
+     }
+    ]
+   },
+   {
+    "id": "racism/jim-crow",
+    "title": "Jim Crow laws",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "After slavery ended, Jim Crow laws enforced racial segregation in the United States.",
+    "detail": "The Civil Rights Act of 1964 outlawed such segregation.",
+    "source": "https://en.wikipedia.org/wiki/Racial_segregation",
+    "cards": [
+     {
+      "front": "What were the laws that enforced racial segregation in the U.S. after slavery called?",
+      "back": "Jim Crow laws"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sexism",
+  "facts": [
+   {
+    "id": "sexism/glass-ceiling",
+    "title": "Glass ceiling",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The glass ceiling describes the barriers that become harder to overcome near the top of a career hierarchy.",
+    "detail": "Research cited in the article found the barrier especially persistent for women of color.",
+    "source": "https://en.wikipedia.org/wiki/Sexism",
+    "cards": [
+     {
+      "front": "What metaphor describes the barrier women can face when trying to reach senior management?",
+      "back": "Glass ceiling"
+     }
+    ]
+   },
+   {
+    "id": "sexism/pay-gap",
+    "title": "Gender pay gap",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The gender pay gap measures differences in men's and women's earnings.",
+    "detail": "In 2009, U.S. women working full time year round earned about three quarters as much as men on the same schedule.",
+    "source": "https://en.wikipedia.org/wiki/Sexism",
+    "cards": [
+     {
+      "front": "What term describes the difference between what men and women typically earn?",
+      "back": "Gender pay gap"
+     }
+    ]
+   },
+   {
+    "id": "sexism/suffrage",
+    "title": "Women's suffrage",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1893, New Zealand became the first country to grant women the right to vote.",
+    "detail": "Switzerland granted women the vote in federal elections in 1971.",
+    "source": "https://en.wikipedia.org/wiki/Sexism",
+    "cards": [
+     {
+      "front": "Which country first granted women the right to vote?",
+      "back": "New Zealand"
+     },
+     {
+      "front": "In what year did New Zealand grant women the vote?",
+      "back": "1893"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Slavery",
+  "facts": [
+   {
+    "id": "slavery/british-abolition",
+    "title": "British abolition",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Britain passed the Slavery Abolition Act in 1833, applying it across much of its empire.",
+    "detail": "An earlier act in 1807 abolished the slave trade while slavery itself remained legal in overseas possessions.",
+    "source": "https://en.wikipedia.org/wiki/Slavery",
+    "cards": [
+     {
+      "front": "In what year did Britain pass the Slavery Abolition Act?",
+      "back": "1833"
+     }
+    ]
+   },
+   {
+    "id": "slavery/brazil-abolition",
+    "title": "Abolition in Brazil",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Brazil was the last country in the Americas to abolish slavery, in 1888.",
+    "detail": "The U.S. had already ratified the Thirteenth Amendment in 1865.",
+    "source": "https://en.wikipedia.org/wiki/Slavery",
+    "cards": [
+     {
+      "front": "Which country was the last in the Americas to abolish slavery?",
+      "back": "Brazil"
+     },
+     {
+      "front": "In what year did Brazil abolish slavery?",
+      "back": "1888"
+     }
+    ]
+   },
+   {
+    "id": "slavery/ownership-and-coercion",
+    "title": "Ownership and forced labor",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Chattel slavery treats people as property, while modern forced labor relies on illegal coercion to make people work.",
+    "detail": "Under chattel slavery, an enslaver could buy and sell people.",
+    "source": "https://en.wikipedia.org/wiki/Slavery",
+    "cards": [
+     {
+      "front": "What form of slavery treats a person as legally owned property?",
+      "back": "Chattel slavery"
+     },
+     {
+      "front": "What term describes making someone work against their will under threat of punishment?",
+      "back": "Forced labor"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Social equality",
+  "facts": [
+   {
+    "id": "social-equality/chances-results",
+    "title": "Chances and results",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Equality of opportunity concerns people's chances of getting ahead, while equality of outcome concerns the results groups attain.",
+    "detail": "These two approaches are also called formal and substantive equality, respectively.",
+    "source": "https://en.wikipedia.org/wiki/Social_equality",
+    "cards": [
+     {
+      "front": "Which principle focuses on people having the same chance to gain wealth or influence?",
+      "back": "Equality of opportunity"
+     },
+     {
+      "front": "Which principle looks at the results groups actually attain?",
+      "back": "Equality of outcome"
+     }
+    ]
+   },
+   {
+    "id": "social-equality/law",
+    "title": "Equality before the law",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Equality before the law means applying the same legal protections regardless of characteristics such as religion or ethnicity.",
+    "detail": "The principle also applies across differences in income and property.",
+    "source": "https://en.wikipedia.org/wiki/Social_equality",
+    "cards": [
+     {
+      "front": "What principle says a person's religion or ethnicity should leave their legal standing unchanged?",
+      "back": "Equality before the law"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Violence",
+  "facts": [
+   {
+    "id": "violence/who-categories",
+    "title": "WHO categories",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The WHO groups violence into self-directed, interpersonal and collective violence.",
+    "detail": "Its definition also covers threats and acts that cause psychological harm.",
+    "source": "https://en.wikipedia.org/wiki/Violence",
+    "cards": [
+     {
+      "front": "What WHO category covers violence carried out by large groups such as states?",
+      "back": "Collective violence"
+     },
+     {
+      "front": "What WHO category includes a person deliberately injuring themselves?",
+      "back": "Self-directed violence"
+     }
+    ]
+   },
+   {
+    "id": "violence/king-nonviolence",
+    "title": "Nonviolent protest",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Martin Luther King Jr. adopted Gandhi’s nonviolent methods in the U.S. civil rights movement.",
+    "detail": "Nonviolence aims for social change without causing harm to others.",
+    "source": "https://en.wikipedia.org/wiki/Nonviolence",
+    "cards": [
+     {
+      "front": "Whose nonviolent methods did Martin Luther King Jr. adopt?",
+      "back": "Mahatma Gandhi’s"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Welfare spending",
+  "facts": [
+   {
+    "id": "welfare-spending/bismarck",
+    "title": "Bismarck's social insurance",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bismarck's government introduced social security in Imperial Germany in 1889.",
+    "detail": "The United Kingdom brought in its own social security system in the early 20th century.",
+    "source": "https://en.wikipedia.org/wiki/Welfare_spending",
+    "cards": [
+     {
+      "front": "Which country introduced social security under Bismarck?",
+      "back": "Germany"
+     }
+    ]
+   },
+   {
+    "id": "welfare-spending/us-programs",
+    "title": "U.S. insurance and assistance",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Medicaid is a means-tested U.S. health program, while Medicare and Social Security are social insurance programs.",
+    "detail": "SNAP food assistance is another U.S. program that uses a means test.",
+    "source": "https://en.wikipedia.org/wiki/Welfare_spending",
+    "cards": [
+     {
+      "front": "Which U.S. health coverage program is means-tested?",
+      "back": "Medicaid"
+     },
+     {
+      "front": "Which federal health program does the U.S. group with Social Security as social insurance?",
+      "back": "Medicare"
+     }
+    ]
+   },
+   {
+    "id": "welfare-spending/means-test",
+    "title": "Means-tested benefits",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Means-tested benefits depend on financial need, while universal benefits do not use an income test.",
+    "detail": "New Zealand’s public pension is an example of a benefit offered without a means test.",
+    "source": "https://en.wikipedia.org/wiki/Welfare_spending",
+    "cards": [
+     {
+      "front": "What kind of benefit requires applicants to show financial need?",
+      "back": "Means-tested benefit"
+     },
+     {
+      "front": "What kind of benefit is available to a whole segment of the population regardless of income?",
+      "back": "Universal benefit"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Anthropology",
+  "facts": [
+   {
+    "id": "anthropology/four-fields",
+    "title": "Four branches",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The traditional U.S. approach to anthropology combines cultural anthropology, biological anthropology, linguistic anthropology and archaeology.",
+    "detail": "Archaeology studies past human activity through physical remains.",
+    "source": "https://en.wikipedia.org/wiki/Anthropology",
+    "cards": [
+     {
+      "front": "What are the four traditional branches of anthropology in the U.S.?",
+      "back": "Cultural, biological, and linguistic anthropology, plus archaeology"
+     },
+     {
+      "front": "Which traditional branch studies how language influences social life?",
+      "back": "Linguistic anthropology"
+     }
+    ]
+   },
+   {
+    "id": "anthropology/boas",
+    "title": "Franz Boas",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Franz Boas developed the four-field approach that shaped U.S. anthropology.",
+    "detail": "Zora Neale Hurston studied anthropology with Boas and published observations from the Caribbean.",
+    "source": "https://en.wikipedia.org/wiki/Anthropology",
+    "cards": [
+     {
+      "front": "Who developed the four-field approach to anthropology in the United States?",
+      "back": "Franz Boas"
+     }
+    ]
+   },
+   {
+    "id": "anthropology/mead",
+    "title": "Margaret Mead",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Margaret Mead became famous with Coming of Age in Samoa, her 1928 study of adolescence.",
+    "detail": "She often appeared in the mass media and helped bring anthropology to the public.",
+    "source": "https://en.wikipedia.org/wiki/Margaret_Mead",
+    "cards": [
+     {
+      "front": "Which anthropologist wrote Coming of Age in Samoa?",
+      "back": "Margaret Mead"
+     }
+    ]
+   },
+   {
+    "id": "anthropology/participant-observation",
+    "title": "Participant observation",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In participant observation, anthropologists immerse themselves in the community they study.",
+    "detail": "U.S. cultural anthropology and British social anthropology both made this method central to their work.",
+    "source": "https://en.wikipedia.org/wiki/Anthropology",
+    "cards": [
+     {
+      "front": "What fieldwork method involves taking part in a community's daily life while studying it?",
+      "back": "Participant observation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Community",
+  "facts": [
+   {
+    "id": "community/tonnies",
+    "title": "Personal and impersonal ties",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Ferdinand Tönnies used Gemeinschaft for close personal ties and Gesellschaft for more impersonal, formal relationships.",
+    "detail": "Gemeinschaft translates roughly as “community” and Gesellschaft as “society” or “association.”",
+    "source": "https://en.wikipedia.org/wiki/Community",
+    "cards": [
+     {
+      "front": "Which of Tönnies's German terms refers to ties built around close personal interaction?",
+      "back": "Gemeinschaft"
+     },
+     {
+      "front": "Which of Tönnies's German terms describes relationships organized around impersonal roles?",
+      "back": "Gesellschaft"
+     }
+    ]
+   },
+   {
+    "id": "community/virtual-communities",
+    "title": "Communities online",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Online communities can develop a shared sense of place through communication platforms.",
+    "detail": "In physical space, a community might identify with a neighborhood or an entire country.",
+    "source": "https://en.wikipedia.org/wiki/Community",
+    "cards": [
+     {
+      "front": "What do we call a group that forms its ties mainly over the internet?",
+      "back": "An online community"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Festival",
+  "facts": [
+   {
+    "id": "festival/harvest",
+    "title": "Harvest celebrations",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Harvest festivals celebrate seasonal changes tied to the food supply.",
+    "detail": "Seasonal festivals can follow solar or lunar calendars.",
+    "source": "https://en.wikipedia.org/wiki/Festival",
+    "cards": [
+     {
+      "front": "What kind of seasonal festival marks the gathering of crops?",
+      "back": "A harvest festival"
+     }
+    ]
+   },
+   {
+    "id": "festival/movable-feasts",
+    "title": "Movable feasts",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Passover, Easter and Eid al-Adha are movable feasts whose dates depend on the calendars or cycles used to set them.",
+    "detail": "Lunar or agricultural cycles can set the timing of such celebrations.",
+    "source": "https://en.wikipedia.org/wiki/Festival",
+    "cards": [
+     {
+      "front": "What term describes annual religious celebrations such as Easter that can fall on different civil-calendar dates?",
+      "back": "Movable feasts"
+     }
+    ]
+   },
+   {
+    "id": "festival/oktoberfest",
+    "title": "Oktoberfest",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Germany’s Oktoberfest is a festival centered on beer.",
+    "detail": "Other festivals are built around a particular food, such as the Galway International Oyster Festival.",
+    "source": "https://en.wikipedia.org/wiki/Festival",
+    "cards": [
+     {
+      "front": "Which drink is celebrated at Germany's Oktoberfest?",
+      "back": "Beer"
+     }
+    ]
+   },
+   {
+    "id": "festival/carnival",
+    "title": "Carnival",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Carnival is a season of parades and feasting held just before Lent.",
+    "detail": "Mardi Gras falls at the end of it.",
+    "source": "https://en.wikipedia.org/wiki/Carnival",
+    "cards": [
+     {
+      "front": "What festive season of parades comes just before Lent?",
+      "back": "Carnival"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Indigenous peoples",
+  "facts": [
+   {
+    "id": "indigenous-peoples/declaration",
+    "title": "UN declaration",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Declaration on the Rights of Indigenous Peoples formally recognizes their collective right to self-determination.",
+    "detail": "The UN adopted it in 2007, and it also recognizes rights to protect languages and ceremonies.",
+    "source": "https://en.wikipedia.org/wiki/Indigenous_peoples",
+    "cards": [
+     {
+      "front": "When did the UN adopt the Declaration on the Rights of Indigenous Peoples?",
+      "back": "2007"
+     }
+    ]
+   },
+   {
+    "id": "indigenous-peoples/homelands",
+    "title": "Ancestral homelands",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The Sámi, Ainu and Māori are Indigenous peoples of northern Europe, northern Japan and New Zealand, respectively.",
+    "detail": "The ancestors of the Māori reached New Zealand from other Pacific islands.",
+    "source": "https://en.wikipedia.org/wiki/Indigenous_peoples",
+    "cards": [
+     {
+      "front": "Which Indigenous people live in northern Norway, Sweden and Finland and northwestern Russia?",
+      "back": "Sámi"
+     },
+     {
+      "front": "Which Indigenous people are historically associated with Hokkaido?",
+      "back": "Ainu"
+     },
+     {
+      "front": "Which Indigenous people settled New Zealand after migrations from other Pacific islands?",
+      "back": "Māori"
+     }
+    ]
+   },
+   {
+    "id": "indigenous-peoples/colonization",
+    "title": "Colonization in Australia",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Colonization dispossessed Aboriginal Australians of land and reduced their population through disease and settler violence.",
+    "detail": "It also severely disrupted their traditional cultures.",
+    "source": "https://en.wikipedia.org/wiki/Indigenous_peoples",
+    "cards": [
+     {
+      "front": "Besides settler violence, what killed many Aboriginal Australians after colonization?",
+      "back": "Disease"
+     }
+    ]
+   },
+   {
+    "id": "indigenous-peoples/mabo",
+    "title": "Land rights in Australia",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Australia's High Court rejected the doctrine of terra nullius in the landmark Mabo case.",
+    "detail": "The ruling recognized that the Meriam people already had their own system of law.",
+    "source": "https://en.wikipedia.org/wiki/Indigenous_peoples",
+    "cards": [
+     {
+      "front": "Which landmark Australian court case rejected the doctrine of terra nullius?",
+      "back": "Mabo v Queensland (No 2)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Information",
+  "facts": [
+   {
+    "id": "information/bit",
+    "title": "The bit",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Learning the outcome of one fair coin flip gives you one bit of information.",
+    "detail": "Two independent fair flips give two bits, because there are four equally likely outcomes.",
+    "source": "https://en.wikipedia.org/wiki/Information",
+    "cards": [
+     {
+      "front": "How much information do you gain by learning the outcome of one fair coin flip?",
+      "back": "One bit"
+     }
+    ]
+   },
+   {
+    "id": "information/shannon",
+    "title": "Claude Shannon",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Claude Shannon established information theory as a field in the 1940s.",
+    "detail": "Harry Nyquist and Ralph Hartley had made earlier contributions in the 1920s.",
+    "source": "https://en.wikipedia.org/wiki/Information",
+    "cards": [
+     {
+      "front": "Who laid the foundations of modern information theory in the 1940s?",
+      "back": "Claude Shannon"
+     }
+    ]
+   },
+   {
+    "id": "information/signal",
+    "title": "Sending a signal",
+    "kind": "process",
+    "importance": 1,
+    "statement": "To send a message, a sender encodes it into signals that travel through a communication channel.",
+    "detail": "The channel affects how fast and how far the message can travel.",
+    "source": "https://en.wikipedia.org/wiki/Information",
+    "cards": [
+     {
+      "front": "What term describes the medium through which a sender's signal travels?",
+      "back": "Communication channel"
+     }
+    ]
+   },
+   {
+    "id": "information/entropy",
+    "title": "Uncertainty and entropy",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Information entropy measures the uncertainty of an outcome before it is known.",
+    "detail": "A fair die roll has more entropy than a fair coin toss because the die has more equally likely outcomes.",
+    "source": "https://en.wikipedia.org/wiki/Information",
+    "cards": [
+     {
+      "front": "What quantity measures uncertainty about a random outcome in information theory?",
+      "back": "Entropy"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Oral tradition",
+  "facts": [
+   {
+    "id": "oral-tradition/griots",
+    "title": "West African griots",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "West African griots preserve oral traditions in a hereditary role.",
+    "detail": "Some accompany stories with instruments such as the balafon or kora.",
+    "source": "https://en.wikipedia.org/wiki/Oral_tradition",
+    "cards": [
+     {
+      "front": "What are the hereditary keepers of oral history in societies such as the Mandinka called?",
+      "back": "Griots"
+     },
+     {
+      "front": "In which part of Africa did the hereditary role of the griot develop?",
+      "back": "West Africa"
+     }
+    ]
+   },
+   {
+    "id": "oral-tradition/homer",
+    "title": "Homeric formulas",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Scholars Milman Parry and Albert Lord argued that Homeric verse was transmitted through oral composition using recurring formulas.",
+    "detail": "Stock phrases such as “rosy-fingered dawn” fit the meter and could be reused.",
+    "source": "https://en.wikipedia.org/wiki/Oral_tradition",
+    "cards": [
+     {
+      "front": "What helped performers of Homeric poetry recite long poems from memory?",
+      "back": "Stock phrases that fit the meter"
+     }
+    ]
+   },
+   {
+    "id": "oral-tradition/vedic",
+    "title": "Vedic recitation",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In one Vedic recitation method, students recite each pair of neighboring words in sequence to verify accuracy.",
+    "detail": "The Vedic tradition passed texts from teacher to student through a formally organized practice.",
+    "source": "https://en.wikipedia.org/wiki/Oral_tradition",
+    "cards": [
+     {
+      "front": "How were the Hindu Vedas passed down with great accuracy?",
+      "back": "By memorized recitation from teacher to student"
+     }
+    ]
+   },
+   {
+    "id": "oral-tradition/gunditjmara",
+    "title": "Stories of volcanoes",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Gunditjmara people of southwestern Victoria preserve accounts of volcanic eruptions in their oral histories.",
+    "detail": "A geological study suggested these stories could be among the oldest surviving oral traditions.",
+    "source": "https://en.wikipedia.org/wiki/Oral_tradition",
+    "cards": [
+     {
+      "front": "What natural events are preserved in the Gunditjmara people's oral histories in southwestern Victoria?",
+      "back": "Volcanic eruptions"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Popular culture",
+  "facts": [
+   {
+    "id": "popular-culture/mass-media",
+    "title": "Mass media's reach",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mass media strongly shaped popular culture after World War II.",
+    "detail": "Innovation in mass media helped bring the meanings of “popular culture” and “mass culture” closer together.",
+    "source": "https://en.wikipedia.org/wiki/Popular_culture",
+    "cards": [
+     {
+      "front": "What helped spread and shape popular culture across broad audiences after World War II?",
+      "back": "Mass media"
+     }
+    ]
+   },
+   {
+    "id": "popular-culture/high-culture",
+    "title": "High culture and mass appeal",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "High culture refers to works held in high artistic or social esteem, while popular culture can be defined by its wide appeal.",
+    "detail": "Television adaptations of Jane Austen show how a work can belong to both categories.",
+    "source": "https://en.wikipedia.org/wiki/Popular_culture",
+    "cards": [
+     {
+      "front": "What term describes works valued for artistic prestige, some of which reach mass audiences through adaptations?",
+      "back": "High culture"
+     }
+    ]
+   },
+   {
+    "id": "popular-culture/kawaii",
+    "title": "Japan's kawaii aesthetic",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Japanese term kawaii describes a culture of cuteness associated with characters such as Hello Kitty and Pokémon.",
+    "detail": "The word has come to encompass things considered lovable or adorable.",
+    "source": "https://en.wikipedia.org/wiki/Popular_culture",
+    "cards": [
+     {
+      "front": "What Japanese term for cuteness is associated with Hello Kitty and Pokémon?",
+      "back": "Kawaii"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Power (political science)",
+  "facts": [
+   {
+    "id": "power-political-science/hard-soft",
+    "title": "Hard and soft power",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Hard power uses military or economic leverage, while soft power relies on persuasion.",
+    "detail": "Political scientist Joseph Nye popularized the term soft power.",
+    "source": "https://en.wikipedia.org/wiki/Soft_power",
+    "cards": [
+     {
+      "front": "What kind of power is a country using when it relies on military pressure to influence another government?",
+      "back": "Hard power"
+     },
+     {
+      "front": "What kind of power relies on persuading others to go along voluntarily?",
+      "back": "Soft power"
+     },
+     {
+      "front": "Which political scientist popularized the term soft power?",
+      "back": "Joseph Nye"
+     }
+    ]
+   },
+   {
+    "id": "power-political-science/authority",
+    "title": "Legitimate authority",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Political authority is power that people or institutions recognize as legitimate.",
+    "detail": "It gives a government the right to rule and places an obligation on citizens to obey its orders.",
+    "source": "https://en.wikipedia.org/wiki/Power_(political_science)",
+    "cards": [
+     {
+      "front": "What term describes political power recognized as legitimate?",
+      "back": "Authority"
+     }
+    ]
+   },
+   {
+    "id": "power-political-science/balance",
+    "title": "Balance of power",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Balance of power theory says states try to keep any one state from becoming strong enough to dominate the rest.",
+    "detail": "Weaker states may unite in a defensive coalition against a much stronger one.",
+    "source": "https://en.wikipedia.org/wiki/Balance_of_power_(international_relations)",
+    "cards": [
+     {
+      "front": "What theory says states act to keep any one of them from dominating the others?",
+      "back": "Balance of power"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Social class",
+  "facts": [
+   {
+    "id": "social-class/marx-weber",
+    "title": "Marx and Weber",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Marx defined class by people's relationship to the means of production, while Weber distinguished economic class from social prestige.",
+    "detail": "Weber's framework also treated power as a separate influence on social rank.",
+    "source": "https://en.wikipedia.org/wiki/Social_class",
+    "cards": [
+     {
+      "front": "Which thinker defined class by people's relationship to the means of production?",
+      "back": "Karl Marx"
+     },
+     {
+      "front": "Besides economic class, what did Max Weber say sets a person’s social rank?",
+      "back": "Prestige and power"
+     }
+    ]
+   },
+   {
+    "id": "social-class/ownership-labor",
+    "title": "Owners and wage workers",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In Marx's account of capitalism, the bourgeoisie own the means of production and the proletariat sell their labor.",
+    "detail": "He saw conflict between the two groups as central to capitalism's class structure.",
+    "source": "https://en.wikipedia.org/wiki/Social_class",
+    "cards": [
+     {
+      "front": "What did Marx call the class that owns the means of production under capitalism?",
+      "back": "Bourgeoisie"
+     },
+     {
+      "front": "What did Marx call people who make their living by selling their labor for wages?",
+      "back": "Proletariat"
+     }
+    ]
+   },
+   {
+    "id": "social-class/mobility",
+    "title": "Social mobility",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Social mobility includes moving down the class ladder as well as moving up.",
+    "detail": "A 2015 British study described a “glass floor” that can protect people from wealthier families from moving down.",
+    "source": "https://en.wikipedia.org/wiki/Social_class",
+    "cards": [
+     {
+      "front": "What term describes movement between social classes?",
+      "back": "Social mobility"
+     }
+    ]
+   }
+  ]
+ }
+]
