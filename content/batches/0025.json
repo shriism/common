@@ -1,0 +1,730 @@
+[
+ {
+  "topic": "Alexander the Great",
+  "facts": [
+   {
+    "id": "alexander-the-great/macedon",
+    "title": "King of Macedon",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Alexander the Great became king of Macedon in 336 BCE after the assassination of his father, Philip II.",
+    "detail": "He was just 20 when he took the throne. He spent most of his reign on campaign.",
+    "source": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+    "cards": [
+     {
+      "front": "What kingdom did Alexander the Great inherit in 336 BCE?",
+      "back": "Macedon"
+     },
+     {
+      "front": "Which king did Alexander the Great succeed?",
+      "back": "Philip II"
+     }
+    ]
+   },
+   {
+    "id": "alexander-the-great/aristotle",
+    "title": "Aristotle as tutor",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Greek philosopher Aristotle tutored Alexander the Great before Alexander became king.",
+    "detail": "He taught Alexander and other Macedonian nobles’ children at Mieza. Some of Alexander’s classmates later became his generals.",
+    "source": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+    "cards": [
+     {
+      "front": "Which Greek philosopher tutored the young Alexander the Great?",
+      "back": "Aristotle"
+     },
+     {
+      "front": "Which future king of Macedon was a pupil of Aristotle?",
+      "back": "Alexander the Great"
+     }
+    ]
+   },
+   {
+    "id": "alexander-the-great/alexandria",
+    "title": "Founding of Alexandria",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Alexander the Great founded Alexandria in Egypt, which grew into one of the leading cities of the ancient Mediterranean.",
+    "detail": "He founded cities across his empire, often at sites that were useful for trade or defense.",
+    "source": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+    "cards": [
+     {
+      "front": "Which Egyptian city did Alexander the Great found on the Mediterranean coast?",
+      "back": "Alexandria"
+     },
+     {
+      "front": "Who founded the Egyptian city of Alexandria?",
+      "back": "Alexander the Great"
+     }
+    ]
+   },
+   {
+    "id": "alexander-the-great/punjab",
+    "title": "Campaign in Punjab",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Alexander the Great reached Punjab in 326 BCE, but his troops refused to march farther east after he defeated King Porus.",
+    "detail": "The army turned back at the Beas River after years of campaigning.",
+    "source": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+    "cards": [
+     {
+      "front": "In which region of the Indian subcontinent did Alexander fight King Porus?",
+      "back": "Punjab"
+     },
+     {
+      "front": "Why did Alexander turn back after his victory over Porus?",
+      "back": "His troops refused to go farther east"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ashoka",
+  "facts": [
+   {
+    "id": "ashoka/maurya",
+    "title": "Mauryan emperor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ashoka ruled the Maurya Empire across much of the Indian subcontinent in the third century BCE.",
+    "detail": "His capital was Pataliputra. His territory reached from what is now Afghanistan to what is now Bangladesh.",
+    "source": "https://en.wikipedia.org/wiki/Ashoka",
+    "cards": [
+     {
+      "front": "Which empire did Ashoka rule in the third century BCE?",
+      "back": "The Maurya Empire"
+     },
+     {
+      "front": "Who ruled the Maurya Empire from about 268 to 232 BCE?",
+      "back": "Ashoka"
+     }
+    ]
+   },
+   {
+    "id": "ashoka/kalinga",
+    "title": "Kalinga War",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ashoka expressed remorse for the suffering caused by his conquest of Kalinga around 260 BCE.",
+    "detail": "In a rock inscription, he singled out the deaths and deportations. The evidence suggests he was drawn to Buddhism gradually in the years after the war.",
+    "source": "https://en.wikipedia.org/wiki/Ashoka",
+    "cards": [
+     {
+      "front": "Which conquest did Ashoka publicly express remorse for?",
+      "back": "The conquest of Kalinga"
+     }
+    ]
+   },
+   {
+    "id": "ashoka/edicts",
+    "title": "Edicts in stone",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ashoka had edicts carved on rocks and pillars to promote dhamma, his ideal of right conduct.",
+    "detail": "One edict calls for medical care for both people and animals. The inscriptions also document his support for Buddhism, which he helped spread across Asia.",
+    "source": "https://en.wikipedia.org/wiki/Ashoka",
+    "cards": [
+     {
+      "front": "What did Ashoka use to display his edicts in stone?",
+      "back": "Rocks and pillars"
+     },
+     {
+      "front": "What did Ashoka mean by dhamma in his edicts?",
+      "back": "Right conduct"
+     }
+    ]
+   },
+   {
+    "id": "ashoka/flag",
+    "title": "India’s flag",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "India’s national flag has the Ashoka Chakra, or Ashoka’s wheel, at its center.",
+    "detail": "India also adapted the Lion Capital of Ashoka for its state emblem.",
+    "source": "https://en.wikipedia.org/wiki/Ashoka",
+    "cards": [
+     {
+      "front": "What is the wheel in the center of India’s flag called?",
+      "back": "The Ashoka Chakra"
+     },
+     {
+      "front": "Which Mauryan emperor inspired the wheel on India’s flag?",
+      "back": "Ashoka"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Augustus",
+  "facts": [
+   {
+    "id": "augustus/first-emperor",
+    "title": "First Roman emperor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Octavian became Rome’s first emperor in 27 BCE, when the Senate gave him the title Augustus.",
+    "detail": "Julius Caesar had named Octavian, his great-nephew, as his principal heir. Augustus ruled until his death in 14 CE.",
+    "source": "https://en.wikipedia.org/wiki/Augustus",
+    "cards": [
+     {
+      "front": "Who became the first Roman emperor in 27 BCE?",
+      "back": "Augustus"
+     },
+     {
+      "front": "What name do historians usually use for Augustus before 27 BCE?",
+      "back": "Octavian"
+     }
+    ]
+   },
+   {
+    "id": "augustus/principate",
+    "title": "The Principate",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Augustus established the Principate, keeping institutions such as the Senate while concentrating power in the emperor’s hands.",
+    "detail": "Augustus commanded most of Rome’s armies. The system he established lasted until Rome’s third-century crisis.",
+    "source": "https://en.wikipedia.org/wiki/Augustus",
+    "cards": [
+     {
+      "front": "What was the system of imperial rule established by Augustus called?",
+      "back": "The Principate"
+     },
+     {
+      "front": "Which council of the old Republic did Augustus retain under the Principate?",
+      "back": "The Senate"
+     }
+    ]
+   },
+   {
+    "id": "augustus/pax-romana",
+    "title": "Pax Romana",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Augustus’s reign began the Pax Romana, roughly two centuries of relative peace and prosperity in the Roman Empire.",
+    "detail": "Rome still fought wars on its frontiers. In 9 CE, three Roman legions were destroyed in the Teutoburg Forest.",
+    "source": "https://en.wikipedia.org/wiki/Augustus",
+    "cards": [
+     {
+      "front": "What long period of relative peace began under Augustus?",
+      "back": "The Pax Romana"
+     },
+     {
+      "front": "Roughly how long did the Pax Romana last?",
+      "back": "About 200 years"
+     }
+    ]
+   },
+   {
+    "id": "augustus/praetorian-guard",
+    "title": "Praetorian Guard",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Augustus established the Praetorian Guard, which served as an imperial bodyguard and became a political force in Rome.",
+    "detail": "The guard grew out of battlefield bodyguard units and survived until the early fourth century.",
+    "source": "https://en.wikipedia.org/wiki/Augustus",
+    "cards": [
+     {
+      "front": "Which imperial guard did Augustus establish?",
+      "back": "The Praetorian Guard"
+     },
+     {
+      "front": "Whom did the Praetorian Guard protect?",
+      "back": "The Roman emperor"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Charlemagne",
+  "facts": [
+   {
+    "id": "charlemagne/franks",
+    "title": "King of the Franks",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Charlemagne became king of the Franks in 768 and brought much of Western and Central Europe under his rule.",
+    "detail": "He initially shared the kingdom with his brother Carloman. His conquests later included Saxony and the Lombard kingdom in northern Italy.",
+    "source": "https://en.wikipedia.org/wiki/Charlemagne",
+    "cards": [
+     {
+      "front": "Which people did Charlemagne begin ruling in 768?",
+      "back": "The Franks"
+     },
+     {
+      "front": "Which king of the Franks united much of Western and Central Europe around 800?",
+      "back": "Charlemagne"
+     }
+    ]
+   },
+   {
+    "id": "charlemagne/coronation",
+    "title": "Imperial coronation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Pope Leo III crowned Charlemagne emperor in Rome on Christmas Day in 800.",
+    "detail": "Charlemagne was the first emperor recognized in the West in more than three centuries. His coronation set a precedent for the later Holy Roman emperors.",
+    "source": "https://en.wikipedia.org/wiki/Charlemagne",
+    "cards": [
+     {
+      "front": "Which pope crowned Charlemagne emperor in 800?",
+      "back": "Leo III"
+     },
+     {
+      "front": "In what year did the pope crown Charlemagne emperor?",
+      "back": "800 CE"
+     }
+    ]
+   },
+   {
+    "id": "charlemagne/learning",
+    "title": "Carolingian Renaissance",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Carolingian Renaissance was a revival of learning under Charlemagne in which monasteries and cathedrals copied manuscripts.",
+    "detail": "Charlemagne supported schools that taught Latin and other subjects. A script used to copy manuscripts helped shape modern typefaces.",
+    "source": "https://en.wikipedia.org/wiki/Charlemagne",
+    "cards": [
+     {
+      "front": "What revival of learning did Charlemagne help foster?",
+      "back": "The Carolingian Renaissance"
+     },
+     {
+      "front": "How did monasteries help preserve texts during the Carolingian Renaissance?",
+      "back": "They copied manuscripts"
+     }
+    ]
+   },
+   {
+    "id": "charlemagne/verdun",
+    "title": "Partition of the empire",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Treaty of Verdun split Charlemagne’s empire among three of his grandsons.",
+    "detail": "West Francia went on to become France. East Francia developed into the Kingdom of Germany.",
+    "source": "https://en.wikipedia.org/wiki/Charlemagne",
+    "cards": [
+     {
+      "front": "Which treaty divided Charlemagne’s empire among his grandsons?",
+      "back": "The Treaty of Verdun"
+     },
+     {
+      "front": "Who divided Charlemagne’s empire under the Treaty of Verdun?",
+      "back": "Three of his grandsons"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cleopatra",
+  "facts": [
+   {
+    "id": "cleopatra/last-pharaoh",
+    "title": "Last Ptolemaic queen",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cleopatra VII was the last queen of Ptolemaic Egypt, which became a Roman province after her death in 30 BCE.",
+    "detail": "Her dynasty descended from Ptolemy I, a Macedonian Greek general who had served with Alexander the Great.",
+    "source": "https://en.wikipedia.org/wiki/Cleopatra",
+    "cards": [
+     {
+      "front": "Who was the last queen of Ptolemaic Egypt?",
+      "back": "Cleopatra VII"
+     },
+     {
+      "front": "What became of Egypt after Cleopatra’s death?",
+      "back": "It became a Roman province"
+     }
+    ]
+   },
+   {
+    "id": "cleopatra/languages",
+    "title": "Greek and Egyptian",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cleopatra grew up speaking Greek and is the only Ptolemaic ruler known to have learned Egyptian.",
+    "detail": "Cleopatra’s dynasty ruled from Alexandria, a largely Greek city.",
+    "source": "https://en.wikipedia.org/wiki/Cleopatra",
+    "cards": [
+     {
+      "front": "What was Cleopatra’s first language?",
+      "back": "Greek"
+     },
+     {
+      "front": "Which local language set Cleopatra apart from other Ptolemaic rulers?",
+      "back": "Egyptian"
+     }
+    ]
+   },
+   {
+    "id": "cleopatra/caesarion",
+    "title": "Caesarion as co-ruler",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cleopatra made her son Caesarion co-ruler of Egypt after Julius Caesar’s assassination.",
+    "detail": "Cleopatra said Caesar was the boy’s father. Caesar made no public claim of paternity.",
+    "source": "https://en.wikipedia.org/wiki/Cleopatra",
+    "cards": [
+     {
+      "front": "Which of Cleopatra’s sons became her co-ruler after Julius Caesar was killed?",
+      "back": "Caesarion"
+     },
+     {
+      "front": "What role did Cleopatra give Caesarion in Egypt?",
+      "back": "Co-ruler"
+     }
+    ]
+   },
+   {
+    "id": "cleopatra/actium",
+    "title": "Defeat at Actium",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cleopatra and Mark Antony’s fleet lost to Octavian’s forces at the Battle of Actium in 31 BCE.",
+    "detail": "Octavian invaded Egypt the next year. Antony and Cleopatra both reportedly took their own lives.",
+    "source": "https://en.wikipedia.org/wiki/Cleopatra",
+    "cards": [
+     {
+      "front": "At which naval battle did Octavian defeat Cleopatra and Mark Antony?",
+      "back": "The Battle of Actium"
+     },
+     {
+      "front": "Which Roman leader fought alongside Cleopatra at Actium?",
+      "back": "Mark Antony"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cyrus the Great",
+  "facts": [
+   {
+    "id": "cyrus-the-great/media",
+    "title": "Conquest of Media",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cyrus the Great was a Persian king who overthrew the Median Empire around 550 BCE.",
+    "detail": "He took control of the lands and rulers that had answered to the Median king Astyages.",
+    "source": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+    "cards": [
+     {
+      "front": "Which empire did Cyrus the Great overthrow around 550 BCE?",
+      "back": "The Median Empire"
+     },
+     {
+      "front": "Which Persian king overthrew the Median Empire?",
+      "back": "Cyrus the Great"
+     }
+    ]
+   },
+   {
+    "id": "cyrus-the-great/return-to-zion",
+    "title": "Return to Jerusalem",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "After the Persian capture of Babylon, Cyrus allowed Jewish exiles to return to their homeland and supported rebuilding the Temple in Jerusalem.",
+    "detail": "The Hebrew Bible recounts the return from exile. The rebuilt temple is known as the Second Temple.",
+    "source": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+    "cards": [
+     {
+      "front": "Which Persian ruler allowed Jewish exiles in Babylon to return home?",
+      "back": "Cyrus the Great"
+     },
+     {
+      "front": "In which city did Cyrus support rebuilding the Jewish Temple?",
+      "back": "Jerusalem"
+     }
+    ]
+   },
+   {
+    "id": "cyrus-the-great/cylinder",
+    "title": "Inscribed cylinder",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Cyrus Cylinder is a clay inscription that presents Cyrus’s takeover of Babylon as the will of the Babylonian god Marduk.",
+    "detail": "It was placed in the foundations of Marduk’s temple. The inscription describes Cyrus restoring shrines.",
+    "source": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+    "cards": [
+     {
+      "front": "What clay artifact records Cyrus’s account of taking Babylon?",
+      "back": "The Cyrus Cylinder"
+     },
+     {
+      "front": "Which Babylonian god does the Cyrus Cylinder credit with backing Cyrus?",
+      "back": "Marduk"
+     }
+    ]
+   },
+   {
+    "id": "cyrus-the-great/capital",
+    "title": "Capital at Pasargadae",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cyrus ruled from Pasargadae, where a limestone tomb traditionally identified as his still stands.",
+    "detail": "The remains of the Persian capital and the tomb form part of a UNESCO World Heritage Site.",
+    "source": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+    "cards": [
+     {
+      "front": "Which Persian capital contains the tomb traditionally attributed to Cyrus the Great?",
+      "back": "Pasargadae"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Genghis Khan",
+  "facts": [
+   {
+    "id": "genghis-khan/first-khan",
+    "title": "First Mongol khan",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Temüjin founded the Mongol Empire and took the title Genghis Khan at an assembly in 1206.",
+    "detail": "By then he had defeated his main rivals and become the sole ruler on the Mongolian steppe.",
+    "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+    "cards": [
+     {
+      "front": "What was Genghis Khan’s birth name?",
+      "back": "Temüjin"
+     },
+     {
+      "front": "In what year did Temüjin take the title Genghis Khan?",
+      "back": "1206 CE"
+     }
+    ]
+   },
+   {
+    "id": "genghis-khan/command",
+    "title": "Promotion by merit",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Genghis Khan reorganized Mongol forces around commanders rewarded for ability and loyalty, weakening old tribal divisions.",
+    "detail": "Two of his officers, Jelme and Subutai, were sons of blacksmiths.",
+    "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+    "cards": [
+     {
+      "front": "What qualities did Genghis Khan reward when choosing commanders?",
+      "back": "Ability and loyalty"
+     },
+     {
+      "front": "What old divisions did Genghis Khan’s military reforms weaken?",
+      "back": "Tribal divisions"
+     }
+    ]
+   },
+   {
+    "id": "genghis-khan/jin-capital",
+    "title": "Capture of Zhongdu",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Genghis Khan’s forces captured Zhongdu, a Jin capital at the site of modern Beijing, in 1215.",
+    "detail": "The Jin court had already moved south to Kaifeng, but the fall of Zhongdu was a major Mongol victory in northern China.",
+    "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+    "cards": [
+     {
+      "front": "What modern city stands where Genghis Khan’s forces captured Zhongdu?",
+      "back": "Beijing"
+     },
+     {
+      "front": "Which dynasty lost Zhongdu to Genghis Khan’s forces?",
+      "back": "The Jin dynasty"
+     }
+    ]
+   },
+   {
+    "id": "genghis-khan/national-legacy",
+    "title": "Legacy in Mongolia",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Modern Mongolia honors Genghis Khan as the founding father of the nation.",
+    "detail": "His face appears on Mongolian banknotes, and the country named Chinggis Khaan International Airport after him.",
+    "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+    "cards": [
+     {
+      "front": "Which ruler is honored as the founding father of Mongolia?",
+      "back": "Genghis Khan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Hammurabi",
+  "facts": [
+   {
+    "id": "hammurabi/babylon",
+    "title": "King of Babylon",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Hammurabi was a king of Babylon in the 1700s BCE who brought most of Mesopotamia under Babylonian rule.",
+    "detail": "His conquests included Larsa and Mari. Letters found in both cities give historians a close look at how he governed.",
+    "source": "https://en.wikipedia.org/wiki/Hammurabi",
+    "cards": [
+     {
+      "front": "Which city did Hammurabi rule in the 1700s BCE?",
+      "back": "Babylon"
+     },
+     {
+      "front": "What region did Hammurabi bring mostly under Babylonian rule?",
+      "back": "Mesopotamia"
+     }
+    ]
+   },
+   {
+    "id": "hammurabi/law-code",
+    "title": "Written law code",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Code of Hammurabi is one of the oldest surviving collections of laws, preserved mainly on a large inscribed stone.",
+    "detail": "The provisions cover subjects such as property, family life, and assault. Scholars debate how the text was used in actual court cases.",
+    "source": "https://en.wikipedia.org/wiki/Hammurabi",
+    "cards": [
+     {
+      "front": "What is the ancient Babylonian collection of laws named for its king?",
+      "back": "The Code of Hammurabi"
+     },
+     {
+      "front": "What object preserves the main surviving text of the Code of Hammurabi?",
+      "back": "A large inscribed stone"
+     }
+    ]
+   },
+   {
+    "id": "hammurabi/debt-relief",
+    "title": "Debt relief",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hammurabi issued orders canceling debts, a practice that appears to have targeted loans for basic necessities.",
+    "detail": "He issued one such order in his first year as king and another in Larsa after conquering it.",
+    "source": "https://en.wikipedia.org/wiki/Hammurabi",
+    "cards": [
+     {
+      "front": "Hammurabi’s relief decrees canceled what obligation?",
+      "back": "Debt"
+     },
+     {
+      "front": "What kind of borrowing did debt relief mainly target in Hammurabi’s time?",
+      "back": "Loans for basic necessities"
+     }
+    ]
+   },
+   {
+    "id": "hammurabi/supreme-court",
+    "title": "Legacy as lawgiver",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A sculpture at the U.S. Supreme Court depicts Hammurabi among the great lawgivers of history.",
+    "detail": "His laws were already being copied by scribes for centuries after his death.",
+    "source": "https://en.wikipedia.org/wiki/Hammurabi",
+    "cards": [
+     {
+      "front": "Which Babylonian king appears among the lawgivers depicted at the U.S. Supreme Court?",
+      "back": "Hammurabi"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Julius Caesar",
+  "facts": [
+   {
+    "id": "julius-caesar/dictator-for-life",
+    "title": "Dictator for life",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Julius Caesar was a Roman general who became dictator for life in 44 BCE, near the end of the Roman Republic.",
+    "detail": "Earlier appointments as dictator had been temporary. His concentration of power helped bring about the collapse of republican rule.",
+    "source": "https://en.wikipedia.org/wiki/Julius_Caesar",
+    "cards": [
+     {
+      "front": "What office did Julius Caesar receive for life in 44 BCE?",
+      "back": "Dictator"
+     },
+     {
+      "front": "Which form of Roman government was breaking down when Caesar became dictator for life?",
+      "back": "The Republic"
+     }
+    ]
+   },
+   {
+    "id": "julius-caesar/gaul",
+    "title": "Conquest of Gaul",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Julius Caesar’s campaigns in Gaul brought much of western Europe under Roman control.",
+    "detail": "The conquest greatly increased Caesar’s power in Rome and inflicted widespread killing and enslavement.",
+    "source": "https://en.wikipedia.org/wiki/Julius_Caesar",
+    "cards": [
+     {
+      "front": "Which region did Julius Caesar conquer in a series of wars ending around 51 BCE?",
+      "back": "Gaul"
+     }
+    ]
+   },
+   {
+    "id": "julius-caesar/rubicon",
+    "title": "Crossing the Rubicon",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Julius Caesar started a Roman civil war in 49 BCE by leading his army across the Rubicon in defiance of the Senate.",
+    "detail": "The river marked the northern boundary of Roman Italy. Caesar went on to defeat his rival Pompey.",
+    "source": "https://en.wikipedia.org/wiki/Julius_Caesar",
+    "cards": [
+     {
+      "front": "Which river did Caesar cross with his army in 49 BCE?",
+      "back": "The Rubicon"
+     },
+     {
+      "front": "What did Caesar’s crossing of the Rubicon set off?",
+      "back": "A Roman civil war"
+     }
+    ]
+   },
+   {
+    "id": "julius-caesar/ides",
+    "title": "Ides of March",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Roman senators led by Brutus and Cassius assassinated Julius Caesar on the Ides of March, March 15, 44 BCE.",
+    "detail": "The conspirators feared his grip on power and the possibility that he would make himself king. More civil wars followed.",
+    "source": "https://en.wikipedia.org/wiki/Julius_Caesar",
+    "cards": [
+     {
+      "front": "On what date of the year did the Roman Ides of March fall?",
+      "back": "March 15"
+     },
+     {
+      "front": "Which two senators led the plot to assassinate Caesar?",
+      "back": "Brutus and Cassius"
+     }
+    ]
+   },
+   {
+    "id": "julius-caesar/julian-calendar",
+    "title": "Julian calendar",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Julius Caesar replaced Rome’s calendar, which tracked both the Moon and Sun, with the solar Julian calendar.",
+    "detail": "The Julian calendar remained in use for more than 1,600 years.",
+    "source": "https://en.wikipedia.org/wiki/Julius_Caesar",
+    "cards": [
+     {
+      "front": "Which calendar did Julius Caesar introduce?",
+      "back": "The Julian calendar"
+     },
+     {
+      "front": "Which celestial body provides the basis for the Julian calendar?",
+      "back": "The Sun"
+     }
+    ]
+   }
+  ]
+ }
+]
