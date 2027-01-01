@@ -7,14 +7,13 @@ About 37 GB is downloaded, but only one file per worker is on disk at a time. Sa
 Setup: python3 -m venv .build/venv && .build/venv/bin/pip install duckdb
 Usage: .build/venv/bin/python tools/fetch_articles.py [number of files]
 """
-import concurrent.futures, hashlib, json, pathlib, shutil, sqlite3, sys, time, urllib.parse, urllib.request
+import concurrent.futures, hashlib, json, pathlib, shutil, sqlite3, sys, time, urllib.error, urllib.parse, urllib.request
 import duckdb
-from library import ROOT, article, topics
+from library import ARTICLES as DATABASE, ROOT, topics
 
 REPO = "datasets/wikimedia/structured-wikipedia"
 REVISION = "693ec78d0facb1bda16ed3356728f184cf2c4c83"
 FOLDER = ROOT / ".build/wiki"
-DATABASE = ROOT / ".build/articles.sqlite"
 WORKERS = 4
 SKIPPED = {"references", "external links", "see also", "further reading", "notes", "bibliography",
            "citations", "sources", "footnotes", "notes and references", "works cited"}
@@ -96,6 +95,30 @@ def main():
             total = store.execute("select count(*) from articles").fetchone()[0]
             print(f"{count}/{len(queue)} files, {total}/{len(titles)} articles", flush=True)
     if len(sys.argv) == 1: fill(store, titles)
+
+def article(title):
+    """Plain text and URL of a Wikipedia article. Paced, and waits when asked to."""
+    query = urllib.parse.urlencode(dict(action="query", prop="extracts|info", inprop="url", explaintext=1,
+                                        redirects=1, titles=title, format="json", formatversion=2, maxlag=5))
+    request = urllib.request.Request("https://en.wikipedia.org/w/api.php?" + query,
+                                     headers={"User-Agent": "vital-articles-import/1.0"})
+    for attempt in range(4):
+        time.sleep(1.5)
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                reply = json.load(response)
+            if "error" not in reply:
+                page = reply["query"]["pages"][0]
+                return page.get("extract", ""), page.get("fullurl", "")
+            wait = 5
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 503): raise
+            retry = error.headers.get("Retry-After", "")
+            wait = int(retry) if retry.isdigit() else 15 * (attempt + 1)
+        if wait > 120: break
+        print(f"  Wikipedia asked us to wait {wait}s")
+        time.sleep(wait)
+    raise SystemExit("Wikipedia is limiting requests. Try again later.")
 
 def fill(store, titles):
     """Topics renamed since the dataset was made come from Wikipedia itself, which follows redirects."""

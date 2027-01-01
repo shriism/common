@@ -2,13 +2,18 @@
 
 ## Each session
 
-Codex drafts, using GPT-6.2 Sol at **medium** effort on the **Secondary** account (`codex_secondary`), or on **Main** (`codex`) for the rest of level 3. Claude edits every batch and publishes it. Use the plan's included usage only, **never credits**.
+Codex drafts and tests, using GPT-6.2 Sol at **medium** effort on the **Secondary** account (`codex_secondary`) only. Claude edits every batch and publishes it. Use the plan's included usage only, **never credits**.
 
-1. `tools/codex_limits.py` shows the plan usage left. Check it before each round. On Secondary, stop at about 90% of either limit. Main (`tools/codex_limits.py ~/.codex`) has credits that Codex could spend past its limit, so use at most 80% there, counting groups still running, and stop if the credit balance drops.
-2. `tools/next_topics.py 60` shows progress and saves source text for the next topics to `.build/sources/`. Level 1 first, then 2, and so on.
-3. Delegate groups of about 10 related topics. Each follows `content/DRAFTING.md` and writes `.build/drafts/NNNN.json`.
-4. Edit each draft against its sources: wrong or unsupported facts, fronts with more than one right answer, giveaways, two cards that ask the same thing, repeats, and facts not worth knowing. `tools/show_draft.py` prints a draft compactly, `tools/find_source.py` searches the sources, and `tools/editing.py` applies edits and publishes.
-5. Run `tools/build_content.py`, then commit and push: `Add batch NNNN: 10 topics`.
+Once per computer, save every topic's article: `tools/fetch_articles.py` (20-60 minutes, 1.2 GB kept). Articles date from May 2026, so check anything that may have changed since.
+
+1. `tools/codex_limits.py` shows the plan usage left. Stop at 90% of either limit, counting groups still running.
+2. `tools/prepare.py 3 20` shows progress and prepares 3 groups of 20 related topics, lowest level first.
+3. **Draft.** Delegate each group: follow `content/DRAFTING.md` for group NNNN.
+4. **Blind test.** Run `tools/check_draft.py NNNN --questions`, then delegate to a fresh agent: follow `content/BLIND_TEST.md` for group NNNN.
+5. **Edit.** `tools/check_draft.py NNNN --edit` prints every card with its warnings and blind answers. Read every card through level 4. Look for missing essentials, wrong or unsupported facts, more than one right answer, giveaways, repeats, and facts not worth knowing. `tools/read_article.py` searches an article, and `tools/editing.py` applies edits and publishes.
+6. Run `tools/build_content.py`, then commit and push: `Add batch NNNN: 20 topics`.
+
+For level 5, read every card with a warning, every fact of importance 1, and a random fifth of the rest. If more than 2% of that fifth is wrong, redo the group.
 
 Progress is worked out from the batch files, so a session can stop after any commit and the next one continues.
 

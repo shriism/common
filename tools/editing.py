@@ -16,6 +16,9 @@ class Draft:
             self.fact(fid)
             for e in self.entries: e["facts"] = [f for f in e["facts"] if f["id"] != fid]
 
+    def add(self, topic, **fact):
+        next(e for e in self.entries if e["topic"] == topic)["facts"].append(fact)
+
     def set(self, fid, **fields):
         self.fact(fid).update(fields)
 
@@ -27,4 +30,8 @@ class Draft:
         cards[index:index + 1] = [fields] if fields else []
 
     def publish(self):
+        """Writes the batch. The source quotes were only needed for checking."""
+        for e in self.entries:
+            for f in e["facts"]: f.pop("quotes", None)
+        self.entries = [e for e in self.entries if e["facts"]]
         self.target.write_text(json.dumps(self.entries, ensure_ascii=False, indent=1) + "\n")

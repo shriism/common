@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Check a draft against its sources and list what an editor should look at.
+
+Usage: tools/check_draft.py NNNN              errors (must be fixed) and warnings (look again)
+       tools/check_draft.py NNNN --questions  write .build/groups/NNNN/questions.txt for the blind test
+       tools/check_draft.py NNNN --edit       print every card, with warnings and blind-test results beside it
+"""
+import json, random, re, subprocess, sys
+from library import DRAFTS, GROUPS, ROOT, Similar, batches, plain, saved_article, words
+
+number, mode = sys.argv[1], (sys.argv[2:] + [""])[0]
+draft, folder = DRAFTS / f"{number}.json", GROUPS / number
+entries = json.loads(draft.read_text())
+cards = [(f, c) for e in entries for f in e["facts"] for c in f["cards"]]
+order = list(range(len(cards)))
+random.Random(number).shuffle(order)
+
+if mode == "--questions":
+    lines = []
+    for n, i in enumerate(order, 1):
+        place = cards[i][1].get("map")
+        spot = f" [map pin at latitude {place['latitude']}, longitude {place['longitude']}]" if place else ""
+        lines.append(f"{n}. {cards[i][1]['front']}{spot}")
+    (folder / "questions.txt").write_text("\n".join(lines) + "\n")
+    print(f"{len(lines)} questions")
+    sys.exit()
+
+def agrees(answer, back):
+    """Whether two answers share most of the words of the shorter one."""
+    a, b = words(answer), words(back)
+    if not a or not b: return plain(answer) == plain(back)
+    return len(a & b) / min(len(a), len(b)) >= .5
+
+errors, notes = [], {}
+def note(key, text): notes.setdefault(key, []).append(text)
+
+published = Similar([f for _, e in batches() for f in e["facts"]])
+for e in entries:
+    page = saved_article(e["topic"])
+    source = plain(page["infobox"] + " " + page["body"])
+    for f in e["facts"]:
+        quotes = f.get("quotes") or []
+        if not quotes: errors.append(f"{f['id']}: needs quotes")
+        for q in quotes:
+            if len(q) < 15 or plain(q) not in source: errors.append(f"{f['id']}: quote isn't in the article: {q}")
+        if f["source"] != page["url"]: errors.append(f"{f['id']}: source should be {page['url']}")
+        backing = set(plain(" ".join(quotes)).split())
+        text = " ".join([f["statement"], f["detail"]] + [c["back"] for c in f["cards"]])
+        loose = sorted({n for n in re.findall(r"\d+", text.replace(",", "")) if n not in backing and n not in plain(" ".join(quotes).replace(",", "")).split()})
+        if loose: note(f["id"], f"numbers not in the quotes: {', '.join(loose)}")
+        for score, i, s in published.find(f["statement"], 1, .55): note(f["id"], f"like {i}: {s}")
+        for c in f["cards"]:
+            shared = words(c["front"]) & words(c["back"])
+            if shared and len(shared) >= len(words(c["back"])) / 2: note(c["front"], "gives the answer away")
+            for other in f["cards"]:
+                if other is not c and len(f["cards"]) > 1 and words(other["back"]) and words(other["back"]) <= words(c["front"]) and agrees(other["front"], c["back"]):
+                    note(c["front"], "reverses the other card")
+own = Similar([f for e in entries for f in e["facts"]])
+for e in entries:
+    for f in e["facts"]:
+        for score, i, s in own.find(f["statement"], 4, .6):
+            if i > f["id"]: note(f["id"], f"like {i} in this draft")
+
+blind = folder / "answers.json"
+if blind.exists():
+    replies = {int(r["n"]): r for r in json.loads(blind.read_text())}
+    for n, i in enumerate(order, 1):
+        front, back, reply = cards[i][1]["front"], cards[i][1]["back"], replies.get(n)
+        if reply is None: note(front, "no blind answer")
+        else:
+            if not agrees(reply["answer"], back): note(front, f"BLIND ANSWER: {reply['answer']}")
+            if reply.get("issue"): note(front, f"blind tester: {reply['issue']}")
+
+if mode == "--edit":
+    for e in entries:
+        print(f"\n# {e['topic']}")
+        for f in e["facts"]:
+            print(f"\n{f['id']} “{f['title']}” [{f['kind']} {f['importance']}] {f['statement']}\n  + {f['detail']}")
+            for text in notes.get(f["id"], []): print(f"  !! {text}")
+            for c in f["cards"]:
+                print(f"  {c['front']} → {c['back']}" + (" [map]" if "map" in c else ""))
+                for text in notes.get(c["front"], []): print(f"     !! {text}")
+else:
+    for key, texts in notes.items(): print(f"look again: {key}: {'; '.join(texts)}")
+form = subprocess.run([sys.executable, ROOT / "tools/build_content.py", "--check", str(draft)], capture_output=True, text=True)
+errors += [line for line in form.stderr.strip().split("\n") if line]
+assigned = folder / "topics.json"
+if assigned.exists():
+    left = [t for t in json.loads(assigned.read_text()) if t not in {e["topic"] for e in entries}]
+    if left: errors.append(f"topics not written: {', '.join(left)}")
+print("\n" + ("\n".join(f"ERROR {e}" for e in errors) if errors else f"{len(entries)} topics, {sum(len(e['facts']) for e in entries)} facts, {len(cards)} cards: no errors, {len(notes)} to look at"))
+sys.exit(bool(errors))
