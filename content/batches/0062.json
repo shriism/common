@@ -1,0 +1,1141 @@
+[
+ {
+  "topic": "Antibiotic",
+  "facts": [
+   {
+    "id": "antibiotic/bacterial-targets",
+    "title": "Bacterial targets",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Antibiotics act against bacteria and do not work against viruses.",
+    "detail": "Some kill bacteria outright, while others stop them from multiplying.",
+    "source": "https://en.wikipedia.org/wiki/Antibiotic",
+    "cards": [
+     {
+      "front": "What kind of germ do antibiotics target?",
+      "back": "Bacteria"
+     },
+     {
+      "front": "Besides killing bacteria, how can an antibiotic act against them?",
+      "back": "By stopping them from multiplying"
+     }
+    ]
+   },
+   {
+    "id": "antibiotic/fleming",
+    "title": "Mold and penicillin",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1928, Alexander Fleming identified penicillin after noticing that mold in a culture dish killed nearby bacteria.",
+    "detail": "Penicillin later came into widespread use during wartime.",
+    "source": "https://en.wikipedia.org/wiki/Antibiotic",
+    "cards": [
+     {
+      "front": "What did Alexander Fleming find growing in a bacterial culture during his discovery of penicillin?",
+      "back": "Mold"
+     }
+    ]
+   },
+   {
+    "id": "antibiotic/spectrum",
+    "title": "Broad and narrow spectrum",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Broad-spectrum antibiotics act on many kinds of bacteria, while narrow-spectrum antibiotics target particular kinds.",
+    "detail": "A broad-spectrum drug is sometimes used while lab results are still pending.",
+    "source": "https://en.wikipedia.org/wiki/Antibiotic",
+    "cards": [
+     {
+      "front": "What does “broad-spectrum” mean for an antibiotic?",
+      "back": "It acts on many kinds of bacteria."
+     },
+     {
+      "front": "What kind of antibiotic targets only particular kinds of bacteria?",
+      "back": "Narrow-spectrum"
+     }
+    ]
+   },
+   {
+    "id": "antibiotic/overuse",
+    "title": "Overuse and misuse",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Overuse and misuse are major drivers of antibiotic resistance.",
+    "detail": "Taking antibiotics on one’s own initiative without a prescription is an example of misuse.",
+    "source": "https://en.wikipedia.org/wiki/Antibiotic",
+    "cards": [
+     {
+      "front": "What two patterns of antibiotic use speed the emergence of resistant bacteria?",
+      "back": "Overuse and misuse"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Drug",
+  "facts": [
+   {
+    "id": "drug/psychoactive-effects",
+    "title": "Psychoactive effects",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Psychoactive drugs such as caffeine, nicotine and alcohol act on the central nervous system and can change mood, perception or consciousness.",
+    "detail": "These familiar substances are also used recreationally.",
+    "source": "https://en.wikipedia.org/wiki/Drug",
+    "cards": [
+     {
+      "front": "What class of drug can alter mood, perception or consciousness, as caffeine, nicotine and alcohol do?",
+      "back": "Psychoactive drugs"
+     }
+    ]
+   },
+   {
+    "id": "drug/oral-and-inhaled",
+    "title": "Routes into the body",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Drugs can enter the body through the lungs, under the tongue or across the skin, among other routes.",
+    "detail": "A skin patch delivers a drug by absorption through the skin.",
+    "source": "https://en.wikipedia.org/wiki/Drug",
+    "cards": [
+     {
+      "front": "What route of administration uses a drug dissolved beneath the tongue?",
+      "back": "Sublingual"
+     },
+     {
+      "front": "Where does a drug delivered by inhalation enter the body?",
+      "back": "The lungs"
+     }
+    ]
+   },
+   {
+    "id": "drug/most-widely-used",
+    "title": "Most widely used drugs",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Caffeine, nicotine and alcohol are among the most widely used drugs in the world.",
+    "detail": "All three are considered recreational because people mostly use them for pleasure rather than as medicine.",
+    "source": "https://en.wikipedia.org/wiki/Drug",
+    "cards": [
+     {
+      "front": "Name three of the world’s most widely used drugs, all legal for adults in the United States.",
+      "back": "Caffeine, nicotine and alcohol"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Exercise",
+  "facts": [
+   {
+    "id": "exercise/aerobic",
+    "title": "Aerobic activity",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Aerobic exercise, such as brisk walking or swimming, uses large muscle groups and increases the body’s demand for oxygen.",
+    "detail": "The aim is to build endurance for sustained activity.",
+    "source": "https://en.wikipedia.org/wiki/Exercise",
+    "cards": [
+     {
+      "front": "Which kind of exercise builds endurance through activities like swimming and brisk walking?",
+      "back": "Aerobic exercise"
+     }
+    ]
+   },
+   {
+    "id": "exercise/anaerobic",
+    "title": "Anaerobic activity",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Weight training and sprinting are examples of anaerobic exercise.",
+    "detail": "Resistance work can increase muscle strength and mass and improve bone density.",
+    "source": "https://en.wikipedia.org/wiki/Exercise",
+    "cards": [
+     {
+      "front": "What type of exercise includes sprinting and weight training?",
+      "back": "Anaerobic exercise"
+     }
+    ]
+   },
+   {
+    "id": "exercise/weekly-activity",
+    "title": "Weekly activity",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "A common weekly benchmark for moderate-intensity exercise is 150 minutes.",
+    "detail": "That comes to two and a half hours a week.",
+    "source": "https://en.wikipedia.org/wiki/Exercise",
+    "cards": [
+     {
+      "front": "How many minutes of moderate-intensity exercise per week is the usual benchmark for health benefits?",
+      "back": "150 minutes"
+     }
+    ]
+   },
+   {
+    "id": "exercise/disease-risk",
+    "title": "Disease risk",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Physical inactivity contributes to coronary heart disease, type 2 diabetes and some cancers.",
+    "detail": "Breast and colon cancer are two of the cancers linked to inactivity.",
+    "source": "https://en.wikipedia.org/wiki/Exercise",
+    "cards": [
+     {
+      "front": "Which type of diabetes is linked to too little physical activity?",
+      "back": "Type 2 diabetes"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Health",
+  "facts": [
+   {
+    "id": "health/who-definition",
+    "title": "WHO definition",
+    "kind": "set",
+    "importance": 1,
+    "statement": "In 1948 the World Health Organization defined health in terms of physical, mental and social well-being.",
+    "detail": "Its definition went beyond whether someone had a disease.",
+    "source": "https://en.wikipedia.org/wiki/Health",
+    "cards": [
+     {
+      "front": "What three kinds of well-being are in the World Health Organization’s 1948 definition of health?",
+      "back": "Physical, mental and social"
+     }
+    ]
+   },
+   {
+    "id": "health/living-conditions",
+    "title": "Social determinants",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Conditions such as adequate housing, clean water and safe roads are examples of social determinants of health.",
+    "detail": "These conditions can be especially important to the health of infants and children.",
+    "source": "https://en.wikipedia.org/wiki/Health",
+    "cards": [
+     {
+      "front": "What public health term covers conditions like housing and neighborhood safety that influence health?",
+      "back": "Social determinants of health"
+     }
+    ]
+   },
+   {
+    "id": "health/longevity-gains",
+    "title": "Gains in life expectancy",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Falling infant and child mortality accompanied a rise in life expectancy in much of the world in the 20th century.",
+    "detail": "One estimate puts the American gain in life expectancy since 1900 at roughly three decades.",
+    "source": "https://en.wikipedia.org/wiki/Health",
+    "cards": [
+     {
+      "front": "Falling death rates in which age group drove much of the 20th century’s rise in life expectancy?",
+      "back": "Infants and children"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Health care",
+  "facts": [
+   {
+    "id": "health-care/primary-providers",
+    "title": "Primary care providers",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Primary care can be provided by a family physician, a physician assistant or a nurse practitioner.",
+    "detail": "A practitioner in primary care needs broad knowledge because the work spans ages and many kinds of health problems.",
+    "source": "https://en.wikipedia.org/wiki/Health_care",
+    "cards": [
+     {
+      "front": "Besides a physician assistant, what kind of advanced nursing clinician can provide primary care?",
+      "back": "A nurse practitioner"
+     }
+    ]
+   },
+   {
+    "id": "health-care/financing",
+    "title": "Financing systems",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Health systems can draw on taxes, private insurance and direct payments from patients.",
+    "detail": "Patients who pay a bill directly are paying out of pocket.",
+    "source": "https://en.wikipedia.org/wiki/Health_care",
+    "cards": [
+     {
+      "front": "What is the term for paying a health care bill directly with your own money?",
+      "back": "Out-of-pocket payment"
+     }
+    ]
+   },
+   {
+    "id": "health-care/levels-of-care",
+    "title": "Primary and secondary care",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Primary care is usually a patient’s first point of contact, while secondary care comes from specialists and may need a referral.",
+    "detail": "Whether you need a referral to see a specialist depends on the health system and your insurance.",
+    "source": "https://en.wikipedia.org/wiki/Health_care",
+    "cards": [
+     {
+      "front": "What level of health care is usually a patient’s first point of contact?",
+      "back": "Primary care"
+     },
+     {
+      "front": "What level of health care comes from specialists, often after a referral?",
+      "back": "Secondary care"
+     }
+    ]
+   },
+   {
+    "id": "health-care/smallpox-eradicated",
+    "title": "End of smallpox",
+    "kind": "date",
+    "importance": 1,
+    "statement": "In 1980, the WHO declared smallpox eradicated worldwide.",
+    "detail": "It was the first human disease ever wiped out by deliberate health care efforts.",
+    "source": "https://en.wikipedia.org/wiki/Health_care",
+    "cards": [
+     {
+      "front": "What was the first human disease to be wiped out worldwide?",
+      "back": "Smallpox"
+     },
+     {
+      "front": "In what year was smallpox declared eradicated?",
+      "back": "1980"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Hospital",
+  "facts": [
+   {
+    "id": "hospital/teaching",
+    "title": "Teaching hospitals",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A teaching hospital combines care for patients with training for future medical professionals.",
+    "detail": "Medical students and student nurses can learn in that setting.",
+    "source": "https://en.wikipedia.org/wiki/Hospital",
+    "cards": [
+     {
+      "front": "What kind of hospital has a formal role in training medical students and student nurses?",
+      "back": "A teaching hospital"
+     }
+    ]
+   },
+   {
+    "id": "hospital/emergency-department",
+    "title": "Emergency department",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "General hospitals typically have an emergency department for urgent injuries and illnesses.",
+    "detail": "Its patients can include people injured in accidents and people who suddenly become ill.",
+    "source": "https://en.wikipedia.org/wiki/Hospital",
+    "cards": [
+     {
+      "front": "Which part of a general hospital handles urgent cases such as accident injuries?",
+      "back": "The emergency department"
+     }
+    ]
+   },
+   {
+    "id": "hospital/ancient-greece",
+    "title": "Ancient Greek healing temples",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Temples dedicated to Asclepius served as places of healing in ancient Greece.",
+    "detail": "People went there for medical advice and a prognosis as well as healing.",
+    "source": "https://en.wikipedia.org/wiki/Hospital",
+    "cards": [
+     {
+      "front": "Which Greek god’s temples served as centers for medical advice and healing?",
+      "back": "Asclepius"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Hygiene",
+  "facts": [
+   {
+    "id": "hygiene/semmelweis",
+    "title": "Semmelweis and handwashing",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ignaz Semmelweis helped establish the importance of handwashing in the mid-1800s while working as a physician in Vienna.",
+    "detail": "His work concerned vulnerable patients such as women who had recently given birth.",
+    "source": "https://en.wikipedia.org/wiki/Hygiene",
+    "cards": [
+     {
+      "front": "Which Hungarian physician working in Vienna championed handwashing in the mid-1800s?",
+      "back": "Ignaz Semmelweis"
+     }
+    ]
+   },
+   {
+    "id": "hygiene/handwashing",
+    "title": "Removing microbes",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Handwashing removes infectious microbes as well as visible dirt.",
+    "detail": "Removing microbes is one way cleaning contributes to hygiene.",
+    "source": "https://en.wikipedia.org/wiki/Hygiene",
+    "cards": [
+     {
+      "front": "What can handwashing remove besides dirt that matters for preventing infection?",
+      "back": "Infectious microbes"
+     }
+    ]
+   },
+   {
+    "id": "hygiene/food-hygiene",
+    "title": "Food handling",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Preparing, cooking and storing food safely helps prevent food poisoning and the spread of disease between foods.",
+    "detail": "Raw foods are one potential source of infection in the home.",
+    "source": "https://en.wikipedia.org/wiki/Hygiene",
+    "cards": [
+     {
+      "front": "What illness do safe cooking and food storage help prevent?",
+      "back": "Food poisoning"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Medication",
+  "facts": [
+   {
+    "id": "medication/prescription",
+    "title": "Prescription and OTC",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Prescription drugs require an order from a licensed clinician, while over-the-counter drugs are available without one.",
+    "detail": "The boundary between the two categories varies by jurisdiction.",
+    "source": "https://en.wikipedia.org/wiki/Medication",
+    "cards": [
+     {
+      "front": "What does OTC stand for on a medicine label?",
+      "back": "Over the counter"
+     },
+     {
+      "front": "Who must authorize dispensing a prescription-only medicine?",
+      "back": "A licensed medical practitioner"
+     }
+    ]
+   },
+   {
+    "id": "medication/generic-substitution",
+    "title": "Generic substitution",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Generic drugs can be substituted for higher-priced brand-name drugs.",
+    "detail": "By the 1970s, nearly every U.S. state required or encouraged such substitution.",
+    "source": "https://en.wikipedia.org/wiki/Medication",
+    "cards": [
+     {
+      "front": "What term describes the typically lower-priced alternatives to brand-name medications?",
+      "back": "Generic drugs"
+     }
+    ]
+   },
+   {
+    "id": "medication/placebo",
+    "title": "Placebos",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "An inactive medication used in a research study is called a placebo.",
+    "detail": "A placebo contains no active ingredient.",
+    "source": "https://en.wikipedia.org/wiki/Medication",
+    "cards": [
+     {
+      "front": "What is an inactive medication used in a research study called?",
+      "back": "A placebo"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mental health",
+  "facts": [
+   {
+    "id": "mental-health/common-disorders",
+    "title": "Anxiety and depression",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Anxiety and depression were the most common mental disorders worldwide in 2019.",
+    "detail": "That year, roughly 970 million people were estimated to have a mental disorder.",
+    "source": "https://en.wikipedia.org/wiki/Mental_health",
+    "cards": [
+     {
+      "front": "Which two mental disorders were the most common worldwide in 2019?",
+      "back": "Anxiety and depression"
+     }
+    ]
+   },
+   {
+    "id": "mental-health/dix-reform",
+    "title": "Dorothea Dix’s reforms",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Dorothea Dix exposed poor conditions for people with mental illness and gained federal support for state psychiatric hospitals.",
+    "detail": "Dix was a schoolteacher before becoming a leading figure in the mental hygiene movement.",
+    "source": "https://en.wikipedia.org/wiki/Mental_health",
+    "cards": [
+     {
+      "front": "Which schoolteacher became a 19th-century reformer and advocated for state psychiatric hospitals?",
+      "back": "Dorothea Dix"
+     }
+    ]
+   },
+   {
+    "id": "mental-health/therapy-and-medication",
+    "title": "Psychotherapy and medication",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Psychotherapy includes approaches such as cognitive behavioral therapy, while pharmacotherapy uses medications.",
+    "detail": "Antidepressants and lithium are examples of drugs used in mental health care.",
+    "source": "https://en.wikipedia.org/wiki/Mental_health",
+    "cards": [
+     {
+      "front": "What type of mental health treatment includes cognitive behavioral therapy and psychoanalysis?",
+      "back": "Psychotherapy"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Nursing",
+  "facts": [
+   {
+    "id": "nursing/nightingale-crimea",
+    "title": "Florence Nightingale",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Florence Nightingale laid the foundations of professional nursing after the Crimean War.",
+    "detail": "She used statistics to show how much sanitation mattered to the survival of soldiers.",
+    "source": "https://en.wikipedia.org/wiki/Nursing",
+    "cards": [
+     {
+      "front": "Who laid the foundations of professional nursing after the Crimean War?",
+      "back": "Florence Nightingale"
+     }
+    ]
+   },
+   {
+    "id": "nursing/nurse-practitioner",
+    "title": "Nurse practitioners",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In the United States, nurse practitioners have graduate training in advanced practice and can prescribe medications.",
+    "detail": "What they can diagnose and prescribe depends on state regulations.",
+    "source": "https://en.wikipedia.org/wiki/Nursing",
+    "cards": [
+     {
+      "front": "What are nurses with graduate training who can diagnose patients and prescribe medication called?",
+      "back": "Nurse practitioners"
+     }
+    ]
+   },
+   {
+    "id": "nursing/registered-nurse",
+    "title": "Registered and practical nurses",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "U.S. registered nurses have more education and a broader scope of practice than licensed practical nurses.",
+    "detail": "The responsibilities of nurses depend in part on their training.",
+    "source": "https://en.wikipedia.org/wiki/Nursing",
+    "cards": [
+     {
+      "front": "Which U.S. nursing role has a narrower scope of practice than a registered nurse?",
+      "back": "Licensed practical nurse"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Nutrition",
+  "facts": [
+   {
+    "id": "nutrition/macro-and-micro",
+    "title": "Macro- and micronutrients",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The body needs macronutrients in much larger amounts than micronutrients.",
+    "detail": "Vitamins and minerals are micronutrients.",
+    "source": "https://en.wikipedia.org/wiki/Nutrition",
+    "cards": [
+     {
+      "front": "What category of nutrients includes both vitamins and minerals?",
+      "back": "Micronutrients"
+     },
+     {
+      "front": "What are nutrients needed in much larger amounts than vitamins and minerals called?",
+      "back": "Macronutrients"
+     }
+    ]
+   },
+   {
+    "id": "nutrition/deficiency",
+    "title": "Deficiency diseases",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Nutrient deficiencies can cause conditions such as anemia and some forms of blindness.",
+    "detail": "The underlying problem can be too little of a nutrient in the diet or trouble absorbing it.",
+    "source": "https://en.wikipedia.org/wiki/Nutrition",
+    "cards": [
+     {
+      "front": "What blood disorder can come from getting too little of certain nutrients?",
+      "back": "Anemia"
+     }
+    ]
+   },
+   {
+    "id": "nutrition/energy",
+    "title": "Energy from food",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Carbohydrates, amino acids and fatty acids are macronutrients that can supply energy.",
+    "detail": "Water is a macronutrient that supplies no energy.",
+    "source": "https://en.wikipedia.org/wiki/Nutrition",
+    "cards": [
+     {
+      "front": "Which macronutrient supplies no energy?",
+      "back": "Water"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Obesity",
+  "facts": [
+   {
+    "id": "obesity/bmi-cutoff",
+    "title": "Adult BMI cutoff",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The World Health Organization uses a BMI of 30 or higher to define obesity in adults.",
+    "detail": "Its threshold for overweight is 25.",
+    "source": "https://en.wikipedia.org/wiki/Obesity",
+    "cards": [
+     {
+      "front": "At what adult BMI does the World Health Organization’s obesity category begin?",
+      "back": "30"
+     }
+    ]
+   },
+   {
+    "id": "obesity/associated-conditions",
+    "title": "Associated conditions",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Obesity is linked to higher risk of type 2 diabetes and conditions such as obstructive sleep apnea.",
+    "detail": "The link with type 2 diabetes is among the strongest of its disease associations.",
+    "source": "https://en.wikipedia.org/wiki/Obesity",
+    "cards": [
+     {
+      "front": "Which disorder involving blocked breathing during sleep is associated with obesity?",
+      "back": "Obstructive sleep apnea"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Smoking",
+  "facts": [
+   {
+    "id": "smoking/nicotine",
+    "title": "Nicotine in tobacco",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Nicotine is a psychoactive substance in tobacco smoke that stimulates receptors in the brain.",
+    "detail": "Tobacco smoke also contains chemicals produced by combustion.",
+    "source": "https://en.wikipedia.org/wiki/Smoking",
+    "cards": [
+     {
+      "front": "Which psychoactive compound in tobacco smoke acts on receptors in the brain?",
+      "back": "Nicotine"
+     }
+    ]
+   },
+   {
+    "id": "smoking/disease-links",
+    "title": "Disease links",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Smoking tobacco is a major cause of lung cancer, chronic obstructive pulmonary disease (COPD) and heart attacks.",
+    "detail": "The harms extend beyond the lungs to blood vessels, which can narrow.",
+    "source": "https://en.wikipedia.org/wiki/Smoking",
+    "cards": [
+     {
+      "front": "What does COPD stand for in discussions of smoking-related illness?",
+      "back": "Chronic obstructive pulmonary disease"
+     },
+     {
+      "front": "What acute heart event is among the leading health harms of tobacco smoking?",
+      "back": "A heart attack"
+     }
+    ]
+   },
+   {
+    "id": "smoking/americas",
+    "title": "Origins in the Americas",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Tobacco smoking spread from the Americas after European exploration and conquest.",
+    "detail": "Early European accounts describe Indigenous smoking rituals.",
+    "source": "https://en.wikipedia.org/wiki/Smoking",
+    "cards": [
+     {
+      "front": "From what part of the world did tobacco smoking spread after European contact?",
+      "back": "The Americas"
+     }
+    ]
+   },
+   {
+    "id": "smoking/secondhand-smoke",
+    "title": "Secondhand smoke",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Secondhand smoke can harm people near someone who is smoking.",
+    "detail": "Protecting bystanders is a major reason for bans on smoking in enclosed public places.",
+    "source": "https://en.wikipedia.org/wiki/Smoking",
+    "cards": [
+     {
+      "front": "What is smoke from someone else’s tobacco use called?",
+      "back": "Secondhand smoke"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Surgery",
+  "facts": [
+   {
+    "id": "surgery/anesthesia",
+    "title": "Anesthesia",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Surgical anesthesia prevents pain during cutting and other manipulation of tissue.",
+    "detail": "With local or spinal anesthesia, a person can remain conscious while the area being operated on is numbed.",
+    "source": "https://en.wikipedia.org/wiki/Surgery",
+    "cards": [
+     {
+      "front": "Why is anesthesia used when tissue is cut or moved during surgery?",
+      "back": "To prevent pain"
+     }
+    ]
+   },
+   {
+    "id": "surgery/lister",
+    "title": "Lister’s antisepsis",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Joseph Lister developed antiseptic techniques for surgery to reduce infections.",
+    "detail": "One of his experiments involved spraying carbolic acid on instruments.",
+    "source": "https://en.wikipedia.org/wiki/Surgery",
+    "cards": [
+     {
+      "front": "Which British surgeon developed pioneering antiseptic techniques for wounds in the 1860s?",
+      "back": "Joseph Lister"
+     },
+     {
+      "front": "What chemical did Joseph Lister experiment with spraying on surgical instruments?",
+      "back": "Carbolic acid"
+     }
+    ]
+   },
+   {
+    "id": "surgery/laparoscopy",
+    "title": "Small-incision surgery",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Laparoscopy is minimally invasive surgery in the abdominal cavity, using a scope through a small opening.",
+    "detail": "The surgeon inserts an endoscope through a small incision.",
+    "source": "https://en.wikipedia.org/wiki/Surgery",
+    "cards": [
+     {
+      "front": "What is minimally invasive surgery in the abdomen using a scope called?",
+      "back": "Laparoscopy"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Vitamin",
+  "facts": [
+   {
+    "id": "vitamin/dietary-need",
+    "title": "Why diet supplies them",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The body needs vitamins from the diet because it cannot make enough of them on its own.",
+    "detail": "A lack of vitamins in the diet can cause a primary deficiency.",
+    "source": "https://en.wikipedia.org/wiki/Vitamin",
+    "cards": [
+     {
+      "front": "Why must the diet supply vitamins even when the body can make some of them?",
+      "back": "The body cannot make enough."
+     }
+    ]
+   },
+   {
+    "id": "vitamin/water-soluble",
+    "title": "Water-soluble vitamins",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The B vitamins and vitamin C are water-soluble, and the body generally excretes them readily.",
+    "detail": "Urinary output can therefore reflect how much was consumed.",
+    "source": "https://en.wikipedia.org/wiki/Vitamin",
+    "cards": [
+     {
+      "front": "Which vitamins are water-soluble?",
+      "back": "The B vitamins and vitamin C"
+     },
+     {
+      "front": "How does the body readily get rid of many water-soluble vitamins?",
+      "back": "In urine"
+     }
+    ]
+   },
+   {
+    "id": "vitamin/scurvy",
+    "title": "Scurvy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Vitamin C deficiency causes scurvy.",
+    "detail": "Scottish surgeon James Lind found that citrus helped prevent it.",
+    "source": "https://en.wikipedia.org/wiki/Vitamin",
+    "cards": [
+     {
+      "front": "Which vitamin deficiency causes scurvy?",
+      "back": "Vitamin C"
+     },
+     {
+      "front": "What disease did James Lind find could be prevented with citrus?",
+      "back": "Scurvy"
+     }
+    ]
+   },
+   {
+    "id": "vitamin/rickets",
+    "title": "Rickets",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Vitamin D deficiency can cause rickets.",
+    "detail": "In much of the developed world, food availability and vitamin fortification have made classic vitamin deficiency diseases uncommon.",
+    "source": "https://en.wikipedia.org/wiki/Vitamin",
+    "cards": [
+     {
+      "front": "Which vitamin deficiency is associated with rickets?",
+      "back": "Vitamin D"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Allergy",
+  "facts": [
+   {
+    "id": "allergy/harmless-triggers",
+    "title": "Harmless triggers",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "An allergy occurs when the immune system treats a normally harmless substance as a threat.",
+    "detail": "Hay fever and food allergies are examples of the diseases that result.",
+    "source": "https://en.wikipedia.org/wiki/Allergy",
+    "cards": [
+     {
+      "front": "What does the immune system mistake a normally harmless substance for in an allergy?",
+      "back": "A threat"
+     },
+     {
+      "front": "What is the term for a substance that triggers an allergy?",
+      "back": "An allergen"
+     }
+    ]
+   },
+   {
+    "id": "allergy/histamine",
+    "title": "Histamine release",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In an allergic reaction, antibodies can trigger mast cells and basophils to release histamine.",
+    "detail": "The antibody involved is called immunoglobulin E, or IgE.",
+    "source": "https://en.wikipedia.org/wiki/Allergy",
+    "cards": [
+     {
+      "front": "What inflammatory chemical do mast cells release during an allergic reaction?",
+      "back": "Histamine"
+     },
+     {
+      "front": "Which antibody type triggers histamine release in many allergies?",
+      "back": "IgE"
+     }
+    ]
+   },
+   {
+    "id": "allergy/anaphylaxis",
+    "title": "Anaphylaxis",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Anaphylaxis is a severe allergic reaction that can affect multiple organ systems and is treated with injectable epinephrine.",
+    "detail": "The reaction can be triggered by food, insect stings or certain medicines.",
+    "source": "https://en.wikipedia.org/wiki/Allergy",
+    "cards": [
+     {
+      "front": "What is a severe allergic reaction affecting several body systems called?",
+      "back": "Anaphylaxis"
+     },
+     {
+      "front": "What drug, also called adrenaline, is used for a severe allergic reaction?",
+      "back": "Epinephrine"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Arthritis",
+  "facts": [
+   {
+    "id": "arthritis/osteoarthritis",
+    "title": "Cartilage damage",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Osteoarthritis develops when cartilage in a joint is damaged by injury or long-term wear.",
+    "detail": "As the cartilage breaks down, bones can rub against each other.",
+    "source": "https://en.wikipedia.org/wiki/Arthritis",
+    "cards": [
+     {
+      "front": "Which common form of arthritis results from damage to joint cartilage?",
+      "back": "Osteoarthritis"
+     }
+    ]
+   },
+   {
+    "id": "arthritis/rheumatoid",
+    "title": "Immune attack on joints",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In rheumatoid arthritis, the immune system attacks the lining of the joint capsule.",
+    "detail": "The hands and feet are often affected.",
+    "source": "https://en.wikipedia.org/wiki/Arthritis",
+    "cards": [
+     {
+      "front": "Which part of a joint does the immune system attack in rheumatoid arthritis?",
+      "back": "The lining of the joint capsule"
+     }
+    ]
+   },
+   {
+    "id": "arthritis/gout",
+    "title": "Gout crystals",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Gout occurs when urate crystals deposit in joints.",
+    "detail": "Toes are among the joints commonly affected.",
+    "source": "https://en.wikipedia.org/wiki/Arthritis",
+    "cards": [
+     {
+      "front": "What kind of crystals collect in joints affected by gout?",
+      "back": "Urate crystals"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cancer",
+  "facts": [
+   {
+    "id": "cancer/metastasis",
+    "title": "Metastasis",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Cancer involves uncontrolled cell growth, and metastasis occurs when cancer spreads to another location in the body.",
+    "detail": "Cancer can spread through the blood, the lymphatic system or both.",
+    "source": "https://en.wikipedia.org/wiki/Cancer",
+    "cards": [
+     {
+      "front": "What is the spread of cancer to distant parts of the body called?",
+      "back": "Metastasis"
+     },
+     {
+      "front": "Besides the bloodstream, what system can carry cancer cells to other parts of the body?",
+      "back": "The lymphatic system"
+     }
+    ]
+   },
+   {
+    "id": "cancer/benign",
+    "title": "Benign and malignant tumors",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Malignant tumors can invade or spread, while benign tumors do not spread.",
+    "detail": "A malignant tumor can also invade nearby tissue.",
+    "source": "https://en.wikipedia.org/wiki/Cancer",
+    "cards": [
+     {
+      "front": "What is the term for a tumor that does not spread to other parts of the body?",
+      "back": "Benign"
+     }
+    ]
+   },
+   {
+    "id": "cancer/preventable-risks",
+    "title": "Preventable risks",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Smoking led the avoidable cancer death risk factors identified in a global analysis of 2019.",
+    "detail": "Alcohol use and high BMI were also among the largest contributors in that analysis.",
+    "source": "https://en.wikipedia.org/wiki/Cancer",
+    "cards": [
+     {
+      "front": "Which preventable risk factor led global cancer deaths attributable to known avoidable risks in 2019?",
+      "back": "Smoking"
+     }
+    ]
+   },
+   {
+    "id": "cancer/main-treatments",
+    "title": "Main treatments",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Cancer is often treated with a combination of surgery, radiation, chemotherapy and targeted therapy.",
+    "detail": "Radiation therapy uses ionizing radiation to treat the disease or ease symptoms.",
+    "source": "https://en.wikipedia.org/wiki/Cancer",
+    "cards": [
+     {
+      "front": "Which cancer treatment uses ionizing radiation?",
+      "back": "Radiation therapy"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cardiovascular disease",
+  "facts": [
+   {
+    "id": "cardiovascular-disease/global-deaths",
+    "title": "Global burden",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Cardiovascular disease is the world’s leading cause of death and accounted for about one in three deaths in 2015.",
+    "detail": "The category covers diseases of the heart and blood vessels.",
+    "source": "https://en.wikipedia.org/wiki/Cardiovascular_disease",
+    "cards": [
+     {
+      "front": "Which broad category of diseases caused about one in three deaths worldwide in 2015?",
+      "back": "Cardiovascular disease"
+     }
+    ]
+   },
+   {
+    "id": "cardiovascular-disease/atherosclerosis",
+    "title": "Atherosclerosis",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Atherosclerosis plays a role in coronary artery disease, stroke and peripheral artery disease.",
+    "detail": "Population studies have found early signs of atherosclerosis in children.",
+    "source": "https://en.wikipedia.org/wiki/Cardiovascular_disease",
+    "cards": [
+     {
+      "front": "What underlying artery disease links coronary artery disease and peripheral artery disease?",
+      "back": "Atherosclerosis"
+     }
+    ]
+   },
+   {
+    "id": "cardiovascular-disease/risk-factors",
+    "title": "Modifiable risk factors",
+    "kind": "set",
+    "importance": 1,
+    "statement": "High blood pressure, high cholesterol and smoking are important modifiable risk factors for cardiovascular disease.",
+    "detail": "Age and family history also affect risk.",
+    "source": "https://en.wikipedia.org/wiki/Cardiovascular_disease",
+    "cards": [
+     {
+      "front": "Among cardiovascular risk factors, what does hypertension mean?",
+      "back": "High blood pressure"
+     },
+     {
+      "front": "What fatty substance in the blood raises the risk of heart disease when its level is high?",
+      "back": "Cholesterol"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Common cold",
+  "facts": [
+   {
+    "id": "common-cold/rhinoviruses",
+    "title": "Rhinoviruses",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Rhinoviruses are the most common cause of colds.",
+    "detail": "More than 200 viral types have been associated with the common cold.",
+    "source": "https://en.wikipedia.org/wiki/Common_cold",
+    "cards": [
+     {
+      "front": "Which group of viruses causes more colds than any other?",
+      "back": "Rhinoviruses"
+     }
+    ]
+   },
+   {
+    "id": "common-cold/symptom-relief",
+    "title": "Symptom relief",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Treatment for a cold can relieve symptoms, but there is no cure.",
+    "detail": "A cold is viral, so antibiotics have no effect on the infection.",
+    "source": "https://en.wikipedia.org/wiki/Common_cold",
+    "cards": [
+     {
+      "front": "Why do antibiotics have no effect on the infection that causes a cold?",
+      "back": "Colds are caused by viruses."
+     }
+    ]
+   },
+   {
+    "id": "common-cold/transmission",
+    "title": "How colds spread",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Cold viruses spread through the air and can also reach the mouth or nose after contact with contaminated objects.",
+    "detail": "A person can pick up the virus from a surface and carry it to the face by hand.",
+    "source": "https://en.wikipedia.org/wiki/Common_cold",
+    "cards": [
+     {
+      "front": "Besides breathing in airborne viruses, how can touching a contaminated object lead to a cold?",
+      "back": "By transferring virus to the face"
+     }
+    ]
+   }
+  ]
+ }
+]
