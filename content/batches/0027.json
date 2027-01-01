@@ -489,8 +489,8 @@
     "source": "https://en.wikipedia.org/wiki/History_of_agriculture",
     "cards": [
      {
-      "front": "What was International Harvester's tractor that helped replace horses in the 1920s?",
-      "back": "The Farmall"
+      "front": "Tractors like the Farmall, launched in the 1920s, replaced what on American farms?",
+      "back": "Horses"
      }
     ]
    },
@@ -510,6 +510,29 @@
      {
       "front": "What kind of seed helped boost grain production during the Green Revolution?",
       "back": "High-yield varieties of staple grains"
+     }
+    ]
+   },
+   {
+    "id": "history-of-agriculture/four-field-rotation",
+    "title": "Four-field rotation",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The four-field rotation that spread in Britain in the 1700s used clover to replenish soil nutrients and gave farmers feed for raising livestock year-round.",
+    "detail": "The rotation combined clover with wheat, barley and turnips.",
+    "source": "https://en.wikipedia.org/wiki/History_of_agriculture",
+    "cards": [
+     {
+      "front": "Why did British farmers in the 1700s plant clover between wheat crops?",
+      "back": "To restore nutrients to the soil"
+     },
+     {
+      "front": "How did Britain’s four-field rotation change the livestock-raising season?",
+      "back": "Farmers could raise livestock year-round"
+     },
+     {
+      "front": "What did rotating in turnips and clover help farmers raise all year?",
+      "back": "Livestock"
      }
     ]
    }

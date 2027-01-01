@@ -153,6 +153,21 @@
       "back": "Cosmic inflation"
      }
     ]
+   },
+   {
+    "id": "physical-cosmology/early-nucleosynthesis",
+    "title": "The first light nuclei",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In the first few minutes after the Big Bang, nuclear fusion made helium from hydrogen before the universe cooled too much for fusion to continue.",
+    "detail": "Deuterium and lithium also formed during this early burst of fusion.",
+    "source": "https://en.wikipedia.org/wiki/Physical_cosmology",
+    "cards": [
+     {
+      "front": "Besides hydrogen, which element filled the universe within minutes of the Big Bang?",
+      "back": "Helium"
+     }
+    ]
    }
   ]
  },
@@ -565,6 +580,25 @@
      {
       "front": "Which planet is known as both the morning star and the evening star?",
       "back": "Venus"
+     }
+    ]
+   },
+   {
+    "id": "venus/carbon-dioxide-and-clouds",
+    "title": "Atmosphere and clouds",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The atmosphere of Venus is mostly carbon dioxide, and sulfuric acid forms a cloud layer that wraps around the planet.",
+    "detail": "The atmosphere is thicker and denser than that of any other rocky world in the solar system.",
+    "source": "https://en.wikipedia.org/wiki/Venus",
+    "cards": [
+     {
+      "front": "What gas makes up nearly all of Venus’s crushing atmosphere?",
+      "back": "Carbon dioxide"
+     },
+     {
+      "front": "What are the clouds of Venus made of?",
+      "back": "Sulfuric acid"
      }
     ]
    }

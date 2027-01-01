@@ -347,6 +347,25 @@
       "back": "About 19,000"
      }
     ]
+   },
+   {
+    "id": "gene/alleles",
+    "title": "Variants of a gene",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Alleles are versions of the same gene that arise through mutations in its DNA sequence.",
+    "detail": "Some alleles lead to differences in an organism’s observable traits.",
+    "source": "https://en.wikipedia.org/wiki/Gene",
+    "cards": [
+     {
+      "front": "Everyone has a gene for blood type, but in different versions. What are the versions called?",
+      "back": "Alleles"
+     },
+     {
+      "front": "What kind of event can create a new allele of a gene?",
+      "back": "A mutation"
+     }
+    ]
    }
   ]
  },
@@ -484,6 +503,25 @@
      {
       "front": "Which inherited condition can prevent tanning and make someone especially prone to sunburn?",
       "back": "Albinism"
+     }
+    ]
+   },
+   {
+    "id": "heredity/genotype-and-phenotype",
+    "title": "Genotype and phenotype",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An organism’s genotype is its genetic makeup, while its phenotype is the set of observable traits that arise from its genes and environment.",
+    "detail": "Behavior, as well as physical appearance, is part of the phenotype.",
+    "source": "https://en.wikipedia.org/wiki/Heredity",
+    "cards": [
+     {
+      "front": "Brown eyes are part of your phenotype. What is the genetic makeup behind them called?",
+      "back": "The genotype"
+     },
+     {
+      "front": "Your traits come from your genes and what else?",
+      "back": "Your environment"
      }
     ]
    }

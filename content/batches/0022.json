@@ -454,6 +454,25 @@
       "back": "Phil Spector"
      }
     ]
+   },
+   {
+    "id": "pop-music/rock-and-roll-roots",
+    "title": "Rock and roll roots",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Modern pop took shape in the mid-1950s in the United States and the United Kingdom, where it initially included rock and roll.",
+    "detail": "Rock and pop were often used to mean roughly the same thing until the late 1960s.",
+    "source": "https://en.wikipedia.org/wiki/Pop_music",
+    "cards": [
+     {
+      "front": "In which decade did modern pop music take shape?",
+      "back": "The 1950s"
+     },
+     {
+      "front": "In the 1950s, “pop” was used for teen-friendly music including which new American style?",
+      "back": "Rock and roll"
+     }
+    ]
    }
   ]
  },
@@ -521,6 +540,25 @@
      {
       "front": "What is the organizing rhythmic pattern in Indian classical music called?",
       "back": "Tala"
+     }
+    ]
+   },
+   {
+    "id": "rhythm/pulse",
+    "title": "The underlying pulse",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In music, the pulse is the steady beat listeners can tap along to, even when it is only implied.",
+    "detail": "In Western notation, a quarter note is often used to represent one beat.",
+    "source": "https://en.wikipedia.org/wiki/Rhythm",
+    "cards": [
+     {
+      "front": "When you tap your foot to a song, what part of the music are you following?",
+      "back": "The pulse, or beat"
+     },
+     {
+      "front": "In Western sheet music, which note most often stands for one beat?",
+      "back": "The quarter note"
      }
     ]
    }

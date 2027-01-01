@@ -918,7 +918,11 @@
     "source": "https://en.wikipedia.org/wiki/Vedas",
     "cards": [
      {
-      "front": "Which Veda sets verses largely drawn from the Rigveda to melodies?",
+      "front": "From which older Veda does the Samaveda take most of its verses?",
+      "back": "The Rigveda"
+     },
+     {
+      "front": "Which Hindu Veda is a book of melodies for chanting?",
       "back": "The Samaveda"
      }
     ]
@@ -935,6 +939,21 @@
      {
       "front": "What later Vedic texts explore philosophical questions about the self and reality?",
       "back": "The Upanishads"
+     }
+    ]
+   },
+   {
+    "id": "vedas/yajurveda",
+    "title": "Yajurveda offerings",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Yajurveda includes prose formulas that priests recited during sacrificial rituals.",
+    "detail": "Some of the actions that accompanied the recitations took place before a ritual fire.",
+    "source": "https://en.wikipedia.org/wiki/Vedas",
+    "cards": [
+     {
+      "front": "The Yajurveda gives the words priests spoke during what?",
+      "back": "Sacrificial rituals"
      }
     ]
    }

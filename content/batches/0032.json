@@ -351,6 +351,25 @@
       "back": "Rock salt"
      }
     ]
+   },
+   {
+    "id": "salt/chemical-feedstock",
+    "title": "Industrial uses",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The largest use for salt worldwide is as a raw material for making chemicals such as chlorine and caustic soda.",
+    "detail": "Only a small share of the salt produced worldwide is for people to eat.",
+    "source": "https://en.wikipedia.org/wiki/Salt",
+    "cards": [
+     {
+      "front": "Most of the world’s salt isn’t eaten. What is it mainly used for?",
+      "back": "Making chemicals"
+     },
+     {
+      "front": "What gas, used to clean pools, is made from salt?",
+      "back": "Chlorine"
+     }
+    ]
    }
   ]
  },
@@ -566,6 +585,25 @@
       "back": "To break China's tea monopoly"
      }
     ]
+   },
+   {
+    "id": "tea/early-tea-trade",
+    "title": "From East Asia to Europe",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Tea became popular as an everyday drink during China’s Tang dynasty, and Portuguese priests and merchants introduced it to Europe centuries later.",
+    "detail": "Tea drinking became fashionable in Britain in the 1600s.",
+    "source": "https://en.wikipedia.org/wiki/Tea",
+    "cards": [
+     {
+      "front": "In which country did tea first become an everyday drink?",
+      "back": "China"
+     },
+     {
+      "front": "Which European country’s traders and priests were first to bring tea home from Asia?",
+      "back": "Portugal"
+     }
+    ]
    }
   ]
  },
@@ -622,6 +660,25 @@
      {
       "front": "Which vitamin breaks down quickly when leafy vegetables are stored?",
       "back": "Vitamin C"
+     }
+    ]
+   },
+   {
+    "id": "vegetable/sauerkraut",
+    "title": "Sauerkraut fermentation",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Sauerkraut is made by fermenting chopped cabbage with lactic acid bacteria.",
+    "detail": "These bacteria produce substances that inhibit the growth of other microbes, helping preserve the cabbage.",
+    "source": "https://en.wikipedia.org/wiki/Vegetable",
+    "cards": [
+     {
+      "front": "What vegetable is fermented to make sauerkraut?",
+      "back": "Cabbage"
+     },
+     {
+      "front": "What makes cabbage turn sour when it becomes sauerkraut?",
+      "back": "Lactic acid bacteria"
      }
     ]
    }

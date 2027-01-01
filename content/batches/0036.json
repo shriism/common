@@ -54,6 +54,21 @@
       "back": "The fundamental theorem of calculus"
      }
     ]
+   },
+   {
+    "id": "calculus/secant-limit",
+    "title": "Secant lines and limits",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Calculus finds a tangent slope by taking the limit of secant slopes as two points merge, since plugging the same point into the slope formula twice would divide by zero.",
+    "detail": "A secant line joins two points on the curve.",
+    "source": "https://en.wikipedia.org/wiki/Calculus",
+    "cards": [
+     {
+      "front": "A line cuts a curve at two points. Slide the points together and what line do you get?",
+      "back": "The tangent line"
+     }
+    ]
    }
   ]
  },
@@ -108,8 +123,27 @@
     "source": "https://en.wikipedia.org/wiki/Infinity",
     "cards": [
      {
-      "front": "Which mathematician introduced the ∞ sign in the 1600s?",
-      "back": "John Wallis"
+      "front": "Is the infinity sign ∞ from ancient Greece, the 1600s or the 1900s?",
+      "back": "The 1600s (John Wallis, 1655)"
+     }
+    ]
+   },
+   {
+    "id": "infinity/aleph-null",
+    "title": "Aleph-null",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Aleph-null names the size of the infinite set of natural numbers in Georg Cantor’s system.",
+    "detail": "The name belongs to a system that lets mathematicians speak precisely about different sizes of infinity.",
+    "source": "https://en.wikipedia.org/wiki/Infinity",
+    "cards": [
+     {
+      "front": "Georg Cantor showed that infinity comes in different what?",
+      "back": "Sizes"
+     },
+     {
+      "front": "What name did Cantor’s system give the smallest infinity, the size of the counting numbers?",
+      "back": "Aleph-null"
      }
     ]
    }
@@ -316,6 +350,21 @@
       "back": "Its sum"
      }
     ]
+   },
+   {
+    "id": "series-mathematics/grandis-series",
+    "title": "Grandi’s series",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Grandi’s series, 1 − 1 + 1 − 1 and so on, fails to converge because its running totals keep switching between 1 and 0.",
+    "detail": "Pairing adjacent terms starting with the first two gives a misleading string of zeros.",
+    "source": "https://en.wikipedia.org/wiki/Series_(mathematics)",
+    "cards": [
+     {
+      "front": "What is odd about adding 1 − 1 + 1 − 1 and so on forever?",
+      "back": "The total keeps flipping between 1 and 0"
+     }
+    ]
    }
   ]
  },
@@ -518,6 +567,29 @@
      {
       "front": "What is the circle that fits inside a triangle and touches all three sides called?",
       "back": "The incircle"
+     },
+     {
+      "front": "How many circles can pass through all three corners of a triangle?",
+      "back": "Exactly one"
+     }
+    ]
+   },
+   {
+    "id": "circle/longest-chord",
+    "title": "The longest chord",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A diameter is the longest chord of a circle and is twice as long as its radius.",
+    "detail": "It passes through the center, with both ends on the circle.",
+    "source": "https://en.wikipedia.org/wiki/Circle",
+    "cards": [
+     {
+      "front": "What is the longest straight line you can draw across a circle?",
+      "back": "The diameter"
+     },
+     {
+      "front": "How does the length of a circle’s longest chord compare with its radius?",
+      "back": "Twice as long"
      }
     ]
    }
@@ -651,6 +723,21 @@
       "back": "A polygon mesh"
      }
     ]
+   },
+   {
+    "id": "polygon/exterior-turns",
+    "title": "Exterior angles",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The exterior angles of any convex polygon add up to 360 degrees.",
+    "detail": "Each exterior angle is the turn at a corner when you follow the perimeter. A full lap turns you back to your original heading.",
+    "source": "https://en.wikipedia.org/wiki/Polygon",
+    "cards": [
+     {
+      "front": "Walk all the way around a polygon-shaped field. How many degrees have you turned in total?",
+      "back": "360"
+     }
+    ]
    }
   ]
  },
@@ -771,6 +858,21 @@
       "back": "The hairy ball theorem"
      }
     ]
+   },
+   {
+    "id": "topology/klein-bottle",
+    "title": "Klein bottle",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A Klein bottle is a surface that must pass through itself when represented in three-dimensional space.",
+    "detail": "A sphere or a torus can fit in three dimensions without crossing itself.",
+    "source": "https://en.wikipedia.org/wiki/Topology",
+    "cards": [
+     {
+      "front": "Which one-sided surface, named like a container, can’t be built without passing through itself?",
+      "back": "The Klein bottle"
+     }
+    ]
    }
   ]
  },
@@ -827,6 +929,21 @@
      {
       "front": "What were the geometric rules in the Sulba Sutras used to build?",
       "back": "Ritual altars"
+     }
+    ]
+   },
+   {
+    "id": "history-of-mathematics/rhind-papyrus",
+    "title": "Rhind Mathematical Papyrus",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Rhind Mathematical Papyrus is an ancient Egyptian teaching manual that includes area formulas and methods for working with unit fractions.",
+    "detail": "It is also called the Ahmes Papyrus, after the scribe associated with it.",
+    "source": "https://en.wikipedia.org/wiki/History_of_mathematics",
+    "cards": [
+     {
+      "front": "The Rhind Papyrus is a math textbook from which ancient civilization?",
+      "back": "Egypt"
      }
     ]
    }

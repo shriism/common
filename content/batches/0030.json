@@ -138,8 +138,23 @@
     "source": "https://en.wikipedia.org/wiki/Muscle",
     "cards": [
      {
-      "front": "What kind of muscle makes body hair stand up on its own?",
-      "back": "Smooth muscle"
+      "front": "What causes goosebumps?",
+      "back": "Tiny muscles pulling your hairs upright"
+     }
+    ]
+   },
+   {
+    "id": "muscle/striations",
+    "title": "Striped and smooth tissue",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Skeletal and cardiac muscle both look striped under a microscope, while smooth muscle lacks the stripes.",
+    "detail": "In skeletal muscle, the stripes come from repeating units called sarcomeres.",
+    "source": "https://en.wikipedia.org/wiki/Muscle",
+    "cards": [
+     {
+      "front": "Which organ’s muscle looks striped like arm muscle but works without your control?",
+      "back": "The heart"
      }
     ]
    }
@@ -346,8 +361,8 @@
     "source": "https://en.wikipedia.org/wiki/Sense",
     "cards": [
      {
-      "front": "What term describes a sense organ becoming less responsive to a steady stimulus?",
-      "back": "Sensory adaptation"
+      "front": "Why do you stop noticing a smell after a few minutes in a room?",
+      "back": "Your sense adapts to an unchanging stimulus"
      }
     ]
    },
@@ -367,6 +382,25 @@
      {
       "front": "Why can a hot pepper feel as if it is burning your mouth?",
       "back": "Capsaicin activates heat-sensitive pain nerves"
+     }
+    ]
+   },
+   {
+    "id": "sense/electroreception",
+    "title": "Sensing electric fields",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Sharks and rays use specialized organs called ampullae of Lorenzini to sense nearby electric fields, and dolphins can pick up electric fields with receptors on their snouts.",
+    "detail": "In dolphins these receptors developed from sensors that once responded to whisker movement.",
+    "source": "https://en.wikipedia.org/wiki/Sense",
+    "cards": [
+     {
+      "front": "How can a shark find a fish buried in sand?",
+      "back": "By sensing its electric field"
+     },
+     {
+      "front": "Where on a dolphin are its receptors for sensing electric fields located?",
+      "back": "On its snout"
      }
     ]
    }

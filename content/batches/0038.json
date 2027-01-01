@@ -166,8 +166,8 @@
     "source": "https://en.wikipedia.org/wiki/Alloy",
     "cards": [
      {
-      "front": "What aluminum alloy was a main building material for early Zeppelins?",
-      "back": "Duralumin"
+      "front": "The frames of early Zeppelins were made mainly of what metal, hardened as an alloy?",
+      "back": "Aluminum"
      }
     ]
    },
@@ -187,6 +187,21 @@
      {
       "front": "What kind of alloy did ancient craftspeople make by dissolving a metal in mercury for gilding?",
       "back": "An amalgam"
+     }
+    ]
+   },
+   {
+    "id": "alloy/interstitial-atoms",
+    "title": "Atoms in the gaps",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In an interstitial alloy such as steel, small atoms fit in the gaps between the atoms of the base metal.",
+    "detail": "In steel, it is carbon atoms that fit between the iron atoms.",
+    "source": "https://en.wikipedia.org/wiki/Alloy",
+    "cards": [
+     {
+      "front": "What small atoms slip between iron’s atoms to make steel?",
+      "back": "Carbon"
      }
     ]
    }
@@ -224,8 +239,8 @@
     "source": "https://en.wikipedia.org/wiki/Bronze",
     "cards": [
      {
-      "front": "How do common bronzes fill tiny details in a sculpture mold as they set?",
-      "back": "They expand slightly before setting."
+      "front": "Why is bronze so good at capturing fine detail in a mold?",
+      "back": "It expands slightly as it sets"
      }
     ]
    },
@@ -245,6 +260,25 @@
      {
       "front": "What name is given to the high-tin bronze traditionally used for bells?",
       "back": "Bell metal"
+     }
+    ]
+   },
+   {
+    "id": "bronze/bronze-disease",
+    "title": "Bronze disease",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Bronze disease is a form of corrosion involving copper chlorides that can eventually destroy a bronze object.",
+    "detail": "An ordinary surface layer of copper oxide can protect the bronze beneath it from further corrosion.",
+    "source": "https://en.wikipedia.org/wiki/Bronze",
+    "cards": [
+     {
+      "front": "What can eat away an old bronze statue, a problem called “bronze disease”?",
+      "back": "Corrosion caused by chlorides"
+     },
+     {
+      "front": "What thin layer on bronze protects the metal underneath?",
+      "back": "Copper oxide"
      }
     ]
    }
