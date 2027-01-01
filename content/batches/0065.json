@@ -1,0 +1,1177 @@
+[
+ {
+  "topic": "Dementia",
+  "facts": [
+   {
+    "id": "dementia/most-common-form",
+    "title": "Most common form",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Alzheimer’s disease is the most common form of dementia.",
+    "detail": "Brain scans can detect two proteins associated with Alzheimer’s, amyloid beta and tau.",
+    "source": "https://en.wikipedia.org/wiki/Dementia",
+    "cards": [
+     {
+      "front": "What is the most common form of dementia?",
+      "back": "Alzheimer’s disease"
+     }
+    ]
+   },
+   {
+    "id": "dementia/aging-and-daily-life",
+    "title": "Aging and daily life",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Aging is the biggest risk factor for dementia, which involves cognitive decline severe enough to interfere with daily activities.",
+    "detail": "Many people in their 90s show no signs of dementia.",
+    "source": "https://en.wikipedia.org/wiki/Dementia",
+    "cards": [
+     {
+      "front": "What distinguishes dementia from ordinary age-related changes in memory and thinking?",
+      "back": "It interferes with everyday activities."
+     },
+     {
+      "front": "What is the greatest risk factor for developing dementia?",
+      "back": "Aging"
+     }
+    ]
+   },
+   {
+    "id": "dementia/vascular-causes",
+    "title": "Vascular causes",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Vascular dementia is linked to blood vessel disease in the brain.",
+    "detail": "It is the second most common form of dementia after Alzheimer’s.",
+    "source": "https://en.wikipedia.org/wiki/Dementia",
+    "cards": [
+     {
+      "front": "What form of dementia is linked to disease of the brain’s blood vessels?",
+      "back": "Vascular dementia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Diabetes",
+  "facts": [
+   {
+    "id": "diabetes/two-main-types",
+    "title": "Two main types",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In type 1 diabetes, the immune system attacks insulin-producing cells, while in type 2 diabetes, cells respond poorly to insulin.",
+    "detail": "Type 2 is the more common form.",
+    "source": "https://en.wikipedia.org/wiki/Diabetes",
+    "cards": [
+     {
+      "front": "What happens to insulin-producing cells in type 1 diabetes?",
+      "back": "The immune system attacks them."
+     },
+     {
+      "front": "How do cells respond to insulin in type 2 diabetes?",
+      "back": "They respond poorly."
+     }
+    ]
+   },
+   {
+    "id": "diabetes/insulin-from-the-pancreas",
+    "title": "Insulin from the pancreas",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The pancreas produces insulin, which helps move glucose out of the blood and into cells.",
+    "detail": "Muscle and fat cells are among the cells that take up glucose in response to insulin.",
+    "source": "https://en.wikipedia.org/wiki/Diabetes",
+    "cards": [
+     {
+      "front": "Which organ produces the insulin that regulates blood sugar?",
+      "back": "The pancreas"
+     },
+     {
+      "front": "What does insulin help cells take up from the bloodstream?",
+      "back": "Glucose"
+     }
+    ]
+   },
+   {
+    "id": "diabetes/early-insulin-treatment",
+    "title": "Early insulin treatment",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Frederick Banting and Charles Best isolated and purified insulin in the early 1920s, making effective treatment for diabetes possible.",
+    "detail": "A long-acting form called NPH insulin followed in the 1940s.",
+    "source": "https://en.wikipedia.org/wiki/Diabetes",
+    "cards": [
+     {
+      "front": "Who isolated and purified insulin in the early 1920s, helping make effective diabetes treatment possible?",
+      "back": "Frederick Banting and Charles Best"
+     }
+    ]
+   },
+   {
+    "id": "diabetes/gestational-diabetes",
+    "title": "Gestational diabetes",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Gestational diabetes can develop during pregnancy and usually goes away shortly after delivery.",
+    "detail": "Diabetes is characterized by blood sugar that stays elevated.",
+    "source": "https://en.wikipedia.org/wiki/Diabetes",
+    "cards": [
+     {
+      "front": "What is the name for diabetes that develops during pregnancy?",
+      "back": "Gestational diabetes"
+     },
+     {
+      "front": "When does gestational diabetes usually resolve?",
+      "back": "Shortly after delivery"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Gastroenteritis",
+  "facts": [
+   {
+    "id": "gastroenteritis/stomach-flu",
+    "title": "Stomach flu",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The illness often called stomach flu is gastroenteritis, an inflammation of the stomach and intestine unrelated to influenza.",
+    "detail": "Common symptoms include vomiting, diarrhea and abdominal pain.",
+    "source": "https://en.wikipedia.org/wiki/Gastroenteritis",
+    "cards": [
+     {
+      "front": "What is the medical name for the illness commonly called stomach flu?",
+      "back": "Gastroenteritis"
+     }
+    ]
+   },
+   {
+    "id": "gastroenteritis/norovirus-and-rotavirus",
+    "title": "Norovirus and rotavirus",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Norovirus commonly causes gastroenteritis in adults, while rotavirus is a leading cause of severe cases in children.",
+    "detail": "Campylobacter, a bacterium, is another common cause in adults.",
+    "source": "https://en.wikipedia.org/wiki/Gastroenteritis",
+    "cards": [
+     {
+      "front": "Which two viruses are best known for causing stomach flu, one mainly in adults and one in children?",
+      "back": "Norovirus (adults) and rotavirus (children)"
+     }
+    ]
+   },
+   {
+    "id": "gastroenteritis/oral-rehydration",
+    "title": "Oral rehydration",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Oral rehydration solution replaces fluid lost to gastroenteritis with a mixture of water, salts and sugar.",
+    "detail": "For severe cases, fluids may be given intravenously.",
+    "source": "https://en.wikipedia.org/wiki/Gastroenteritis",
+    "cards": [
+     {
+      "front": "What two ingredients does oral rehydration solution add to water?",
+      "back": "Salts and sugar"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "HIV/AIDS",
+  "facts": [
+   {
+    "id": "hiv-aids/virus-and-syndrome",
+    "title": "Virus and syndrome",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "HIV is the virus that attacks the immune system, and AIDS is the advanced stage that can develop after untreated infection.",
+    "detail": "Progression can take years.",
+    "source": "https://en.wikipedia.org/wiki/HIV/AIDS",
+    "cards": [
+     {
+      "front": "What advanced stage can untreated HIV infection lead to?",
+      "back": "AIDS"
+     },
+     {
+      "front": "What body system does HIV attack?",
+      "back": "The immune system"
+     }
+    ]
+   },
+   {
+    "id": "hiv-aids/routes-of-transmission",
+    "title": "Routes of transmission",
+    "kind": "set",
+    "importance": 1,
+    "statement": "HIV can spread through sexual contact, contaminated needles and from mother to child around birth or through breastfeeding.",
+    "detail": "Sweat and tears do not normally transmit HIV.",
+    "source": "https://en.wikipedia.org/wiki/HIV/AIDS",
+    "cards": [
+     {
+      "front": "How can HIV pass from mother to baby after birth?",
+      "back": "Through breastfeeding"
+     },
+     {
+      "front": "Besides sex and passing from mother to child, how does HIV commonly spread?",
+      "back": "Shared or contaminated needles"
+     }
+    ]
+   },
+   {
+    "id": "hiv-aids/antiretroviral-therapy",
+    "title": "Antiretroviral therapy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Antiretroviral therapy slows the progression of HIV infection.",
+    "detail": "With sustained treatment that keeps HIV at undetectable levels, the risk of passing it on sexually is effectively zero.",
+    "source": "https://en.wikipedia.org/wiki/HIV/AIDS",
+    "cards": [
+     {
+      "front": "What kind of therapy slows the progression of HIV infection?",
+      "back": "Antiretroviral therapy"
+     }
+    ]
+   },
+   {
+    "id": "hiv-aids/west-central-africa",
+    "title": "West-central Africa",
+    "kind": "place",
+    "importance": 1,
+    "statement": "HIV crossed into humans from other primates in west-central Africa in the early to mid-20th century.",
+    "detail": "The U.S. Centers for Disease Control and Prevention first recognized AIDS in 1981.",
+    "source": "https://en.wikipedia.org/wiki/HIV/AIDS",
+    "cards": [
+     {
+      "front": "In what region did HIV first cross into humans?",
+      "back": "West-central Africa"
+     },
+     {
+      "front": "What group of animals did HIV cross into humans from?",
+      "back": "Other primates"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Infection",
+  "facts": [
+   {
+    "id": "infection/kinds-of-pathogens",
+    "title": "Kinds of pathogens",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Infections can be caused by bacteria, viruses, fungi and parasites, among other agents.",
+    "detail": "Prions are another cause listed alongside those four groups.",
+    "source": "https://en.wikipedia.org/wiki/Infection",
+    "cards": [
+     {
+      "front": "Besides bacteria and viruses, what two groups of organisms commonly cause infections?",
+      "back": "Fungi and parasites"
+     }
+    ]
+   },
+   {
+    "id": "infection/vectors",
+    "title": "Vectors",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A vector is a living carrier that passes a pathogen from one host to another.",
+    "detail": "Infectious agents can also spread through nonliving sources such as food or water.",
+    "source": "https://en.wikipedia.org/wiki/Infection",
+    "cards": [
+     {
+      "front": "What is a pathogen-carrying organism called when it passes an infection between hosts?",
+      "back": "A vector"
+     }
+    ]
+   },
+   {
+    "id": "infection/fungal-and-parasitic-drugs",
+    "title": "Fungal and parasitic drugs",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Antifungals target fungal infections, while drugs called antihelminthics target parasitic worms.",
+    "detail": "Antiprotozoal drugs target another group of parasites, the protozoa.",
+    "source": "https://en.wikipedia.org/wiki/Infection",
+    "cards": [
+     {
+      "front": "What kind of parasite do antihelminthic drugs target?",
+      "back": "Worms"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Influenza",
+  "facts": [
+   {
+    "id": "influenza/yearly-vaccine-updates",
+    "title": "Yearly vaccine updates",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Flu vaccines are regularly updated because influenza viruses evolve quickly and different strains circulate over time.",
+    "detail": "Influenza A is especially quick to evolve.",
+    "source": "https://en.wikipedia.org/wiki/Influenza",
+    "cards": [
+     {
+      "front": "Why is the seasonal flu vaccine updated so often?",
+      "back": "To match circulating strains as the viruses evolve."
+     }
+    ]
+   },
+   {
+    "id": "influenza/spanish-flu-pandemic",
+    "title": "Spanish flu pandemic",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The Spanish flu pandemic began in 1918 and was the most severe flu pandemic of the twentieth century.",
+    "detail": "It continued into 1920.",
+    "source": "https://en.wikipedia.org/wiki/Influenza",
+    "cards": [
+     {
+      "front": "In what year did the Spanish flu pandemic begin?",
+      "back": "1918"
+     }
+    ]
+   },
+   {
+    "id": "influenza/h-and-n-labels",
+    "title": "H and N labels",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Influenza A labels such as H1N1 identify versions of two proteins called hemagglutinin and neuraminidase.",
+    "detail": "Scientists have found almost all combinations of H1 through H16 and N1 through N11 in wild birds.",
+    "source": "https://en.wikipedia.org/wiki/Influenza",
+    "cards": [
+     {
+      "front": "What does the H stand for in the influenza label H1N1?",
+      "back": "Hemagglutinin"
+     },
+     {
+      "front": "What does the N stand for in the influenza label H1N1?",
+      "back": "Neuraminidase"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Injury",
+  "facts": [
+   {
+    "id": "injury/wound-sealing",
+    "title": "Wound sealing",
+    "kind": "process",
+    "importance": 1,
+    "statement": "After injury, animals and plants can release substances that seal the wound and limit fluid loss and the entry of pathogens.",
+    "detail": "Woody plants can also grow over a wound.",
+    "source": "https://en.wikipedia.org/wiki/Injury",
+    "cards": [
+     {
+      "front": "What two problems can sealing a wound help prevent in both plants and animals?",
+      "back": "Fluid loss and entry of pathogens"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Malaria",
+  "facts": [
+   {
+    "id": "malaria/parasite-and-mosquito",
+    "title": "Parasite and mosquito",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Malaria is caused by Plasmodium parasites carried by infected female Anopheles mosquitoes.",
+    "detail": "The parasites first multiply and mature in the liver.",
+    "source": "https://en.wikipedia.org/wiki/Malaria",
+    "cards": [
+     {
+      "front": "Which genus of mosquito transmits malaria?",
+      "back": "Anopheles"
+     },
+     {
+      "front": "What genus of parasite causes malaria?",
+      "back": "Plasmodium"
+     }
+    ]
+   },
+   {
+    "id": "malaria/burden-in-africa",
+    "title": "Burden in Africa",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Sub-Saharan Africa accounted for the vast majority of malaria deaths worldwide in 2023.",
+    "detail": "The disease also occurs across tropical and subtropical areas of Asia and Latin America.",
+    "source": "https://en.wikipedia.org/wiki/Malaria",
+    "cards": [
+     {
+      "front": "Which region accounted for most malaria deaths worldwide in 2023?",
+      "back": "Sub-Saharan Africa"
+     }
+    ]
+   },
+   {
+    "id": "malaria/quinine-and-artemisinin",
+    "title": "Quinine and artemisinin",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Quinine was once the main malaria drug, while newer combination treatments can include artemisinin-based drugs.",
+    "detail": "Artesunate and artemether are examples of artemisinin-based drugs.",
+    "source": "https://en.wikipedia.org/wiki/Malaria",
+    "cards": [
+     {
+      "front": "What drug was the main treatment for malaria until the 1920s?",
+      "back": "Quinine"
+     },
+     {
+      "front": "What drug family used in malaria combination treatments includes artesunate and artemether?",
+      "back": "Artemisinin-based drugs"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mental disorder",
+  "facts": [
+   {
+    "id": "mental-disorder/diagnostic-manual",
+    "title": "Diagnostic manual",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Diagnostic and Statistical Manual of Mental Disorders, or DSM, provides standard criteria for diagnosing mental disorders.",
+    "detail": "The American Psychiatric Association has published it since 1952.",
+    "source": "https://en.wikipedia.org/wiki/Mental_disorder",
+    "cards": [
+     {
+      "front": "What does DSM stand for in psychiatry?",
+      "back": "Diagnostic and Statistical Manual of Mental Disorders"
+     },
+     {
+      "front": "What does the DSM provide for clinicians?",
+      "back": "Standard criteria for diagnosing mental disorders"
+     }
+    ]
+   },
+   {
+    "id": "mental-disorder/anxiety-disorders",
+    "title": "Anxiety disorders",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Phobias and panic disorder are classified as anxiety disorders.",
+    "detail": "In this group of disorders, anxiety or fear interferes with everyday functioning.",
+    "source": "https://en.wikipedia.org/wiki/Mental_disorder",
+    "cards": [
+     {
+      "front": "What category of mental disorders includes specific phobias and panic disorder?",
+      "back": "Anxiety disorders"
+     }
+    ]
+   },
+   {
+    "id": "mental-disorder/mood-disorders",
+    "title": "Mood disorders",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Bipolar disorder is a mood disorder in which elevated mood states alternate with normal or depressed moods.",
+    "detail": "The elevated mood states are called mania or hypomania.",
+    "source": "https://en.wikipedia.org/wiki/Mental_disorder",
+    "cards": [
+     {
+      "front": "What class of mental disorders includes bipolar disorder?",
+      "back": "Mood disorders"
+     },
+     {
+      "front": "What are the elevated mood states in bipolar disorder called?",
+      "back": "Mania or hypomania"
+     }
+    ]
+   },
+   {
+    "id": "mental-disorder/psychotic-disorders",
+    "title": "Psychotic disorders",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Schizophrenia and delusional disorder are classified as psychotic disorders.",
+    "detail": "Psychosis can involve hallucinations, delusions or disorganized thinking.",
+    "source": "https://en.wikipedia.org/wiki/Mental_disorder",
+    "cards": [
+     {
+      "front": "What category of mental disorders includes schizophrenia and delusional disorder?",
+      "back": "Psychotic disorders"
+     }
+    ]
+   },
+   {
+    "id": "mental-disorder/dissociative-identity",
+    "title": "Dissociative identity",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The older term multiple personality disorder refers to dissociative identity disorder, while schizophrenia is classified as a psychotic disorder.",
+    "detail": "Dissociative disorders can involve severe disturbances in identity, memory and awareness.",
+    "source": "https://en.wikipedia.org/wiki/Mental_disorder",
+    "cards": [
+     {
+      "front": "What diagnosis was formerly called multiple personality disorder?",
+      "back": "Dissociative identity disorder"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Myocardial infarction",
+  "facts": [
+   {
+    "id": "myocardial-infarction/chest-and-radiating-pain",
+    "title": "Chest and radiating pain",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The most common heart attack symptom is chest pain or discomfort that may spread to the arm, jaw or back.",
+    "detail": "Some people have shortness of breath, nausea or a cold sweat.",
+    "source": "https://en.wikipedia.org/wiki/Myocardial_infarction",
+    "cards": [
+     {
+      "front": "What is the most common symptom of a heart attack?",
+      "back": "Chest pain or discomfort"
+     },
+     {
+      "front": "Which arm does heart attack pain most often radiate into?",
+      "back": "The left arm"
+     }
+    ]
+   },
+   {
+    "id": "myocardial-infarction/cardiac-arrest",
+    "title": "Cardiac arrest",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A heart attack can lead to cardiac arrest, when the heart stops pumping blood effectively.",
+    "detail": "A heart attack can also result in an irregular heartbeat.",
+    "source": "https://en.wikipedia.org/wiki/Myocardial_infarction",
+    "cards": [
+     {
+      "front": "What is it called when the heart suddenly stops pumping, which a heart attack can trigger?",
+      "back": "Cardiac arrest"
+     }
+    ]
+   },
+   {
+    "id": "myocardial-infarction/coronary-stents",
+    "title": "Coronary stents",
+    "kind": "process",
+    "importance": 1,
+    "statement": "During a procedure to restore blood flow after some heart attacks, a narrowed coronary artery can be opened and supported with a stent.",
+    "detail": "Another way to restore flow is thrombolysis, which uses medication to remove the blockage.",
+    "source": "https://en.wikipedia.org/wiki/Myocardial_infarction",
+    "cards": [
+     {
+      "front": "What device can support a coronary artery after it is opened to restore blood flow?",
+      "back": "A stent"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pneumonia",
+  "facts": [
+   {
+    "id": "pneumonia/fluid-in-air-sacs",
+    "title": "Fluid in air sacs",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In bacterial pneumonia, fluid and immune cells can collect in the tiny air sacs of the lungs.",
+    "detail": "These filled air sacs can show up as dense areas on a chest X-ray.",
+    "source": "https://en.wikipedia.org/wiki/Pneumonia",
+    "cards": [
+     {
+      "front": "What structures fill with fluid and immune cells in bacterial pneumonia?",
+      "back": "The alveoli, or air sacs"
+     }
+    ]
+   },
+   {
+    "id": "pneumonia/infectious-causes",
+    "title": "Infectious causes",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Viruses and bacteria cause most cases of pneumonia.",
+    "detail": "It can be difficult to identify the particular germ responsible.",
+    "source": "https://en.wikipedia.org/wiki/Pneumonia",
+    "cards": [
+     {
+      "front": "What two groups of pathogens cause most cases of pneumonia?",
+      "back": "Viruses and bacteria"
+     }
+    ]
+   },
+   {
+    "id": "pneumonia/pneumococcal-vaccination",
+    "title": "Pneumococcal vaccination",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Pneumococcal vaccination protects against invasive disease caused by the bacterium Streptococcus pneumoniae.",
+    "detail": "Vaccines are available against some other causes of pneumonia as well.",
+    "source": "https://en.wikipedia.org/wiki/Pneumonia",
+    "cards": [
+     {
+      "front": "What bacterium does pneumococcal vaccination target?",
+      "back": "Streptococcus pneumoniae"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sexually transmitted infection",
+  "facts": [
+   {
+    "id": "sexually-transmitted-infection/bacterial-and-viral-examples",
+    "title": "Bacterial and viral examples",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Bacterial STIs such as syphilis, gonorrhea and chlamydia can be cured, while viral infections such as genital herpes have no cure.",
+    "detail": "Trichomoniasis is also curable, and a parasite causes it.",
+    "source": "https://en.wikipedia.org/wiki/Sexually_transmitted_infection",
+    "cards": [
+     {
+      "front": "Which three common bacterial STIs can be cured?",
+      "back": "Syphilis, gonorrhea and chlamydia"
+     }
+    ]
+   },
+   {
+    "id": "sexually-transmitted-infection/hpv-and-cancer",
+    "title": "HPV and cancer",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "High-risk types of human papillomavirus cause almost all cases of cervical cancer.",
+    "detail": "Other types of HPV can cause genital warts.",
+    "source": "https://en.wikipedia.org/wiki/Sexually_transmitted_infection",
+    "cards": [
+     {
+      "front": "What virus causes almost all cases of cervical cancer?",
+      "back": "Human papillomavirus (HPV)"
+     }
+    ]
+   },
+   {
+    "id": "sexually-transmitted-infection/infection-without-symptoms",
+    "title": "Infection without symptoms",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "People with genital herpes can spread the virus through skin contact even when they have no symptoms.",
+    "detail": "The virus is most infectious when symptoms are visible.",
+    "source": "https://en.wikipedia.org/wiki/Sexually_transmitted_infection",
+    "cards": [
+     {
+      "front": "How can genital herpes spread even when there are no visible sores?",
+      "back": "Through skin contact"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Smallpox",
+  "facts": [
+   {
+    "id": "smallpox/deaths-on-a-global-scale",
+    "title": "Deaths on a global scale",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Smallpox is estimated to have killed up to 300 million people in the twentieth century.",
+    "detail": "Earlier victims included the French king Louis XV.",
+    "source": "https://en.wikipedia.org/wiki/Smallpox",
+    "cards": [
+     {
+      "front": "Roughly how many people may have died of smallpox in the twentieth century?",
+      "back": "Up to 300 million"
+     }
+    ]
+   },
+   {
+    "id": "smallpox/blindness-in-europe",
+    "title": "Blindness in Europe",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Smallpox is estimated to have caused about a third of all cases of blindness in eighteenth-century Europe.",
+    "detail": "The disease also killed an estimated 400,000 people per year in Europe in that century.",
+    "source": "https://en.wikipedia.org/wiki/Smallpox",
+    "cards": [
+     {
+      "front": "What disease caused about a third of blindness cases in eighteenth-century Europe?",
+      "back": "Smallpox"
+     }
+    ]
+   },
+   {
+    "id": "smallpox/remaining-variola-stocks",
+    "title": "Remaining variola stocks",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Live stocks of variola, the smallpox virus, are officially held in the United States and Russia.",
+    "detail": "Research using these stocks requires international approval.",
+    "source": "https://en.wikipedia.org/wiki/Smallpox",
+    "cards": [
+     {
+      "front": "Which two countries officially hold live stocks of the smallpox virus?",
+      "back": "The United States and Russia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Stroke",
+  "facts": [
+   {
+    "id": "stroke/blockage-or-bleeding",
+    "title": "Blockage or bleeding",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An ischemic stroke usually results from a blocked blood vessel, while a hemorrhagic stroke results from bleeding in or around the brain.",
+    "detail": "A ruptured brain aneurysm is one possible source of the bleeding.",
+    "source": "https://en.wikipedia.org/wiki/Stroke",
+    "cards": [
+     {
+      "front": "What type of stroke usually results from a blocked blood vessel?",
+      "back": "Ischemic stroke"
+     },
+     {
+      "front": "What type of stroke is caused by bleeding in or around the brain?",
+      "back": "Hemorrhagic stroke"
+     }
+    ]
+   },
+   {
+    "id": "stroke/fast-warning-signs",
+    "title": "FAST warning signs",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The FAST stroke mnemonic stands for facial droop, arm weakness, speech difficulty and time to call emergency services.",
+    "detail": "BE FAST adds balance and eyesight changes to the list.",
+    "source": "https://en.wikipedia.org/wiki/Stroke",
+    "cards": [
+     {
+      "front": "What three stroke warning signs do the F, A and S in FAST stand for?",
+      "back": "Facial droop, arm weakness and speech difficulty"
+     },
+     {
+      "front": "What does the T in the stroke mnemonic FAST stand for?",
+      "back": "Time to call emergency services"
+     }
+    ]
+   },
+   {
+    "id": "stroke/biggest-risk-factor",
+    "title": "Biggest risk factor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "High blood pressure is the biggest risk factor for stroke.",
+    "detail": "Atrial fibrillation is another risk factor.",
+    "source": "https://en.wikipedia.org/wiki/Stroke",
+    "cards": [
+     {
+      "front": "What is the biggest risk factor for stroke?",
+      "back": "High blood pressure"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Tuberculosis",
+  "facts": [
+   {
+    "id": "tuberculosis/bacterial-lung-infection",
+    "title": "Bacterial lung infection",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Tuberculosis is generally caused by Mycobacterium tuberculosis and most often affects the lungs.",
+    "detail": "Active tuberculosis in the lungs can spread through the air when a person coughs or speaks.",
+    "source": "https://en.wikipedia.org/wiki/Tuberculosis",
+    "cards": [
+     {
+      "front": "What bacterium usually causes tuberculosis?",
+      "back": "Mycobacterium tuberculosis"
+     },
+     {
+      "front": "What organs does tuberculosis usually affect?",
+      "back": "The lungs"
+     }
+    ]
+   },
+   {
+    "id": "tuberculosis/consumption",
+    "title": "Consumption",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Tuberculosis, commonly called consumption in the nineteenth century, caused an estimated quarter of all European deaths in that century.",
+    "detail": "The name consumption remained in use well into the twentieth century.",
+    "source": "https://en.wikipedia.org/wiki/Tuberculosis",
+    "cards": [
+     {
+      "front": "What disease was once commonly called consumption?",
+      "back": "Tuberculosis"
+     },
+     {
+      "front": "About what share of deaths in nineteenth-century Europe were attributed to tuberculosis?",
+      "back": "About one quarter"
+     }
+    ]
+   },
+   {
+    "id": "tuberculosis/koch-s-discovery",
+    "title": "Koch’s discovery",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Robert Koch identified the bacterium that causes tuberculosis in 1882.",
+    "detail": "He received the Nobel Prize in Physiology or Medicine for the discovery.",
+    "source": "https://en.wikipedia.org/wiki/Tuberculosis",
+    "cards": [
+     {
+      "front": "Who identified the bacterium that causes tuberculosis in 1882?",
+      "back": "Robert Koch"
+     }
+    ]
+   },
+   {
+    "id": "tuberculosis/latent-infection",
+    "title": "Latent infection",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "People with latent tuberculosis have no symptoms and do not spread the infection.",
+    "detail": "A small share of latent infections progress to active tuberculosis.",
+    "source": "https://en.wikipedia.org/wiki/Tuberculosis",
+    "cards": [
+     {
+      "front": "What is the term for tuberculosis infection that causes no symptoms and does not spread to others?",
+      "back": "Latent tuberculosis"
+     }
+    ]
+   },
+   {
+    "id": "tuberculosis/drug-resistance",
+    "title": "Drug resistance",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "When tuberculosis bacteria resist the usual antibiotics, treatment can require second-line drugs.",
+    "detail": "These drugs generally have to be taken longer and may have more severe side effects.",
+    "source": "https://en.wikipedia.org/wiki/Tuberculosis",
+    "cards": [
+     {
+      "front": "Why might tuberculosis require second-line antibiotics?",
+      "back": "The bacteria resist first-line drugs."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Biological sex",
+  "facts": [
+   {
+    "id": "biological-sex/mammalian-chromosomes",
+    "title": "Mammalian chromosomes",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In most mammal species, males usually have XY chromosomes and females usually have XX chromosomes.",
+    "detail": "Birds use a different system called ZW.",
+    "source": "https://en.wikipedia.org/wiki/Biological_sex",
+    "cards": [
+     {
+      "front": "What sex chromosomes do males usually have in the mammalian XY system?",
+      "back": "One X and one Y"
+     },
+     {
+      "front": "How many X chromosomes do females usually have in the mammalian XY system?",
+      "back": "Two"
+     }
+    ]
+   },
+   {
+    "id": "biological-sex/egg-and-sperm-size",
+    "title": "Egg and sperm size",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Eggs are the larger reproductive cells and sperm are the smaller ones in species that produce the two kinds.",
+    "detail": "An egg and sperm can join to form a zygote.",
+    "source": "https://en.wikipedia.org/wiki/Biological_sex",
+    "cards": [
+     {
+      "front": "What are the larger reproductive cells called in species with two sizes of gamete?",
+      "back": "Egg cells"
+     },
+     {
+      "front": "What are the smaller reproductive cells called in species with two sizes of gamete?",
+      "back": "Sperm"
+     }
+    ]
+   },
+   {
+    "id": "biological-sex/temperature-and-sex",
+    "title": "Temperature and sex",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In some reptiles, temperature helps determine which sex an individual develops into.",
+    "detail": "Temperature-dependent sex determination also occurs in some crustaceans.",
+    "source": "https://en.wikipedia.org/wiki/Biological_sex",
+    "cards": [
+     {
+      "front": "What environmental factor can determine the sex of offspring in some reptiles?",
+      "back": "Temperature"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Digestion",
+  "facts": [
+   {
+    "id": "digestion/esophagus-and-peristalsis",
+    "title": "Esophagus and peristalsis",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Muscular contractions called peristalsis move swallowed food through the esophagus into the stomach.",
+    "detail": "A swallowed lump of chewed food is called a bolus.",
+    "source": "https://en.wikipedia.org/wiki/Digestion",
+    "cards": [
+     {
+      "front": "What is the name for the muscle contractions that move food down the esophagus?",
+      "back": "Peristalsis"
+     },
+     {
+      "front": "Where does food go after passing through the esophagus?",
+      "back": "The stomach"
+     }
+    ]
+   },
+   {
+    "id": "digestion/stomach-lining-protection",
+    "title": "Stomach lining protection",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The stomach secretes mucus and bicarbonate to help protect its lining from digestive chemicals such as hydrochloric acid.",
+    "detail": "The protective layer also helps lubricate the stomach contents.",
+    "source": "https://en.wikipedia.org/wiki/Digestion",
+    "cards": [
+     {
+      "front": "What two substances help shield the stomach lining from its own acid?",
+      "back": "Mucus and bicarbonate"
+     }
+    ]
+   },
+   {
+    "id": "digestion/duodenum",
+    "title": "Duodenum",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Partly digested food passes through the pyloric sphincter from the stomach into the duodenum, where it mixes with pancreatic enzymes and bile.",
+    "detail": "Digestion continues as that mixture travels through the small intestine.",
+    "source": "https://en.wikipedia.org/wiki/Digestion",
+    "cards": [
+     {
+      "front": "Where does partly digested food first mix with pancreatic enzymes and bile?",
+      "back": "The duodenum"
+     },
+     {
+      "front": "What valve opens to let partly digested food pass from the stomach into the duodenum?",
+      "back": "The pyloric sphincter"
+     }
+    ]
+   },
+   {
+    "id": "digestion/salivary-amylase",
+    "title": "Salivary amylase",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Salivary amylase starts breaking down starch while food is still in the mouth.",
+    "detail": "Saliva also contains mucus that lubricates food.",
+    "source": "https://en.wikipedia.org/wiki/Digestion",
+    "cards": [
+     {
+      "front": "What does salivary amylase start breaking down in the mouth?",
+      "back": "Starch"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Egg",
+  "facts": [
+   {
+    "id": "egg/yolk-and-white",
+    "title": "Yolk and white",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An egg’s yolk nourishes the developing embryo, while the white around it serves as a water reserve.",
+    "detail": "Another name for egg white is albumen.",
+    "source": "https://en.wikipedia.org/wiki/Egg",
+    "cards": [
+     {
+      "front": "Which part of an egg provides food for the developing embryo?",
+      "back": "The yolk"
+     },
+     {
+      "front": "What does the egg white store for the embryo?",
+      "back": "Water"
+     }
+    ]
+   },
+   {
+    "id": "egg/protective-shells",
+    "title": "Protective shells",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A bird’s eggshell protects the developing embryo on land while letting gases pass through tiny pores.",
+    "detail": "A domestic hen’s egg has about seven thousand pores.",
+    "source": "https://en.wikipedia.org/wiki/Egg",
+    "cards": [
+     {
+      "front": "How does oxygen get through a bird’s eggshell to the embryo?",
+      "back": "Through tiny pores in the shell"
+     }
+    ]
+   },
+   {
+    "id": "egg/egg-laying-mammals",
+    "title": "Egg-laying mammals",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Platypuses and echidnas are the only living mammals that lay eggs.",
+    "detail": "These mammals belong to an order called monotremes.",
+    "source": "https://en.wikipedia.org/wiki/Egg",
+    "cards": [
+     {
+      "front": "What two kinds of living mammal lay eggs?",
+      "back": "Platypuses and echidnas"
+     }
+    ]
+   },
+   {
+    "id": "egg/largest-living-bird-egg",
+    "title": "Largest living bird egg",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The ostrich lays the largest egg of any living bird, weighing about three pounds.",
+    "detail": "The extinct elephant bird laid even larger eggs.",
+    "source": "https://en.wikipedia.org/wiki/Egg",
+    "cards": [
+     {
+      "front": "Which living bird lays the largest eggs?",
+      "back": "The ostrich"
+     },
+     {
+      "front": "Roughly how much does an ostrich egg weigh?",
+      "back": "About three pounds"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Metabolism",
+  "facts": [
+   {
+    "id": "metabolism/building-and-breaking-down",
+    "title": "Building and breaking down",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Catabolism breaks compounds down and usually releases energy, while anabolism builds compounds and usually consumes energy.",
+    "detail": "Making proteins from amino acids is an example of anabolism.",
+    "source": "https://en.wikipedia.org/wiki/Metabolism",
+    "cards": [
+     {
+      "front": "What is the term for the metabolic reactions that break down compounds and usually release energy?",
+      "back": "Catabolism"
+     },
+     {
+      "front": "What kind of metabolism builds proteins from amino acids?",
+      "back": "Anabolism"
+     }
+    ]
+   },
+   {
+    "id": "metabolism/atp-transfers-energy",
+    "title": "ATP transfers energy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "ATP, or adenosine triphosphate, moves usable chemical energy between reactions in a cell.",
+    "detail": "Cells keep only a small supply on hand and continually regenerate it.",
+    "source": "https://en.wikipedia.org/wiki/Metabolism",
+    "cards": [
+     {
+      "front": "What does ATP transfer between chemical reactions in a cell?",
+      "back": "Chemical energy"
+     },
+     {
+      "front": "What does ATP stand for?",
+      "back": "Adenosine triphosphate"
+     }
+    ]
+   },
+   {
+    "id": "metabolism/basal-metabolic-rate",
+    "title": "Basal metabolic rate",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Basal metabolic rate measures the energy the body uses for its basic chemical activity.",
+    "detail": "Metabolic reactions supply energy for cellular processes and turn nutrients into materials cells can use.",
+    "source": "https://en.wikipedia.org/wiki/Metabolism",
+    "cards": [
+     {
+      "front": "What does basal metabolic rate measure?",
+      "back": "The energy the body uses at rest"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Physiology",
+  "facts": [
+   {
+    "id": "physiology/homeostasis",
+    "title": "Homeostasis",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Homeostasis is the regulation of an organism’s internal conditions to keep them stable.",
+    "detail": "The American physiologist Walter Cannon championed the term in 1929.",
+    "source": "https://en.wikipedia.org/wiki/Physiology",
+    "cards": [
+     {
+      "front": "What term describes the regulation of stable internal conditions in an organism?",
+      "back": "Homeostasis"
+     }
+    ]
+   },
+   {
+    "id": "physiology/genes-that-move",
+    "title": "Genes that move",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Barbara McClintock received the Nobel Prize in Physiology or Medicine for discovering that genetic elements can move.",
+    "detail": "She received the prize in 1983.",
+    "source": "https://en.wikipedia.org/wiki/Physiology",
+    "cards": [
+     {
+      "front": "What discovery earned Barbara McClintock the Nobel Prize in Physiology or Medicine?",
+      "back": "Genetic transposition"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -22,6 +22,7 @@ The topics in a group are related. Use that: contrast neighbours, and don't writ
 - **Plain and lively.** Short fronts, everyday American English, and a detail line that is interesting enough to remember.
 - **A real detail for every fact.** The detail line adds something specific to that fact. Never reuse one, and never fill it with a general remark about the topic.
 - **No yes-or-no questions.**
+- **Honest importance.** 1 is only for what most educated adults should know, usually one or two facts per topic. Use 2 for good general knowledge and 3 for a lively extra.
 - **No truisms.** If a sensible adult could answer without knowing anything about the topic, drop it.
 - **Names and real cases.** Ask about real people, places, events and things.
 - **Short backs.** Aim for 1-8 words. Every card must test its own fact, not its detail line.

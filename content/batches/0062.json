@@ -22,21 +22,6 @@
     ]
    },
    {
-    "id": "antibiotic/fleming",
-    "title": "Mold and penicillin",
-    "kind": "fact",
-    "importance": 1,
-    "statement": "In 1928, Alexander Fleming identified penicillin after noticing that mold in a culture dish killed nearby bacteria.",
-    "detail": "Penicillin later came into widespread use during wartime.",
-    "source": "https://en.wikipedia.org/wiki/Antibiotic",
-    "cards": [
-     {
-      "front": "What did Alexander Fleming find growing in a bacterial culture during his discovery of penicillin?",
-      "back": "Mold"
-     }
-    ]
-   },
-   {
     "id": "antibiotic/spectrum",
     "title": "Broad and narrow spectrum",
     "kind": "distinction",
