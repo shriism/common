@@ -1,0 +1,864 @@
+[
+ {
+  "topic": "Algeria",
+  "facts": [
+   {
+    "id": "algeria/location",
+    "title": "Mediterranean coast",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Algeria sits on the Mediterranean coast of North Africa between Morocco and Tunisia.",
+    "detail": "The Sahara covers most of the country, and the population is concentrated in the north.",
+    "source": "https://en.wikipedia.org/wiki/Algeria",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Algeria",
+      "map": {
+       "latitude": 28,
+       "longitude": 2.6,
+       "radiusKm": 1000
+      }
+     },
+     {
+      "front": "Which country borders Algeria to the west?",
+      "back": "Morocco"
+     }
+    ]
+   },
+   {
+    "id": "algeria/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Algiers is Algeria's capital and largest city.",
+    "detail": "In the 1600s, ships operating from Algiers attacked European shipping, forcing some powers to pay tribute or negotiate treaties.",
+    "source": "https://en.wikipedia.org/wiki/Algeria",
+    "cards": [
+     {
+      "front": "What is the capital of Algeria?",
+      "back": "Algiers"
+     }
+    ]
+   },
+   {
+    "id": "algeria/languages",
+    "title": "Arabic and Amazigh",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Most people in Algeria speak Algerian Arabic, and the country's official languages are Arabic and Amazigh.",
+    "detail": "French is still influential in Algeria and has no official status.",
+    "source": "https://en.wikipedia.org/wiki/Algeria",
+    "cards": [
+     {
+      "front": "What language do most Algerians speak day to day?",
+      "back": "Algerian Arabic"
+     },
+     {
+      "front": "Which language has official status in Algeria alongside Arabic?",
+      "back": "Amazigh (Berber)"
+     }
+    ]
+   },
+   {
+    "id": "algeria/independence",
+    "title": "Independence from France",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Algeria won independence from France in 1962 after an eight-year war.",
+    "detail": "The Évian Accords led to a ceasefire and a referendum in which Algerians voted overwhelmingly for independence.",
+    "source": "https://en.wikipedia.org/wiki/Algeria",
+    "cards": [
+     {
+      "front": "Which colonial power did Algeria fight for independence?",
+      "back": "France"
+     },
+     {
+      "front": "In what year did Algeria gain independence from France?",
+      "back": "1962"
+     }
+    ]
+   },
+   {
+    "id": "algeria/oil-and-gas",
+    "title": "Oil and gas",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Oil and natural gas are central to Algeria's economy, and the country is a major gas supplier to Europe.",
+    "detail": "Algeria joined OPEC in 1969.",
+    "source": "https://en.wikipedia.org/wiki/Algeria",
+    "cards": [
+     {
+      "front": "Which two fuels underpin Algeria's economy?",
+      "back": "Oil and natural gas"
+     },
+     {
+      "front": "Which continent is a major market for Algeria's natural gas?",
+      "back": "Europe"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Argentina",
+  "facts": [
+   {
+    "id": "argentina/location",
+    "title": "Southern Cone",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Argentina lies in southern South America, with Chile to its west and the South Atlantic to its east.",
+    "detail": "The country spans climates from subtropical in the north to cold and subantarctic in the far south.",
+    "source": "https://en.wikipedia.org/wiki/Argentina",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Argentina",
+      "map": {
+       "latitude": -36.7,
+       "longitude": -64.3,
+       "radiusKm": 750
+      }
+     },
+     {
+      "front": "Which country lies directly west of Argentina in the Southern Cone?",
+      "back": "Chile"
+     }
+    ]
+   },
+   {
+    "id": "argentina/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Buenos Aires is Argentina's capital and largest city.",
+    "detail": "The city is an autonomous district within Argentina's federal system and has its own constitution.",
+    "source": "https://en.wikipedia.org/wiki/Argentina",
+    "cards": [
+     {
+      "front": "What is the capital of Argentina?",
+      "back": "Buenos Aires"
+     }
+    ]
+   },
+   {
+    "id": "argentina/spanish",
+    "title": "Spanish",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Nearly all Argentines speak Spanish, and Rioplatense is the country's most widely spoken variety.",
+    "detail": "Italian and other European immigrants influenced the regional slang known as Lunfardo.",
+    "source": "https://en.wikipedia.org/wiki/Argentina",
+    "cards": [
+     {
+      "front": "What language do nearly all Argentines speak?",
+      "back": "Spanish"
+     },
+     {
+      "front": "What is the most widespread variety of Spanish in Argentina called?",
+      "back": "Rioplatense"
+     }
+    ]
+   },
+   {
+    "id": "argentina/dirty-war",
+    "title": "Dirty War",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "During Argentina's Dirty War, the military dictatorship that took power in 1976 persecuted and killed thousands of suspected opponents.",
+    "detail": "The dictatorship ended in 1983 with the election of Raúl Alfonsín as president.",
+    "source": "https://en.wikipedia.org/wiki/Argentina",
+    "cards": [
+     {
+      "front": "What is the name for the campaign of repression under Argentina's last military dictatorship?",
+      "back": "The Dirty War"
+     },
+     {
+      "front": "Who did Argentina's military dictatorship target during the Dirty War?",
+      "back": "Suspected political opponents"
+     }
+    ]
+   },
+   {
+    "id": "argentina/falklands-war",
+    "title": "Falklands War",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Argentina fought and lost a war against the United Kingdom in 1982 after invading the Falkland Islands.",
+    "detail": "Argentina calls the islands the Islas Malvinas and still claims sovereignty over them.",
+    "source": "https://en.wikipedia.org/wiki/Argentina",
+    "cards": [
+     {
+      "front": "Which islands did Argentina invade in 1982, triggering a war?",
+      "back": "The Falkland Islands"
+     },
+     {
+      "front": "Which country defeated Argentina in the Falklands War?",
+      "back": "The United Kingdom"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Australia",
+  "facts": [
+   {
+    "id": "australia/location",
+    "title": "Mainland and Tasmania",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Australia lies between the Indian and Pacific oceans and includes the island state of Tasmania.",
+    "detail": "The Tasman Sea lies between Australia and New Zealand.",
+    "source": "https://en.wikipedia.org/wiki/Australia",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Australia",
+      "map": {
+       "latitude": -25.5,
+       "longitude": 134,
+       "radiusKm": 2000
+      }
+     },
+     {
+      "front": "Which two oceans surround Australia?",
+      "back": "The Indian and Pacific oceans"
+     }
+    ]
+   },
+   {
+    "id": "australia/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Canberra was built to serve as Australia's federal capital, with Melbourne acting as the temporary capital during construction.",
+    "detail": "The Australian Capital Territory was created in 1911 as the site for the new capital.",
+    "source": "https://en.wikipedia.org/wiki/Australia",
+    "cards": [
+     {
+      "front": "What is the capital of Australia?",
+      "back": "Canberra"
+     },
+     {
+      "front": "Which city served as Australia's temporary capital while Canberra was being built?",
+      "back": "Melbourne"
+     }
+    ]
+   },
+   {
+    "id": "australia/english",
+    "title": "English",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "English is Australia's national language in everyday use and has no official legal status.",
+    "detail": "Australian English has its own accent and vocabulary, with some differences in grammar and spelling.",
+    "source": "https://en.wikipedia.org/wiki/Australia",
+    "cards": [
+     {
+      "front": "What is Australia's main language?",
+      "back": "English"
+     }
+    ]
+   },
+   {
+    "id": "australia/penal-colony",
+    "title": "British penal colony",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "British colonization of Australia began in 1788 with a penal colony in New South Wales.",
+    "detail": "The First Fleet landed at Sydney Cove on January 26, the date later used for Australia's national day.",
+    "source": "https://en.wikipedia.org/wiki/Australia",
+    "cards": [
+     {
+      "front": "What kind of colony did Britain first establish in Australia?",
+      "back": "A penal colony"
+     },
+     {
+      "front": "Where did Britain establish its first colony in Australia?",
+      "back": "New South Wales"
+     }
+    ]
+   },
+   {
+    "id": "australia/federation",
+    "title": "Federation",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Six British colonies united in 1901 to form the Commonwealth of Australia.",
+    "detail": "The new federation initially governed itself as a dominion within the British Empire.",
+    "source": "https://en.wikipedia.org/wiki/Australia",
+    "cards": [
+     {
+      "front": "When did the Australian colonies unite to form a federation?",
+      "back": "1901"
+     },
+     {
+      "front": "What country was formed when six British colonies federated in 1901?",
+      "back": "The Commonwealth of Australia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Bangladesh",
+  "facts": [
+   {
+    "id": "bangladesh/location",
+    "title": "Borders with India and Myanmar",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Bangladesh lies on the Bay of Bengal, with India on three sides and Myanmar to the southeast.",
+    "detail": "Chittagong is the country's busiest port.",
+    "source": "https://en.wikipedia.org/wiki/Bangladesh",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Bangladesh",
+      "map": {
+       "latitude": 23.7,
+       "longitude": 90.3,
+       "radiusKm": 220
+      }
+     },
+     {
+      "front": "Besides India, which country shares a land border with Bangladesh?",
+      "back": "Myanmar"
+     }
+    ]
+   },
+   {
+    "id": "bangladesh/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Dhaka is Bangladesh's capital and largest city.",
+    "detail": "It was founded as a provincial capital under the Mughal Empire in 1610.",
+    "source": "https://en.wikipedia.org/wiki/Bangladesh",
+    "cards": [
+     {
+      "front": "What is the capital of Bangladesh?",
+      "back": "Dhaka"
+     }
+    ]
+   },
+   {
+    "id": "bangladesh/bengali",
+    "title": "Bengali",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bengali, also called Bangla, is Bangladesh's main and official language and the language protesters wanted Pakistan to recognize as official in 1952.",
+    "detail": "Bangladesh commemorates that movement on February 21, which UNESCO designated International Mother Language Day.",
+    "source": "https://en.wikipedia.org/wiki/Bangladesh",
+    "cards": [
+     {
+      "front": "What is the main language of Bangladesh?",
+      "back": "Bengali (Bangla)"
+     },
+     {
+      "front": "In the 1952 language movement, protesters sought official status for Bengali in which country?",
+      "back": "Pakistan"
+     }
+    ]
+   },
+   {
+    "id": "bangladesh/independence",
+    "title": "Independence from Pakistan",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Bangladesh was known as East Pakistan before it won independence from Pakistan in 1971.",
+    "detail": "The two wings of Pakistan were separated by more than a thousand miles.",
+    "source": "https://en.wikipedia.org/wiki/Bangladesh",
+    "cards": [
+     {
+      "front": "What was Bangladesh called when it was part of Pakistan?",
+      "back": "East Pakistan"
+     },
+     {
+      "front": "When did Bangladesh win independence from Pakistan?",
+      "back": "1971"
+     }
+    ]
+   },
+   {
+    "id": "bangladesh/garments",
+    "title": "Garment exports",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Clothing is Bangladesh's dominant export, and the country supplies the global fast-fashion industry.",
+    "detail": "Bangladesh also produces large quantities of jute and tea.",
+    "source": "https://en.wikipedia.org/wiki/Bangladesh",
+    "cards": [
+     {
+      "front": "What manufactured product dominates Bangladesh's exports?",
+      "back": "Clothing (ready-made garments)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Brazil",
+  "facts": [
+   {
+    "id": "brazil/location",
+    "title": "Atlantic coast and borders",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Brazil occupies about half of South America and borders every other South American country except Chile and Ecuador.",
+    "detail": "Its long eastern coastline faces the Atlantic Ocean.",
+    "source": "https://en.wikipedia.org/wiki/Brazil",
+    "cards": [
+     {
+      "front": "Which country on this map occupies about half of South America?",
+      "back": "Brazil",
+      "map": {
+       "latitude": -10.5,
+       "longitude": -53.5,
+       "radiusKm": 2150
+      }
+     },
+     {
+      "front": "Which two South American countries do not border Brazil?",
+      "back": "Chile and Ecuador"
+     }
+    ]
+   },
+   {
+    "id": "brazil/capital",
+    "title": "Planned capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Brazil built its capital, Brasília, inland to help develop the country's interior.",
+    "detail": "The city opened in 1960, and architect Oscar Niemeyer designed its modernist government buildings.",
+    "source": "https://en.wikipedia.org/wiki/Brazil",
+    "cards": [
+     {
+      "front": "What is the capital of Brazil?",
+      "back": "Brasília"
+     },
+     {
+      "front": "Why did Brazil build Brasília inland?",
+      "back": "To help develop the interior"
+     }
+    ]
+   },
+   {
+    "id": "brazil/portuguese-rule",
+    "title": "Portuguese rule",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Brazil declared independence in 1822 from Portugal, the colonial power whose language still predominates in Brazil.",
+    "detail": "The prince who declared independence became Brazil's first emperor, Dom Pedro I.",
+    "source": "https://en.wikipedia.org/wiki/Brazil",
+    "cards": [
+     {
+      "front": "Which European power ruled Brazil before independence?",
+      "back": "Portugal"
+     },
+     {
+      "front": "When did Brazil declare independence from Portugal?",
+      "back": "1822"
+     }
+    ]
+   },
+   {
+    "id": "brazil/coffee",
+    "title": "Coffee production",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Brazil has long been the world's largest coffee producer.",
+    "detail": "Coffee is one of its major agricultural exports, alongside products such as soybeans and sugar.",
+    "source": "https://en.wikipedia.org/wiki/Brazil",
+    "cards": [
+     {
+      "front": "Which country has long led the world in coffee production?",
+      "back": "Brazil"
+     }
+    ]
+   },
+   {
+    "id": "brazil/civilian-rule",
+    "title": "Return to civilian rule",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Brazil returned to civilian government in 1985 after two decades of military dictatorship.",
+    "detail": "A new constitution in 1988 established the framework for a democratic federal republic.",
+    "source": "https://en.wikipedia.org/wiki/Brazil",
+    "cards": [
+     {
+      "front": "What kind of regime ruled Brazil from 1964 to 1985?",
+      "back": "A military dictatorship"
+     },
+     {
+      "front": "When did civilian rule return to Brazil?",
+      "back": "1985"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Canada",
+  "facts": [
+   {
+    "id": "canada/location",
+    "title": "U.S. border",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Canada spans northern North America and shares the world's longest international land border with the United States.",
+    "detail": "It has coastline on the Atlantic, Pacific, and Arctic oceans.",
+    "source": "https://en.wikipedia.org/wiki/Canada",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Canada",
+      "map": {
+       "latitude": 57,
+       "longitude": -106,
+       "radiusKm": 2700
+      }
+     },
+     {
+      "front": "Which two countries share the world's longest international land border?",
+      "back": "Canada and the United States"
+     }
+    ]
+   },
+   {
+    "id": "canada/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Ottawa is Canada's capital.",
+    "detail": "Toronto, Montreal, and Vancouver are Canada's three largest metropolitan areas.",
+    "source": "https://en.wikipedia.org/wiki/Canada",
+    "cards": [
+     {
+      "front": "What is the capital of Canada?",
+      "back": "Ottawa"
+     }
+    ]
+   },
+   {
+    "id": "canada/languages",
+    "title": "English and French",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "English is Canada's most common first language, and both English and French are official federally, while French is Quebec's sole official language.",
+    "detail": "Canadians can receive federal government services in either official language.",
+    "source": "https://en.wikipedia.org/wiki/Canada",
+    "cards": [
+     {
+      "front": "What are Canada's two federal official languages?",
+      "back": "English and French"
+     },
+     {
+      "front": "What is Quebec's sole official language?",
+      "back": "French"
+     }
+    ]
+   },
+   {
+    "id": "canada/confederation",
+    "title": "Confederation",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Canada's Confederation in 1867 brought three British colonies together as a federal dominion with four provinces.",
+    "detail": "The original provinces were Ontario, Quebec, Nova Scotia, and New Brunswick.",
+    "source": "https://en.wikipedia.org/wiki/Canada",
+    "cards": [
+     {
+      "front": "What is the name for the union of British colonies that formed Canada in 1867?",
+      "back": "Confederation"
+     },
+     {
+      "front": "In what year did Canadian Confederation take place?",
+      "back": "1867"
+     }
+    ]
+   },
+   {
+    "id": "canada/monarchy",
+    "title": "Constitutional monarchy",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In Canada's constitutional monarchy, the monarch is head of state and the prime minister leads the government.",
+    "detail": "The governor general represents the monarch in Canada.",
+    "source": "https://en.wikipedia.org/wiki/Canada",
+    "cards": [
+     {
+      "front": "Who serves as Canada's head of state?",
+      "back": "The monarch"
+     },
+     {
+      "front": "Who leads Canada's government?",
+      "back": "The prime minister"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "China",
+  "facts": [
+   {
+    "id": "china/location",
+    "title": "Pacific coast",
+    "kind": "place",
+    "importance": 1,
+    "statement": "China lies on the western side of the Pacific in East Asia, with a coast that includes the Yellow Sea and the East China Sea.",
+    "detail": "The country's western terrain includes high plateaus and mountain ranges.",
+    "source": "https://en.wikipedia.org/wiki/China",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "China",
+      "map": {
+       "latitude": 35.7,
+       "longitude": 104.2,
+       "radiusKm": 2500
+      }
+     },
+     {
+      "front": "Which ocean lies off China's eastern coast?",
+      "back": "The Pacific Ocean"
+     }
+    ]
+   },
+   {
+    "id": "china/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Beijing is China's capital and was also the Ming dynasty's capital after it moved from Nanjing.",
+    "detail": "The Forbidden City served as the imperial palace in Beijing under the Ming.",
+    "source": "https://en.wikipedia.org/wiki/China",
+    "cards": [
+     {
+      "front": "What is the capital of China?",
+      "back": "Beijing"
+     },
+     {
+      "front": "Which city did the Ming dynasty move its capital from when it relocated to Beijing?",
+      "back": "Nanjing"
+     }
+    ]
+   },
+   {
+    "id": "china/mandarin",
+    "title": "Standard Mandarin",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "China's official spoken language is Standard Mandarin, based largely on the speech of Beijing.",
+    "detail": "Other widely spoken varieties of Chinese include Cantonese and Wu.",
+    "source": "https://en.wikipedia.org/wiki/China",
+    "cards": [
+     {
+      "front": "What is China's official spoken language?",
+      "back": "Standard Mandarin Chinese"
+     },
+     {
+      "front": "Which city's dialect is the main basis for Standard Mandarin?",
+      "back": "Beijing"
+     }
+    ]
+   },
+   {
+    "id": "china/peoples-republic",
+    "title": "Founding of the republic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Chinese Communist Party founded the People's Republic of China in 1949 after winning the civil war on the mainland, and the Republic of China government retreated to Taiwan.",
+    "detail": "Mao Zedong proclaimed the new republic, and the Chinese Communist Party remains its sole ruling party.",
+    "source": "https://en.wikipedia.org/wiki/China",
+    "cards": [
+     {
+      "front": "Which party founded the People's Republic of China in 1949?",
+      "back": "The Chinese Communist Party"
+     },
+     {
+      "front": "Where did the Republic of China government retreat in 1949?",
+      "back": "Taiwan"
+     }
+    ]
+   },
+   {
+    "id": "china/market-reforms",
+    "title": "Market reforms",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "China's reform and opening-up policies, begun in 1978, gave markets a larger role in the economy and spurred rapid growth.",
+    "detail": "Deng Xiaoping led China at the start of the reforms. In the decades that followed, China became more urban and less dependent on agriculture.",
+    "source": "https://en.wikipedia.org/wiki/China",
+    "cards": [
+     {
+      "front": "How did China's economic reforms beginning in 1978 change the role of markets?",
+      "back": "They gave markets a bigger role"
+     },
+     {
+      "front": "In what year did China begin its reform and opening-up policies?",
+      "back": "1978"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Colombia",
+  "facts": [
+   {
+    "id": "colombia/location",
+    "title": "Caribbean and Pacific coasts",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Colombia lies in northwestern South America and has coasts on both the Caribbean Sea and the Pacific Ocean.",
+    "detail": "Venezuela lies to the east, and Ecuador and Peru lie to the south and southwest.",
+    "source": "https://en.wikipedia.org/wiki/Colombia",
+    "cards": [
+     {
+      "front": "Which country is marked on the map?",
+      "back": "Colombia",
+      "map": {
+       "latitude": 4,
+       "longitude": -73.6,
+       "radiusKm": 650
+      }
+     },
+     {
+      "front": "Which two bodies of water border mainland Colombia to the north and west?",
+      "back": "The Caribbean Sea and Pacific Ocean"
+     }
+    ]
+   },
+   {
+    "id": "colombia/capital",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Bogotá is Colombia's capital and largest city, and it also served as the capital of Spain's Viceroyalty of New Granada.",
+    "detail": "The colonial city was originally named Santa Fe.",
+    "source": "https://en.wikipedia.org/wiki/Colombia",
+    "cards": [
+     {
+      "front": "What is the capital of Colombia?",
+      "back": "Bogotá"
+     },
+     {
+      "front": "Which Spanish viceroyalty was governed from what is now Bogotá?",
+      "back": "New Granada"
+     }
+    ]
+   },
+   {
+    "id": "colombia/spanish",
+    "title": "Spanish",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Spanish is Colombia's official language nationwide, and dozens of other languages are recognized regionally.",
+    "detail": "English and Creole are among the languages with regional recognition.",
+    "source": "https://en.wikipedia.org/wiki/Colombia",
+    "cards": [
+     {
+      "front": "What is Colombia's official language nationwide?",
+      "back": "Spanish"
+     }
+    ]
+   },
+   {
+    "id": "colombia/panama-secession",
+    "title": "Panama's secession",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Panama broke away from Colombia in 1903 with U.S. support tied to plans for the Panama Canal.",
+    "detail": "The United States later agreed to compensate Colombia, and Colombia formally recognized Panama under a treaty.",
+    "source": "https://en.wikipedia.org/wiki/Colombia",
+    "cards": [
+     {
+      "front": "Which country broke away from Colombia in 1903?",
+      "back": "Panama"
+     },
+     {
+      "front": "What planned construction project helped drive U.S. support for Panama's secession?",
+      "back": "The Panama Canal"
+     }
+    ]
+   },
+   {
+    "id": "colombia/farc-peace-deal",
+    "title": "FARC peace deal",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Colombia's government signed a peace deal with the FARC guerrilla group in 2016 after decades of armed conflict.",
+    "detail": "Voters rejected the initial agreement in a referendum. Congress approved a revised deal.",
+    "source": "https://en.wikipedia.org/wiki/Colombia",
+    "cards": [
+     {
+      "front": "Which guerrilla group signed a peace deal with Colombia's government in 2016?",
+      "back": "FARC"
+     },
+     {
+      "front": "When did Colombia sign its peace deal with the FARC?",
+      "back": "2016"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Country",
+  "facts": [
+   {
+    "id": "country/constituent-countries",
+    "title": "Constituent countries",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A sovereign state can include constituent countries, such as Scotland in the United Kingdom and Aruba in the Kingdom of the Netherlands.",
+    "detail": "The United Kingdom's other constituent countries are England, Wales, and Northern Ireland.",
+    "source": "https://en.wikipedia.org/wiki/Country",
+    "cards": [
+     {
+      "front": "What is Scotland's status within the United Kingdom?",
+      "back": "A constituent country"
+     },
+     {
+      "front": "Aruba is a constituent country within which sovereign state?",
+      "back": "The Kingdom of the Netherlands"
+     }
+    ]
+   },
+   {
+    "id": "country/partial-recognition",
+    "title": "Limited recognition",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Lists of countries may count places such as Kosovo and Taiwan differently because governments disagree over whether to recognize them as sovereign states.",
+    "detail": "Some entities commonly called countries are dependencies, another reason different lists can give different totals.",
+    "source": "https://en.wikipedia.org/wiki/Country",
+    "cards": [
+     {
+      "front": "Why do different lists of countries treat Taiwan differently?",
+      "back": "Governments disagree over recognizing its sovereignty"
+     }
+    ]
+   },
+   {
+    "id": "country/name-disputes",
+    "title": "Disputed country names",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "North Macedonia's name was disputed for years because Greece has a region also called Macedonia.",
+    "detail": "Country names can also change after colonial rule, as when Upper Volta became Burkina Faso.",
+    "source": "https://en.wikipedia.org/wiki/Country",
+    "cards": [
+     {
+      "front": "Which country has a region called Macedonia that was at the center of a dispute over North Macedonia's name?",
+      "back": "Greece"
+     }
+    ]
+   }
+  ]
+ }
+]
