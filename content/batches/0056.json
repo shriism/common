@@ -234,6 +234,29 @@
      {
       "front": "Which philosopher used “God” and “Nature” for the one substance he believed makes up the universe?",
       "back": "Baruch Spinoza"
+     },
+     {
+      "front": "What is the name for Spinoza’s view that God and the universe are identical?",
+      "back": "Pantheism"
+     }
+    ]
+   },
+   {
+    "id": "god/deism",
+    "title": "Deism",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Deism holds that God created the world and leaves it to run without further intervention.",
+    "detail": "That rules out divine acts such as miracles or answers to prayers.",
+    "source": "https://en.wikipedia.org/wiki/God",
+    "cards": [
+     {
+      "front": "Some of the Enlightenment’s thinkers saw God as a maker who created the world, then left it alone. What is this belief called?",
+      "back": "Deism"
+     },
+     {
+      "front": "Why would a deist not expect miracles?",
+      "back": "Deists believe God doesn’t intervene in the world"
      }
     ]
    }
@@ -815,6 +838,25 @@
      {
       "front": "What does interframe video compression encode to avoid storing each frame independently?",
       "back": "Differences between frames"
+     }
+    ]
+   },
+   {
+    "id": "video/film-and-tv-frame-rates",
+    "title": "Film and TV frame rates",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Traditional film’s rate of 24 frames per second differs from NTSC television’s 29.97, complicating transfers from film to video.",
+    "detail": "The PAL and SECAM television standards are closer to film at 25 frames per second.",
+    "source": "https://en.wikipedia.org/wiki/Video",
+    "cards": [
+     {
+      "front": "How many still pictures per second make up a traditional movie?",
+      "back": "24"
+     },
+     {
+      "front": "Which shows more frames per second, a traditional movie or American analog TV?",
+      "back": "American TV, at about 30"
      }
     ]
    }

@@ -356,6 +356,25 @@
       "back": "1991"
      }
     ]
+   },
+   {
+    "id": "information-age/moores-law",
+    "title": "Moore’s law",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Moore’s law predicts that the number of transistors on a dense computer chip doubles roughly every two years.",
+    "detail": "The observation dates to the mid-1960s, well before home computers caught on.",
+    "source": "https://en.wikipedia.org/wiki/Information_Age",
+    "cards": [
+     {
+      "front": "According to Moore’s law, how often does the transistor count on a dense chip roughly double?",
+      "back": "Every two years"
+     },
+     {
+      "front": "Which law predicts that computer chips will hold twice as many transistors every two years or so?",
+      "back": "Moore’s law"
+     }
+    ]
    }
   ]
  },

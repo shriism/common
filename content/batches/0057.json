@@ -95,6 +95,10 @@
      {
       "front": "Who made steam engines more efficient by adding a separate condenser?",
       "back": "James Watt"
+     },
+     {
+      "front": "James Watt’s improved steam engine saved large amounts of what?",
+      "back": "Fuel (coal)"
      }
     ]
    },
@@ -144,6 +148,25 @@
      {
       "front": "What labor practice did Britain’s 1833 and 1844 Factory Acts restrict?",
       "back": "Child labor"
+     }
+    ]
+   },
+   {
+    "id": "industrial-revolution/spinning-jenny",
+    "title": "Spinning jenny",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "James Hargreaves invented the spinning jenny, the first practical spinning machine with multiple spindles.",
+    "detail": "Samuel Crompton later combined features of the jenny and the water frame to make the spinning mule.",
+    "source": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+    "cards": [
+     {
+      "front": "What did the spinning jenny let one worker do?",
+      "back": "Spin several threads at once"
+     },
+     {
+      "front": "Who invented the spinning jenny?",
+      "back": "James Hargreaves"
      }
     ]
    }

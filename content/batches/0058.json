@@ -408,6 +408,21 @@
       "back": "Whether the setting meets minimum medical standards"
      }
     ]
+   },
+   {
+    "id": "abortion/medication-and-aspiration",
+    "title": "Medication and aspiration",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A common method for early abortion uses the drugs mifepristone and misoprostol, while a common surgical method uses suction.",
+    "detail": "Mifepristone, also known as RU-486, became available for medication abortion in the 1980s.",
+    "source": "https://en.wikipedia.org/wiki/Abortion",
+    "cards": [
+     {
+      "front": "Mifepristone and misoprostol are used together for what?",
+      "back": "Ending an early pregnancy"
+     }
+    ]
    }
   ]
  },
