@@ -9,40 +9,14 @@
     "statement": "Corn was domesticated in Mesoamerica, potatoes in the Andes, and Asian rice in China.",
     "detail": "Corn was bred from a wild grass called teosinte. Farming took root independently in several parts of the world.",
     "source": "https://en.wikipedia.org/wiki/Agriculture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where were potatoes first domesticated?",
-      "answer": "The Andes",
-      "wrong": [
-       "Mesoamerica",
-       "Southern China",
-       "The African Sahel"
-      ]
+      "front": "Where were potatoes first domesticated?",
+      "back": "The Andes"
      },
      {
-      "format": "sort",
-      "prompt": "Match each crop to where it was first domesticated.",
-      "groups": [
-       {
-        "name": "Mesoamerica",
-        "items": [
-         "Corn"
-        ]
-       },
-       {
-        "name": "Andes",
-        "items": [
-         "Potato"
-        ]
-       },
-       {
-        "name": "China",
-        "items": [
-         "Asian rice"
-        ]
-       }
-      ]
+      "front": "Where was corn first domesticated?",
+      "back": "Mesoamerica"
      }
     ]
    },
@@ -53,36 +27,10 @@
     "statement": "Monoculture grows one crop variety over a large area, while intercropping grows multiple crops together at the same time.",
     "detail": "Pests can build up in monocultures. The Indigenous Three Sisters planting system in North America grows corn, climbing beans, and squash together.",
     "source": "https://en.wikipedia.org/wiki/Agriculture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A farm grows corn and beans together in the same field. What practice is this?",
-      "answer": "Intercropping",
-      "wrong": [
-       "Crop rotation",
-       "Monoculture",
-       "Leaving land fallow"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which planting system does each field use?",
-      "groups": [
-       {
-        "name": "Monoculture",
-        "items": [
-         "Hundreds of acres of one corn variety",
-         "A large field of one wheat variety"
-        ]
-       },
-       {
-        "name": "Intercropping",
-        "items": [
-         "Corn, beans, and squash grown together",
-         "Wheat and peas grown together"
-        ]
-       }
-      ]
+      "front": "A farm grows corn and beans together in the same field. What practice is this?",
+      "back": "Intercropping"
      }
     ]
    },
@@ -93,23 +41,10 @@
     "statement": "Agriculture accounts for about 70% of freshwater withdrawals worldwide.",
     "detail": "In places with too little rain for crops, farmers may rely on irrigation, including water pumped from underground.",
     "source": "https://en.wikipedia.org/wiki/Agriculture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Roughly what share of global freshwater withdrawals goes to agriculture?",
-      "answer": "70%",
-      "wrong": [
-       "20%",
-       "40%",
-       "90%"
-      ]
-     },
-     {
-      "format": "number",
-      "prompt": "Estimate agriculture’s share of global freshwater withdrawals.",
-      "value": 70,
-      "tolerance": 7,
-      "unit": "%"
+      "front": "Estimate agriculture’s share of global freshwater withdrawals.",
+      "back": "About 70%"
      }
     ]
    },
@@ -120,24 +55,14 @@
     "statement": "Unsustainable farming practices in North America helped cause the Dust Bowl of the 1930s.",
     "detail": "Plowing can leave soil more vulnerable to erosion.",
     "source": "https://en.wikipedia.org/wiki/Agriculture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which practice helped set the stage for the 1930s Dust Bowl?",
-      "answer": "Unsustainable farming",
-      "wrong": [
-       "Expansion of strip mining",
-       "Widespread logging",
-       "Poorly managed river dams"
-      ]
+      "front": "Which practice helped set the stage for the 1930s Dust Bowl?",
+      "back": "Unsustainable farming"
      },
      {
-      "format": "type",
-      "prompt": "What was the 1930s environmental disaster in North America that unsustainable farming helped cause?",
-      "accepted": [
-       "Dust Bowl",
-       "The Dust Bowl"
-      ]
+      "front": "What was the 1930s environmental disaster in North America that unsustainable farming helped cause?",
+      "back": "Dust Bowl"
      }
     ]
    }
@@ -153,36 +78,10 @@
     "statement": "The unemployment rate measures the share of the labor force without a job and actively looking for one.",
     "detail": "People who give up looking because they see few prospects drop out of the labor force measure.",
     "source": "https://en.wikipedia.org/wiki/Economics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who counts as unemployed in the standard unemployment rate?",
-      "answer": "A laid-off worker applying for jobs",
-      "wrong": [
-       "A retiree who stopped working",
-       "A worker looking for better pay",
-       "A former worker who stopped applying"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "How is each person counted in standard labor-force statistics?",
-      "groups": [
-       {
-        "name": "Unemployed",
-        "items": [
-         "Laid-off builder applying for jobs",
-         "Former cashier actively seeking work"
-        ]
-       },
-       {
-        "name": "Outside the labor force",
-        "items": [
-         "Retiree who wants no job",
-         "Former employee who gave up looking"
-        ]
-       }
-      ]
+      "front": "Who counts as unemployed in the standard unemployment rate?",
+      "back": "Someone without a job who is actively looking for one"
      }
     ]
    },
@@ -193,36 +92,14 @@
     "statement": "Fiscal policy uses government spending and taxes, while monetary policy uses central bank tools such as interest rates.",
     "detail": "A government can fund highway work when builders are out of a job. A central bank can change its policy rate to influence borrowing and spending.",
     "source": "https://en.wikipedia.org/wiki/Economics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which headline describes a fiscal policy move?",
-      "answer": "Government cuts income taxes",
-      "wrong": [
-       "Central bank raises interest rates",
-       "Central bank sells bonds",
-       "Central bank cuts interest rates"
-      ]
+      "front": "How does fiscal policy differ from monetary policy?",
+      "back": "Governments run fiscal policy through taxes and spending. Central banks run monetary policy through interest rates."
      },
      {
-      "format": "sort",
-      "prompt": "Which kind of policy is each action?",
-      "groups": [
-       {
-        "name": "Fiscal policy",
-        "items": [
-         "Government increases highway spending",
-         "Government cuts taxes"
-        ]
-       },
-       {
-        "name": "Monetary policy",
-        "items": [
-         "Central bank raises its policy rate",
-         "Central bank lowers its policy rate"
-        ]
-       }
-      ]
+      "front": "Is a government tax cut fiscal or monetary policy?",
+      "back": "Fiscal policy"
      }
     ]
    },
@@ -233,31 +110,18 @@
     "statement": "An externality is a cost or benefit to others that the price of a good or service leaves out.",
     "detail": "Economists use air pollution as an example of a cost and lower crime from education as an example of a benefit.",
     "source": "https://en.wikipedia.org/wiki/Economics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A factory’s air pollution harms nearby residents. Which cost is an externality?",
-      "answer": "Health costs borne by neighbors",
-      "wrong": [
-       "Wages paid by the factory",
-       "Materials bought by the factory",
-       "Repairs paid for by the factory"
-      ]
+      "front": "A factory's pollution harms nearby residents. What do economists call that cost?",
+      "back": "A negative externality"
      },
      {
-      "format": "choice",
-      "prompt": "Which benefit of education is a positive externality?",
-      "answer": "Lower crime in the community",
-      "wrong": [
-       "Higher wages for the graduate",
-       "Tuition revenue for the school",
-       "Course credit for the student"
-      ]
+      "front": "Education lowers crime in the community. What do economists call that benefit?",
+      "back": "A positive externality"
      },
      {
-      "format": "recall",
-      "prompt": "What makes something an externality?",
-      "answer": "It is a cost or benefit to other people that the price of the good or service leaves out."
+      "front": "What makes something an externality?",
+      "back": "It is a cost or benefit to other people that the price of the good or service leaves out."
      }
     ]
    },
@@ -268,36 +132,14 @@
     "statement": "At a given price, a shortage means buyers want more than sellers offer, while a surplus means sellers offer more than buyers want.",
     "detail": "In the basic supply-and-demand model, a shortage puts upward pressure on the price and a surplus puts downward pressure on it.",
     "source": "https://en.wikipedia.org/wiki/Economics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "At the current price, buyers want more eggs than sellers are offering. What does the market have?",
-      "answer": "A shortage of eggs",
-      "wrong": [
-       "A surplus of eggs",
-       "A balance of supply and demand",
-       "A fall in demand for eggs"
-      ]
+      "front": "At the current price, buyers want more eggs than sellers are offering. What does the market have?",
+      "back": "A shortage of eggs"
      },
      {
-      "format": "sort",
-      "prompt": "Which condition holds at the current price?",
-      "groups": [
-       {
-        "name": "Shortage",
-        "items": [
-         "Shoppers want more milk than stores offer",
-         "Buyers want more homes than sellers list"
-        ]
-       },
-       {
-        "name": "Surplus",
-        "items": [
-         "Sellers offer more apples than shoppers want",
-         "Sellers list more bikes than buyers want"
-        ]
-       }
-      ]
+      "front": "At the current price, sellers offer more than buyers want. What does the market have?",
+      "back": "A surplus"
      }
     ]
    }
@@ -313,36 +155,14 @@
     "statement": "An import tariff taxes goods entering a country, while an import quota limits how much of a good can enter.",
     "detail": "Governments have used both measures to restrict foreign competition. Such policies were especially common in the 1930s.",
     "source": "https://en.wikipedia.org/wiki/Trade",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A country adds a 15% duty to imported steel. What kind of trade restriction is that?",
-      "answer": "An import tariff",
-      "wrong": [
-       "An import quota",
-       "A trade embargo",
-       "An export subsidy"
-      ]
+      "front": "A country adds a 15% duty to imported steel. What kind of trade restriction is that?",
+      "back": "An import tariff"
      },
      {
-      "format": "sort",
-      "prompt": "Which tool is each trade restriction?",
-      "groups": [
-       {
-        "name": "Import tariff",
-        "items": [
-         "10% duty on imported steel",
-         "Tax on each imported car"
-        ]
-       },
-       {
-        "name": "Import quota",
-        "items": [
-         "Annual cap on imported sugar",
-         "Limit on the number of imported cars"
-        ]
-       }
-      ]
+      "front": "A country caps how much sugar can be imported each year. What is this?",
+      "back": "An import quota"
      }
     ]
    },
@@ -353,25 +173,14 @@
     "statement": "The World Trade Organization was created in 1995 to facilitate trade among its members.",
     "detail": "Its creation was set out in an agreement under the General Agreement on Tariffs and Trade, or GATT. China joined in 2001.",
     "source": "https://en.wikipedia.org/wiki/Trade",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which organization was created in 1995 to facilitate world trade?",
-      "answer": "World Trade Organization",
-      "wrong": [
-       "International Monetary Fund",
-       "World Bank",
-       "European Union"
-      ]
+      "front": "Which organization was created in 1995 to facilitate world trade?",
+      "back": "World Trade Organization"
      },
      {
-      "format": "type",
-      "prompt": "What global trade organization was created in 1995 under an agreement reached through GATT?",
-      "accepted": [
-       "World Trade Organization",
-       "WTO",
-       "The World Trade Organization"
-      ]
+      "front": "What global trade organization was created in 1995 under an agreement reached through GATT?",
+      "back": "World Trade Organization"
      }
     ]
    },
@@ -382,26 +191,14 @@
     "statement": "An embargo bars trade with a country, either broadly or for specified goods.",
     "detail": "The long-running U.S. restrictions on trade with Cuba are a well-known example.",
     "source": "https://en.wikipedia.org/wiki/Trade",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A country bans imports from a trading partner altogether. What kind of measure is that?",
-      "answer": "An embargo",
-      "wrong": [
-       "A tariff",
-       "An import quota",
-       "An export subsidy"
-      ]
+      "front": "A country bans imports from a trading partner altogether. What kind of measure is that?",
+      "back": "An embargo"
      },
      {
-      "format": "type",
-      "prompt": "What kind of trade ban has the United States long kept in place against Cuba?",
-      "accepted": [
-       "Embargo",
-       "An embargo",
-       "Trade embargo",
-       "Economic embargo"
-      ]
+      "front": "What kind of trade ban has the United States long kept in place against Cuba?",
+      "back": "Embargo"
      }
     ]
    },
@@ -412,31 +209,14 @@
     "statement": "Fair trade promotes labor, social, and environmental standards for how goods are produced.",
     "detail": "Standards can include provisions against forced labor or a minimum price for crops such as coffee. Nongovernmental organizations may independently check compliance with labeling rules.",
     "source": "https://en.wikipedia.org/wiki/Trade",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which practice best illustrates a fair trade standard for imported clothing?",
-      "answer": "Verify that forced labor was excluded",
-      "wrong": [
-       "Set a quota on clothing imports",
-       "Apply one tariff to all clothing",
-       "Waive duties for large orders"
-      ]
+      "front": "How can fair trade protect coffee growers from low prices?",
+      "back": "By setting a minimum price"
      },
      {
-      "format": "choice",
-      "prompt": "Which measure has been used as part of fair trade for coffee?",
-      "answer": "A minimum price for producers",
-      "wrong": [
-       "An import ban on roasted beans",
-       "A cap on shipments per country",
-       "A tariff on unroasted beans"
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "How do fair trade standards relate to the goods shoppers buy?",
-      "answer": "They set labor, social, or environmental expectations for how the goods are produced."
+      "front": "How do fair trade standards relate to the goods shoppers buy?",
+      "back": "They set labor, social, or environmental expectations for how the goods are produced."
      }
     ]
    }
@@ -452,24 +232,14 @@
     "statement": "Henry Ford’s company popularized mass production by applying electrically powered equipment to sequential production.",
     "detail": "Ford arranged specialized machines along the production flow for the Model T, including machines that could drill several holes in an engine block at once.",
     "source": "https://en.wikipedia.org/wiki/Manufacturing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which automaker helped popularize mass production with the Model T?",
-      "answer": "Ford",
-      "wrong": [
-       "General Motors",
-       "Chrysler",
-       "Studebaker"
-      ]
+      "front": "Which automaker helped popularize mass production with the Model T?",
+      "back": "Ford"
      },
      {
-      "format": "type",
-      "prompt": "Which industrialist’s company popularized mass production with its Model T factories?",
-      "accepted": [
-       "Henry Ford",
-       "Ford"
-      ]
+      "front": "Which industrialist’s company popularized mass production with its Model T factories?",
+      "back": "Henry Ford"
      }
     ]
    },
@@ -480,36 +250,14 @@
     "statement": "Push manufacturing makes goods based on forecasts, while pull manufacturing makes them in response to demand from the next production stage.",
     "detail": "A push system plans how big its production batches should be ahead of time. A pull system makes more parts when the next stage needs to replenish them.",
     "source": "https://en.wikipedia.org/wiki/Manufacturing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A plant uses next quarter’s sales forecast to schedule production. Why is this a push system?",
-      "answer": "A forecast triggers production",
-      "wrong": [
-       "Actual orders trigger production",
-       "Low inventory triggers production",
-       "The next station requests parts"
-      ]
+      "front": "A plant uses next quarter’s sales forecast to schedule production. Why is this a push system?",
+      "back": "A forecast triggers production"
      },
      {
-      "format": "sort",
-      "prompt": "What triggers each production run?",
-      "groups": [
-       {
-        "name": "Push manufacturing",
-        "items": [
-         "A forecast of next quarter’s car sales",
-         "A projection of next month’s appliance orders"
-        ]
-       },
-       {
-        "name": "Pull manufacturing",
-        "items": [
-         "A request for parts from final assembly",
-         "A signal to refill the next station’s parts bin"
-        ]
-       }
-      ]
+      "front": "What triggers production in a pull system?",
+      "back": "Actual demand, such as a request for more parts"
      }
     ]
    },
@@ -520,23 +268,14 @@
     "statement": "China led the world in manufacturing output in 2024, producing about one-third of the global total.",
     "detail": "The United States was second in the United Nations Industrial Development Organization’s figures for that year.",
     "source": "https://en.wikipedia.org/wiki/Manufacturing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which country accounted for about a third of world manufacturing output in 2024?",
-      "answer": "China",
-      "wrong": [
-       "United States",
-       "Japan",
-       "Germany"
-      ]
+      "front": "Which country accounted for about a third of world manufacturing output in 2024?",
+      "back": "China"
      },
      {
-      "format": "number",
-      "prompt": "Roughly what percentage of world manufacturing output came from China in 2024?",
-      "value": 32,
-      "tolerance": 5,
-      "unit": "%"
+      "front": "Roughly what percentage of world manufacturing output came from China in 2024?",
+      "back": "About 32%"
      }
     ]
    }
@@ -552,21 +291,14 @@
     "statement": "In a federal system, the constitution divides governing power between the national government and states or similar units.",
     "detail": "The United States is a federal republic. The units in a federation may be called states, provinces, or regions.",
     "source": "https://en.wikipedia.org/wiki/Government",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which principle is at work when a constitution divides authority between a national government and state governments?",
-      "answer": "Federalism",
-      "wrong": [
-       "Separation of powers",
-       "Majority rule",
-       "Parliamentary sovereignty"
-      ]
+      "front": "Which principle is at work when a constitution divides authority between a national government and state governments?",
+      "back": "Federalism"
      },
      {
-      "format": "recall",
-      "prompt": "How is governing power divided in a federal system?",
-      "answer": "The constitution gives governing powers to both the national government and the states, provinces, or other units that make up the federation."
+      "front": "How is governing power divided in a federal system?",
+      "back": "The constitution gives governing powers to both the national government and the states, provinces, or other units that make up the federation."
      }
     ]
    },
@@ -577,36 +309,14 @@
     "statement": "In a direct democracy citizens decide policy themselves, while in a representative democracy they elect people to make governing decisions.",
     "detail": "A system can combine these approaches by electing lawmakers and letting voters decide some issues in referendums.",
     "source": "https://en.wikipedia.org/wiki/Government",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which illustrates direct democracy?",
-      "answer": "Voters decide a policy in a referendum",
-      "wrong": [
-       "Voters pick legislators to set policy",
-       "A council appoints a city manager",
-       "Legislators elect a presiding officer"
-      ]
+      "front": "Voters decide a policy in a referendum. What kind of democracy is this?",
+      "back": "Direct democracy"
      },
      {
-      "format": "sort",
-      "prompt": "Which democratic approach does each vote illustrate?",
-      "groups": [
-       {
-        "name": "Direct democracy",
-        "items": [
-         "Residents vote on a ballot initiative",
-         "Voters decide a policy in a referendum"
-        ]
-       },
-       {
-        "name": "Representative democracy",
-        "items": [
-         "Voters elect lawmakers to decide policy",
-         "Residents elect a council to govern"
-        ]
-       }
-      ]
+      "front": "Voters elect lawmakers to decide policy. What kind of democracy is this?",
+      "back": "Representative democracy"
      }
     ]
    },
@@ -617,28 +327,14 @@
     "statement": "A coalition government forms when two or more political parties agree to govern together.",
     "detail": "A coalition can hold a majority of parliamentary seats. A party can also govern alone without holding a majority.",
     "source": "https://en.wikipedia.org/wiki/Government",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Two parties agree to govern together after a parliamentary election. What have they formed?",
-      "answer": "A coalition government",
-      "wrong": [
-       "A single-party government",
-       "An opposition bloc",
-       "A nonpartisan cabinet"
-      ]
+      "front": "Two parties agree to govern together after a parliamentary election. What have they formed?",
+      "back": "A coalition government"
      },
      {
-      "format": "type",
-      "prompt": "What is a government formed by multiple parties under a joint governing agreement called?",
-      "accepted": [
-       "Coalition government",
-       "Coalition",
-       "Governing coalition",
-       "Government coalition",
-       "Multiparty coalition",
-       "Multi-party coalition"
-      ]
+      "front": "What is a government formed by multiple parties under a joint governing agreement called?",
+      "back": "Coalition government"
      }
     ]
    },
@@ -649,36 +345,10 @@
     "statement": "In a parliamentary system, a majority government holds more than half the seats, while a minority government governs without that majority.",
     "detail": "A minority government often relies on support from parties outside the government.",
     "source": "https://en.wikipedia.org/wiki/Government",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A party governs alone with the largest share of seats in parliament, but fewer than half. What does it lead?",
-      "answer": "A minority government",
-      "wrong": [
-       "A majority government",
-       "A coalition government",
-       "A unity government"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "What is each government’s standing in parliament?",
-      "groups": [
-       {
-        "name": "Majority government",
-        "items": [
-         "Governing party holds 60% of seats",
-         "Governing parties together hold 55% of seats"
-        ]
-       },
-       {
-        "name": "Minority government",
-        "items": [
-         "Governing party holds 40% of seats",
-         "Governing parties together hold 45% of seats"
-        ]
-       }
-      ]
+      "front": "A party governs alone with the largest share of seats in parliament, but fewer than half. What does it lead?",
+      "back": "A minority government"
      }
     ]
    }
@@ -694,21 +364,14 @@
     "statement": "A state is the enduring political organization of a territory, while a government exercises its authority at a particular time.",
     "detail": "Successive governments can act on behalf of the same state.",
     "source": "https://en.wikipedia.org/wiki/State_(polity)",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "An election brings a new governing party into office. What has changed hands?",
-      "answer": "Control of the government",
-      "wrong": [
-       "Sovereignty over the country",
-       "International recognition of the state",
-       "Ownership of the state’s territory"
-      ]
+      "front": "An election brings a new governing party into office. What has changed hands?",
+      "back": "Control of the government"
      },
      {
-      "format": "recall",
-      "prompt": "How can a country change governments and remain the same state?",
-      "answer": "The state is the enduring political organization. A new government takes over the authority to act on its behalf."
+      "front": "How can a country change governments and remain the same state?",
+      "back": "The state is the enduring political organization. A new government takes over the authority to act on its behalf."
      }
     ]
    },
@@ -719,54 +382,10 @@
     "statement": "The Montevideo Convention identifies four qualifications for statehood: a permanent population, a defined territory, a government, and the capacity to deal with other states.",
     "detail": "Under the convention, a federation counts as one entity in international law.",
     "source": "https://en.wikipedia.org/wiki/State_(polity)",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which is one of the Montevideo Convention’s qualifications for statehood?",
-      "answer": "A permanent population",
-      "wrong": [
-       "A common language",
-       "A national currency",
-       "A standing army"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the four qualifications for statehood set out in the Montevideo Convention.",
-      "items": [
-       [
-        "Permanent population",
-        "A permanent population",
-        "Permanent residents",
-        "A permanent resident population",
-        "Stable population"
-       ],
-       [
-        "Defined territory",
-        "A defined territory",
-        "Definite territory",
-        "Defined borders",
-        "Territory",
-        "A territory"
-       ],
-       [
-        "Government",
-        "A government",
-        "Governing authority",
-        "A governing authority"
-       ],
-       [
-        "Capacity to enter into relations with other states",
-        "Ability to deal with other states",
-        "Ability to conduct foreign relations",
-        "Capacity for foreign relations",
-        "Ability to enter into relations with other countries",
-        "Capacity to establish diplomatic relations",
-        "Ability to have diplomatic relations",
-        "Ability to conduct international relations",
-        "Ability to maintain foreign relations"
-       ]
-      ]
+      "front": "Name the four qualifications for statehood set out in the Montevideo Convention.",
+      "back": "Permanent population, Defined territory, Government and Capacity to enter into relations with other states"
      }
     ]
    },
@@ -777,38 +396,14 @@
     "statement": "Singapore, Monaco, and Vatican City are modern examples of independent city-states.",
     "detail": "City-states used to be more common. Some cities, such as Germany’s city-states, are instead part of a federation.",
     "source": "https://en.wikipedia.org/wiki/State_(polity)",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these is an independent city-state?",
-      "answer": "Singapore",
-      "wrong": [
-       "Hong Kong",
-       "London",
-       "Gibraltar"
-      ]
+      "front": "Name an independent city-state.",
+      "back": "Singapore, Monaco or Vatican City"
      },
      {
-      "format": "sort",
-      "prompt": "Is each place an independent city-state, or part of a larger country?",
-      "groups": [
-       {
-        "name": "Independent",
-        "items": [
-         "Singapore",
-         "Monaco",
-         "Vatican City"
-        ]
-       },
-       {
-        "name": "Part of a country",
-        "items": [
-         "Hong Kong",
-         "Hamburg",
-         "Ceuta"
-        ]
-       }
-      ]
+      "front": "Is Hong Kong an independent city-state?",
+      "back": "No, it's part of China"
      }
     ]
    },
@@ -819,21 +414,14 @@
     "statement": "A state governs territory, while a nation is a community tied together by a shared political, cultural, or historical identity.",
     "detail": "A single state can encompass several national communities. The Habsburg Empire of Austria-Hungary is a historical example.",
     "source": "https://en.wikipedia.org/wiki/State_(polity)",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How could Austria-Hungary be one state and encompass several nations?",
-      "answer": "One government can rule distinct peoples",
-      "wrong": [
-       "One people can elect several governments",
-       "One territory can have several capitals",
-       "One state can join several alliances"
-      ]
+      "front": "How could Austria-Hungary be one state and encompass several nations?",
+      "back": "One government can rule distinct peoples"
      },
      {
-      "format": "recall",
-      "prompt": "How do the terms state and nation differ?",
-      "answer": "A state is a political organization with authority over territory. A nation is a community whose people share a political, cultural, or historical identity."
+      "front": "How do the terms state and nation differ?",
+      "back": "A state is a political organization with authority over territory. A nation is a community whose people share a political, cultural, or historical identity."
      }
     ]
    }
@@ -849,21 +437,14 @@
     "statement": "First-past-the-post elections tend to favor two major parties, while proportional representation is more likely to support several.",
     "detail": "Political scientists call this tendency Duverger’s law.",
     "source": "https://en.wikipedia.org/wiki/Politics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What kind of party system does first-past-the-post voting tend to favor?",
-      "answer": "Two major parties",
-      "wrong": [
-       "One dominant party",
-       "Several major parties",
-       "Only independent candidates"
-      ]
+      "front": "What kind of party system does first-past-the-post voting tend to favor?",
+      "back": "Two major parties"
      },
      {
-      "format": "recall",
-      "prompt": "How do first-past-the-post and proportional representation tend to affect the number of major parties?",
-      "answer": "First-past-the-post tends to favor two major parties. Proportional representation tends to support several."
+      "front": "How do first-past-the-post and proportional representation tend to affect the number of major parties?",
+      "back": "First-past-the-post tends to favor two major parties. Proportional representation tends to support several."
      }
     ]
    },
@@ -874,27 +455,14 @@
     "statement": "The political labels left and right trace back to seating in France’s National Assembly during the French Revolution.",
     "detail": "Supporters of the republic sat on the left, and defenders of the monarchy and traditional privileges sat on the right.",
     "source": "https://en.wikipedia.org/wiki/Politics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which event gave politics the labels left and right?",
-      "answer": "French Revolution",
-      "wrong": [
-       "American Revolution",
-       "Russian Revolution",
-       "English Civil War"
-      ]
+      "front": "Which event gave politics the labels left and right?",
+      "back": "French Revolution"
      },
      {
-      "format": "type",
-      "prompt": "During which revolution did seating in the National Assembly give politics its left and right labels?",
-      "accepted": [
-       "French Revolution",
-       "The French Revolution",
-       "Revolution of 1789",
-       "French Revolution of 1789",
-       "1789 French Revolution"
-      ]
+      "front": "During which revolution did seating in the National Assembly give politics its left and right labels?",
+      "back": "French Revolution"
      }
     ]
    },
@@ -905,31 +473,18 @@
     "statement": "A political party’s platform is a written statement of the goals and policies the party supports.",
     "detail": "A platform brings a party’s specific proposals together and can express common ground among the different groups that support it.",
     "source": "https://en.wikipedia.org/wiki/Politics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where would you look for an American party’s official proposals on taxes and trade?",
-      "answer": "Its party platform",
-      "wrong": [
-       "Its convention schedule",
-       "Its membership rolls",
-       "Its candidate filing forms"
-      ]
+      "front": "Where would you look for an American party’s official proposals on taxes and trade?",
+      "back": "Its party platform"
      },
      {
-      "format": "choice",
-      "prompt": "A party publishes its goals for schools and policing before an election. What has it put out?",
-      "answer": "A party platform",
-      "wrong": [
-       "A campaign budget",
-       "A voter guide",
-       "A ballot initiative"
-      ]
+      "front": "A party publishes its goals for schools and policing before an election. What has it put out?",
+      "back": "A party platform"
      },
      {
-      "format": "recall",
-      "prompt": "What does a political party’s platform tell voters?",
-      "answer": "It sets out the policies and goals that the party supports."
+      "front": "What does a political party’s platform tell voters?",
+      "back": "It sets out the policies and goals that the party supports."
      }
     ]
    }
@@ -945,21 +500,14 @@
     "statement": "In common law systems, higher courts’ rulings can bind lower courts, while civil law systems rely primarily on written codes.",
     "detail": "Common law developed in England. The French and German civil codes influenced legal systems in much of continental Europe and beyond.",
     "source": "https://en.wikipedia.org/wiki/Law",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What carries particular weight in a common law system?",
-      "answer": "Binding precedent from higher courts",
-      "wrong": [
-       "A single comprehensive civil code",
-       "Rulings made by individual jurors",
-       "Agreements between the parties"
-      ]
+      "front": "What carries particular weight in a common law system?",
+      "back": "Binding precedent from higher courts"
      },
      {
-      "format": "recall",
-      "prompt": "How does a common law system differ from a civil law system in where judges look for the law?",
-      "answer": "Common law gives binding force to higher courts’ rulings. Civil law systems rely chiefly on enacted codes."
+      "front": "How does a common law system differ from a civil law system in where judges look for the law?",
+      "back": "Common law gives binding force to higher courts’ rulings. Civil law systems rely chiefly on enacted codes."
      }
     ]
    },
@@ -970,36 +518,14 @@
     "statement": "In a criminal case the government prosecutes an alleged offense, while a civil case can involve one party asking another for compensation.",
     "detail": "The same kind of conduct, such as an assault, can give rise to a criminal charge and a civil claim.",
     "source": "https://en.wikipedia.org/wiki/Law",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In a criminal prosecution, who brings the case against the accused?",
-      "answer": "The government",
-      "wrong": [
-       "The victim’s lawyer",
-       "The trial jury",
-       "The trial judge"
-      ]
+      "front": "In a criminal prosecution, who brings the case against the accused?",
+      "back": "The government"
      },
      {
-      "format": "sort",
-      "prompt": "What kind of case is each action?",
-      "groups": [
-       {
-        "name": "Criminal case",
-        "items": [
-         "State prosecutes an assault",
-         "Prosecutor brings charges for trespassing"
-        ]
-       },
-       {
-        "name": "Civil case",
-        "items": [
-         "Injured customer sues a manufacturer",
-         "Neighbor seeks an order to stop a nuisance"
-        ]
-       }
-      ]
+      "front": "Who brings a civil case?",
+      "back": "Usually a private person or organization, such as an injured customer"
      }
     ]
    },
@@ -1010,27 +536,14 @@
     "statement": "In 1215, English barons forced King John to accept Magna Carta, a charter that limited his authority.",
     "detail": "It also required the king’s judges to hear certain cases in a fixed place, making those courts less dependent on where the royal party traveled.",
     "source": "https://en.wikipedia.org/wiki/Law",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which charter did England’s barons force King John to accept in 1215?",
-      "answer": "Magna Carta",
-      "wrong": [
-       "English Bill of Rights",
-       "Petition of Right",
-       "Act of Settlement"
-      ]
+      "front": "Which charter did England’s barons force King John to accept in 1215?",
+      "back": "Magna Carta"
      },
      {
-      "format": "type",
-      "prompt": "What was the name of the 1215 charter that placed limits on King John?",
-      "accepted": [
-       "Magna Carta",
-       "The Magna Carta",
-       "Magna Charta",
-       "Great Charter",
-       "The Great Charter"
-      ]
+      "front": "What was the name of the 1215 charter that placed limits on King John?",
+      "back": "Magna Carta"
      }
     ]
    },
@@ -1041,29 +554,14 @@
     "statement": "Judicial review of an agency decision can test whether the agency had legal authority and followed required procedures.",
     "detail": "Where the law permits it, people can ask a court to review actions by agencies and other public authorities.",
     "source": "https://en.wikipedia.org/wiki/Law",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What can a court examine when reviewing a public agency’s decision?",
-      "answer": "Whether the agency followed required procedures",
-      "wrong": [
-       "Whether voters would reelect agency officials",
-       "Whether legislators should enlarge the agency",
-       "Whether the judge prefers a different policy"
-      ]
+      "front": "What can a court examine when reviewing a public agency’s decision?",
+      "back": "Whether the agency followed required procedures"
      },
      {
-      "format": "type",
-      "prompt": "What is it called when a court examines whether an agency acted within its legal authority?",
-      "accepted": [
-       "Judicial review",
-       "Judicial review of administrative action",
-       "Judicial review of an agency action",
-       "Judicial review of an agency decision",
-       "Judicial review of administrative decisions",
-       "Judicial review of agency action",
-       "Court review"
-      ]
+      "front": "What is it called when a court examines whether an agency acted within its legal authority?",
+      "back": "Judicial review"
      }
     ]
    }
@@ -1079,29 +577,14 @@
     "statement": "A ceasefire is an agreement to suspend fighting, often for a limited period.",
     "detail": "A pause can make it possible to deliver humanitarian aid or give the parties time to work toward a settlement.",
     "source": "https://en.wikipedia.org/wiki/War",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Two sides agree to stop fighting for three days to allow aid deliveries. What is this agreement?",
-      "answer": "A temporary ceasefire",
-      "wrong": [
-       "A peace settlement",
-       "A military alliance",
-       "A surrender agreement"
-      ]
+      "front": "Two sides agree to stop fighting for three days to allow aid deliveries. What is this agreement?",
+      "back": "A temporary ceasefire"
      },
      {
-      "format": "type",
-      "prompt": "What is the general term for an agreement between opposing forces to suspend fighting?",
-      "accepted": [
-       "Ceasefire",
-       "Cease-fire",
-       "Cease fire",
-       "Truce",
-       "Temporary truce",
-       "Humanitarian pause",
-       "Cessation of hostilities"
-      ]
+      "front": "What is the general term for an agreement between opposing forces to suspend fighting?",
+      "back": "Ceasefire"
      }
     ]
    },
@@ -1112,36 +595,10 @@
     "statement": "International humanitarian law governs conduct during armed conflict, while a separate set of rules governs when resorting to force is lawful.",
     "detail": "Reports on the laws of war may use the Latin terms jus in bello for conduct during war and jus ad bellum for resorting to force.",
     "source": "https://en.wikipedia.org/wiki/War",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which question falls under international humanitarian law?",
-      "answer": "How must parties treat civilians during fighting?",
-      "wrong": [
-       "Was the initial resort to force lawful?",
-       "May a country join a defense alliance?",
-       "Should a legislature approve military spending?"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which part of the law of war addresses each question?",
-      "groups": [
-       {
-        "name": "Conduct during war",
-        "items": [
-         "Treatment of civilians during fighting",
-         "Rules for how hostilities are conducted"
-        ]
-       },
-       {
-        "name": "Resort to force",
-        "items": [
-         "Legality of beginning an invasion",
-         "Whether using force was lawful in the first place"
-        ]
-       }
-      ]
+      "front": "What does international humanitarian law govern?",
+      "back": "How wars are fought, including how civilians are treated"
      }
     ]
    },
@@ -1152,36 +609,14 @@
     "statement": "Since 1945, civil wars have grown more numerous, while wars between great powers, territorial conquests, and formal declarations of war have become less frequent.",
     "detail": "The Iran–Iraq War and the Indo-Pakistani War of 1971 were among the major wars between countries in a period when much fighting took place within countries.",
     "source": "https://en.wikipedia.org/wiki/War",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which became more frequent after 1945?",
-      "answer": "Civil wars",
-      "wrong": [
-       "Wars between great powers",
-       "Territorial conquests",
-       "Formal declarations of war"
-      ]
+      "front": "Which kind of war became more frequent after 1945?",
+      "back": "Civil wars"
      },
      {
-      "format": "sort",
-      "prompt": "How did the frequency of each change after 1945?",
-      "groups": [
-       {
-        "name": "More frequent",
-        "items": [
-         "Civil wars"
-        ]
-       },
-       {
-        "name": "Less frequent",
-        "items": [
-         "Wars between great powers",
-         "Territorial conquests",
-         "Formal declarations of war"
-        ]
-       }
-      ]
+      "front": "What has happened to wars between great powers since 1945?",
+      "back": "They've become less frequent"
      }
     ]
    },
@@ -1192,31 +627,14 @@
     "statement": "World War II caused more deaths than any other war in recorded history.",
     "detail": "Civilians made up a large share of the dead, and the Soviet Union alone lost an estimated 27 million people.",
     "source": "https://en.wikipedia.org/wiki/War",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which war had the highest overall death toll in recorded history?",
-      "answer": "World War II",
-      "wrong": [
-       "World War I",
-       "Korean War",
-       "Vietnam War"
-      ]
+      "front": "Which war had the highest overall death toll in recorded history?",
+      "back": "World War II"
      },
      {
-      "format": "type",
-      "prompt": "Name the deadliest war in recorded history by total lives lost.",
-      "accepted": [
-       "World War II",
-       "World War 2",
-       "Second World War",
-       "The Second World War",
-       "WWII",
-       "WW2",
-       "WW II",
-       "WW 2",
-       "2nd World War"
-      ]
+      "front": "Name the deadliest war in recorded history by total lives lost.",
+      "back": "World War II"
      }
     ]
    }

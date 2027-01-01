@@ -1,4 +1,4 @@
-// Draws the app icon: two circles and their common ground. Run from the repo root: swift tools/make_icon.swift
+// Draws the app icon (two circles and their common ground) and the Wikipedia W. Run from the repo root: swift tools/make_icon.swift
 import AppKit
 import SwiftUI
 
@@ -36,3 +36,15 @@ MainActor.assumeIsolated {
         try! png.write(to: URL(fileURLWithPath: "App/Assets.xcassets/AppIcon.appiconset/\(name).png"))
     }
 }
+
+// A serif W as a vector image, sized like a toolbar symbol.
+let serif = NSFont(descriptor: NSFont.systemFont(ofSize: 21, weight: .semibold).fontDescriptor.withDesign(.serif)!, size: 21)!
+let line = CTLineCreateWithAttributedString(NSAttributedString(string: "W", attributes: [.font: serif]))
+let ink = CTLineGetBoundsWithOptions(line, .useGlyphPathBounds)
+var page = CGRect(x: 0, y: 0, width: 24, height: 24)
+let pdf = CGContext(URL(fileURLWithPath: "App/Assets.xcassets/Wikipedia.imageset/w.pdf") as CFURL, mediaBox: &page, nil)!
+pdf.beginPDFPage(nil)
+pdf.textPosition = CGPoint(x: page.midX - ink.midX, y: page.midY - ink.midY)
+CTLineDraw(line, pdf)
+pdf.endPDFPage()
+pdf.closePDF()

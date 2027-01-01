@@ -1,14 +1,14 @@
 import Foundation
 import FSRS
 
-/// The learner's result for one card.
-public enum Outcome: String, Codable, Sendable {
+/// How well the learner says they recalled a card. Shown as Again, Hard, Good and Easy.
+public enum Outcome: String, Codable, CaseIterable, Sendable {
     /// Wrong or couldn't recall.
     case missed
-    /// Right, but a guess, partly complete, or a struggle.
+    /// Recalled, but partly or with a struggle.
     case shaky
     case knew
-    /// Known cold. On a new fact, this means it needn't be taught.
+    /// Known cold.
     case instant
 
     var rating: Rating {
@@ -31,7 +31,7 @@ public struct MemoryState: Codable, Equatable, Sendable {
     public var reps: Int { card.reps }
 }
 
-/// Wraps FSRS-6. Facts missed in a session are re-asked in that session, so the
+/// Wraps FSRS-6. Cards missed in a round come back in that round, so the
 /// scheduler only plans whole days.
 public struct Scheduler: Sendable {
     private let engines: [Int: FSRS]
@@ -55,6 +55,11 @@ public struct Scheduler: Sendable {
     public func review(_ state: MemoryState?, outcome: Outcome, level: Int, now: Date) throws -> MemoryState {
         let card = state?.card ?? Card(due: now)
         return MemoryState(card: try engine(level).next(card: card, now: now, grade: outcome.rating).card)
+    }
+
+    /// What each rating would do, so that the buttons can show the wait they lead to.
+    public func options(_ state: MemoryState?, level: Int, now: Date) throws -> [Outcome: MemoryState] {
+        try Dictionary(uniqueKeysWithValues: Outcome.allCases.map { ($0, try review(state, outcome: $0, level: level, now: now)) })
     }
 
     /// Estimated chance of recalling the fact right now.

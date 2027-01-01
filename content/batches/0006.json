@@ -9,25 +9,10 @@
     "statement": "Ancient Egypt's Old Kingdom was the age of large-scale pyramid building, centuries before the New Kingdom expanded into Syria.",
     "detail": "The Middle Kingdom began when pharaohs ruling from Thebes reunited Egypt after the breakup of the Old Kingdom.",
     "source": "https://en.wikipedia.org/wiki/Ancient_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "During which kingdom did ancient Egypt build pyramids on a large scale?",
-      "answer": "Old Kingdom",
-      "wrong": [
-       "Middle Kingdom",
-       "New Kingdom",
-       "Kingdom of Kush"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these developments in ancient Egypt in order from earliest to latest.",
-      "items": [
-       "Old Kingdom pyramid building",
-       "Thebes reunites Egypt under the Middle Kingdom",
-       "New Kingdom expands into Syria"
-      ]
+      "front": "During which kingdom did ancient Egypt build pyramids on a large scale?",
+      "back": "Old Kingdom"
      }
     ]
    },
@@ -38,25 +23,10 @@
     "statement": "The Olmec built ceremonial centers and carved colossal stone heads in Mesoamerica long before the rise of the Classic Maya city-states.",
     "detail": "San Lorenzo became an Olmec center around 1200 BCE. Olmec jade objects have turned up across Mesoamerica, likely carried by traders.",
     "source": "https://en.wikipedia.org/wiki/Ancient_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who carved colossal stone heads in Mesoamerica centuries before the Classic Maya?",
-      "answer": "Olmec",
-      "wrong": [
-       "Zapotec",
-       "Nazca",
-       "Inca"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these developments in Mesoamerica in order of when they began.",
-      "items": [
-       "Olmec found San Lorenzo",
-       "Zapotecs establish Monte Albán",
-       "Classic Maya city-states emerge"
-      ]
+      "front": "Who carved colossal stone heads in Mesoamerica centuries before the Classic Maya?",
+      "back": "Olmec"
      }
     ]
    },
@@ -67,25 +37,10 @@
     "statement": "Cyrus the Great built the Achaemenid Persian Empire, which Alexander the Great overthrew about two centuries later.",
     "detail": "After Alexander died, successor kingdoms spread Greek culture across parts of Asia and Egypt.",
     "source": "https://en.wikipedia.org/wiki/Ancient_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which empire founded by Cyrus the Great fell to Alexander the Great?",
-      "answer": "Achaemenid Persian Empire",
-      "wrong": [
-       "Neo-Assyrian Empire",
-       "Seleucid Empire",
-       "Parthian Empire"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these stages of ancient Persian and Greek history in order.",
-      "items": [
-       "Cyrus the Great takes Babylon",
-       "Alexander defeats Achaemenid Persia",
-       "Alexander's successors form new kingdoms"
-      ]
+      "front": "Which empire founded by Cyrus the Great fell to Alexander the Great?",
+      "back": "Achaemenid Persian Empire"
      }
     ]
    },
@@ -96,25 +51,10 @@
     "statement": "The Qin ended China's Warring States period by conquering rival states and unifying China before the Han dynasty took power.",
     "detail": "The Qin standardized writing and units of measurement across the empire.",
     "source": "https://en.wikipedia.org/wiki/Ancient_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which dynasty unified China at the end of the Warring States period?",
-      "answer": "Qin",
-      "wrong": [
-       "Han",
-       "Zhou",
-       "Shang"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these stages of ancient Chinese history in order.",
-      "items": [
-       "Rival powers fight in the Warring States period",
-       "Qin unifies China",
-       "Han takes power"
-      ]
+      "front": "Which dynasty unified China at the end of the Warring States period?",
+      "back": "Qin"
      }
     ]
    },
@@ -125,25 +65,10 @@
     "statement": "The Roman Republic fought Carthage in the Punic Wars and destroyed the city before Rome became an empire ruled by emperors.",
     "detail": "Carthage had grown from a Phoenician colony into a power in the western Mediterranean.",
     "source": "https://en.wikipedia.org/wiki/Ancient_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which rival fought the Roman Republic in the Punic Wars?",
-      "answer": "Carthage",
-      "wrong": [
-       "Athens",
-       "Sparta",
-       "Alexandria"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these steps in Rome's rise in order.",
-      "items": [
-       "Rome expands across the Italian peninsula",
-       "Rome destroys Carthage",
-       "Rome comes under imperial rule"
-      ]
+      "front": "Which rival fought the Roman Republic in the Punic Wars?",
+      "back": "Carthage"
      }
     ]
    }
@@ -159,23 +84,14 @@
     "statement": "The early modern period in European history is often dated roughly from 1500 to 1800.",
     "detail": "The fall of Constantinople and the start of the Reformation are alternative markers for its beginning, several decades apart.",
     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which range is commonly used for the early modern period in Europe?",
-      "answer": "About 1500–1800",
-      "wrong": [
-       "About 1200–1500",
-       "About 1300–1600",
-       "About 1600–1900"
-      ]
+      "front": "Roughly which years does the early modern period in Europe cover?",
+      "back": "About 1500 to 1800"
      },
      {
-      "format": "number",
-      "prompt": "Around what year does the early modern period in Europe conventionally end?",
-      "value": 1800,
-      "tolerance": 50,
-      "unit": "CE"
+      "front": "Around what year does the early modern period in Europe conventionally end?",
+      "back": "About 1800"
      }
     ]
    },
@@ -186,27 +102,14 @@
     "statement": "The Protestant Reformation broke the unity of the Western Church and prompted a Catholic revival known as the Counter-Reformation.",
     "detail": "Catholic reforms included establishing seminaries to train priests and the growth of orders such as the Jesuits.",
     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What prompted the Catholic Counter-Reformation?",
-      "answer": "The rise of Protestant churches",
-      "wrong": [
-       "The revival of classical learning",
-       "The spread of Enlightenment ideas",
-       "The growth of modern science"
-      ]
+      "front": "What prompted the Catholic Counter-Reformation?",
+      "back": "The rise of Protestant churches"
      },
      {
-      "format": "type",
-      "prompt": "What is the usual name for the Catholic revival that answered the Protestant Reformation?",
-      "accepted": [
-       "Counter-Reformation",
-       "Counter Reformation",
-       "Catholic Counter-Reformation",
-       "Catholic Counter Reformation",
-       "Catholic Reformation"
-      ]
+      "front": "What is the usual name for the Catholic revival that answered the Protestant Reformation?",
+      "back": "Counter-Reformation"
      }
     ]
    },
@@ -217,25 +120,10 @@
     "statement": "During the Scientific Revolution, Copernicus published his Sun-centered model before Kepler described elliptical orbits and Newton published his law of gravity.",
     "detail": "Kepler drew on Tycho Brahe's precise observations to work out how planets move.",
     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who described elliptical planetary orbits after Copernicus and before Newton?",
-      "answer": "Johannes Kepler",
-      "wrong": [
-       "Tycho Brahe",
-       "Galileo Galilei",
-       "René Descartes"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these Scientific Revolution developments in order from earliest to latest.",
-      "items": [
-       "Copernicus publishes a Sun-centered model",
-       "Kepler describes elliptical orbits",
-       "Newton publishes his law of gravity"
-      ]
+      "front": "Who described elliptical planetary orbits after Copernicus and before Newton?",
+      "back": "Johannes Kepler"
      }
     ]
    },
@@ -246,24 +134,14 @@
     "statement": "In the 1500s, maritime trade brought large amounts of silver into Ming China, including silver from Spain's colonies in the Americas.",
     "detail": "Imports helped fill the gap left by the collapse of Ming paper money in the previous century.",
     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Spanish overseas possessions supplied silver that reached Ming China?",
-      "answer": "Colonies in the Americas",
-      "wrong": [
-       "Ports along India's coast",
-       "Territories in North Africa",
-       "Islands in the Mediterranean"
-      ]
+      "front": "Which Spanish overseas possessions supplied silver that reached Ming China?",
+      "back": "Colonies in the Americas"
      },
      {
-      "format": "type",
-      "prompt": "What metal helped fill the gap in Ming China's economy after its paper money collapsed?",
-      "accepted": [
-       "Silver",
-       "Silver bullion"
-      ]
+      "front": "What metal helped fill the gap in Ming China's economy after its paper money collapsed?",
+      "back": "Silver"
      }
     ]
    },
@@ -274,23 +152,14 @@
     "statement": "Japan's Tokugawa shogunate began in the early 1600s and lasted until the Meiji Restoration in 1868.",
     "detail": "The era is also called the Edo period after the shogunate's capital, the city now known as Tokyo.",
     "source": "https://en.wikipedia.org/wiki/Early_modern_period",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which event ended Japan's Tokugawa shogunate?",
-      "answer": "The Meiji Restoration",
-      "wrong": [
-       "The Battle of Sekigahara",
-       "The start of the Sengoku period",
-       "The founding of the Ashikaga shogunate"
-      ]
+      "front": "Which event ended Japan's Tokugawa shogunate?",
+      "back": "The Meiji Restoration"
      },
      {
-      "format": "number",
-      "prompt": "In what year did the Meiji Restoration end the Tokugawa shogunate?",
-      "value": 1868,
-      "tolerance": 5,
-      "unit": "CE"
+      "front": "In what year did the Meiji Restoration end the Tokugawa shogunate?",
+      "back": "1868"
      }
     ]
    }
@@ -306,27 +175,10 @@
     "statement": "One common timeline puts prehistory first, then ancient, post-classical, early modern, and modern history.",
     "detail": "Historians adjust period boundaries to fit the place they are studying. Chinese histories are often organized by dynasty.",
     "source": "https://en.wikipedia.org/wiki/History",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which period falls between ancient and early modern history in a common world history timeline?",
-      "answer": "Post-classical history",
-      "wrong": [
-       "Late modern history",
-       "Human prehistory",
-       "Contemporary history"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these broad periods of human history in order from earliest to latest.",
-      "items": [
-       "Prehistory",
-       "Ancient history",
-       "Post-classical history",
-       "Early modern history",
-       "Modern history"
-      ]
+      "front": "Which period falls between ancient and early modern history in a common world history timeline?",
+      "back": "Post-classical history"
      }
     ]
    },
@@ -337,21 +189,14 @@
     "statement": "A work can be a secondary source about a past event and a primary source about how its author understood that event.",
     "detail": "A historian's book about slavery interprets earlier documents and also records the historian's own views.",
     "source": "https://en.wikipedia.org/wiki/History",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A historian's book analyzes old records of slavery. For which topic is that book itself a primary source?",
-      "answer": "The historian's views on slavery",
-      "wrong": [
-       "The laws described in the records",
-       "The events described in the records",
-       "The original record keepers' views"
-      ]
+      "front": "A historian's book analyzes old records of slavery. For which topic is that book itself a primary source?",
+      "back": "The historian's views on slavery"
      },
      {
-      "format": "recall",
-      "prompt": "How can a modern book about slavery be both a primary and a secondary source?",
-      "answer": "It's secondary evidence about slavery when it interprets earlier records and primary evidence about the author's own views."
+      "front": "How can a modern book about slavery be both a primary and a secondary source?",
+      "back": "It's secondary evidence about slavery when it interprets earlier records and primary evidence about the author's own views."
      }
     ]
    },
@@ -362,21 +207,14 @@
     "statement": "Historians check whether a source is genuine and separately evaluate whether what it says is reliable.",
     "detail": "Comparing an account with other evidence can reveal errors or omissions even when the document itself is authentic.",
     "source": "https://en.wikipedia.org/wiki/History",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A genuine diary gives a surprising date for a battle. What would best help check the date?",
-      "answer": "Compare it with contemporary records",
-      "wrong": [
-       "Find out who owns it today",
-       "Verify whether the diary was rebound",
-       "Identify the diary's paper maker"
-      ]
+      "front": "A genuine diary gives a surprising date for a battle. What would best help check the date?",
+      "back": "Compare it with contemporary records"
      },
      {
-      "format": "recall",
-      "prompt": "Why might historians compare a genuine eyewitness diary with other accounts?",
-      "answer": "The author could have misunderstood, left out, or misrepresented events. Other accounts can help check what happened."
+      "front": "Why might historians compare a genuine eyewitness diary with other accounts?",
+      "back": "The author could have misunderstood, left out, or misrepresented events. Other accounts can help check what happened."
      }
     ]
    },
@@ -387,21 +225,14 @@
     "statement": "In imperial China, a ruling dynasty was responsible for producing an official history of the dynasty that came before it.",
     "detail": "Under the Tang, a government bureau oversaw the Veritable Records, which became a basis for official history.",
     "source": "https://en.wikipedia.org/wiki/History",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In imperial China, who was typically responsible for the official history of the previous dynasty?",
-      "answer": "The dynasty that succeeded it",
-      "wrong": [
-       "The previous dynasty's surviving rulers",
-       "The next dynasty's foreign allies",
-       "The previous dynasty's neighboring kingdoms"
-      ]
+      "front": "In imperial China, who was typically responsible for the official history of the previous dynasty?",
+      "back": "The dynasty that succeeded it"
      },
      {
-      "format": "recall",
-      "prompt": "How did imperial China keep an official record across changes of dynasty?",
-      "answer": "Each new ruling dynasty took responsibility for writing the official history of the one it replaced."
+      "front": "How did imperial China keep an official record across changes of dynasty?",
+      "back": "Each new ruling dynasty took responsibility for writing the official history of the one it replaced."
      }
     ]
    }
@@ -417,25 +248,10 @@
     "statement": "Napoleon's rise to power in 1799 followed the outbreak of the French Revolution, and his defeat at Waterloo in 1815 ended the Napoleonic era.",
     "detail": "The Congress of Vienna met in 1814–1815 and aimed to restore a balance of power in Europe.",
     "source": "https://en.wikipedia.org/wiki/Modern_era",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which event ended the Napoleonic era?",
-      "answer": "Napoleon's defeat at Waterloo",
-      "wrong": [
-       "Napoleon's takeover in 1799",
-       "The dissolution of the Holy Roman Empire",
-       "The outbreak of the French Revolution"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these events in order from earliest to latest.",
-      "items": [
-       "French Revolution begins",
-       "Napoleon takes power in a coup",
-       "Napoleon loses at Waterloo"
-      ]
+      "front": "Which event ended the Napoleonic era?",
+      "back": "Napoleon's defeat at Waterloo"
      }
     ]
    },
@@ -446,36 +262,10 @@
     "statement": "Mechanized textiles helped drive the First Industrial Revolution, and steel, electricity, and petroleum helped drive the Second.",
     "detail": "Electric power generation and internal combustion engines spread during the second wave of industrial change in the late 1800s.",
     "source": "https://en.wikipedia.org/wiki/Modern_era",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which combination is associated with the Second Industrial Revolution?",
-      "answer": "Steel, electricity, and petroleum",
-      "wrong": [
-       "Textile mills, canals, and water power",
-       "Early steam engines, iron, and textiles",
-       "Improved roads, canals, and textile mills"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which Industrial Revolution is each development most closely associated with here?",
-      "groups": [
-       {
-        "name": "First",
-        "items": [
-         "Early textile mechanization",
-         "Early canal-led trade expansion"
-        ]
-       },
-       {
-        "name": "Second",
-        "items": [
-         "Growth of electric power generation",
-         "Development of internal combustion engines"
-        ]
-       }
-      ]
+      "front": "What powered the Second Industrial Revolution?",
+      "back": "Steel, electricity and petroleum"
      }
     ]
    },
@@ -486,27 +276,14 @@
     "statement": "At the Berlin Conference of 1884–1885, European powers formalized claims to spheres of influence in Africa.",
     "detail": "The conference marked a turning point in the Scramble for Africa. France gained ground in West Africa, while Britain gained ground in East Africa.",
     "source": "https://en.wikipedia.org/wiki/Modern_era",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What did European powers lay claim to at the Berlin Conference of 1884–1885?",
-      "answer": "Spheres of influence in Africa",
-      "wrong": [
-       "Trading ports in East Asia",
-       "Territories in the Ottoman Empire",
-       "New borders within Europe"
-      ]
+      "front": "What did European powers lay claim to at the Berlin Conference of 1884–1885?",
+      "back": "Spheres of influence in Africa"
      },
      {
-      "format": "type",
-      "prompt": "Which 1884–1885 conference formalized European claims to spheres of influence in Africa?",
-      "accepted": [
-       "Berlin Conference",
-       "Berlin West Africa Conference",
-       "Berlin Africa Conference",
-       "West Africa Conference",
-       "Congo Conference"
-      ]
+      "front": "Which 1884–1885 conference formalized European claims to spheres of influence in Africa?",
+      "back": "Berlin Conference"
      }
     ]
    },
@@ -517,45 +294,10 @@
     "statement": "World War I brought down the German, Austro-Hungarian, Ottoman, and Russian empires.",
     "detail": "The breakup of those empires redrew borders in both Europe and the Middle East.",
     "source": "https://en.wikipedia.org/wiki/Modern_era",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair of empires broke up as a result of World War I?",
-      "answer": "Ottoman and Austro-Hungarian",
-      "wrong": [
-       "British and Russian",
-       "French and German",
-       "Japanese and Ottoman"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the four empires that broke up as a result of World War I.",
-      "items": [
-       [
-        "German Empire",
-        "Germany",
-        "German"
-       ],
-       [
-        "Austro-Hungarian Empire",
-        "Austria-Hungary",
-        "Austria Hungary",
-        "Austro-Hungarian",
-        "Habsburg Empire"
-       ],
-       [
-        "Ottoman Empire",
-        "Ottoman",
-        "Ottomans"
-       ],
-       [
-        "Russian Empire",
-        "Russia",
-        "Russian",
-        "Tsarist Russia"
-       ]
-      ]
+      "front": "Name the four empires that broke up as a result of World War I.",
+      "back": "German Empire, Austro-Hungarian Empire, Ottoman Empire and Russian Empire"
      }
     ]
    },
@@ -566,23 +308,14 @@
     "statement": "The interwar period ran from the end of World War I in 1918 to the start of World War II in 1939.",
     "detail": "The same span includes both the Roaring Twenties and the Great Depression.",
     "source": "https://en.wikipedia.org/wiki/Modern_era",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which two events bracket the interwar period?",
-      "answer": "World War I ends, World War II starts",
-      "wrong": [
-       "World War I starts, World War II ends",
-       "World War II ends, Cold War ends",
-       "Napoleonic Wars end, World War I starts"
-      ]
+      "front": "Which events begin and end the interwar period?",
+      "back": "The end of World War I and the start of World War II"
      },
      {
-      "format": "number",
-      "prompt": "In what year did the interwar period begin with the World War I armistice?",
-      "value": 1918,
-      "tolerance": 1,
-      "unit": "CE"
+      "front": "In what year did the interwar period begin with the World War I armistice?",
+      "back": "1918"
      }
     ]
    },
@@ -593,21 +326,14 @@
     "statement": "Contemporary history often refers to the part of the modern era from the end of World War II onward.",
     "detail": "The label can cover both the Cold War and the period following the Soviet Union's collapse.",
     "source": "https://en.wikipedia.org/wiki/Modern_era",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What label often applies to the part of the modern era after World War II?",
-      "answer": "Contemporary history",
-      "wrong": [
-       "Interwar history",
-       "Post–Cold War history",
-       "Early modern history"
-      ]
+      "front": "What label often applies to the part of the modern era after World War II?",
+      "back": "Contemporary history"
      },
      {
-      "format": "recall",
-      "prompt": "Why can historians call events in the 1950s both modern and contemporary?",
-      "answer": "In a common timeline, contemporary history begins at the end of World War II and is part of the broader modern era."
+      "front": "Why can historians call events in the 1950s both modern and contemporary?",
+      "back": "In a common timeline, contemporary history begins at the end of World War II and is part of the broader modern era."
      }
     ]
    }
@@ -623,23 +349,14 @@
     "statement": "Islam emerged in seventh-century Arabia and spread in the post-classical period into North Africa, Iberia, and parts of Asia.",
     "detail": "The movement began with Muhammad's revelations and helped unify groups across the Arabian Peninsula.",
     "source": "https://en.wikipedia.org/wiki/Post-classical_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In which century did Islam emerge in the Arabian Peninsula?",
-      "answer": "Seventh century CE",
-      "wrong": [
-       "Fifth century CE",
-       "Ninth century CE",
-       "Eleventh century CE"
-      ]
+      "front": "In which century did Islam emerge in the Arabian Peninsula?",
+      "back": "Seventh century CE"
      },
      {
-      "format": "number",
-      "prompt": "In about what year did Muhammad begin receiving the revelations that gave rise to Islam?",
-      "value": 610,
-      "tolerance": 15,
-      "unit": "CE"
+      "front": "In about what year did Muhammad begin receiving the revelations that gave rise to Islam?",
+      "back": "About 610 CE"
      }
     ]
    },
@@ -650,21 +367,14 @@
     "statement": "The Mongol Empire revived Silk Road trade in the 1200s by making travel through Central Asia safer.",
     "detail": "The same routes that carried goods also helped ideas, technologies, and diseases move across Eurasia.",
     "source": "https://en.wikipedia.org/wiki/Post-classical_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which empire's rule helped revive Silk Road trade across Central Asia in the 1200s?",
-      "answer": "Mongol Empire",
-      "wrong": [
-       "Han Empire",
-       "Ottoman Empire",
-       "Byzantine Empire"
-      ]
+      "front": "Which empire's rule helped revive Silk Road trade across Central Asia in the 1200s?",
+      "back": "Mongol Empire"
      },
      {
-      "format": "recall",
-      "prompt": "How did Mongol rule help trade along the Silk Road flourish in the 1200s?",
-      "answer": "Mongol rule made travel across Central Asia safer, which helped people and goods move between regions."
+      "front": "How did Mongol rule help trade along the Silk Road flourish in the 1200s?",
+      "back": "Mongol rule made travel across Central Asia safer, which helped people and goods move between regions."
      }
     ]
    },
@@ -675,25 +385,14 @@
     "statement": "The Mali Empire gained wealth from trade across the Sahara, and its city of Timbuktu became a center of learning.",
     "detail": "Mansa Musa ruled Mali in the 1300s. Timbuktu was known across the Islamic world for scholarship at Sankoré.",
     "source": "https://en.wikipedia.org/wiki/Post-classical_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which medieval West African empire included Timbuktu during the reign of Mansa Musa?",
-      "answer": "Mali Empire",
-      "wrong": [
-       "Ghana Empire",
-       "Songhai Empire",
-       "Kingdom of Aksum"
-      ]
+      "front": "Which medieval West African empire included Timbuktu during the reign of Mansa Musa?",
+      "back": "Mali Empire"
      },
      {
-      "format": "type",
-      "prompt": "Which city in the Mali Empire became an Islamic center of learning known for Sankoré?",
-      "accepted": [
-       "Timbuktu",
-       "Tombouctou",
-       "Timbuctoo"
-      ]
+      "front": "Which city in the Mali Empire became an Islamic center of learning known for Sankoré?",
+      "back": "Timbuktu"
      }
     ]
    },
@@ -704,25 +403,10 @@
     "statement": "The Black Death struck in the mid-1300s, centuries after the Plague of Justinian.",
     "detail": "Its enormous death toll helped expand wage labor in Western Europe, and outbreaks continued into the early modern period.",
     "source": "https://en.wikipedia.org/wiki/Post-classical_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "When did the Black Death first strike Western Eurasia?",
-      "answer": "Mid-1300s",
-      "wrong": [
-       "Mid-1100s",
-       "Mid-1200s",
-       "Mid-1500s"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these post-classical developments in order of when they began.",
-      "items": [
-       "Plague of Justinian",
-       "Genghis Khan unites the Mongols",
-       "Black Death"
-      ]
+      "front": "When did the Black Death first strike Western Eurasia?",
+      "back": "Mid-1300s"
      }
     ]
    },
@@ -733,36 +417,18 @@
     "statement": "The Aztec and Inca empires both expanded in the 1400s, the Aztecs in Mesoamerica and the Incas in the Andes.",
     "detail": "The Aztec Empire collected tribute through an alliance centered on Tenochtitlan. The Incas connected conquered provinces with a road network.",
     "source": "https://en.wikipedia.org/wiki/Post-classical_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair of empires expanded in different parts of the Americas during the 1400s?",
-      "answer": "Aztec and Inca",
-      "wrong": [
-       "Aztec and Olmec",
-       "Inca and Wari",
-       "Aztec and Tiwanaku"
-      ]
+      "front": "Which two empires were expanding in the Americas during the 1400s?",
+      "back": "The Aztec and Inca empires"
      },
      {
-      "format": "sort",
-      "prompt": "Match each empire with its places and institutions.",
-      "groups": [
-       {
-        "name": "Aztec",
-        "items": [
-         "Tenochtitlan",
-         "Triple Alliance"
-        ]
-       },
-       {
-        "name": "Inca",
-        "items": [
-         "Machu Picchu",
-         "Andean imperial road network"
-        ]
-       }
-      ]
+      "front": "Which empire built Machu Picchu?",
+      "back": "The Inca Empire"
+     },
+     {
+      "front": "What was the Aztec capital?",
+      "back": "Tenochtitlan"
      }
     ]
    }
@@ -778,23 +444,10 @@
     "statement": "The earliest known stone tools date to about 3.3 million years ago, long before our own species appeared.",
     "detail": "The tools were found at Lomekwi in Kenya and even predate the genus Homo.",
     "source": "https://en.wikipedia.org/wiki/Prehistory",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "About how old are the earliest known stone tools?",
-      "answer": "3.3 million years",
-      "wrong": [
-       "300,000 years",
-       "50,000 years",
-       "10,000 years"
-      ]
-     },
-     {
-      "format": "number",
-      "prompt": "Approximately how many million years ago were the earliest known stone tools made?",
-      "value": 3.3,
-      "tolerance": 0.4,
-      "unit": "million years ago"
+      "front": "Approximately how many million years ago were the earliest known stone tools made?",
+      "back": "About 3.3 million years ago"
      }
     ]
    },
@@ -805,25 +458,10 @@
     "statement": "In the traditional three-age system used for much of Eurasia, the Stone Age comes before the Bronze Age, which comes before the Iron Age.",
     "detail": "In some regions a Copper Age marks the transition to bronze. Copper tools and stone tools were used side by side.",
     "source": "https://en.wikipedia.org/wiki/Prehistory",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which age comes between the Stone Age and the Iron Age in the three-age system?",
-      "answer": "Bronze Age",
-      "wrong": [
-       "Ice Age",
-       "Steel Age",
-       "Golden Age"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put the three ages of the traditional Eurasian system in order.",
-      "items": [
-       "Stone Age",
-       "Bronze Age",
-       "Iron Age"
-      ]
+      "front": "Which age comes between the Stone Age and the Iron Age in the three-age system?",
+      "back": "Bronze Age"
      }
     ]
    },
@@ -834,21 +472,14 @@
     "statement": "Farming was already underway in parts of the Near East around the end of the last ice age, thousands of years before the Neolithic began in northern Europe.",
     "detail": "As glaciers retreated, rich marshland food supplies helped northern European foragers continue living without farming for millennia.",
     "source": "https://en.wikipedia.org/wiki/Prehistory",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How did the start of farming in the Near East compare with northern Europe?",
-      "answer": "Farming began earlier in the Near East",
-      "wrong": [
-       "Farming began earlier in northern Europe",
-       "Both began farming at about the same time",
-       "Neither began farming until the Bronze Age"
-      ]
+      "front": "How did the start of farming in the Near East compare with northern Europe?",
+      "back": "Farming began earlier in the Near East"
      },
      {
-      "format": "recall",
-      "prompt": "How did farming and foraging overlap in the Near East and northern Europe after the last ice age?",
-      "answer": "Parts of the Near East were already farming while people in northern Europe continued to forage for thousands of years."
+      "front": "How did farming and foraging overlap in the Near East and northern Europe after the last ice age?",
+      "back": "Parts of the Near East were already farming while people in northern Europe continued to forage for thousands of years."
      }
     ]
    },
@@ -859,21 +490,14 @@
     "statement": "The Bronze Age overlaps with recorded history in societies that kept written records and with prehistory in societies that did not.",
     "detail": "Some early Bronze Age societies used writing to keep administrative records. Many other societies began keeping written records later.",
     "source": "https://en.wikipedia.org/wiki/Prehistory",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Bronze Age discovery is direct evidence that a society had entered recorded history?",
-      "answer": "Written records of government business",
-      "wrong": [
-       "Bronze tools in a workshop",
-       "Painted figures on pottery",
-       "Imported tin in a storehouse"
-      ]
+      "front": "What shows that a Bronze Age society had entered recorded history?",
+      "back": "Written records"
      },
      {
-      "format": "recall",
-      "prompt": "Why can the same Bronze Age date belong to recorded history in one region and prehistory in another?",
-      "answer": "Writing spread at different times. One region was already keeping written records while the other had not yet begun."
+      "front": "Why can the same Bronze Age date belong to recorded history in one region and prehistory in another?",
+      "back": "Writing spread at different times. One region was already keeping written records while the other had not yet begun."
      }
     ]
    },
@@ -884,24 +508,14 @@
     "statement": "Demand for scarce tin to make bronze helped spur long-distance trade during the Bronze Age.",
     "detail": "Copper ore was more common. Tin often had to be brought from one of the few places where it could be mined.",
     "source": "https://en.wikipedia.org/wiki/Prehistory",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why did making bronze encourage long-distance trade?",
-      "answer": "Tin deposits were scarce",
-      "wrong": [
-       "Copper could not travel far",
-       "Bronze could only be cast in cities",
-       "Iron was needed to make bronze"
-      ]
+      "front": "Why did making bronze encourage long-distance trade?",
+      "back": "Tin deposits were scarce"
      },
      {
-      "format": "type",
-      "prompt": "Which scarce metal did Bronze Age metalworkers add to copper to make a harder alloy?",
-      "accepted": [
-       "Tin",
-       "Sn"
-      ]
+      "front": "Which scarce metal did Bronze Age metalworkers add to copper to make a harder alloy?",
+      "back": "Tin"
      }
     ]
    }
@@ -917,31 +531,18 @@
     "statement": "Because grain could be stored for long periods, surpluses could feed city residents who specialized in work such as making goods or serving as soldiers.",
     "detail": "Intensive methods such as irrigation and crop rotation could help farmers build up those reserves.",
     "source": "https://en.wikipedia.org/wiki/Civilization",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why was grain especially useful for feeding artisans in early cities between harvests?",
-      "answer": "It could be stored for long periods",
-      "wrong": [
-       "It ripened throughout the year",
-       "It required no processing",
-       "It grew well inside the city"
-      ]
+      "front": "Why was grain especially useful for feeding artisans in early cities between harvests?",
+      "back": "It could be stored for long periods"
      },
      {
-      "format": "choice",
-      "prompt": "In an early city, which workers depended most on surplus grain grown by others?",
-      "answer": "Potters and soldiers",
-      "wrong": [
-       "Farmers and herders",
-       "Hunters and gatherers",
-       "Herders and fishers"
-      ]
+      "front": "In early cities, who depended on surplus grain grown by others?",
+      "back": "People who didn't farm, such as potters and soldiers"
      },
      {
-      "format": "recall",
-      "prompt": "How could a store of surplus grain change the kinds of work people did in early cities?",
-      "answer": "It could feed people who did not grow their own food, freeing them to take on specialized work."
+      "front": "How could a store of surplus grain change the kinds of work people did in early cities?",
+      "back": "It could feed people who did not grow their own food, freeing them to take on specialized work."
      }
     ]
    },
@@ -952,25 +553,10 @@
     "statement": "The Caral-Supe civilization developed urban settlements in coastal Peru around 3500 BCE, independently of early cities in the Old World.",
     "detail": "Urban societies also arose independently in Mesoamerica, where Olmec civilization emerged around 1200 BCE.",
     "source": "https://en.wikipedia.org/wiki/Civilization",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which civilization began developing cities in coastal Peru around 3500 BCE?",
-      "answer": "Caral-Supe",
-      "wrong": [
-       "Olmec",
-       "Lapita",
-       "Minoan"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these civilizations of the Americas in order of when they began.",
-      "items": [
-       "Caral-Supe",
-       "Olmec",
-       "Inca"
-      ]
+      "front": "Which civilization began developing cities in coastal Peru around 3500 BCE?",
+      "back": "Caral-Supe"
      }
     ]
    },
@@ -981,26 +567,14 @@
     "statement": "The Inca used quipus, devices made of knotted cords, to keep records.",
     "detail": "The cords varied in length and color. The system shows how a large civilization could keep records in a form other than conventional writing.",
     "source": "https://en.wikipedia.org/wiki/Civilization",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What did the Inca use to keep records?",
-      "answer": "Knotted cords",
-      "wrong": [
-       "Inscribed clay tablets",
-       "Painted bark-paper pages",
-       "Engraved bronze tablets"
-      ]
+      "front": "What did the Inca use to keep records?",
+      "back": "Knotted cords"
      },
      {
-      "format": "type",
-      "prompt": "What was the Inca record system made of knotted cords called?",
-      "accepted": [
-       "Quipu",
-       "Khipu",
-       "Quipus",
-       "Khipus"
-      ]
+      "front": "What was the Inca record system made of knotted cords called?",
+      "back": "Quipu"
      }
     ]
    },
@@ -1011,21 +585,14 @@
     "statement": "Money made trade easier in growing cities because people could sell to one person and use what they received to buy from someone else.",
     "detail": "In a direct barter, a potter could swap a pot for a brewer's beer. A roofer who had no need for a pot might still accept money.",
     "source": "https://en.wikipedia.org/wiki/Civilization",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What problem did money solve for a city potter who needed a roof repaired?",
-      "answer": "The roofer might not want pottery",
-      "wrong": [
-       "Pottery was too difficult to produce",
-       "The brewer might already have a roof",
-       "The city lacked skilled roofers"
-      ]
+      "front": "What problem did money solve for a city potter who needed a roof repaired?",
+      "back": "The roofer might not want pottery"
      },
      {
-      "format": "recall",
-      "prompt": "Why does money make a trade possible when the seller doesn't want what the buyer makes?",
-      "answer": "The seller can accept money and spend it with someone else, so each trader does not have to want the other's goods."
+      "front": "Why does money make a trade possible when the seller doesn't want what the buyer makes?",
+      "back": "The seller can accept money and spend it with someone else, so each trader does not have to want the other's goods."
      }
     ]
    }

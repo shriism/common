@@ -9,23 +9,19 @@
     "statement": "The Suez Canal marks part of the boundary between Asia and Africa in Egypt.",
     "detail": "The Sinai Peninsula lies on the Asian side, while the rest of Egypt lies in Africa.",
     "source": "https://en.wikipedia.org/wiki/Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which waterway marks part of the boundary between Asia and Africa?",
-      "answer": "Suez Canal",
-      "wrong": [
-       "Panama Canal",
-       "Strait of Gibraltar",
-       "Strait of Hormuz"
-      ]
+      "front": "Which waterway marks part of the boundary between Asia and Africa?",
+      "back": "Suez Canal"
      },
      {
-      "format": "map",
-      "prompt": "Tap the Suez Canal in Egypt.",
-      "latitude": 30.45,
-      "longitude": 32.35,
-      "radiusKm": 110
+      "front": "Which canal is marked?",
+      "back": "The Suez Canal",
+      "map": {
+       "latitude": 30.45,
+       "longitude": 32.35,
+       "radiusKm": 110
+      }
      }
     ]
    },
@@ -36,23 +32,19 @@
     "statement": "The Bering Strait separates Russia in Asia from Alaska in North America.",
     "detail": "The border runs between two islands in the strait: Russia’s Big Diomede and Alaska’s Little Diomede.",
     "source": "https://en.wikipedia.org/wiki/Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which strait separates mainland Alaska from Russia?",
-      "answer": "Bering Strait",
-      "wrong": [
-       "Davis Strait",
-       "Strait of Malacca",
-       "Strait of Magellan"
-      ]
+      "front": "Which strait separates mainland Alaska from Russia?",
+      "back": "Bering Strait"
      },
      {
-      "format": "map",
-      "prompt": "Tap the water between Alaska and Russia where the continents nearly meet.",
-      "latitude": 65.9,
-      "longitude": -168.9,
-      "radiusKm": 120
+      "front": "Which strait is marked?",
+      "back": "The Bering Strait",
+      "map": {
+       "latitude": 65.9,
+       "longitude": -168.9,
+       "radiusKm": 120
+      }
      }
     ]
    },
@@ -63,23 +55,19 @@
     "statement": "The Himalayas, which run along the Nepal–China border, are the highest mountain range in the world.",
     "detail": "The range helps shape the summer monsoon across southern and eastern Asia.",
     "source": "https://en.wikipedia.org/wiki/Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which range runs along the border between Nepal and China?",
-      "answer": "Himalayas",
-      "wrong": [
-       "Altai Mountains",
-       "Ural Mountains",
-       "Caucasus Mountains"
-      ]
+      "front": "Which range runs along the border between Nepal and China?",
+      "back": "Himalayas"
      },
      {
-      "format": "map",
-      "prompt": "Tap the Himalayas along the Nepal–China border.",
-      "latitude": 28.3,
-      "longitude": 85.0,
-      "radiusKm": 330
+      "front": "Which mountain range is marked?",
+      "back": "The Himalayas",
+      "map": {
+       "latitude": 28.3,
+       "longitude": 85.0,
+       "radiusKm": 330
+      }
      }
     ]
    },
@@ -90,32 +78,14 @@
     "statement": "The Yangtze, in China, is the longest river in Asia.",
     "detail": "It flows across China and reaches the sea near Shanghai.",
     "source": "https://en.wikipedia.org/wiki/Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "The Yangtze is Asia’s longest river. Which country is it in?",
-      "answer": "China",
-      "wrong": [
-       "India",
-       "Vietnam",
-       "Russia"
-      ]
+      "front": "The Yangtze is Asia’s longest river. Which country is it in?",
+      "back": "China"
      },
      {
-      "format": "type",
-      "prompt": "What is the name of Asia’s longest river?",
-      "accepted": [
-       "Yangtze",
-       "Yangtze River",
-       "Yangzi",
-       "Yangzi River",
-       "Chang Jiang",
-       "Changjiang",
-       "Yangtse",
-       "Yangtse River",
-       "Yangtse Kiang",
-       "Yangtze Kiang"
-      ]
+      "front": "What is the name of Asia’s longest river?",
+      "back": "Yangtze"
      }
     ]
    },
@@ -126,23 +96,19 @@
     "statement": "Siberia is the vast northern region of Asia, in Russia.",
     "detail": "Much of it has an Arctic or subarctic climate, and it can send cold air masses toward North America.",
     "source": "https://en.wikipedia.org/wiki/Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which region stretches across northern Asia?",
-      "answer": "Siberia",
-      "wrong": [
-       "The Caucasus",
-       "Indochina",
-       "The Middle East"
-      ]
+      "front": "Which region stretches across northern Asia?",
+      "back": "Siberia"
      },
      {
-      "format": "map",
-      "prompt": "Tap central Siberia.",
-      "latitude": 61,
-      "longitude": 99,
-      "radiusKm": 1300
+      "front": "Which region of Russia is marked?",
+      "back": "Siberia",
+      "map": {
+       "latitude": 61,
+       "longitude": 99,
+       "radiusKm": 1300
+      }
      }
     ]
    }
@@ -158,23 +124,19 @@
     "statement": "The Ural Mountains form part of the conventional boundary between Europe and Asia.",
     "detail": "Farther south, that boundary convention follows the Ural River toward the Caspian Sea.",
     "source": "https://en.wikipedia.org/wiki/Europe",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which mountain range marks the conventional divide between Europe and Asia in northern Russia?",
-      "answer": "Ural Mountains",
-      "wrong": [
-       "Caucasus Mountains",
-       "Carpathian Mountains",
-       "Scandinavian Mountains"
-      ]
+      "front": "Which mountain range marks the conventional divide between Europe and Asia in northern Russia?",
+      "back": "Ural Mountains"
      },
      {
-      "format": "map",
-      "prompt": "Tap the middle of the Ural Mountains.",
-      "latitude": 59,
-      "longitude": 59,
-      "radiusKm": 490
+      "front": "Which mountain range is marked?",
+      "back": "The Ural Mountains",
+      "map": {
+       "latitude": 59,
+       "longitude": 59,
+       "radiusKm": 490
+      }
      }
     ]
    },
@@ -185,23 +147,19 @@
     "statement": "The Mediterranean Sea lies along Europe’s southern edge, between Europe and Africa.",
     "detail": "Spain’s territories of Ceuta and Melilla lie on the African side, where they border Morocco.",
     "source": "https://en.wikipedia.org/wiki/Europe",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which sea lies between southern Europe and northern Africa?",
-      "answer": "Mediterranean Sea",
-      "wrong": [
-       "Black Sea",
-       "North Sea",
-       "Baltic Sea"
-      ]
+      "front": "Which sea lies between southern Europe and northern Africa?",
+      "back": "Mediterranean Sea"
      },
      {
-      "format": "map",
-      "prompt": "Tap the middle of the Mediterranean Sea.",
-      "latitude": 35.5,
-      "longitude": 18,
-      "radiusKm": 900
+      "front": "Which sea is marked?",
+      "back": "The Mediterranean Sea",
+      "map": {
+       "latitude": 35.5,
+       "longitude": 18,
+       "radiusKm": 900
+      }
      }
     ]
    },
@@ -212,23 +170,19 @@
     "statement": "Iceland is a North Atlantic island counted as part of Europe.",
     "detail": "Like Britain and Ireland, Iceland is counted as part of Europe even though it is separated from the mainland by water.",
     "source": "https://en.wikipedia.org/wiki/Europe",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these North Atlantic islands belongs geographically to Europe?",
-      "answer": "Iceland",
-      "wrong": [
-       "Greenland",
-       "Newfoundland",
-       "Bermuda"
-      ]
+      "front": "Which island country in the North Atlantic is counted as part of Europe?",
+      "back": "Iceland"
      },
      {
-      "format": "map",
-      "prompt": "Tap Iceland on the map.",
-      "latitude": 65,
-      "longitude": -19,
-      "radiusKm": 300
+      "front": "Which island country is marked?",
+      "back": "Iceland",
+      "map": {
+       "latitude": 65,
+       "longitude": -19,
+       "radiusKm": 300
+      }
      }
     ]
    },
@@ -239,37 +193,10 @@
     "statement": "The Volga and Danube are Europe’s two longest rivers.",
     "detail": "The Danube valley was one route by which farming spread from the Balkans into Central Europe.",
     "source": "https://en.wikipedia.org/wiki/Europe",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair contains Europe’s two longest rivers?",
-      "answer": "Volga and Danube",
-      "wrong": [
-       "Rhine and Danube",
-       "Rhine and Seine",
-       "Volga and Rhine"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name Europe’s two longest rivers.",
-      "items": [
-       [
-        "Volga",
-        "Volga River",
-        "River Volga"
-       ],
-       [
-        "Danube",
-        "Danube River",
-        "River Danube",
-        "Donau",
-        "Dunaj",
-        "Duna",
-        "Dunav",
-        "Dunărea"
-       ]
-      ]
+      "front": "Name Europe’s two longest rivers.",
+      "back": "Volga and Danube"
      }
     ]
    },
@@ -280,23 +207,19 @@
     "statement": "Cyprus is close to the Asian coast of Turkey and is a member of the European Union.",
     "detail": "Its proximity to Anatolia makes it an example of how political and geographic groupings can differ.",
     "source": "https://en.wikipedia.org/wiki/Europe",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which EU island country lies closest to the Asian coast of Turkey?",
-      "answer": "Cyprus",
-      "wrong": [
-       "Malta",
-       "Ireland",
-       "Iceland"
-      ]
+      "front": "Which EU island country lies closest to the Asian coast of Turkey?",
+      "back": "Cyprus"
      },
      {
-      "format": "map",
-      "prompt": "Tap the island of Cyprus.",
-      "latitude": 35.05,
-      "longitude": 33.2,
-      "radiusKm": 110
+      "front": "Which island country is marked?",
+      "back": "Cyprus",
+      "map": {
+       "latitude": 35.05,
+       "longitude": 33.2,
+       "radiusKm": 110
+      }
      }
     ]
    }
@@ -312,31 +235,18 @@
     "statement": "A map’s scale relates a distance on the map to the corresponding distance on the ground.",
     "detail": "The scale you choose also affects which patterns become visible, whether you’re looking at a neighborhood or a whole country.",
     "source": "https://en.wikipedia.org/wiki/Geography",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which part of a road map lets you estimate the distance between two towns?",
-      "answer": "The map scale",
-      "wrong": [
-       "The compass rose",
-       "The contour interval",
-       "The map projection"
-      ]
+      "front": "Which part of a road map lets you estimate the distance between two towns?",
+      "back": "The map scale"
      },
      {
-      "format": "choice",
-      "prompt": "You want to show both a neighborhood’s side streets and where it sits in a county. What should differ between the two maps?",
-      "answer": "Their scales",
-      "wrong": [
-       "Their compass directions",
-       "Their street symbols",
-       "Their publication dates"
-      ]
+      "front": "You want to show both a neighborhood’s side streets and where it sits in a county. What should differ between the two maps?",
+      "back": "Their scales"
      },
      {
-      "format": "recall",
-      "prompt": "What does the scale on a map tell you?",
-      "answer": "It tells you what distance on the ground corresponds to a given distance on the map."
+      "front": "What does the scale on a map tell you?",
+      "back": "It tells you what distance on the ground corresponds to a given distance on the map."
      }
     ]
    },
@@ -347,27 +257,14 @@
     "statement": "A geographic information system, or GIS, stores and analyzes data tied to locations.",
     "detail": "It can combine information from different map layers to examine how features are related in space.",
     "source": "https://en.wikipedia.org/wiki/Geography",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What kind of system can overlay road maps with land-use data to see where they intersect?",
-      "answer": "Geographic information system",
-      "wrong": [
-       "Global positioning system",
-       "Computer-aided design system",
-       "Satellite imaging system"
-      ]
+      "front": "What kind of system can overlay road maps with land-use data to see where they intersect?",
+      "back": "Geographic information system"
      },
      {
-      "format": "type",
-      "prompt": "What three-letter abbreviation refers to software systems that store and analyze information linked to places?",
-      "accepted": [
-       "GIS",
-       "Geographic Information System",
-       "Geographic Information Systems",
-       "Geographical Information System",
-       "Geographical Information Systems"
-      ]
+      "front": "What three-letter abbreviation refers to software systems that store and analyze information linked to places?",
+      "back": "GIS"
      }
     ]
    },
@@ -378,31 +275,18 @@
     "statement": "Remote sensing collects information about Earth’s surface from a distance.",
     "detail": "Satellite images, aerial photographs, and LiDAR can show how land cover changes over time.",
     "source": "https://en.wikipedia.org/wiki/Geography",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which method uses satellite images to monitor changes in forest cover?",
-      "answer": "Remote sensing",
-      "wrong": [
-       "Field surveying",
-       "Census sampling",
-       "Archival research"
-      ]
+      "front": "Which method uses satellite images to monitor changes in forest cover?",
+      "back": "Remote sensing"
      },
      {
-      "format": "choice",
-      "prompt": "Which project uses remote sensing?",
-      "answer": "Mapping land cover with drone photos",
-      "wrong": [
-       "Mapping buildings from street addresses",
-       "Mapping commutes from household interviews",
-       "Mapping boundaries from property records"
-      ]
+      "front": "Mapping land cover with drone photos is an example of what?",
+      "back": "Remote sensing"
      },
      {
-      "format": "recall",
-      "prompt": "How can geographers study hard-to-reach land using remote sensing?",
-      "answer": "They collect data at a distance, for example with cameras or other sensors on satellites, aircraft, or drones."
+      "front": "How can geographers study hard-to-reach land using remote sensing?",
+      "back": "They collect data at a distance, for example with cameras or other sensors on satellites, aircraft, or drones."
      }
     ]
    },
@@ -413,26 +297,14 @@
     "statement": "The oldest known attempts to map the world come from ancient Babylon.",
     "detail": "A famous Babylonian world map from around 600 BCE shows Babylon on the Euphrates, with a ring of water around the land.",
     "source": "https://en.wikipedia.org/wiki/Geography",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where do the oldest known world maps come from?",
-      "answer": "Ancient Babylon",
-      "wrong": [
-       "Ancient Greece",
-       "Ancient Rome",
-       "Ancient China"
-      ]
+      "front": "Where do the oldest known world maps come from?",
+      "back": "Ancient Babylon"
      },
      {
-      "format": "type",
-      "prompt": "Which ancient civilization produced the oldest known world maps?",
-      "accepted": [
-       "Babylon",
-       "Ancient Babylon",
-       "Babylonia",
-       "Ancient Babylonia"
-      ]
+      "front": "Which ancient civilization produced the oldest known world maps?",
+      "back": "Babylon"
      }
     ]
    }
@@ -448,25 +320,14 @@
     "statement": "Urban sprawl is the spread of low-density development from a city into the surrounding countryside.",
     "detail": "Car travel helped make dispersed development practical, and longer trips are one cost associated with it.",
     "source": "https://en.wikipedia.org/wiki/Human_settlement",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which change best illustrates urban sprawl?",
-      "answer": "New subdivisions spread into farmland",
-      "wrong": [
-       "Apartments fill vacant downtown lots",
-       "Factories move to an existing port",
-       "Older homes are converted into offices"
-      ]
+      "front": "New subdivisions spread into farmland. What is this called?",
+      "back": "Urban sprawl"
      },
      {
-      "format": "type",
-      "prompt": "What term describes a city’s scattered, low-density growth outward into the countryside?",
-      "accepted": [
-       "Urban sprawl",
-       "Suburban sprawl",
-       "Sprawl"
-      ]
+      "front": "What term describes a city’s scattered, low-density growth outward into the countryside?",
+      "back": "Urban sprawl"
      }
     ]
    },
@@ -477,21 +338,14 @@
     "statement": "A suburb typically lies on a city’s outskirts, while a lower-density exurb lies farther out but remains within the city’s commuting area.",
     "detail": "Exurban subdivisions can sit amid farmland while still relying on jobs in the urban core.",
     "source": "https://en.wikipedia.org/wiki/Human_settlement",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What do geographers call a low-density area beyond the suburbs whose residents still commute into the city?",
-      "answer": "An exurb",
-      "wrong": [
-       "An edge city",
-       "A conurbation",
-       "An urban core"
-      ]
+      "front": "What do geographers call a low-density area beyond the suburbs whose residents still commute into the city?",
+      "back": "An exurb"
      },
      {
-      "format": "recall",
-      "prompt": "How does an exurb differ from a suburb?",
-      "answer": "An exurb lies beyond the suburbs and is usually less densely built, but it is still within commuting distance of the city."
+      "front": "How does an exurb differ from a suburb?",
+      "back": "An exurb lies beyond the suburbs and is usually less densely built, but it is still within commuting distance of the city."
      }
     ]
    },
@@ -502,21 +356,14 @@
     "statement": "A megacity is one very large urban area, while a megalopolis is a linked chain of metropolitan areas.",
     "detail": "The northeastern U.S. corridor known as BosWash is a classic example of a megalopolis.",
     "source": "https://en.wikipedia.org/wiki/Human_settlement",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What makes the BosWash corridor an example of a megalopolis?",
-      "answer": "It links several metro areas",
-      "wrong": [
-       "It forms one city government",
-       "It surrounds a single downtown",
-       "It marks a national border"
-      ]
+      "front": "What makes the BosWash corridor an example of a megalopolis?",
+      "back": "It links several metro areas"
      },
      {
-      "format": "recall",
-      "prompt": "How does a megalopolis differ from a megacity?",
-      "answer": "A megalopolis links multiple metropolitan areas across a broad region. A megacity is one especially populous urban area."
+      "front": "How does a megalopolis differ from a megacity?",
+      "back": "A megalopolis links multiple metropolitan areas across a broad region. A megacity is one especially populous urban area."
      }
     ]
    },
@@ -527,25 +374,10 @@
     "statement": "Post-disaster housing typically progresses from emergency shelter to temporary housing and then to permanent rebuilding.",
     "detail": "Even temporary housing can provide a setting for people to organize daily life and earn a living during recovery.",
     "source": "https://en.wikipedia.org/wiki/Human_settlement",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which stage provides a place to live between emergency shelter and permanent rebuilding?",
-      "answer": "Temporary housing",
-      "wrong": [
-       "Emergency evacuation",
-       "Permanent resettlement",
-       "Land-use planning"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these stages of housing recovery after a disaster in order.",
-      "items": [
-       "Emergency shelter",
-       "Temporary housing",
-       "Permanent rebuilding"
-      ]
+      "front": "Which stage provides a place to live between emergency shelter and permanent rebuilding?",
+      "back": "Temporary housing"
      }
     ]
    }
@@ -561,37 +393,10 @@
     "statement": "The continent of North America includes Central America and the Caribbean islands.",
     "detail": "The term “North America” sometimes has a narrower meaning, especially in discussions of trade among Canada, Mexico, and the United States.",
     "source": "https://en.wikipedia.org/wiki/North_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair of regions is part of the North American continent?",
-      "answer": "Central America and the Caribbean",
-      "wrong": [
-       "Central America and the Andes",
-       "The Caribbean and the Southern Cone",
-       "The Andes and the Southern Cone"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which region does each place belong to?",
-      "groups": [
-       {
-        "name": "Central America",
-        "items": [
-         "Costa Rica",
-         "Panama"
-        ]
-       },
-       {
-        "name": "Caribbean",
-        "items": [
-         "Jamaica",
-         "Haiti",
-         "Dominican Republic"
-        ]
-       }
-      ]
+      "front": "Which two regions south of Mexico and the U.S. are part of North America?",
+      "back": "Central America and the Caribbean"
      }
     ]
    },
@@ -602,23 +407,19 @@
     "statement": "Greenland is geographically part of North America and politically part of the Kingdom of Denmark.",
     "detail": "It is the world’s largest island, and an ice sheet covers its central region.",
     "source": "https://en.wikipedia.org/wiki/North_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which country includes Greenland as a self-governing territory?",
-      "answer": "Denmark",
-      "wrong": [
-       "Canada",
-       "Norway",
-       "Iceland"
-      ]
+      "front": "Which country includes Greenland as a self-governing territory?",
+      "back": "Denmark"
      },
      {
-      "format": "map",
-      "prompt": "Tap Greenland on the map.",
-      "latitude": 72,
-      "longitude": -42,
-      "radiusKm": 850
+      "front": "Which island is marked?",
+      "back": "Greenland",
+      "map": {
+       "latitude": 72,
+       "longitude": -42,
+       "radiusKm": 850
+      }
      }
     ]
    },
@@ -629,23 +430,19 @@
     "statement": "North America meets South America at the Darién Gap on the Panama–Colombia border.",
     "detail": "Farther inside Panama, a canal across the isthmus connects the Atlantic and Pacific oceans.",
     "source": "https://en.wikipedia.org/wiki/North_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "At which national border does North America meet South America?",
-      "answer": "Panama–Colombia",
-      "wrong": [
-       "Costa Rica–Panama",
-       "Colombia–Ecuador",
-       "Colombia–Venezuela"
-      ]
+      "front": "At which national border does North America meet South America?",
+      "back": "Panama–Colombia"
      },
      {
-      "format": "map",
-      "prompt": "Tap the Darién Gap where Panama and Colombia meet.",
-      "latitude": 8.4,
-      "longitude": -77.55,
-      "radiusKm": 120
+      "front": "Which two countries meet here, where North America joins South America?",
+      "back": "Panama and Colombia",
+      "map": {
+       "latitude": 8.4,
+       "longitude": -77.55,
+       "radiusKm": 120
+      }
      }
     ]
    },
@@ -656,23 +453,19 @@
     "statement": "The Rocky Mountains are in western North America, while the Appalachians are in the east.",
     "detail": "The Appalachians began forming hundreds of millions of years ago, making them among the world’s oldest mountain ranges.",
     "source": "https://en.wikipedia.org/wiki/North_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which range is in eastern North America?",
-      "answer": "Appalachian Mountains",
-      "wrong": [
-       "Rocky Mountains",
-       "Cascade Range",
-       "Sierra Nevada"
-      ]
+      "front": "Which range is in eastern North America?",
+      "back": "Appalachian Mountains"
      },
      {
-      "format": "map",
-      "prompt": "Tap the central Appalachian Mountains.",
-      "latitude": 38.4,
-      "longitude": -79.5,
-      "radiusKm": 390
+      "front": "Which mountain range is marked?",
+      "back": "The Appalachian Mountains",
+      "map": {
+       "latitude": 38.4,
+       "longitude": -79.5,
+       "radiusKm": 390
+      }
      }
     ]
    },
@@ -683,23 +476,10 @@
     "statement": "Denali, in Alaska, is the highest peak in North America.",
     "detail": "The peak is also known as Mount McKinley.",
     "source": "https://en.wikipedia.org/wiki/North_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which peak is the highest in North America?",
-      "answer": "Denali",
-      "wrong": [
-       "Mount Logan",
-       "Mount Rainier",
-       "Mount Whitney"
-      ]
-     },
-     {
-      "format": "map",
-      "prompt": "Tap the part of Alaska where Denali stands.",
-      "latitude": 63.07,
-      "longitude": -151,
-      "radiusKm": 230
+      "front": "Which peak is the highest in North America?",
+      "back": "Denali"
      }
     ]
    },
@@ -710,23 +490,19 @@
     "statement": "The Great Lakes region spans parts of the United States and Canada.",
     "detail": "On the Canadian side, the lakes and the St. Lawrence River give their names to a broad lowland region.",
     "source": "https://en.wikipedia.org/wiki/North_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which two countries share the Great Lakes region?",
-      "answer": "United States and Canada",
-      "wrong": [
-       "United States and Mexico",
-       "Canada and Greenland",
-       "Mexico and Guatemala"
-      ]
+      "front": "Which two countries share the Great Lakes region?",
+      "back": "United States and Canada"
      },
      {
-      "format": "map",
-      "prompt": "Tap the Great Lakes region.",
-      "latitude": 44.7,
-      "longitude": -84.7,
-      "radiusKm": 500
+      "front": "Which group of lakes is marked?",
+      "back": "The Great Lakes",
+      "map": {
+       "latitude": 44.7,
+       "longitude": -84.7,
+       "radiusKm": 500
+      }
      }
     ]
    }
@@ -742,45 +518,14 @@
     "statement": "Three widely used groupings for Pacific islands are Melanesia, Micronesia, and Polynesia.",
     "detail": "These names are often used alongside Australasia in a four-part division of Oceania.",
     "source": "https://en.wikipedia.org/wiki/Oceania",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Pacific island region includes Fiji and Vanuatu?",
-      "answer": "Melanesia",
-      "wrong": [
-       "Micronesia",
-       "Polynesia",
-       "Australasia"
-      ]
+      "front": "Which Pacific island region includes Fiji and Vanuatu?",
+      "back": "Melanesia"
      },
      {
-      "format": "sort",
-      "prompt": "Which Pacific island region includes each place?",
-      "groups": [
-       {
-        "name": "Melanesia",
-        "items": [
-         "Fiji",
-         "Vanuatu",
-         "New Caledonia"
-        ]
-       },
-       {
-        "name": "Micronesia",
-        "items": [
-         "Mariana Islands",
-         "Marshall Islands"
-        ]
-       },
-       {
-        "name": "Polynesia",
-        "items": [
-         "Samoa",
-         "Tonga",
-         "Cook Islands"
-        ]
-       }
-      ]
+      "front": "Which Pacific island region includes the Mariana and Marshall Islands?",
+      "back": "Micronesia"
      }
     ]
    },
@@ -791,23 +536,19 @@
     "statement": "New Guinea lies at the western edge of Oceania and is the world’s second-largest island.",
     "detail": "Only Greenland is larger.",
     "source": "https://en.wikipedia.org/wiki/Oceania",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which is the largest island in Melanesia?",
-      "answer": "New Guinea",
-      "wrong": [
-       "New Caledonia",
-       "Viti Levu",
-       "Bougainville"
-      ]
+      "front": "Which is the largest island in Melanesia?",
+      "back": "New Guinea"
      },
      {
-      "format": "map",
-      "prompt": "Tap the island of New Guinea.",
-      "latitude": -5.2,
-      "longitude": 140.5,
-      "radiusKm": 540
+      "front": "Which island is marked?",
+      "back": "New Guinea",
+      "map": {
+       "latitude": -5.2,
+       "longitude": 140.5,
+       "radiusKm": 540
+      }
      }
     ]
    },
@@ -818,23 +559,19 @@
     "statement": "The Great Barrier Reef lies off Australia’s northeastern coast.",
     "detail": "It is made up of chains of reef patches off Queensland.",
     "source": "https://en.wikipedia.org/wiki/Oceania",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which part of Australia lies closest to the Great Barrier Reef?",
-      "answer": "Northeastern coast",
-      "wrong": [
-       "Northwestern coast",
-       "Southeastern coast",
-       "Southwestern coast"
-      ]
+      "front": "Off which coast of Australia is the Great Barrier Reef?",
+      "back": "The northeastern coast"
      },
      {
-      "format": "map",
-      "prompt": "Tap the Great Barrier Reef off northeastern Australia.",
-      "latitude": -17.2,
-      "longitude": 147,
-      "radiusKm": 690
+      "front": "Which reef is marked?",
+      "back": "The Great Barrier Reef",
+      "map": {
+       "latitude": -17.2,
+       "longitude": 147,
+       "radiusKm": 690
+      }
      }
     ]
    },
@@ -845,32 +582,23 @@
     "statement": "Rapa Nui, also called Easter Island, is part of Polynesia and belongs to Chile.",
     "detail": "The island is known for its large stone statues, called moai.",
     "source": "https://en.wikipedia.org/wiki/Oceania",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Polynesian island belongs to Chile?",
-      "answer": "Rapa Nui",
-      "wrong": [
-       "Tahiti",
-       "Tonga",
-       "Samoa"
-      ]
+      "front": "Which Polynesian island belongs to Chile?",
+      "back": "Rapa Nui"
      },
      {
-      "format": "map",
-      "prompt": "Tap Rapa Nui (Easter Island) in the Pacific.",
-      "latitude": -27.1,
-      "longitude": -109.35,
-      "radiusKm": 430
+      "front": "What other name is used for the island of Rapa Nui?",
+      "back": "Easter Island"
      },
      {
-      "format": "type",
-      "prompt": "What other name is used for the island of Rapa Nui?",
-      "accepted": [
-       "Easter Island",
-       "Isla de Pascua",
-       "Isla Pascua"
-      ]
+      "front": "Which Pacific island is marked?",
+      "back": "Rapa Nui (Easter Island)",
+      "map": {
+       "latitude": -27.1,
+       "longitude": -109.35,
+       "radiusKm": 430
+      }
      }
     ]
    },
@@ -881,23 +609,19 @@
     "statement": "Hawaii is a U.S. state at the northern end of Polynesia.",
     "detail": "The UN’s statistical definition of Oceania leaves Hawaii out, although broader geographic definitions include it.",
     "source": "https://en.wikipedia.org/wiki/Oceania",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Pacific island region includes Hawaii?",
-      "answer": "Polynesia",
-      "wrong": [
-       "Micronesia",
-       "Melanesia",
-       "Australasia"
-      ]
+      "front": "Which Pacific island region includes Hawaii?",
+      "back": "Polynesia"
      },
      {
-      "format": "map",
-      "prompt": "Tap the main Hawaiian Islands.",
-      "latitude": 20.6,
-      "longitude": -157.1,
-      "radiusKm": 460
+      "front": "Which islands are marked?",
+      "back": "Hawaii",
+      "map": {
+       "latitude": 20.6,
+       "longitude": -157.1,
+       "radiusKm": 460
+      }
      }
     ]
    }
@@ -913,23 +637,19 @@
     "statement": "The Andes run along western South America and form the world’s longest mountain range on land.",
     "detail": "Their highest peak is Aconcagua, at about 22,800 feet.",
     "source": "https://en.wikipedia.org/wiki/South_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which mountain range runs along western South America?",
-      "answer": "Andes",
-      "wrong": [
-       "Rockies",
-       "Alps",
-       "Atlas Mountains"
-      ]
+      "front": "Which mountain range runs along western South America?",
+      "back": "Andes"
      },
      {
-      "format": "map",
-      "prompt": "Tap the central Andes in western South America.",
-      "latitude": -18,
-      "longitude": -69,
-      "radiusKm": 1100
+      "front": "Which mountain range is marked?",
+      "back": "The Andes",
+      "map": {
+       "latitude": -18,
+       "longitude": -69,
+       "radiusKm": 1100
+      }
      }
     ]
    },
@@ -940,27 +660,14 @@
     "statement": "The Amazon carries more water than any other river in the world.",
     "detail": "The Amazon rainforest is also the world’s largest rainforest.",
     "source": "https://en.wikipedia.org/wiki/South_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which South American river carries the most water?",
-      "answer": "Amazon River",
-      "wrong": [
-       "Orinoco River",
-       "Paraná River",
-       "Magdalena River"
-      ]
+      "front": "Which South American river carries the most water?",
+      "back": "Amazon River"
      },
      {
-      "format": "type",
-      "prompt": "Which river discharges the most water into the ocean?",
-      "accepted": [
-       "Amazon",
-       "Amazon River",
-       "River Amazon",
-       "Rio Amazonas",
-       "Amazonas"
-      ]
+      "front": "Which river discharges the most water into the ocean?",
+      "back": "Amazon"
      }
     ]
    },
@@ -971,23 +678,19 @@
     "statement": "Brazil, South America’s most populous country, has Portuguese as its official language.",
     "detail": "Spanish is the official language in most other South American countries.",
     "source": "https://en.wikipedia.org/wiki/South_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which South American country has Portuguese as its official language?",
-      "answer": "Brazil",
-      "wrong": [
-       "Argentina",
-       "Colombia",
-       "Venezuela"
-      ]
+      "front": "Which South American country has Portuguese as its official language?",
+      "back": "Brazil"
      },
      {
-      "format": "map",
-      "prompt": "Tap Brazil on the map.",
-      "latitude": -10,
-      "longitude": -53,
-      "radiusKm": 1250
+      "front": "Which country is marked?",
+      "back": "Brazil",
+      "map": {
+       "latitude": -10,
+       "longitude": -53,
+       "radiusKm": 1250
+      }
      }
     ]
    },
@@ -998,23 +701,19 @@
     "statement": "The Galápagos Islands are administered by Ecuador.",
     "detail": "The islands are sometimes grouped with Oceania in geographic classifications.",
     "source": "https://en.wikipedia.org/wiki/South_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which country governs the Galápagos Islands?",
-      "answer": "Ecuador",
-      "wrong": [
-       "Colombia",
-       "Peru",
-       "Chile"
-      ]
+      "front": "Which country governs the Galápagos Islands?",
+      "back": "Ecuador"
      },
      {
-      "format": "map",
-      "prompt": "Tap the Galápagos Islands.",
-      "latitude": -0.55,
-      "longitude": -90.5,
-      "radiusKm": 310
+      "front": "Which islands are marked?",
+      "back": "The Galápagos Islands",
+      "map": {
+       "latitude": -0.55,
+       "longitude": -90.5,
+       "radiusKm": 310
+      }
      }
     ]
    },
@@ -1025,23 +724,19 @@
     "statement": "Chile’s Atacama Desert is one of the driest places on Earth.",
     "detail": "The region has strong potential for solar power.",
     "source": "https://en.wikipedia.org/wiki/South_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which desert in Chile is among the driest places on Earth?",
-      "answer": "Atacama Desert",
-      "wrong": [
-       "Sonoran Desert",
-       "Mojave Desert",
-       "Sechura Desert"
-      ]
+      "front": "Which desert in Chile is among the driest places on Earth?",
+      "back": "Atacama Desert"
      },
      {
-      "format": "map",
-      "prompt": "Tap the Atacama Desert in northern Chile.",
-      "latitude": -24.3,
-      "longitude": -69.25,
-      "radiusKm": 390
+      "front": "Which desert is marked?",
+      "back": "The Atacama Desert",
+      "map": {
+       "latitude": -24.3,
+       "longitude": -69.25,
+       "radiusKm": 390
+      }
      }
     ]
    },
@@ -1052,23 +747,19 @@
     "statement": "Bolivia became landlocked after Chile annexed its coastal territory in the War of the Pacific.",
     "detail": "Peru fought alongside Bolivia and also lost territory to Chile.",
     "source": "https://en.wikipedia.org/wiki/South_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which country lost its coastline to Chile in the War of the Pacific?",
-      "answer": "Bolivia",
-      "wrong": [
-       "Peru",
-       "Ecuador",
-       "Argentina"
-      ]
+      "front": "Which country lost its coastline to Chile in the War of the Pacific?",
+      "back": "Bolivia"
      },
      {
-      "format": "map",
-      "prompt": "Tap Bolivia, the country that lost its coast in the War of the Pacific.",
-      "latitude": -17.1,
-      "longitude": -65.1,
-      "radiusKm": 485
+      "front": "Which landlocked country is marked?",
+      "back": "Bolivia",
+      "map": {
+       "latitude": -17.1,
+       "longitude": -65.1,
+       "radiusKm": 485
+      }
      }
     ]
    }
@@ -1084,26 +775,14 @@
     "statement": "Engineers test prototypes to see how a design is likely to perform before full-scale production.",
     "detail": "A test is most informative when its conditions reflect how people will actually use the product.",
     "source": "https://en.wikipedia.org/wiki/Engineering",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why would an engineer put a prototype through a load test before production?",
-      "answer": "To see whether the design holds up",
-      "wrong": [
-       "To set the final selling price",
-       "To forecast demand for the product",
-       "To calculate the warranty period"
-      ]
+      "front": "Why would an engineer put a prototype through a load test before production?",
+      "back": "To see whether the design holds up"
      },
      {
-      "format": "type",
-      "prompt": "What is an early working version built to test a design before production called?",
-      "accepted": [
-       "Prototype",
-       "A prototype",
-       "Working prototype",
-       "Test prototype"
-      ]
+      "front": "What is an early working version built to test a design before production called?",
+      "back": "Prototype"
      }
     ]
    },
@@ -1114,27 +793,14 @@
     "statement": "Forensic engineering investigates why structures or products failed so that similar failures can be prevented.",
     "detail": "Investigators may trace a failure to causes such as design errors, corrosion, or fatigue.",
     "source": "https://en.wikipedia.org/wiki/Engineering",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What kind of engineering investigation would look for the cause of a dam failure?",
-      "answer": "Forensic engineering",
-      "wrong": [
-       "Systems engineering",
-       "Software engineering",
-       "Manufacturing engineering"
-      ]
+      "front": "What kind of engineering investigation would look for the cause of a dam failure?",
+      "back": "Forensic engineering"
      },
      {
-      "format": "type",
-      "prompt": "What kind of engineering applies investigative methods to find out why a structure or product failed?",
-      "accepted": [
-       "Forensic engineering",
-       "Forensic engineering investigation",
-       "Engineering forensics",
-       "Failure analysis",
-       "Engineering failure analysis"
-      ]
+      "front": "What kind of engineering applies investigative methods to find out why a structure or product failed?",
+      "back": "Forensic engineering"
      }
     ]
    },
@@ -1145,26 +811,14 @@
     "statement": "Computer-aided design, or CAD, lets engineers make digital drawings and models of their designs.",
     "detail": "A digital model can help check how components fit before anyone builds a physical prototype.",
     "source": "https://en.wikipedia.org/wiki/Engineering",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which software would an engineer use to create a 3D model of a machine assembly?",
-      "answer": "Computer-aided design",
-      "wrong": [
-       "Computer-aided manufacturing",
-       "Product data management",
-       "Manufacturing process management"
-      ]
+      "front": "Which software would an engineer use to create a 3D model of a machine assembly?",
+      "back": "Computer-aided design"
      },
      {
-      "format": "type",
-      "prompt": "What three-letter abbreviation stands for computer-aided design?",
-      "accepted": [
-       "CAD",
-       "C.A.D.",
-       "Computer-aided design",
-       "Computer aided design"
-      ]
+      "front": "What three-letter abbreviation stands for computer-aided design?",
+      "back": "CAD"
      }
     ]
    }
@@ -1180,31 +834,18 @@
     "statement": "A lever can multiply your force when you push farther from the pivot than the load sits.",
     "detail": "The point where you push moves farther than the load does.",
     "source": "https://en.wikipedia.org/wiki/Machine",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "When prying with a lever, where should you push to get the most leverage?",
-      "answer": "Far from the pivot",
-      "wrong": [
-       "Close to the pivot",
-       "Directly on the pivot",
-       "At the load’s contact point"
-      ]
+      "front": "When prying with a lever, where should you push to get the most leverage?",
+      "back": "Far from the pivot"
      },
      {
-      "format": "choice",
-      "prompt": "On a seesaw, where should a lighter rider sit to balance a heavier rider?",
-      "answer": "Farther from the pivot",
-      "wrong": [
-       "Closer to the pivot",
-       "At the same distance",
-       "Directly over the pivot"
-      ]
+      "front": "On a seesaw, where should a lighter rider sit to balance a heavier rider?",
+      "back": "Farther from the pivot"
      },
      {
-      "format": "recall",
-      "prompt": "Why does pushing farther from a lever’s pivot make it easier to lift a load?",
-      "answer": "With the load close to the pivot, a smaller push farther out can exert a larger force on the load. Your end travels farther than the load."
+      "front": "Why does pushing farther from a lever’s pivot make it easier to lift a load?",
+      "back": "With the load close to the pivot, a smaller push farther out can exert a larger force on the load. Your end travels farther than the load."
      }
     ]
    },
@@ -1215,50 +856,10 @@
     "statement": "The six classic simple machines are the lever, pulley, screw, wheel and axle, wedge, and inclined plane.",
     "detail": "Archimedes described the first three, and Renaissance thinkers expanded the traditional list.",
     "source": "https://en.wikipedia.org/wiki/Machine",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair consists of two classic simple machines?",
-      "answer": "Wedge and pulley",
-      "wrong": [
-       "Spring and lever",
-       "Bearing and screw",
-       "Flywheel and inclined plane"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the six classic simple machines.",
-      "items": [
-       [
-        "Lever",
-        "Levers"
-       ],
-       [
-        "Pulley",
-        "Pulleys"
-       ],
-       [
-        "Screw",
-        "Screws"
-       ],
-       [
-        "Wheel and axle",
-        "Wheel & axle",
-        "Wheel-and-axle",
-        "Wheel"
-       ],
-       [
-        "Wedge",
-        "Wedges"
-       ],
-       [
-        "Inclined plane",
-        "Ramp",
-        "Incline",
-        "Inclined planes"
-       ]
-      ]
+      "front": "Name the six classic simple machines.",
+      "back": "Lever, Pulley, Screw, Wheel and axle, Wedge and Inclined plane"
      }
     ]
    },
@@ -1269,31 +870,18 @@
     "statement": "Meshing gears can trade rotational speed for turning force.",
     "detail": "The relative sizes of the contacting gears determine the speed ratio and the mechanical advantage.",
     "source": "https://en.wikipedia.org/wiki/Machine",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why might a machine use gears to make its output turn more slowly than its motor?",
-      "answer": "To increase its turning force",
-      "wrong": [
-       "To reduce its turning force",
-       "To reverse the motor’s direction",
-       "To match the motor’s speed"
-      ]
+      "front": "Why might a machine use gears to make its output turn more slowly than its motor?",
+      "back": "To increase its turning force"
      },
      {
-      "format": "choice",
-      "prompt": "On a bicycle, why is a lower gear useful for climbing a hill?",
-      "answer": "It multiplies the pedals’ turning force",
-      "wrong": [
-       "It limits the pedals’ turning force",
-       "It turns the wheel faster per stroke",
-       "It keeps the wheel and pedals in sync"
-      ]
+      "front": "On a bicycle, why is a lower gear useful for climbing a hill?",
+      "back": "It multiplies the pedals’ turning force"
      },
      {
-      "format": "recall",
-      "prompt": "What trade-off lets a gear set deliver more turning force?",
-      "answer": "The output turns more slowly for the same input speed, increasing the turning force available at the output."
+      "front": "What trade-off lets a gear set deliver more turning force?",
+      "back": "The output turns more slowly for the same input speed, increasing the turning force available at the output."
      }
     ]
    },
@@ -1304,21 +892,14 @@
     "statement": "Mechanization replaces or assists human muscle power, while automation also reduces the need for people to monitor and control the work.",
     "detail": "Automation uses control systems to carry out tasks people would otherwise have to supervise directly.",
     "source": "https://en.wikipedia.org/wiki/Machine",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which change adds automation to a production line?",
-      "answer": "Sensors control when machinery stops",
-      "wrong": [
-       "Motorized lifts replace hand lifting",
-       "Power drills replace hand drills",
-       "Powered hoists replace hand winches"
-      ]
+      "front": "Sensors decide when a machine stops. What is this an example of?",
+      "back": "Automation"
      },
      {
-      "format": "recall",
-      "prompt": "How does automation go a step beyond mechanization?",
-      "answer": "Mechanization uses machines to do or help with physical work. Automation also uses controls to reduce the need for human monitoring and decisions."
+      "front": "How does automation go a step beyond mechanization?",
+      "back": "Mechanization uses machines to do or help with physical work. Automation also uses controls to reduce the need for human monitoring and decisions."
      }
     ]
    }
@@ -1334,25 +915,14 @@
     "statement": "Precision machine tools made it economical to manufacture interchangeable parts.",
     "detail": "Earlier hand methods were slow and expensive, and they made consistent dimensions difficult to achieve.",
     "source": "https://en.wikipedia.org/wiki/Tool",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What manufacturing advance did precision machine tools make economical?",
-      "answer": "Making interchangeable parts",
-      "wrong": [
-       "Casting whole machines at once",
-       "Assembling products entirely by hand",
-       "Replacing metal parts with wood"
-      ]
+      "front": "What manufacturing advance did precision machine tools make economical?",
+      "back": "Making interchangeable parts"
      },
      {
-      "format": "type",
-      "prompt": "What term describes standardized machine parts that can replace one another without custom fitting?",
-      "accepted": [
-       "Interchangeable parts",
-       "Interchangeable components",
-       "Interchangeable machine parts"
-      ]
+      "front": "What term describes standardized machine parts that can replace one another without custom fitting?",
+      "back": "Interchangeable parts"
      }
     ]
    },
@@ -1363,31 +933,18 @@
     "statement": "Torque is the twisting effect a tool applies when it turns something like a screw or nut.",
     "detail": "A wrench on a nut and a screwdriver on a screw both apply torque.",
     "source": "https://en.wikipedia.org/wiki/Tool",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the twisting effect of a wrench on a nut called?",
-      "answer": "Torque",
-      "wrong": [
-       "Tension",
-       "Friction",
-       "Compression"
-      ]
+      "front": "What is the twisting effect of a wrench on a nut called?",
+      "back": "Torque"
      },
      {
-      "format": "choice",
-      "prompt": "Which action uses a tool mainly to apply torque?",
-      "answer": "Turning a screw with a screwdriver",
-      "wrong": [
-       "Tapping a nail with a hammer",
-       "Holding metal against an anvil",
-       "Checking a corner with a square"
-      ]
+      "front": "Turning a screw with a screwdriver applies what kind of force?",
+      "back": "Torque"
      },
      {
-      "format": "recall",
-      "prompt": "What does it mean to apply torque with a hand tool?",
-      "answer": "It means using the tool to exert a twisting effect around an axis, as a wrench does when it turns a nut."
+      "front": "What does it mean to apply torque with a hand tool?",
+      "back": "It means using the tool to exert a twisting effect around an axis, as a wrench does when it turns a nut."
      }
     ]
    },
@@ -1398,40 +955,14 @@
     "statement": "Sea otters, some dolphins, and New Caledonian crows use tools to help them get food.",
     "detail": "The crows can make their own probes from twigs or wood to reach larvae.",
     "source": "https://en.wikipedia.org/wiki/Tool",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which animal uses sea sponges to protect its beak while searching for food?",
-      "answer": "Shark Bay dolphin",
-      "wrong": [
-       "Sea otter",
-       "New Caledonian crow",
-       "Woodpecker finch"
-      ]
+      "front": "Which animal uses sea sponges to protect its beak while searching for food?",
+      "back": "Shark Bay dolphin"
      },
      {
-      "format": "sort",
-      "prompt": "Match each animal with the way it uses a tool.",
-      "groups": [
-       {
-        "name": "Sea otter",
-        "items": [
-         "Breaks open shellfish with a rock"
-        ]
-       },
-       {
-        "name": "Shark Bay dolphin",
-        "items": [
-         "Shields its beak with a sponge"
-        ]
-       },
-       {
-        "name": "New Caledonian crow",
-        "items": [
-         "Makes a twig probe for larvae"
-        ]
-       }
-      ]
+      "front": "How do sea otters open shellfish?",
+      "back": "They break them open with a rock"
      }
     ]
    }
@@ -1447,31 +978,18 @@
     "statement": "Standard shipping containers let freight move between ships and land vehicles without unloading the goods inside.",
     "detail": "Standard sizes also allow ports to use machinery to transfer cargo, cutting handling costs.",
     "source": "https://en.wikipedia.org/wiki/Transport",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why can a port move containerized freight from a ship to a truck quickly?",
-      "answer": "It lifts the whole loaded container",
-      "wrong": [
-       "It sorts the freight by destination",
-       "It repacks the freight on the dock",
-       "It loads each box by hand"
-      ]
+      "front": "Why can a port move containerized freight from a ship to a truck quickly?",
+      "back": "It lifts the whole loaded container"
      },
      {
-      "format": "choice",
-      "prompt": "What feature lets the same freight box ride on a ship and then a railcar?",
-      "answer": "Standard container dimensions",
-      "wrong": [
-       "Standard warehouse floor plans",
-       "Uniform weights for all cargo",
-       "Uniform travel speeds for carriers"
-      ]
+      "front": "What feature lets the same freight box ride on a ship and then a railcar?",
+      "back": "Standard container dimensions"
      },
      {
-      "format": "recall",
-      "prompt": "How do standard shipping containers make it easier to transfer freight between vehicles?",
-      "answer": "Equipment can move the entire loaded container between vehicles, so the contents can stay packed."
+      "front": "How do standard shipping containers make it easier to transfer freight between vehicles?",
+      "back": "Equipment can move the entire loaded container between vehicles, so the contents can stay packed."
      }
     ]
    },
@@ -1482,36 +1000,10 @@
     "statement": "Sea freight is generally cheaper for large shipments across oceans, while air freight is faster and often used for high-value goods.",
     "detail": "Ore and coal commonly travel in bulk, while electronics and fashion clothing often go by air.",
     "source": "https://en.wikipedia.org/wiki/Transport",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which shipment is the best fit for air freight on a short deadline?",
-      "answer": "Lightweight electronic components",
-      "wrong": [
-       "A bulk load of iron ore",
-       "A bulk load of coal",
-       "A tanker load of petroleum"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which is the typical fit for each shipment crossing an ocean?",
-      "groups": [
-       {
-        "name": "Sea freight",
-        "items": [
-         "A bulk load of coal",
-         "A bulk load of ore"
-        ]
-       },
-       {
-        "name": "Air freight",
-        "items": [
-         "Urgent mail",
-         "High-value electronics needed quickly"
-        ]
-       }
-      ]
+      "front": "Why send urgent electronics by air but coal by sea?",
+      "back": "Air is fast and suits light, valuable goods. Ships suit heavy bulk loads."
      }
     ]
    },
@@ -1522,40 +1014,14 @@
     "statement": "Long-distance pipelines commonly carry freshwater, petroleum, and natural gas.",
     "detail": "Some pipelines also carry solids mixed into liquids, forming a slurry.",
     "source": "https://en.wikipedia.org/wiki/Transport",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which fossil fuel commonly travels through long-distance pipelines in gaseous form?",
-      "answer": "Natural gas",
-      "wrong": [
-       "Crude petroleum",
-       "Diesel fuel",
-       "Pulverized coal"
-      ]
+      "front": "Which fossil fuel commonly travels through long-distance pipelines in gaseous form?",
+      "back": "Natural gas"
      },
      {
-      "format": "list",
-      "prompt": "Name the three common long-distance pipeline cargoes: one for water supply and two fossil fuels.",
-      "items": [
-       [
-        "Freshwater",
-        "Fresh water",
-        "Water",
-        "Drinking water",
-        "Potable water"
-       ],
-       [
-        "Petroleum",
-        "Oil",
-        "Crude oil",
-        "Crude petroleum"
-       ],
-       [
-        "Natural gas",
-        "Gas",
-        "Fossil gas"
-       ]
-      ]
+      "front": "Name the three common long-distance pipeline cargoes: one for water supply and two fossil fuels.",
+      "back": "Freshwater, Petroleum and Natural gas"
      }
     ]
    }

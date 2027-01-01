@@ -9,31 +9,18 @@
     "statement": "Paralanguage is the information carried by how people speak, such as their pitch, rhythm, or volume.",
     "detail": "A phone call carries these vocal cues even though the listener cannot see the speaker’s face.",
     "source": "https://en.wikipedia.org/wiki/Communication",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which cue is an example of paralanguage in a phone call?",
-      "answer": "A sudden rise in pitch",
-      "wrong": [
-       "A change in word order",
-       "The use of a nickname",
-       "A choice of verb tense"
-      ]
+      "front": "What is paralanguage?",
+      "back": "Vocal cues other than words, such as pitch and volume"
      },
      {
-      "format": "choice",
-      "prompt": "Two actors read the same line. Which difference is a change in paralanguage?",
-      "answer": "One whispers the line",
-      "wrong": [
-       "One changes a word",
-       "One looks straight ahead",
-       "One points offstage"
-      ]
+      "front": "Two actors read the same line, but one whispers it. What kind of cue differs?",
+      "back": "Paralanguage"
      },
      {
-      "format": "recall",
-      "prompt": "How can two people use exactly the same words but convey different feelings with their voices?",
-      "answer": "They can vary cues such as pitch, rhythm, or volume. These cues are called paralanguage."
+      "front": "How can two people use exactly the same words but convey different feelings with their voices?",
+      "back": "They can vary cues such as pitch, rhythm, or volume. These cues are called paralanguage."
      }
     ]
    },
@@ -44,26 +31,10 @@
     "statement": "In Wilbur Schramm’s model, a sender encodes an idea into a message, the receiver decodes it, and the receiver sends feedback.",
     "detail": "Schramm argued that the participants need some shared experience to interpret one another’s messages.",
     "source": "https://en.wikipedia.org/wiki/Communication",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A listener hears an announcement and works out what it means. What step is that in Schramm’s model?",
-      "answer": "Decoding the message",
-      "wrong": [
-       "Encoding the message",
-       "Transmitting the message",
-       "Sending feedback"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "In Schramm’s model, put the steps in order from the sender’s idea to the listener’s reply.",
-      "items": [
-       "Sender encodes the message",
-       "Sender transmits the message",
-       "Listener decodes the message",
-       "Listener sends feedback"
-      ]
+      "front": "A listener hears an announcement and works out what it means. What step is that in Schramm’s model?",
+      "back": "Decoding the message"
      }
     ]
    },
@@ -74,31 +45,14 @@
     "statement": "Bees use a dance to tell other bees where to find flowers.",
     "detail": "Other insects use different signals. Moths use chemical signals to attract mates, while fireflies use flashes of light.",
     "source": "https://en.wikipedia.org/wiki/Communication",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What information can a bee communicate to other bees by dancing?",
-      "answer": "Where to find flowers",
-      "wrong": [
-       "Where to find a mate",
-       "Which predator is approaching",
-       "Which bees are its offspring"
-      ]
+      "front": "What information can a bee communicate to other bees by dancing?",
+      "back": "Where to find flowers"
      },
      {
-      "format": "type",
-      "prompt": "What movement do bees use to show other bees where to find flowers?",
-      "accepted": [
-       "A dance",
-       "Dance",
-       "Dancing",
-       "Waggle dance",
-       "A waggle dance",
-       "Bee dance",
-       "Waggling",
-       "A figure-eight dance",
-       "Figure-eight dance"
-      ]
+      "front": "What movement do bees use to show other bees where to find flowers?",
+      "back": "A dance"
      }
     ]
    }
@@ -114,41 +68,14 @@
     "statement": "Outside the school system, non-formal education is organized instruction, while informal education takes place through everyday experience.",
     "detail": "A planned fitness class is non-formal education. A child picking up a first language at home is an example of informal learning.",
     "source": "https://en.wikipedia.org/wiki/Education",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which activity is non-formal education?",
-      "answer": "An instructor-led fitness class",
-      "wrong": [
-       "Cooking dinner with a friend",
-       "Learning a first language at home",
-       "Attending a public high school class"
-      ]
+      "front": "An instructor-led fitness class is what type of education?",
+      "back": "Non-formal education"
      },
      {
-      "format": "sort",
-      "prompt": "Which examples involve organized instruction outside school, and which are everyday learning?",
-      "groups": [
-       {
-        "name": "Non-formal",
-        "items": [
-         "Scheduled private tutoring",
-         "A planned Scout skills session"
-        ]
-       },
-       {
-        "name": "Informal",
-        "items": [
-         "Picking up a first language at home",
-         "Learning a recipe by cooking together"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "How does non-formal education differ from informal learning?",
-      "answer": "Non-formal education is organized instruction outside the school system. Informal learning happens through everyday experience."
+      "front": "How does non-formal education differ from informal learning?",
+      "back": "Non-formal education is organized instruction outside the school system. Informal learning happens through everyday experience."
      }
     ]
    },
@@ -159,25 +86,10 @@
     "statement": "The usual progression of university degrees is bachelor’s, master’s, then doctorate.",
     "detail": "Many master’s programs require an independent research project in the form of a thesis.",
     "source": "https://en.wikipedia.org/wiki/Education",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these usually comes right after a bachelor’s in the university degree sequence?",
-      "answer": "Master’s degree",
-      "wrong": [
-       "Doctoral degree",
-       "High school diploma",
-       "Short-cycle tertiary qualification"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these university degrees in their usual order.",
-      "items": [
-       "Bachelor’s",
-       "Master’s",
-       "Doctorate"
-      ]
+      "front": "Which university degree usually comes after a bachelor's?",
+      "back": "A master's degree"
      }
     ]
    },
@@ -188,37 +100,14 @@
     "statement": "Bologna, Paris, and Oxford were among the first universities in medieval Europe.",
     "detail": "Other influential medieval centers of learning included Al-Azhar in Egypt and the House of Wisdom in Iraq.",
     "source": "https://en.wikipedia.org/wiki/Education",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these cities was home to one of medieval Europe’s earliest universities?",
-      "answer": "Bologna",
-      "wrong": [
-       "Cairo",
-       "Baghdad",
-       "Fez"
-      ]
+      "front": "Which Italian city was home to one of medieval Europe's earliest universities?",
+      "back": "Bologna"
      },
      {
-      "format": "list",
-      "prompt": "Name the three universities usually cited among medieval Europe’s first, one each in Italy, France, and England.",
-      "items": [
-       [
-        "Bologna",
-        "University of Bologna"
-       ],
-       [
-        "Paris",
-        "University of Paris",
-        "Sorbonne",
-        "The Sorbonne"
-       ],
-       [
-        "Oxford",
-        "University of Oxford",
-        "Oxford University"
-       ]
-      ]
+      "front": "Name the three universities usually cited among medieval Europe’s first, one each in Italy, France, and England.",
+      "back": "Bologna, Paris and Oxford"
      }
     ]
    },
@@ -229,29 +118,14 @@
     "statement": "The Aztecs required young people to receive formal education regardless of social class as early as the 1300s.",
     "detail": "Centuries later, publicly funded schools established in the 1700s and 1800s aimed to make education available to all children.",
     "source": "https://en.wikipedia.org/wiki/Education",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which civilization required formal education for young people across social classes as early as the 1300s?",
-      "answer": "Aztec",
-      "wrong": [
-       "Inca",
-       "Maya",
-       "Olmec"
-      ]
+      "front": "Which civilization required formal education for young people across social classes as early as the 1300s?",
+      "back": "Aztec"
      },
      {
-      "format": "type",
-      "prompt": "Whose young people were required to attend formal schooling across social classes by the 14th century?",
-      "accepted": [
-       "Aztecs",
-       "Aztec",
-       "The Aztecs",
-       "Aztec civilization",
-       "Aztec Empire",
-       "Mexica",
-       "The Mexica"
-      ]
+      "front": "Whose young people were required to attend formal schooling across social classes by the 14th century?",
+      "back": "Aztecs"
      }
     ]
    }
@@ -267,21 +141,14 @@
     "statement": "An emotion is usually a response to a specific event, while a mood tends to last longer and can have no obvious trigger.",
     "detail": "A mood also tends to be less intense than a short emotional episode.",
     "source": "https://en.wikipedia.org/wiki/Emotion",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which experience best illustrates a mood?",
-      "answer": "Feeling gloomy all afternoon",
-      "wrong": [
-       "Startling at a slammed door",
-       "Cheering at a winning goal",
-       "Recoiling from spoiled milk"
-      ]
+      "front": "You feel gloomy all afternoon without a clear cause. Is that an emotion or a mood?",
+      "back": "A mood"
      },
      {
-      "format": "recall",
-      "prompt": "What makes an afternoon of unexplained gloom more like a mood than the fear you feel when a door slams?",
-      "answer": "The gloom is sustained and has no clear trigger. The fear is a short reaction to a particular event."
+      "front": "What makes an afternoon of unexplained gloom more like a mood than the fear you feel when a door slams?",
+      "back": "The gloom is sustained and has no clear trigger. The fear is a short reaction to a particular event."
      }
     ]
    },
@@ -292,49 +159,10 @@
     "statement": "Paul Ekman’s classic research on facial expressions examined anger, disgust, fear, happiness, sadness, and surprise.",
     "detail": "His cross-cultural work suggested that people can recognize certain expressions even without exposure to the same media.",
     "source": "https://en.wikipedia.org/wiki/Emotion",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which emotion was one of the original six in Paul Ekman’s facial-expression research?",
-      "answer": "Disgust",
-      "wrong": [
-       "Contempt",
-       "Embarrassment",
-       "Pride"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the six emotions in Paul Ekman’s classic facial-expression research.",
-      "items": [
-       [
-        "Anger",
-        "Angry"
-       ],
-       [
-        "Disgust",
-        "Revulsion"
-       ],
-       [
-        "Fear",
-        "Being afraid",
-        "Scared"
-       ],
-       [
-        "Happiness",
-        "Joy",
-        "Happy"
-       ],
-       [
-        "Sadness",
-        "Sorrow",
-        "Sad"
-       ],
-       [
-        "Surprise",
-        "Surprised"
-       ]
-      ]
+      "front": "Name the six emotions in Paul Ekman’s classic facial-expression research.",
+      "back": "Anger, Disgust, Fear, Happiness, Sadness and Surprise"
      }
     ]
    },
@@ -345,21 +173,14 @@
     "statement": "Valence describes how pleasant or unpleasant an emotion feels, while arousal describes how energized or subdued it feels.",
     "detail": "Researchers can plot these two dimensions on separate axes to show how emotional experiences differ.",
     "source": "https://en.wikipedia.org/wiki/Emotion",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Excitement and contentment can both feel pleasant. Which dimension captures how much more energized excitement feels?",
-      "answer": "Arousal",
-      "wrong": [
-       "Valence",
-       "Duration",
-       "Appraisal"
-      ]
+      "front": "Excitement and contentment can both feel pleasant. Which dimension captures how much more energized excitement feels?",
+      "back": "Arousal"
      },
      {
-      "format": "recall",
-      "prompt": "How can two unpleasant feelings differ in arousal? Give an example.",
-      "answer": "Both have negative valence, but one can feel more energized than the other, as with panic versus quiet sadness."
+      "front": "How can two unpleasant feelings differ in arousal? Give an example.",
+      "back": "Both have negative valence, but one can feel more energized than the other, as with panic versus quiet sadness."
      }
     ]
    },
@@ -370,21 +191,14 @@
     "statement": "The James–Lange theory puts the body’s reaction before the feeling of emotion, while the Cannon–Bard theory puts both responses at the same time.",
     "detail": "Cannon argued that some bodily changes were too slow to explain how quickly people can feel a strong emotion.",
     "source": "https://en.wikipedia.org/wiki/Emotion",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does the James–Lange theory say about a racing pulse and fear after seeing a snake?",
-      "answer": "The racing pulse contributes to fear",
-      "wrong": [
-       "Fear triggers the racing pulse",
-       "Both responses begin independently",
-       "The racing pulse helps suppress fear"
-      ]
+      "front": "What does the James–Lange theory say about a racing pulse and fear after seeing a snake?",
+      "back": "The racing pulse contributes to fear"
      },
      {
-      "format": "recall",
-      "prompt": "How would James–Lange and Cannon–Bard differ on when you feel fear and when your heart starts racing?",
-      "answer": "In James–Lange, the bodily reaction comes first. In Cannon–Bard, the bodily reaction and feeling occur together."
+      "front": "How would James–Lange and Cannon–Bard differ on when you feel fear and when your heart starts racing?",
+      "back": "In James–Lange, the bodily reaction comes first. In Cannon–Bard, the bodily reaction and feeling occur together."
      }
     ]
    }
@@ -400,24 +214,14 @@
     "statement": "The Roma of Europe trace their origins to India.",
     "detail": "The language associated with the Roma is called Romani.",
     "source": "https://en.wikipedia.org/wiki/Ethnicity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "From which part of Asia did the Roma originate?",
-      "answer": "South Asia",
-      "wrong": [
-       "Central Asia",
-       "West Asia",
-       "East Asia"
-      ]
+      "front": "From which part of Asia did the Roma originate?",
+      "back": "South Asia"
      },
      {
-      "format": "type",
-      "prompt": "To which modern-day country do the Roma of Europe trace their origins?",
-      "accepted": [
-       "India",
-       "Republic of India"
-      ]
+      "front": "To which modern-day country do the Roma of Europe trace their origins?",
+      "back": "India"
      }
     ]
    },
@@ -428,26 +232,14 @@
     "statement": "In Mexico, mestizo commonly refers to people of mixed Spanish and Indigenous American ancestry.",
     "detail": "Most people in Mexico have this mixed ancestry. Among Latinos in the United States, ancestry varies.",
     "source": "https://en.wikipedia.org/wiki/Ethnicity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What mixture of ancestry does mestizo commonly refer to in Mexico?",
-      "answer": "Spanish and Indigenous American",
-      "wrong": [
-       "Spanish and West African",
-       "Portuguese and West African",
-       "Spanish and Portuguese"
-      ]
+      "front": "What mixture of ancestry does mestizo commonly refer to in Mexico?",
+      "back": "Spanish and Indigenous American"
      },
      {
-      "format": "type",
-      "prompt": "What term is commonly used in Mexico for mixed Spanish and Indigenous American ancestry?",
-      "accepted": [
-       "Mestizo",
-       "Mestiza",
-       "Mestizos",
-       "Mestizas"
-      ]
+      "front": "What term is commonly used in Mexico for mixed Spanish and Indigenous American ancestry?",
+      "back": "Mestizo"
      }
     ]
    },
@@ -458,21 +250,14 @@
     "statement": "Armenian ethnic identity can draw on Armenian heritage, language, or church affiliation as well as citizenship.",
     "detail": "In this example, the church associated with ethnic identity is the Armenian Apostolic Church.",
     "source": "https://en.wikipedia.org/wiki/Ethnicity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Besides citizenship, which connection can be a basis for identifying as ethnically Armenian?",
-      "answer": "Membership in the Armenian Apostolic Church",
-      "wrong": [
-       "Attendance at an Armenian university",
-       "Employment by an Armenian business",
-       "Ownership of property in Armenia"
-      ]
+      "front": "Besides citizenship, which connection can be a basis for identifying as ethnically Armenian?",
+      "back": "Membership in the Armenian Apostolic Church"
      },
      {
-      "format": "recall",
-      "prompt": "How can someone’s Armenian ethnic identity extend beyond the citizenship on their passport?",
-      "answer": "They may identify through Armenian family heritage, native use of Armenian, or ties to the Armenian Apostolic Church."
+      "front": "How can someone’s Armenian ethnic identity extend beyond the citizenship on their passport?",
+      "back": "They may identify through Armenian family heritage, native use of Armenian, or ties to the Armenian Apostolic Church."
      }
     ]
    },
@@ -483,21 +268,14 @@
     "statement": "A country can become multiethnic when its borders encompass distinct communities or when people from other ethnic groups move there.",
     "detail": "The Netherlands is an example of a state that was relatively ethnically homogeneous at its formation and became more diverse through immigration.",
     "source": "https://en.wikipedia.org/wiki/Ethnicity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Many African states kept the borders drawn by colonial powers. How did those borders contribute to ethnic diversity within states?",
-      "answer": "They grouped distinct communities together",
-      "wrong": [
-       "They followed existing ethnic boundaries",
-       "They separated each group into its own state",
-       "They redrew districts around common ancestry"
-      ]
+      "front": "Many African states kept the borders drawn by colonial powers. How did those borders contribute to ethnic diversity within states?",
+      "back": "They grouped distinct communities together"
      },
      {
-      "format": "recall",
-      "prompt": "How can changes in borders and changes in migration each produce a multiethnic state?",
-      "answer": "New borders can put several existing ethnic communities in one state. Migration can bring new communities into a state whose borders stay the same."
+      "front": "How can changes in borders and changes in migration each produce a multiethnic state?",
+      "back": "New borders can put several existing ethnic communities in one state. Migration can bring new communities into a state whose borders stay the same."
      }
     ]
    }
@@ -513,25 +291,14 @@
     "statement": "The Great Vowel Shift changed the pronunciation of English vowels after their spellings were established.",
     "detail": "The change helps explain why English vowel spellings and modern pronunciations often fail to line up.",
     "source": "https://en.wikipedia.org/wiki/Language",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How did the Great Vowel Shift affect the relationship between English spelling and speech?",
-      "answer": "Pronunciation changed faster than spelling",
-      "wrong": [
-       "Spelling changed faster than pronunciation",
-       "Spelling adopted new symbols for sounds",
-       "Pronunciation shifted to match existing spelling"
-      ]
+      "front": "How did the Great Vowel Shift affect the relationship between English spelling and speech?",
+      "back": "Pronunciation changed faster than spelling"
      },
      {
-      "format": "type",
-      "prompt": "What historical sound change helped put English vowel pronunciation out of step with established spellings?",
-      "accepted": [
-       "Great Vowel Shift",
-       "The Great Vowel Shift",
-       "GVS"
-      ]
+      "front": "What historical sound change helped put English vowel pronunciation out of step with established spellings?",
+      "back": "Great Vowel Shift"
      }
     ]
    },
@@ -542,21 +309,14 @@
     "statement": "Damage to Broca’s area can disrupt fluent speech, while damage to Wernicke’s area can impair understanding even if speech still sounds fluent.",
     "detail": "Researchers learned about both areas in the nineteenth century by studying people with brain injuries.",
     "source": "https://en.wikipedia.org/wiki/Language",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which brain area is classically linked to slow, effortful speech with relatively intact understanding after injury?",
-      "answer": "Broca’s area",
-      "wrong": [
-       "Wernicke’s area",
-       "The hippocampus",
-       "The amygdala"
-      ]
+      "front": "Which brain area is classically linked to slow, effortful speech with relatively intact understanding after injury?",
+      "back": "Broca’s area"
      },
      {
-      "format": "recall",
-      "prompt": "How do the classic language problems caused by damage to Broca’s and Wernicke’s areas differ?",
-      "answer": "Broca’s area damage mainly disrupts fluent speech. Wernicke’s area damage interferes with understanding, even though speech may still sound fluent."
+      "front": "How do the classic language problems caused by damage to Broca’s and Wernicke’s areas differ?",
+      "back": "Broca’s area damage mainly disrupts fluent speech. Wernicke’s area damage interferes with understanding, even though speech may still sound fluent."
      }
     ]
    },
@@ -567,50 +327,10 @@
     "statement": "English, Spanish, French, German, Russian, and Hindustani all belong to the Indo-European language family.",
     "detail": "European colonial expansion spread some Indo-European languages widely in the Americas and parts of Africa.",
     "source": "https://en.wikipedia.org/wiki/Language",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair of languages belongs to the Indo-European family?",
-      "answer": "English and Hindi",
-      "wrong": [
-       "English and Cantonese",
-       "English and Mandarin",
-       "English and Basque"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which of these languages belong to the Indo-European family?",
-      "groups": [
-       {
-        "name": "Indo-European",
-        "items": [
-         "Spanish",
-         "German",
-         "Russian",
-         "Urdu"
-        ]
-       },
-       {
-        "name": "Outside Indo-European",
-        "items": [
-         "Mandarin Chinese",
-         "Cantonese",
-         "Basque"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What language family includes English, Russian, and Hindi?",
-      "accepted": [
-       "Indo-European",
-       "Indo European",
-       "Indo-European languages",
-       "Indo European language family",
-       "Indo-European language family"
-      ]
+      "front": "English and Hindi belong to which language family?",
+      "back": "Indo-European"
      }
     ]
    },
@@ -621,21 +341,14 @@
     "statement": "Basque is a European language with no demonstrated relation to any other language.",
     "detail": "Linguists call a language with no established relatives a language isolate.",
     "source": "https://en.wikipedia.org/wiki/Language",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which European language has no demonstrated relatives?",
-      "answer": "Basque",
-      "wrong": [
-       "French",
-       "Norwegian",
-       "Russian"
-      ]
+      "front": "Which European language has no demonstrated relatives?",
+      "back": "Basque"
      },
      {
-      "format": "recall",
-      "prompt": "Why do linguists classify Basque as an isolate?",
-      "answer": "No relationship between Basque and any other language has been demonstrated."
+      "front": "Why do linguists classify Basque as an isolate?",
+      "back": "No relationship between Basque and any other language has been demonstrated."
      }
     ]
    }
@@ -651,27 +364,10 @@
     "statement": "The Diamond Sutra, printed in China in 868 CE, is the earliest known dated printed book.",
     "detail": "It predates Bi Sheng’s invention of movable type in China by well over a century.",
     "source": "https://en.wikipedia.org/wiki/Mass_media",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which book, printed in China, is the earliest known dated printed book?",
-      "answer": "The Diamond Sutra",
-      "wrong": [
-       "The Analects",
-       "The Art of War",
-       "The Tao Te Ching"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What is the name of the earliest known dated printed book, made in China in 868 CE?",
-      "accepted": [
-       "Diamond Sutra",
-       "The Diamond Sutra",
-       "Diamond Cutter Sutra",
-       "Vajracchedika Prajnaparamita Sutra",
-       "Vajracchedikā Prajñāpāramitā Sūtra"
-      ]
+      "front": "Which book, printed in China, is the earliest known dated printed book?",
+      "back": "The Diamond Sutra"
      }
     ]
    },
@@ -682,29 +378,14 @@
     "statement": "The 1953 coronation of Elizabeth II was the first televised coronation of a British monarch and helped popularize television in Britain.",
     "detail": "An estimated 27 million people watched in a country of roughly 50 million. Some bought or rented their first television for the event.",
     "source": "https://en.wikipedia.org/wiki/Mass_media",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Whose was the first televised coronation of a British monarch?",
-      "answer": "Elizabeth II",
-      "wrong": [
-       "George VI",
-       "George V",
-       "Charles III"
-      ]
+      "front": "Whose was the first televised coronation of a British monarch?",
+      "back": "Elizabeth II"
      },
      {
-      "format": "type",
-      "prompt": "Which British monarch’s 1953 coronation prompted many households to get their first television?",
-      "accepted": [
-       "Elizabeth II",
-       "Queen Elizabeth II",
-       "Elizabeth the Second",
-       "Queen Elizabeth the Second",
-       "Elizabeth 2",
-       "Elizabeth",
-       "Queen Elizabeth"
-      ]
+      "front": "Which British monarch’s 1953 coronation prompted many households to get their first television?",
+      "back": "Elizabeth II"
      }
     ]
    },
@@ -715,27 +396,14 @@
     "statement": "In the early 1900s, American magazine writers known as muckrakers brought social problems and corruption to public attention.",
     "detail": "McClure’s was among the magazines that published this kind of reform-minded journalism.",
     "source": "https://en.wikipedia.org/wiki/Mass_media",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who brought investigations of social problems and corruption to early twentieth-century American magazine readers?",
-      "answer": "The muckrakers",
-      "wrong": [
-       "The penny press",
-       "The Federalist writers",
-       "The wire services"
-      ]
+      "front": "Who brought investigations of social problems and corruption to early twentieth-century American magazine readers?",
+      "back": "The muckrakers"
      },
      {
-      "format": "type",
-      "prompt": "What nickname was given to reform-minded American journalists who wrote about social problems and corruption in magazines such as McClure’s?",
-      "accepted": [
-       "Muckrakers",
-       "The muckrakers",
-       "Muckraker",
-       "Muck-rakers",
-       "Muck rakers"
-      ]
+      "front": "What nickname was given to reform-minded American journalists who wrote about social problems and corruption in magazines such as McClure’s?",
+      "back": "Muckrakers"
      }
     ]
    },
@@ -746,21 +414,14 @@
     "statement": "During the 2011 Arab Spring, protesters used Facebook to share information and coordinate demonstrations.",
     "detail": "The Arab Spring showed how people could use social media to distribute information and organize without relying on one-way broadcasts.",
     "source": "https://en.wikipedia.org/wiki/Mass_media",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which wave of protests used Facebook to spread information and coordinate demonstrations in 2011?",
-      "answer": "The Arab Spring",
-      "wrong": [
-       "The Orange Revolution",
-       "The Velvet Revolution",
-       "The Rose Revolution"
-      ]
+      "front": "Which wave of protests used Facebook to spread information and coordinate demonstrations in 2011?",
+      "back": "The Arab Spring"
      },
      {
-      "format": "recall",
-      "prompt": "How did people use Facebook during the 2011 Arab Spring?",
-      "answer": "They shared information and coordinated demonstrations."
+      "front": "How did people use Facebook during the 2011 Arab Spring?",
+      "back": "They shared information and coordinated demonstrations."
      }
     ]
    }
@@ -776,48 +437,14 @@
     "statement": "Episodic memory stores personal events, semantic memory stores general knowledge, and procedural memory stores learned skills.",
     "detail": "You can remember that Tokyo is Japan’s capital without remembering when you learned it. That is semantic memory.",
     "source": "https://en.wikipedia.org/wiki/Mind",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What kind of memory lets you ride a bicycle after years away from it?",
-      "answer": "Procedural memory",
-      "wrong": [
-       "Episodic memory",
-       "Semantic memory",
-       "Short-term memory"
-      ]
+      "front": "What kind of memory lets you ride a bicycle after years away from it?",
+      "back": "Procedural memory"
      },
      {
-      "format": "sort",
-      "prompt": "Which kind of memory does each example rely on?",
-      "groups": [
-       {
-        "name": "Episodic",
-        "items": [
-         "Recalling what you ate last night",
-         "Remembering your first day at a job"
-        ]
-       },
-       {
-        "name": "Semantic",
-        "items": [
-         "Knowing Japan’s capital",
-         "Knowing how many days are in a week"
-        ]
-       },
-       {
-        "name": "Procedural",
-        "items": [
-         "Playing a familiar instrument",
-         "Balancing on a bicycle"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "How do episodic, semantic, and procedural memory differ?",
-      "answer": "Episodic memory is for events you experienced, semantic memory is for general knowledge, and procedural memory is for learned skills."
+      "front": "How do episodic, semantic, and procedural memory differ?",
+      "back": "Episodic memory is for events you experienced, semantic memory is for general knowledge, and procedural memory is for learned skills."
      }
     ]
    },
@@ -828,25 +455,14 @@
     "statement": "The hippocampus helps form and retrieve long-term memories.",
     "detail": "It is part of the limbic system, which also includes the amygdala, a region involved in emotion.",
     "source": "https://en.wikipedia.org/wiki/Mind",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which brain structure plays a central role in forming long-term memories?",
-      "answer": "Hippocampus",
-      "wrong": [
-       "Motor cortex",
-       "Visual cortex",
-       "Broca’s area"
-      ]
+      "front": "Which brain structure plays a central role in forming long-term memories?",
+      "back": "Hippocampus"
      },
      {
-      "format": "type",
-      "prompt": "Which structure in the limbic system helps form and retrieve long-term memories?",
-      "accepted": [
-       "Hippocampus",
-       "The hippocampus",
-       "Hippocampi"
-      ]
+      "front": "Which structure in the limbic system helps form and retrieve long-term memories?",
+      "back": "Hippocampus"
      }
     ]
    },
@@ -857,31 +473,18 @@
     "statement": "Object permanence is the understanding that an object still exists when you can no longer see it.",
     "detail": "Jean Piaget placed the development of this ability in his earliest stage of cognitive development.",
     "source": "https://en.wikipedia.org/wiki/Mind",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which behavior shows object permanence in a baby?",
-      "answer": "Looking under a blanket for a hidden toy",
-      "wrong": [
-       "Matching a toy to one of the same color",
-       "Repeating the sound a toy makes",
-       "Reaching for the closest visible toy"
-      ]
+      "front": "A baby looks under a blanket for a hidden toy. What does the baby understand?",
+      "back": "Object permanence"
      },
      {
-      "format": "choice",
-      "prompt": "A toddler’s ball rolls behind the couch. What does object permanence let the toddler infer?",
-      "answer": "The ball is still behind the couch",
-      "wrong": [
-       "The ball has stopped moving",
-       "The ball will roll back out",
-       "The ball is out of reach"
-      ]
+      "front": "A toddler’s ball rolls behind the couch. What does object permanence let the toddler infer?",
+      "back": "The ball is still behind the couch"
      },
      {
-      "format": "recall",
-      "prompt": "What has a child understood when they look for a toy they just watched disappear behind a curtain?",
-      "answer": "The toy still exists even though the child cannot see it. This understanding is called object permanence."
+      "front": "What has a child understood when they look for a toy they just watched disappear behind a curtain?",
+      "back": "The toy still exists even though the child cannot see it. This understanding is called object permanence."
      }
     ]
    },
@@ -892,21 +495,14 @@
     "statement": "Substance dualism treats mind and matter as distinct kinds of things, while physicalism holds that everything is physical.",
     "detail": "René Descartes’ distinction between mind and body made their relationship a central question in modern philosophy.",
     "source": "https://en.wikipedia.org/wiki/Mind",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which view allows a mind to exist independently of a body because it is a distinct kind of thing?",
-      "answer": "Substance dualism",
-      "wrong": [
-       "Reductive physicalism",
-       "Neutral monism",
-       "Type identity theory"
-      ]
+      "front": "Which view allows a mind to exist independently of a body because it is a distinct kind of thing?",
+      "back": "Substance dualism"
      },
      {
-      "format": "recall",
-      "prompt": "How do substance dualism and physicalism differ on what a mind is?",
-      "answer": "Substance dualism treats minds as entities distinct from physical bodies. Physicalism holds that everything, including any mental processes, is physical."
+      "front": "How do substance dualism and physicalism differ on what a mind is?",
+      "back": "Substance dualism treats minds as entities distinct from physical bodies. Physicalism holds that everything, including any mental processes, is physical."
      }
     ]
    }
@@ -922,41 +518,14 @@
     "statement": "In classical conditioning an individual learns to associate two stimuli, while in operant conditioning behavior changes because of its consequences.",
     "detail": "Pavlov’s dogs came to salivate at a signal associated with food. Skinner helped popularize the use of reinforcement and punishment to study behavior.",
     "source": "https://en.wikipedia.org/wiki/Psychology",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A dog hears a bell before every feeding and eventually salivates at the bell alone. What kind of learning is this?",
-      "answer": "Classical conditioning",
-      "wrong": [
-       "Operant conditioning",
-       "Observational learning",
-       "Learned helplessness"
-      ]
+      "front": "A dog hears a bell before every feeding and eventually salivates at the bell alone. What kind of learning is this?",
+      "back": "Classical conditioning"
      },
      {
-      "format": "sort",
-      "prompt": "Which kind of conditioning does each training example show?",
-      "groups": [
-       {
-        "name": "Classical",
-        "items": [
-         "A dog salivates at a tone paired with food",
-         "A child startles at a toy paired with a loud noise"
-        ]
-       },
-       {
-        "name": "Operant",
-        "items": [
-         "An animal escapes a puzzle box faster after rewarded escapes",
-         "A dog sits more often after getting treats for sitting"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "What is learned in classical conditioning, and what is learned in operant conditioning?",
-      "answer": "In classical conditioning, a cue comes to trigger a response after being paired with another stimulus. In operant conditioning, the consequences of a behavior change how often it occurs."
+      "front": "What is learned in classical conditioning, and what is learned in operant conditioning?",
+      "back": "In classical conditioning, a cue comes to trigger a response after being paired with another stimulus. In operant conditioning, the consequences of a behavior change how often it occurs."
      }
     ]
    },
@@ -967,26 +536,14 @@
     "statement": "Sigmund Freud was the most prominent early developer of psychoanalysis, which explores the influence of unconscious processes on everyday life.",
     "detail": "Freud pioneered free association and dream interpretation as ways of exploring the mind.",
     "source": "https://en.wikipedia.org/wiki/Psychology",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who was the most prominent figure in the founding of psychoanalysis?",
-      "answer": "Sigmund Freud",
-      "wrong": [
-       "Ivan Pavlov",
-       "B. F. Skinner",
-       "Wilhelm Wundt"
-      ]
+      "front": "Who was the most prominent figure in the founding of psychoanalysis?",
+      "back": "Sigmund Freud"
      },
      {
-      "format": "type",
-      "prompt": "What approach developed by Sigmund Freud studies how unconscious mental processes affect everyday life?",
-      "accepted": [
-       "Psychoanalysis",
-       "Psychoanalytic theory",
-       "Freudian psychoanalysis",
-       "Freudian analysis"
-      ]
+      "front": "What approach developed by Sigmund Freud studies how unconscious mental processes affect everyday life?",
+      "back": "Psychoanalysis"
      }
     ]
    },
@@ -997,25 +554,14 @@
     "statement": "Wilhelm Wundt helped establish experimental psychology through his laboratory at Leipzig University.",
     "detail": "He was interested in breaking down mental processes into basic components, drawing inspiration from advances in chemistry.",
     "source": "https://en.wikipedia.org/wiki/Psychology",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who founded the Leipzig laboratory that helped establish experimental psychology?",
-      "answer": "Wilhelm Wundt",
-      "wrong": [
-       "William James",
-       "Gustav Fechner",
-       "Hermann Ebbinghaus"
-      ]
+      "front": "Who founded the Leipzig laboratory that helped establish experimental psychology?",
+      "back": "Wilhelm Wundt"
      },
      {
-      "format": "type",
-      "prompt": "Which psychologist opened an influential experimental psychology laboratory at Leipzig University?",
-      "accepted": [
-       "Wilhelm Wundt",
-       "Wundt",
-       "Wilhelm Maximilian Wundt"
-      ]
+      "front": "Which psychologist opened an influential experimental psychology laboratory at Leipzig University?",
+      "back": "Wilhelm Wundt"
      }
     ]
    },
@@ -1026,21 +572,14 @@
     "statement": "Random assignment helps make study groups comparable before an intervention, while studies using existing groups may inherit differences between those groups.",
     "detail": "For example, two existing classes comparing reading methods may already differ in reading ability before the first lesson.",
     "source": "https://en.wikipedia.org/wiki/Psychology",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What best limits the risk that one group in a reading experiment starts with stronger readers?",
-      "answer": "Assign students to groups randomly",
-      "wrong": [
-       "Use two existing classrooms",
-       "Let families choose a method",
-       "Group students by reading scores"
-      ]
+      "front": "What best limits the risk that one group in a reading experiment starts with stronger readers?",
+      "back": "Assign students to groups randomly"
      },
      {
-      "format": "recall",
-      "prompt": "Why randomly assign students to two teaching methods when testing which method works better?",
-      "answer": "Chance assignment makes preexisting differences less likely to favor one group, so differences afterward are easier to attribute to the teaching methods."
+      "front": "Why randomly assign students to two teaching methods when testing which method works better?",
+      "back": "Chance assignment makes preexisting differences less likely to favor one group, so differences afterward are easier to attribute to the teaching methods."
      }
     ]
    }
@@ -1056,26 +595,14 @@
     "statement": "Some of China’s earliest surviving writing appears on Shang dynasty oracle bones from around 1200 BCE.",
     "detail": "The bones were used for divination and often came from turtle shells or ox shoulder blades.",
     "source": "https://en.wikipedia.org/wiki/Writing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What carries some of the earliest surviving Chinese writing?",
-      "answer": "Oracle bones",
-      "wrong": [
-       "Paper scrolls",
-       "Silk banners",
-       "Porcelain vessels"
-      ]
+      "front": "What carries some of the earliest surviving Chinese writing?",
+      "back": "Oracle bones"
      },
      {
-      "format": "type",
-      "prompt": "What are the Shang-era bones used for divination and inscribed with early Chinese writing called?",
-      "accepted": [
-       "Oracle bones",
-       "Oracle bone",
-       "Chinese oracle bones",
-       "Shang oracle bones"
-      ]
+      "front": "What are the Shang-era bones used for divination and inscribed with early Chinese writing called?",
+      "back": "Oracle bones"
      }
     ]
    },
@@ -1086,26 +613,10 @@
     "statement": "The Phoenician alphabet descended from Proto-Sinaitic writing and was later adapted by the Greeks, who reused some consonant signs for vowels.",
     "detail": "Among the scripts that developed from Greek letters is Cyrillic, used for languages such as Bulgarian and Russian.",
     "source": "https://en.wikipedia.org/wiki/Writing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What did the Greeks change when adapting the Phoenician alphabet?",
-      "answer": "They repurposed signs for vowels",
-      "wrong": [
-       "They made every sign a syllable",
-       "They removed all consonant signs",
-       "They made every sign a word"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these related scripts in order from earliest to latest.",
-      "items": [
-       "Proto-Sinaitic",
-       "Phoenician",
-       "Greek",
-       "Cyrillic"
-      ]
+      "front": "What did the Greeks change when adapting the Phoenician alphabet?",
+      "back": "They repurposed signs for vowels"
      }
     ]
    },
@@ -1116,21 +627,14 @@
     "statement": "In the Cherokee syllabary, a character represents a syllable, while letters in a typical alphabet represent individual consonants or vowels.",
     "detail": "Linear B is another example of a syllabic script.",
     "source": "https://en.wikipedia.org/wiki/Writing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does a typical character in the Cherokee syllabary represent?",
-      "answer": "A syllable",
-      "wrong": [
-       "A whole word",
-       "A single consonant",
-       "A whole phrase"
-      ]
+      "front": "What does a typical character in the Cherokee syllabary represent?",
+      "back": "A syllable"
      },
      {
-      "format": "recall",
-      "prompt": "How does a syllabary such as Cherokee differ from an alphabet?",
-      "answer": "A syllabary has characters for syllables. An alphabet has letters that represent individual consonants or vowels."
+      "front": "How does a syllabary such as Cherokee differ from an alphabet?",
+      "back": "A syllabary has characters for syllables. An alphabet has letters that represent individual consonants or vowels."
      }
     ]
    },
@@ -1141,30 +645,14 @@
     "statement": "The script found on artifacts of the Indus Valley civilization remains undeciphered.",
     "detail": "Scholars disagree about whether its signs constituted a full writing system.",
     "source": "https://en.wikipedia.org/wiki/Writing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which ancient script remains undeciphered?",
-      "answer": "Indus script",
-      "wrong": [
-       "Egyptian hieroglyphs",
-       "Maya script",
-       "Mesopotamian cuneiform"
-      ]
+      "front": "Which ancient South Asian script remains undeciphered?",
+      "back": "The Indus script"
      },
      {
-      "format": "type",
-      "prompt": "Which ancient South Asian civilization left an undeciphered script on its artifacts?",
-      "accepted": [
-       "Indus Valley civilization",
-       "Indus civilization",
-       "Harappan civilization",
-       "Harappans",
-       "Harappan",
-       "Indus Valley",
-       "Indus River Valley civilization",
-       "Indus River Valley"
-      ]
+      "front": "Which ancient South Asian civilization left an undeciphered script on its artifacts?",
+      "back": "Indus Valley civilization"
      }
     ]
    }

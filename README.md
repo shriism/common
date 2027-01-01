@@ -1,6 +1,6 @@
 # Common
 
-General knowledge you'll actually remember. An iOS app that teaches the essentials of Wikipedia's [Vital Articles](https://en.wikipedia.org/wiki/Wikipedia:Vital_articles) with spaced repetition.
+General knowledge you'll actually remember. An iOS app that teaches the essentials of Wikipedia's [Vital Articles](https://en.wikipedia.org/wiki/Wikipedia:Vital_articles) with flashcards and spaced repetition.
 
 ## Run it
 
@@ -17,6 +17,6 @@ To run on your own iPhone, choose your team under Signing & Capabilities.
 ## More
 
 - [How it teaches](docs/LEARNING.md)
-- [Writing questions](content/GUIDE.md)
+- [Writing flashcards](content/GUIDE.md)
 
-The topic list comes from Wikipedia contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Questions are written in original wording, and each fact links to its source article.
+The topic list comes from Wikipedia contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Flashcards are written in original wording, and each fact links to its source article.

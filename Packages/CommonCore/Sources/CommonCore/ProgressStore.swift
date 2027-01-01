@@ -39,11 +39,11 @@ public final class ProgressStore: Sendable {
 
     /// Saves an answer. `memory` is nil for repeat attempts within a session, which
     /// are practice only and must not change the schedule.
-    public func record(fact: Fact, questionID: String, outcome: Outcome, memory: MemoryState?, now: Date, calendar: Calendar = .current) throws {
+    public func record(fact: Fact, cardID: String, outcome: Outcome, memory: MemoryState?, now: Date, calendar: Calendar = .current) throws {
         let encoded = try memory.map { String(decoding: try JSONEncoder().encode($0), as: UTF8.self) }
         try db.write { db in
             try db.execute(sql: "INSERT INTO answer VALUES (?, ?, ?, ?, ?, ?, ?)", arguments: [
-                UUID().uuidString, fact.id, questionID, outcome.rawValue, memory != nil,
+                UUID().uuidString, fact.id, cardID, outcome.rawValue, memory != nil,
                 now.timeIntervalSince1970, Day(now, calendar: calendar).key])
             if let memory, let encoded {
                 try db.execute(sql: "INSERT OR REPLACE INTO memory VALUES (?, ?, ?, ?, ?, ?)", arguments: [
@@ -67,8 +67,8 @@ public final class ProgressStore: Sendable {
         try db.read { Set(try String.fetchAll($0, sql: "SELECT fact_id FROM memory")) }
     }
 
-    /// Most recently used question first.
-    public func recentQuestionIDs(factID: String) throws -> [String] {
+    /// Most recently used card first.
+    public func recentCardIDs(factID: String) throws -> [String] {
         try db.read {
             try String.fetchAll($0, sql: "SELECT question_id FROM answer WHERE fact_id = ? GROUP BY question_id ORDER BY MAX(answered_at) DESC", arguments: [factID])
         }

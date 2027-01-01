@@ -9,23 +9,19 @@
     "statement": "The Drake Passage separates Antarctica from South America.",
     "detail": "The opening of the passage helped establish an ocean current that circles Antarctica.",
     "source": "https://en.wikipedia.org/wiki/Antarctica",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which passage separates Antarctica from South America?",
-      "answer": "Drake Passage",
-      "wrong": [
-       "Tasmanian Passage",
-       "Bering Strait",
-       "Strait of Magellan"
-      ]
+      "front": "Which passage separates Antarctica from South America?",
+      "back": "Drake Passage"
      },
      {
-      "format": "map",
-      "prompt": "Find the Drake Passage between South America and Antarctica.",
-      "latitude": -58.5,
-      "longitude": -64,
-      "radiusKm": 420
+      "front": "Which passage is marked?",
+      "back": "The Drake Passage",
+      "map": {
+       "latitude": -58.5,
+       "longitude": -64,
+       "radiusKm": 420
+      }
      }
     ]
    },
@@ -36,26 +32,14 @@
     "statement": "The Transantarctic Mountains divide Antarctica into its eastern and western regions.",
     "detail": "Ernest Shackleton and three crewmates crossed the range by way of the Beardmore Glacier on an early expedition toward the South Pole.",
     "source": "https://en.wikipedia.org/wiki/Antarctica",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which mountains divide East Antarctica from West Antarctica?",
-      "answer": "Transantarctic Mountains",
-      "wrong": [
-       "Ellsworth Mountains",
-       "Andes Mountains",
-       "Ural Mountains"
-      ]
+      "front": "Which mountains divide East Antarctica from West Antarctica?",
+      "back": "Transantarctic Mountains"
      },
      {
-      "format": "type",
-      "prompt": "Name the mountain range that divides Antarctica into its eastern and western regions.",
-      "accepted": [
-       "Transantarctic Mountains",
-       "Transantarctic Range",
-       "Trans-Antarctic Mountains",
-       "Transantarctic"
-      ]
+      "front": "Name the mountain range that divides Antarctica into its eastern and western regions.",
+      "back": "Transantarctic Mountains"
      }
     ]
    },
@@ -66,23 +50,10 @@
     "statement": "About 70% of Earth’s freshwater is frozen in Antarctica.",
     "detail": "The Antarctic ice sheet averages about 1.2 miles thick. If all of Antarctica’s ice melted, global sea level would rise by almost 200 feet.",
     "source": "https://en.wikipedia.org/wiki/Antarctica",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Roughly how much of Earth’s freshwater is frozen in Antarctica?",
-      "answer": "About 70%",
-      "wrong": [
-       "About 30%",
-       "About 50%",
-       "About 90%"
-      ]
-     },
-     {
-      "format": "number",
-      "prompt": "About what percentage of Earth’s freshwater is frozen in Antarctica?",
-      "value": 70,
-      "tolerance": 8,
-      "unit": "%"
+      "front": "About what percentage of Earth’s freshwater is frozen in Antarctica?",
+      "back": "About 70%"
      }
     ]
    },
@@ -93,27 +64,14 @@
     "statement": "The Antarctic Treaty set Antarctica aside for peaceful scientific research.",
     "detail": "Countries working under the treaty make decisions by consensus. The treaty system restricts military activity and prohibits mining.",
     "source": "https://en.wikipedia.org/wiki/Antarctica",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the main purpose for which the Antarctic Treaty set aside Antarctica?",
-      "answer": "Peaceful scientific research",
-      "wrong": [
-       "International mineral extraction",
-       "Joint military exercises",
-       "Permanent civilian settlement"
-      ]
+      "front": "What is the main purpose for which the Antarctic Treaty set aside Antarctica?",
+      "back": "Peaceful scientific research"
      },
      {
-      "format": "type",
-      "prompt": "Which treaty set Antarctica aside for peaceful scientific research?",
-      "accepted": [
-       "Antarctic Treaty",
-       "The Antarctic Treaty",
-       "Antarctic Treaty System",
-       "1959 Antarctic Treaty",
-       "Antarctica Treaty"
-      ]
+      "front": "Which treaty set Antarctica aside for peaceful scientific research?",
+      "back": "Antarctic Treaty"
      }
     ]
    }
@@ -129,23 +87,10 @@
     "statement": "The Arctic Circle lies at about 66.5 degrees north and marks the approximate southern limit of the midnight sun.",
     "detail": "At the summer solstice, the Sun can stay above the horizon all day within the Arctic Circle. At the winter solstice, it can stay below the horizon all day.",
     "source": "https://en.wikipedia.org/wiki/Arctic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "At about what latitude is the Arctic Circle?",
-      "answer": "66.5° north",
-      "wrong": [
-       "55.5° north",
-       "77.5° north",
-       "88.5° north"
-      ]
-     },
-     {
-      "format": "number",
-      "prompt": "How many degrees north of the equator is the Arctic Circle?",
-      "value": 66.5,
-      "tolerance": 2,
-      "unit": "°N"
+      "front": "How many degrees north of the equator is the Arctic Circle?",
+      "back": "About 66.5°N"
      }
     ]
    },
@@ -156,28 +101,10 @@
     "statement": "Finland and Sweden are the only Arctic Council countries without a coast on the Arctic Ocean.",
     "detail": "The eight-member council also includes organizations representing Indigenous peoples and makes decisions by consensus.",
     "source": "https://en.wikipedia.org/wiki/Arctic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which two Arctic Council countries lack direct access to the Arctic Ocean?",
-      "answer": "Finland and Sweden",
-      "wrong": [
-       "Finland and Norway",
-       "Sweden and Iceland",
-       "Norway and Iceland"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the two Arctic Council countries without a coast on the Arctic Ocean.",
-      "items": [
-       [
-        "Finland"
-       ],
-       [
-        "Sweden"
-       ]
-      ]
+      "front": "Name the two Arctic Council countries without a coast on the Arctic Ocean.",
+      "back": "Finland and Sweden"
      }
     ]
    },
@@ -188,23 +115,19 @@
     "statement": "The Northwest Passage is an Arctic shipping route through waters Canada claims as its own.",
     "detail": "The United States treats it as an international strait. Melting sea ice has made it easier to navigate.",
     "source": "https://en.wikipedia.org/wiki/Arctic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Arctic shipping route does Canada claim as its internal waters?",
-      "answer": "Northwest Passage",
-      "wrong": [
-       "Northern Sea Route",
-       "Bering Strait",
-       "Bear Gap"
-      ]
+      "front": "Which Arctic shipping route does Canada claim as its internal waters?",
+      "back": "Northwest Passage"
      },
      {
-      "format": "map",
-      "prompt": "Find the Northwest Passage in the Canadian Arctic.",
-      "latitude": 74,
-      "longitude": -98,
-      "radiusKm": 850
+      "front": "Which Arctic shipping route runs through here?",
+      "back": "The Northwest Passage",
+      "map": {
+       "latitude": 74,
+       "longitude": -98,
+       "radiusKm": 850
+      }
      }
     ]
    },
@@ -215,24 +138,14 @@
     "statement": "Arctic tundra often grows over permafrost, ground that stays frozen year-round and can release methane as it thaws.",
     "detail": "Mosses, lichens, and dwarf shrubs can grow through short summers where trees generally cannot.",
     "source": "https://en.wikipedia.org/wiki/Arctic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the name for the ground beneath Arctic tundra that stays frozen year-round?",
-      "answer": "Permafrost",
-      "wrong": [
-       "Glacial ice",
-       "Pack ice",
-       "Seasonal frost"
-      ]
+      "front": "What is the name for the ground beneath Arctic tundra that stays frozen year-round?",
+      "back": "Permafrost"
      },
      {
-      "format": "type",
-      "prompt": "What do Arctic scientists call the frozen ground that can release methane as it thaws?",
-      "accepted": [
-       "Permafrost",
-       "Perma frost"
-      ]
+      "front": "What do Arctic scientists call the frozen ground that can release methane as it thaws?",
+      "back": "Permafrost"
      }
     ]
    }
@@ -248,39 +161,10 @@
     "statement": "The Greater Antilles include Cuba, Jamaica, Hispaniola, and Puerto Rico, while the Lesser Antilles arc along the eastern Caribbean.",
     "detail": "The Lesser Antilles include islands such as Dominica, Martinique, and Saint Lucia.",
     "source": "https://en.wikipedia.org/wiki/Caribbean",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which island belongs to the Greater Antilles?",
-      "answer": "Jamaica",
-      "wrong": [
-       "Dominica",
-       "Martinique",
-       "Saint Lucia"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort these islands into the Greater or Lesser Antilles.",
-      "groups": [
-       {
-        "name": "Greater Antilles",
-        "items": [
-         "Cuba",
-         "Jamaica",
-         "Hispaniola",
-         "Puerto Rico"
-        ]
-       },
-       {
-        "name": "Lesser Antilles",
-        "items": [
-         "Dominica",
-         "Martinique",
-         "Saint Lucia"
-        ]
-       }
-      ]
+      "front": "Name the four main islands of the Greater Antilles.",
+      "back": "Cuba, Hispaniola, Jamaica and Puerto Rico"
      }
     ]
    },
@@ -291,23 +175,19 @@
     "statement": "Haiti and the Dominican Republic share the island of Hispaniola.",
     "detail": "Hispaniola is one of the mountainous islands of the Greater Antilles.",
     "source": "https://en.wikipedia.org/wiki/Caribbean",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which island is shared by Haiti and the Dominican Republic?",
-      "answer": "Hispaniola",
-      "wrong": [
-       "Puerto Rico",
-       "Cuba",
-       "Jamaica"
-      ]
+      "front": "Which island is shared by Haiti and the Dominican Republic?",
+      "back": "Hispaniola"
      },
      {
-      "format": "map",
-      "prompt": "Find Hispaniola, the island shared by Haiti and the Dominican Republic.",
-      "latitude": 19,
-      "longitude": -71,
-      "radiusKm": 310
+      "front": "Which island is marked?",
+      "back": "Hispaniola",
+      "map": {
+       "latitude": 19,
+       "longitude": -71,
+       "radiusKm": 310
+      }
      }
     ]
    },
@@ -318,23 +198,19 @@
     "statement": "The Bahamas is part of the Caribbean region and lies in the Atlantic outside the Caribbean Sea.",
     "detail": "Together, the Bahamas and the Turks and Caicos Islands form the Lucayan Archipelago.",
     "source": "https://en.wikipedia.org/wiki/Caribbean",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which country is part of the Caribbean region even though none of its islands borders the Caribbean Sea?",
-      "answer": "The Bahamas",
-      "wrong": [
-       "Cuba",
-       "Jamaica",
-       "Dominican Republic"
-      ]
+      "front": "Which country is part of the Caribbean region even though none of its islands borders the Caribbean Sea?",
+      "back": "The Bahamas"
      },
      {
-      "format": "map",
-      "prompt": "Find the Bahamas on the Atlantic side of the Caribbean region.",
-      "latitude": 24.5,
-      "longitude": -76.6,
-      "radiusKm": 340
+      "front": "Which island country is marked?",
+      "back": "The Bahamas",
+      "map": {
+       "latitude": 24.5,
+       "longitude": -76.6,
+       "radiusKm": 340
+      }
      }
     ]
    },
@@ -345,23 +221,19 @@
     "statement": "France and the Kingdom of the Netherlands share the Caribbean island of Saint Martin.",
     "detail": "The French part is called Saint Martin, and the Dutch part is called Sint Maarten.",
     "source": "https://en.wikipedia.org/wiki/Caribbean",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which two countries share the island of Saint Martin?",
-      "answer": "France and the Netherlands",
-      "wrong": [
-       "France and the United Kingdom",
-       "The Netherlands and the United Kingdom",
-       "France and the United States"
-      ]
+      "front": "Which two countries share the island of Saint Martin?",
+      "back": "France and the Netherlands"
      },
      {
-      "format": "map",
-      "prompt": "Find the island of Saint Martin in the Lesser Antilles.",
-      "latitude": 18.08,
-      "longitude": -63.06,
-      "radiusKm": 150
+      "front": "Which island, shared by two European countries, is marked?",
+      "back": "Saint Martin",
+      "map": {
+       "latitude": 18.08,
+       "longitude": -63.06,
+       "radiusKm": 150
+      }
      }
     ]
    }
@@ -377,44 +249,10 @@
     "statement": "The usual seven-country definition of Central America includes Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, and Panama.",
     "detail": "The region stretches from Mexico in the north to Colombia in the southeast. The UN statistical grouping also includes Mexico.",
     "source": "https://en.wikipedia.org/wiki/Central_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair is part of the usual seven-country definition of Central America?",
-      "answer": "Belize and Panama",
-      "wrong": [
-       "Mexico and Guatemala",
-       "Panama and Colombia",
-       "Honduras and Jamaica"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the seven countries between Mexico and Colombia that usually make up Central America.",
-      "items": [
-       [
-        "Belize"
-       ],
-       [
-        "Guatemala"
-       ],
-       [
-        "El Salvador"
-       ],
-       [
-        "Honduras"
-       ],
-       [
-        "Nicaragua"
-       ],
-       [
-        "Costa Rica"
-       ],
-       [
-        "Panama",
-        "Panamá"
-       ]
-      ]
+      "front": "Name the seven countries between Mexico and Colombia that usually make up Central America.",
+      "back": "Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama"
      }
     ]
    },
@@ -425,24 +263,14 @@
     "statement": "Belize is the only Central American country with English as its official language.",
     "detail": "Many Belizeans speak Belizean Creole. Before independence in 1981, the country was a British colony known as British Honduras.",
     "source": "https://en.wikipedia.org/wiki/Central_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Central American country has English as its official language?",
-      "answer": "Belize",
-      "wrong": [
-       "Guatemala",
-       "Honduras",
-       "Nicaragua"
-      ]
+      "front": "Which Central American country has English as its official language?",
+      "back": "Belize"
      },
      {
-      "format": "type",
-      "prompt": "What is the official language of Belize?",
-      "accepted": [
-       "English",
-       "The English language"
-      ]
+      "front": "What is the official language of Belize?",
+      "back": "English"
      }
     ]
    },
@@ -453,23 +281,19 @@
     "statement": "The Caribbean Sea lies northeast of Central America and the Pacific Ocean lies southwest.",
     "detail": "The Gulf of Mexico lies farther north and, like the Caribbean Sea, is part of the Atlantic Ocean.",
     "source": "https://en.wikipedia.org/wiki/Central_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What body of water lies along the southwest side of Central America?",
-      "answer": "Pacific Ocean",
-      "wrong": [
-       "Caribbean Sea",
-       "Gulf of Mexico",
-       "North Atlantic Ocean"
-      ]
+      "front": "What body of water lies along the southwest side of Central America?",
+      "back": "Pacific Ocean"
      },
      {
-      "format": "map",
-      "prompt": "Tap the sea on the northeast side of Central America.",
-      "latitude": 15.1,
-      "longitude": -80.6,
-      "radiusKm": 680
+      "front": "Which sea is marked?",
+      "back": "The Caribbean Sea",
+      "map": {
+       "latitude": 15.1,
+       "longitude": -80.6,
+       "radiusKm": 680
+      }
      }
     ]
    },
@@ -480,23 +304,19 @@
     "statement": "The Mesoamerican Barrier Reef stretches from Mexico to Honduras and includes the Belize Barrier Reef.",
     "detail": "Belize protects part of its marine territory with reserves and other protected areas.",
     "source": "https://en.wikipedia.org/wiki/Central_America",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "The Mesoamerican Barrier Reef reaches south from Mexico to which country?",
-      "answer": "Honduras",
-      "wrong": [
-       "Costa Rica",
-       "Nicaragua",
-       "Panama"
-      ]
+      "front": "The Mesoamerican Barrier Reef reaches south from Mexico to which country?",
+      "back": "Honduras"
      },
      {
-      "format": "map",
-      "prompt": "Find the Mesoamerican Barrier Reef along the coast of Belize.",
-      "latitude": 17.25,
-      "longitude": -87.85,
-      "radiusKm": 200
+      "front": "Which reef system is marked?",
+      "back": "The Mesoamerican Barrier Reef",
+      "map": {
+       "latitude": 17.25,
+       "longitude": -87.85,
+       "radiusKm": 200
+      }
      }
     ]
    }
@@ -512,46 +332,10 @@
     "statement": "The seven-continent model taught in the U.S. recognizes Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",
     "detail": "A six-continent model taught in much of Latin America counts the Americas as one continent.",
     "source": "https://en.wikipedia.org/wiki/Continent",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair of continents does the U.S. seven-continent model count separately in the Western Hemisphere?",
-      "answer": "North and South America",
-      "wrong": [
-       "North and Central America",
-       "Central and South America",
-       "Central America and the Caribbean"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the seven continents as typically taught in the United States.",
-      "items": [
-       [
-        "Africa"
-       ],
-       [
-        "Antarctica"
-       ],
-       [
-        "Asia"
-       ],
-       [
-        "Australia",
-        "Oceania",
-        "Australia and Oceania",
-        "Australasia"
-       ],
-       [
-        "Europe"
-       ],
-       [
-        "North America"
-       ],
-       [
-        "South America"
-       ]
-      ]
+      "front": "Name the seven continents as typically taught in the United States.",
+      "back": "Africa, Antarctica, Asia, Australia, Europe, North America and South America"
      }
     ]
    },
@@ -562,25 +346,14 @@
     "statement": "Europe and Asia form one continuous landmass called Eurasia.",
     "detail": "Geographers who count Eurasia as one continent use a six-continent model.",
     "source": "https://en.wikipedia.org/wiki/Continent",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which two regions form the landmass known as Eurasia?",
-      "answer": "Europe and Asia",
-      "wrong": [
-       "Africa and Europe",
-       "Asia and Africa",
-       "Europe and North America"
-      ]
+      "front": "Which two regions form the landmass known as Eurasia?",
+      "back": "Europe and Asia"
      },
      {
-      "format": "type",
-      "prompt": "What is the name for the continuous landmass shared by Europe and Asia?",
-      "accepted": [
-       "Eurasia",
-       "The Eurasian landmass",
-       "The Eurasian continent"
-      ]
+      "front": "What is the name for the continuous landmass shared by Europe and Asia?",
+      "back": "Eurasia"
      }
     ]
    },
@@ -591,24 +364,10 @@
     "statement": "Pangaea was a supercontinent that broke apart into landmasses that eventually formed today’s continents.",
     "detail": "It split into Laurasia in the north and Gondwana in the south, which later broke up further.",
     "source": "https://en.wikipedia.org/wiki/Continent",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which supercontinent broke up into Laurasia and Gondwana?",
-      "answer": "Pangaea",
-      "wrong": [
-       "Rodinia",
-       "Columbia",
-       "Pannotia"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "Name the supercontinent that split into Laurasia and Gondwana.",
-      "accepted": [
-       "Pangaea",
-       "Pangea"
-      ]
+      "front": "Which supercontinent broke up into Laurasia and Gondwana?",
+      "back": "Pangaea"
      }
     ]
    },
@@ -619,23 +378,10 @@
     "statement": "Zealandia is a mostly submerged continent whose exposed land includes New Zealand and New Caledonia.",
     "detail": "Geologists include submerged areas when they identify a continent by its crust.",
     "source": "https://en.wikipedia.org/wiki/Continent",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which mostly submerged continent includes New Zealand and New Caledonia?",
-      "answer": "Zealandia",
-      "wrong": [
-       "Antarctica",
-       "Eurasia",
-       "Australia"
-      ]
-     },
-     {
-      "format": "map",
-      "prompt": "Locate the mostly submerged continent that includes New Zealand and New Caledonia.",
-      "latitude": -34,
-      "longitude": 170,
-      "radiusKm": 1320
+      "front": "Which mostly submerged continent includes New Zealand and New Caledonia?",
+      "back": "Zealandia"
      }
     ]
    }
@@ -651,23 +397,19 @@
     "statement": "Mongolia is a landlocked East Asian country north of China.",
     "detail": "Mongolia has one of the lowest population densities of any country.",
     "source": "https://en.wikipedia.org/wiki/East_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which landlocked East Asian country lies north of China?",
-      "answer": "Mongolia",
-      "wrong": [
-       "Nepal",
-       "Bhutan",
-       "Laos"
-      ]
+      "front": "Which landlocked East Asian country lies north of China?",
+      "back": "Mongolia"
      },
      {
-      "format": "map",
-      "prompt": "Find Mongolia on the map.",
-      "latitude": 46.8,
-      "longitude": 103,
-      "radiusKm": 670
+      "front": "Which country is marked?",
+      "back": "Mongolia",
+      "map": {
+       "latitude": 46.8,
+       "longitude": 103,
+       "radiusKm": 670
+      }
      }
     ]
    },
@@ -678,23 +420,19 @@
     "statement": "The Korean Peninsula is divided between North Korea and South Korea.",
     "detail": "The division took shape after World War II, before the Korean War began in 1950.",
     "source": "https://en.wikipedia.org/wiki/East_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How is the Korean Peninsula divided?",
-      "answer": "Between North and South Korea",
-      "wrong": [
-       "Between China and North Korea",
-       "Between China and South Korea",
-       "Between North Korea and Russia"
-      ]
+      "front": "How is the Korean Peninsula divided?",
+      "back": "Between North and South Korea"
      },
      {
-      "format": "map",
-      "prompt": "Find the peninsula shared by North Korea and South Korea.",
-      "latitude": 38,
-      "longitude": 127.5,
-      "radiusKm": 420
+      "front": "Which peninsula is marked?",
+      "back": "The Korean Peninsula",
+      "map": {
+       "latitude": 38,
+       "longitude": 127.5,
+       "radiusKm": 420
+      }
      }
     ]
    },
@@ -705,29 +443,10 @@
     "statement": "Hong Kong and Macau are China’s two special administrative regions.",
     "detail": "Both were handed back to China near the end of the twentieth century.",
     "source": "https://en.wikipedia.org/wiki/East_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair are both special administrative regions of China?",
-      "answer": "Hong Kong and Macau",
-      "wrong": [
-       "Hong Kong and Taiwan",
-       "Macau and Tibet",
-       "Taiwan and Tibet"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the two special administrative regions of China.",
-      "items": [
-       [
-        "Hong Kong"
-       ],
-       [
-        "Macau",
-        "Macao"
-       ]
-      ]
+      "front": "Name the two special administrative regions of China.",
+      "back": "Hong Kong and Macau"
      }
     ]
    },
@@ -738,28 +457,14 @@
     "statement": "Japan began using Chinese characters in the fourth century, and they are still part of the Japanese writing system.",
     "detail": "Adopting the characters helped Japan keep written records and engage with Chinese literary and philosophical works.",
     "source": "https://en.wikipedia.org/wiki/East_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which East Asian country still uses characters borrowed from China as an integral part of its writing system?",
-      "answer": "Japan",
-      "wrong": [
-       "Mongolia",
-       "North Korea",
-       "Vietnam"
-      ]
+      "front": "Which East Asian country still uses characters borrowed from China as an integral part of its writing system?",
+      "back": "Japan"
      },
      {
-      "format": "type",
-      "prompt": "What writing system did Japan begin borrowing characters from in the fourth century?",
-      "accepted": [
-       "Chinese",
-       "Chinese writing",
-       "Chinese script",
-       "Chinese characters",
-       "Classical Chinese",
-       "Hanzi"
-      ]
+      "front": "What writing system did Japan begin borrowing characters from in the fourth century?",
+      "back": "Chinese"
      }
     ]
    }
@@ -775,23 +480,19 @@
     "statement": "The usual definition of the Middle East includes all of Egypt alongside countries in western Asia.",
     "detail": "The term Middle East and North Africa extends the grouping farther across northern Africa.",
     "source": "https://en.wikipedia.org/wiki/Middle_East",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which country is generally counted in the Middle East even though most of its territory is in Africa?",
-      "answer": "Egypt",
-      "wrong": [
-       "Libya",
-       "Tunisia",
-       "Algeria"
-      ]
+      "front": "Which country is generally counted in the Middle East even though most of its territory is in Africa?",
+      "back": "Egypt"
      },
      {
-      "format": "map",
-      "prompt": "Find Egypt, the country that links the Middle East and northeastern Africa.",
-      "latitude": 26.5,
-      "longitude": 29.75,
-      "radiusKm": 460
+      "front": "Which country is marked?",
+      "back": "Egypt",
+      "map": {
+       "latitude": 26.5,
+       "longitude": 29.75,
+       "radiusKm": 460
+      }
      }
     ]
    },
@@ -802,23 +503,19 @@
     "statement": "Turkey spans western Asia and southeastern Europe, and both parts are generally included in the Middle East.",
     "detail": "The European part of Turkey is called East Thrace.",
     "source": "https://en.wikipedia.org/wiki/Middle_East",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Middle Eastern country extends into southeastern Europe?",
-      "answer": "Turkey",
-      "wrong": [
-       "Iran",
-       "Jordan",
-       "Syria"
-      ]
+      "front": "Which Middle Eastern country extends into southeastern Europe?",
+      "back": "Turkey"
      },
      {
-      "format": "map",
-      "prompt": "Find Turkey, the Middle Eastern country with territory in southeastern Europe.",
-      "latitude": 39.2,
-      "longitude": 35.3,
-      "radiusKm": 580
+      "front": "Which country is marked?",
+      "back": "Turkey",
+      "map": {
+       "latitude": 39.2,
+       "longitude": 35.3,
+       "radiusKm": 580
+      }
      }
     ]
    },
@@ -829,23 +526,19 @@
     "statement": "Several oil-rich Arab countries border the Persian Gulf.",
     "detail": "Oil and related products are major parts of the economies of Gulf states such as Saudi Arabia, Kuwait, and the United Arab Emirates.",
     "source": "https://en.wikipedia.org/wiki/Middle_East",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which body of water gives the oil-rich Gulf Arab states their name?",
-      "answer": "Persian Gulf",
-      "wrong": [
-       "Gulf of Aden",
-       "Gulf of Aqaba",
-       "Gulf of Suez"
-      ]
+      "front": "Which body of water gives the oil-rich Gulf Arab states their name?",
+      "back": "Persian Gulf"
      },
      {
-      "format": "map",
-      "prompt": "Find the Persian Gulf, which is bordered by several oil-rich Arab states.",
-      "latitude": 26.8,
-      "longitude": 51.8,
-      "radiusKm": 360
+      "front": "Which gulf is marked?",
+      "back": "The Persian Gulf",
+      "map": {
+       "latitude": 26.8,
+       "longitude": 51.8,
+       "radiusKm": 360
+      }
      }
     ]
    },
@@ -856,24 +549,14 @@
     "statement": "Persian is the main language of Iran, one of the most populous countries in the Middle East.",
     "detail": "Persian belongs to the Indo-Iranian branch of the Indo-European language family.",
     "source": "https://en.wikipedia.org/wiki/Middle_East",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which language is most widely spoken in Iran?",
-      "answer": "Persian",
-      "wrong": [
-       "Arabic",
-       "Turkish",
-       "Kurdish"
-      ]
+      "front": "Which language is most widely spoken in Iran?",
+      "back": "Persian"
      },
      {
-      "format": "type",
-      "prompt": "In which Middle Eastern country is Persian the main language?",
-      "accepted": [
-       "Iran",
-       "Islamic Republic of Iran"
-      ]
+      "front": "In which Middle Eastern country is Persian the main language?",
+      "back": "Iran"
      }
     ]
    }
@@ -889,39 +572,14 @@
     "statement": "Hawaii, New Zealand, and Easter Island form the three corners of the Polynesian Triangle.",
     "detail": "Samoa, Tonga, and the Cook Islands lie within the triangle. Some smaller Polynesian communities lie outside it.",
     "source": "https://en.wikipedia.org/wiki/Polynesia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which island group forms the southwestern corner of the Polynesian Triangle?",
-      "answer": "New Zealand",
-      "wrong": [
-       "Cook Islands",
-       "Tonga",
-       "Samoa"
-      ]
+      "front": "Which island group forms the southwestern corner of the Polynesian Triangle?",
+      "back": "New Zealand"
      },
      {
-      "format": "list",
-      "prompt": "Name the three places that form the corners of the Polynesian Triangle.",
-      "items": [
-       [
-        "Hawaii",
-        "Hawaiʻi",
-        "Hawaiian Islands"
-       ],
-       [
-        "New Zealand",
-        "Aotearoa",
-        "Aotearoa New Zealand",
-        "NZ"
-       ],
-       [
-        "Easter Island",
-        "Rapa Nui",
-        "Rapanui",
-        "Isla de Pascua"
-       ]
-      ]
+      "front": "Name the three places that form the corners of the Polynesian Triangle.",
+      "back": "Hawaii, New Zealand and Easter Island"
      }
     ]
    },
@@ -932,23 +590,19 @@
     "statement": "The Samoan islands are divided between independent Samoa in the west and American Samoa in the east.",
     "detail": "The western islands were governed by Germany and then New Zealand before Samoa became independent in 1962.",
     "source": "https://en.wikipedia.org/wiki/Polynesia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pairing correctly describes the political division of the Samoan islands?",
-      "answer": "Samoa west, American Samoa east",
-      "wrong": [
-       "American Samoa west, Samoa east",
-       "Samoa north, American Samoa south",
-       "American Samoa north, Samoa south"
-      ]
+      "front": "How are the Samoan islands divided politically?",
+      "back": "Independent Samoa in the west, American Samoa in the east"
      },
      {
-      "format": "map",
-      "prompt": "Find the Samoan islands, which are split between Samoa and American Samoa.",
-      "latitude": -14,
-      "longitude": -171,
-      "radiusKm": 210
+      "front": "Which islands are marked?",
+      "back": "The Samoan Islands",
+      "map": {
+       "latitude": -14,
+       "longitude": -171,
+       "radiusKm": 210
+      }
      }
     ]
    },
@@ -959,28 +613,14 @@
     "statement": "The Māori descend from Polynesian voyagers who settled New Zealand’s main islands.",
     "detail": "The settlers reached the North and South Islands by canoe beginning around the late thirteenth century.",
     "source": "https://en.wikipedia.org/wiki/Polynesia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which people descend from the Polynesian settlers of New Zealand’s North and South Islands?",
-      "answer": "Māori",
-      "wrong": [
-       "Fijians",
-       "Native Hawaiians",
-       "Samoans"
-      ]
+      "front": "Which people descend from the Polynesian settlers of New Zealand’s North and South Islands?",
+      "back": "Māori"
      },
      {
-      "format": "type",
-      "prompt": "What are the descendants of the first Polynesian settlers on New Zealand’s two main islands called?",
-      "accepted": [
-       "Māori",
-       "Maori",
-       "The Māori",
-       "The Maori",
-       "Māori people",
-       "Maori people"
-      ]
+      "front": "What are the descendants of the first Polynesian settlers on New Zealand’s two main islands called?",
+      "back": "Māori"
      }
     ]
    },
@@ -991,21 +631,14 @@
     "statement": "Traditional Polynesian navigators used stars and ocean swells to find their way between islands.",
     "detail": "Apprentices learned where stars rose on the horizon and how the direction of the swells felt under a canoe.",
     "source": "https://en.wikipedia.org/wiki/Polynesia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which clues did traditional Polynesian navigators use to keep their bearings at sea?",
-      "answer": "Stars and ocean swells",
-      "wrong": [
-       "Compass needles and tide tables",
-       "Coastal beacons and signal flags",
-       "Printed charts and sextants"
-      ]
+      "front": "Which clues did traditional Polynesian navigators use to keep their bearings at sea?",
+      "back": "Stars and ocean swells"
      },
      {
-      "format": "recall",
-      "prompt": "How could traditional Polynesian navigators keep their bearings on a voyage between islands?",
-      "answer": "They used clues such as where stars rose and the direction of ocean swells."
+      "front": "How could traditional Polynesian navigators keep their bearings on a voyage between islands?",
+      "back": "They used clues such as where stars rose and the direction of ocean swells."
      }
     ]
    }
@@ -1021,36 +654,14 @@
     "statement": "Nepal and Bhutan are landlocked South Asian countries, while Sri Lanka and the Maldives are island countries.",
     "detail": "The Maldives is a chain of atolls, some of which lie south of the equator.",
     "source": "https://en.wikipedia.org/wiki/South_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair of South Asian countries is landlocked?",
-      "answer": "Nepal and Bhutan",
-      "wrong": [
-       "Bhutan and Bangladesh",
-       "Nepal and Sri Lanka",
-       "Sri Lanka and the Maldives"
-      ]
+      "front": "Which two Himalayan countries in South Asia are landlocked?",
+      "back": "Nepal and Bhutan"
      },
      {
-      "format": "sort",
-      "prompt": "Sort these South Asian countries by their geography.",
-      "groups": [
-       {
-        "name": "Landlocked",
-        "items": [
-         "Nepal",
-         "Bhutan"
-        ]
-       },
-       {
-        "name": "Island country",
-        "items": [
-         "Sri Lanka",
-         "Maldives"
-        ]
-       }
-      ]
+      "front": "Which two South Asian countries are islands?",
+      "back": "Sri Lanka and the Maldives"
      }
     ]
    },
@@ -1061,23 +672,19 @@
     "statement": "The Arabian Sea is southwest of the Indian peninsula, and the Bay of Bengal is southeast of it.",
     "detail": "Both waters open into the Indian Ocean, which borders South Asia to the south.",
     "source": "https://en.wikipedia.org/wiki/South_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What body of water lies on the southeast side of the Indian peninsula?",
-      "answer": "Bay of Bengal",
-      "wrong": [
-       "Arabian Sea",
-       "South China Sea",
-       "Gulf of Aden"
-      ]
+      "front": "Which body of water lies southeast of the Indian peninsula?",
+      "back": "The Bay of Bengal"
      },
      {
-      "format": "map",
-      "prompt": "Find the Arabian Sea on the west side of the Indian peninsula.",
-      "latitude": 14.3,
-      "longitude": 65.8,
-      "radiusKm": 700
+      "front": "Which sea is marked?",
+      "back": "The Arabian Sea",
+      "map": {
+       "latitude": 14.3,
+       "longitude": 65.8,
+       "radiusKm": 700
+      }
      }
     ]
    },
@@ -1088,23 +695,19 @@
     "statement": "The Ganges and Brahmaputra reach the sea through the Ganges Delta in the Bengal region.",
     "detail": "It is the world’s largest delta, and the Bengal region includes coastal Bangladesh and part of eastern India.",
     "source": "https://en.wikipedia.org/wiki/South_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which rivers feed the Ganges Delta?",
-      "answer": "Ganges and Brahmaputra",
-      "wrong": [
-       "Ganges and Indus",
-       "Brahmaputra and Mekong",
-       "Indus and Mekong"
-      ]
+      "front": "Which rivers feed the Ganges Delta?",
+      "back": "Ganges and Brahmaputra"
      },
      {
-      "format": "map",
-      "prompt": "Find the delta where the Ganges and Brahmaputra reach the sea.",
-      "latitude": 22.25,
-      "longitude": 89.6,
-      "radiusKm": 200
+      "front": "Which river delta is marked?",
+      "back": "The Ganges Delta",
+      "map": {
+       "latitude": 22.25,
+       "longitude": 89.6,
+       "radiusKm": 200
+      }
      }
     ]
    },
@@ -1115,28 +718,14 @@
     "statement": "South Asia gets most of its annual rain from the summer monsoon, which blows from the southwest across much of the region.",
     "detail": "The seasonal rain helps sustain crops such as rice, tea, and jute.",
     "source": "https://en.wikipedia.org/wiki/South_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which weather pattern delivers most of South Asia’s annual rainfall?",
-      "answer": "Southwest summer monsoon",
-      "wrong": [
-       "Northeast winter monsoon",
-       "Winter snowstorms",
-       "Year-round trade winds"
-      ]
+      "front": "Which weather pattern delivers most of South Asia’s annual rainfall?",
+      "back": "Southwest summer monsoon"
      },
      {
-      "format": "type",
-      "prompt": "From which direction does the summer monsoon blow across much of South Asia?",
-      "accepted": [
-       "Southwest",
-       "The southwest",
-       "South-west",
-       "South west",
-       "SW",
-       "From the southwest"
-      ]
+      "front": "From which direction does the summer monsoon blow across much of South Asia?",
+      "back": "Southwest"
      }
     ]
    }
@@ -1152,39 +741,10 @@
     "statement": "Southeast Asia includes mainland countries such as Myanmar, Laos, Cambodia, and Vietnam and maritime countries such as Indonesia and the Philippines.",
     "detail": "Peninsular Malaysia sits on the mainland but is often grouped with maritime Southeast Asia because of its ties to nearby islands.",
     "source": "https://en.wikipedia.org/wiki/Southeast_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair belongs to mainland Southeast Asia?",
-      "answer": "Laos and Cambodia",
-      "wrong": [
-       "Indonesia and the Philippines",
-       "Myanmar and Indonesia",
-       "Vietnam and the Philippines"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort these countries into mainland or maritime Southeast Asia.",
-      "groups": [
-       {
-        "name": "Mainland",
-        "items": [
-         "Myanmar",
-         "Laos",
-         "Cambodia",
-         "Vietnam"
-        ]
-       },
-       {
-        "name": "Maritime",
-        "items": [
-         "Indonesia",
-         "Philippines",
-         "Timor-Leste"
-        ]
-       }
-      ]
+      "front": "Name the main countries of mainland Southeast Asia.",
+      "back": "Myanmar, Thailand, Laos, Cambodia and Vietnam"
      }
     ]
    },
@@ -1195,23 +755,19 @@
     "statement": "The Strait of Malacca, between the Malay Peninsula and Sumatra, has long been a major trade route between East and West.",
     "detail": "The maritime kingdom of Srivijaya dominated the region for centuries by controlling both this strait and the Sunda Strait.",
     "source": "https://en.wikipedia.org/wiki/Southeast_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which strait between the Malay Peninsula and Sumatra has long carried trade between East and West?",
-      "answer": "Strait of Malacca",
-      "wrong": [
-       "Sunda Strait",
-       "Lombok Strait",
-       "Makassar Strait"
-      ]
+      "front": "Which strait between the Malay Peninsula and Sumatra has long carried trade between East and West?",
+      "back": "Strait of Malacca"
      },
      {
-      "format": "map",
-      "prompt": "Find the Strait of Malacca on the map.",
-      "latitude": 3.1,
-      "longitude": 100.3,
-      "radiusKm": 350
+      "front": "Which strait is marked?",
+      "back": "The Strait of Malacca",
+      "map": {
+       "latitude": 3.1,
+       "longitude": 100.3,
+       "radiusKm": 350
+      }
      }
     ]
    },
@@ -1222,23 +778,19 @@
     "statement": "The Mekong is Southeast Asia’s longest river and flows through or along Myanmar, Laos, Thailand, Cambodia, and Vietnam.",
     "detail": "Its headwaters are on the Tibetan Plateau.",
     "source": "https://en.wikipedia.org/wiki/Southeast_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which river runs through Cambodia and Vietnam and is the longest in Southeast Asia?",
-      "answer": "Mekong",
-      "wrong": [
-       "Irrawaddy",
-       "Salween",
-       "Red River"
-      ]
+      "front": "Which river runs through Cambodia and Vietnam and is the longest in Southeast Asia?",
+      "back": "Mekong"
      },
      {
-      "format": "map",
-      "prompt": "Tap the lower Mekong in Cambodia or southern Vietnam.",
-      "latitude": 11.15,
-      "longitude": 105.3,
-      "radiusKm": 215
+      "front": "Which river reaches the sea near here?",
+      "back": "The Mekong",
+      "map": {
+       "latitude": 11.15,
+       "longitude": 105.3,
+       "radiusKm": 215
+      }
      }
     ]
    },
@@ -1249,23 +801,19 @@
     "statement": "The South China Sea is Southeast Asia’s largest regional sea, with rivers from Vietnam, the Philippines, and other countries draining into it.",
     "detail": "China and the Philippines have contested claims here, including claims involving the Spratly Islands.",
     "source": "https://en.wikipedia.org/wiki/Southeast_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which sea lies between Vietnam and the Philippines?",
-      "answer": "South China Sea",
-      "wrong": [
-       "Java Sea",
-       "Sulu Sea",
-       "Andaman Sea"
-      ]
+      "front": "Which sea lies between Vietnam and the Philippines?",
+      "back": "South China Sea"
      },
      {
-      "format": "map",
-      "prompt": "Find the South China Sea between Vietnam and the Philippines.",
-      "latitude": 13,
-      "longitude": 114.75,
-      "radiusKm": 680
+      "front": "Which sea is marked?",
+      "back": "The South China Sea",
+      "map": {
+       "latitude": 13,
+       "longitude": 114.75,
+       "radiusKm": 680
+      }
      }
     ]
    },
@@ -1276,25 +824,14 @@
     "statement": "The Association of Southeast Asian Nations, or ASEAN, brings the region’s countries together for political and economic cooperation.",
     "detail": "Timor-Leste joined in 2025, bringing the association to eleven members.",
     "source": "https://en.wikipedia.org/wiki/Southeast_Asia",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which organization brings together countries such as Vietnam, Thailand, Indonesia, and the Philippines?",
-      "answer": "ASEAN",
-      "wrong": [
-       "SAARC",
-       "GCC",
-       "PIF"
-      ]
+      "front": "Which organization brings together countries such as Vietnam, Thailand, Indonesia, and the Philippines?",
+      "back": "ASEAN"
      },
      {
-      "format": "type",
-      "prompt": "What is the full name of ASEAN?",
-      "accepted": [
-       "Association of Southeast Asian Nations",
-       "Association of South East Asian Nations",
-       "The Association of Southeast Asian Nations"
-      ]
+      "front": "What is the full name of ASEAN?",
+      "back": "Association of Southeast Asian Nations"
      }
     ]
    }
@@ -1310,23 +847,19 @@
     "statement": "The Sahel is a semi-arid belt along the southern edge of the Sahara.",
     "detail": "Mali, Niger, and Chad each contain both Saharan desert in the north and parts of the Sahel farther south.",
     "source": "https://en.wikipedia.org/wiki/Sub-Saharan_Africa",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the semi-arid belt along the Sahara’s southern edge called?",
-      "answer": "Sahel",
-      "wrong": [
-       "Kalahari",
-       "Namib",
-       "Karoo"
-      ]
+      "front": "What is the semi-arid belt along the Sahara’s southern edge called?",
+      "back": "Sahel"
      },
      {
-      "format": "map",
-      "prompt": "Find the Sahel in the belt south of the Sahara around Mali, Niger, and Chad.",
-      "latitude": 14.5,
-      "longitude": 8,
-      "radiusKm": 1300
+      "front": "Which dry belt south of the Sahara is marked?",
+      "back": "The Sahel",
+      "map": {
+       "latitude": 14.5,
+       "longitude": 8,
+       "radiusKm": 1300
+      }
      }
     ]
    },
@@ -1337,23 +870,19 @@
     "statement": "The Horn of Africa is the far eastern region of the continent that includes Somalia, Ethiopia, Eritrea, and Djibouti.",
     "detail": "Desert conditions are common along the coast, while parts of the Ethiopian Highlands have moist forests.",
     "source": "https://en.wikipedia.org/wiki/Sub-Saharan_Africa",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair of countries lies in the Horn of Africa?",
-      "answer": "Ethiopia and Somalia",
-      "wrong": [
-       "Mali and Niger",
-       "Angola and Namibia",
-       "Ghana and Togo"
-      ]
+      "front": "Which four countries make up the Horn of Africa?",
+      "back": "Somalia, Ethiopia, Eritrea and Djibouti"
      },
      {
-      "format": "map",
-      "prompt": "Find the Horn of Africa around Ethiopia and Somalia.",
-      "latitude": 9,
-      "longitude": 44,
-      "radiusKm": 850
+      "front": "Which region is marked?",
+      "back": "The Horn of Africa",
+      "map": {
+       "latitude": 9,
+       "longitude": 44,
+       "radiusKm": 850
+      }
      }
     ]
    },
@@ -1364,23 +893,19 @@
     "statement": "The Serengeti ecosystem extends across northern Tanzania into Kenya.",
     "detail": "Its savannas and grasslands are among the landscapes found in equatorial East Africa.",
     "source": "https://en.wikipedia.org/wiki/Sub-Saharan_Africa",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which countries share the Serengeti ecosystem?",
-      "answer": "Tanzania and Kenya",
-      "wrong": [
-       "Kenya and Ethiopia",
-       "Tanzania and Mozambique",
-       "Tanzania and Zambia"
-      ]
+      "front": "Which countries share the Serengeti ecosystem?",
+      "back": "Tanzania and Kenya"
      },
      {
-      "format": "map",
-      "prompt": "Find the Serengeti ecosystem near the Tanzania–Kenya border.",
-      "latitude": -2.15,
-      "longitude": 34.83,
-      "radiusKm": 160
+      "front": "Which savanna ecosystem is marked?",
+      "back": "The Serengeti",
+      "map": {
+       "latitude": -2.15,
+       "longitude": 34.83,
+       "radiusKm": 160
+      }
      }
     ]
    },
@@ -1391,23 +916,19 @@
     "statement": "The Democratic Republic of the Congo contains much of the tropical rainforest west of the African Great Lakes.",
     "detail": "South of the equatorial forests, the landscape transitions through mixed forest and savanna into a broad woodland belt.",
     "source": "https://en.wikipedia.org/wiki/Sub-Saharan_Africa",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In which country is the largest share of Central Africa’s rainforest west of the African Great Lakes?",
-      "answer": "Democratic Republic of the Congo",
-      "wrong": [
-       "Republic of the Congo",
-       "Central African Republic",
-       "Equatorial Guinea"
-      ]
+      "front": "In which country is the largest share of Central Africa’s rainforest west of the African Great Lakes?",
+      "back": "Democratic Republic of the Congo"
      },
      {
-      "format": "map",
-      "prompt": "Find the Democratic Republic of the Congo, home to much of Central Africa’s tropical rainforest.",
-      "latitude": -2,
-      "longitude": 23,
-      "radiusKm": 700
+      "front": "Which country is marked?",
+      "back": "The Democratic Republic of the Congo",
+      "map": {
+       "latitude": -2,
+       "longitude": 23,
+       "radiusKm": 700
+      }
      }
     ]
    }

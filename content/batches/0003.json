@@ -9,23 +9,14 @@
     "statement": "Skyscraper architect Louis Sullivan popularized the design principle “form follows function.”",
     "detail": "He took a broad view of function, including how people experience a building as well as what practical purpose it serves.",
     "source": "https://en.wikipedia.org/wiki/Architecture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which design principle is associated with Louis Sullivan?",
-      "answer": "Form follows function",
-      "wrong": [
-       "Less is more",
-       "Less is a bore",
-       "Ornament is crime"
-      ]
+      "front": "Which design principle is associated with Louis Sullivan?",
+      "back": "Form follows function"
      },
      {
-      "format": "type",
-      "prompt": "Complete Louis Sullivan’s maxim: Form follows ____.",
-      "accepted": [
-       "function"
-      ]
+      "front": "Complete Louis Sullivan’s maxim: Form follows ____.",
+      "back": "Function"
      }
     ]
    },
@@ -36,26 +27,10 @@
     "statement": "Frank Lloyd Wright designed Fallingwater as an example of architecture shaped by its surroundings.",
     "detail": "Wright called this approach organic architecture and also applied it to Robie House.",
     "source": "https://en.wikipedia.org/wiki/Architecture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which architect designed Fallingwater?",
-      "answer": "Frank Lloyd Wright",
-      "wrong": [
-       "Mies van der Rohe",
-       "Marcel Breuer",
-       "Philip Johnson"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "Which architect designed both Fallingwater and Robie House?",
-      "accepted": [
-       "Frank Lloyd Wright",
-       "Frank Wright",
-       "Wright",
-       "FLW"
-      ]
+      "front": "Which architect designed Fallingwater?",
+      "back": "Frank Lloyd Wright"
      }
     ]
    },
@@ -66,26 +41,14 @@
     "statement": "Brutalist buildings are known for sculptural forms and exposed, unfinished concrete.",
     "detail": "Brutalism was one of several styles that broadened modern architecture from the 1950s onward.",
     "source": "https://en.wikipedia.org/wiki/Architecture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which architectural style is especially associated with sculptural façades in raw concrete?",
-      "answer": "Brutalism",
-      "wrong": [
-       "Romanesque",
-       "Neo-Gothic",
-       "Renaissance Revival"
-      ]
+      "front": "Which architectural style is especially associated with sculptural façades in raw concrete?",
+      "back": "Brutalism"
      },
      {
-      "format": "type",
-      "prompt": "What architectural style is known for making unfinished concrete a prominent part of a building’s appearance?",
-      "accepted": [
-       "Brutalism",
-       "Brutalist architecture",
-       "Brutalist",
-       "New Brutalism"
-      ]
+      "front": "What architectural style is known for making unfinished concrete a prominent part of a building’s appearance?",
+      "back": "Brutalism"
      }
     ]
    },
@@ -96,26 +59,14 @@
     "statement": "The Bauhaus was a German school that brought art, craft, and technology together in architecture.",
     "detail": "It opened in Weimar in 1919, after a period of growing interest in the design of machine-made goods.",
     "source": "https://en.wikipedia.org/wiki/Architecture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What country was home to the Bauhaus school of art, craft, and technology?",
-      "answer": "Germany",
-      "wrong": [
-       "France",
-       "The Netherlands",
-       "Russia"
-      ]
+      "front": "What country was home to the Bauhaus school of art, craft, and technology?",
+      "back": "Germany"
      },
      {
-      "format": "type",
-      "prompt": "What was the name of the German design school founded in Weimar in 1919?",
-      "accepted": [
-       "Bauhaus",
-       "the Bauhaus",
-       "Bauhaus school",
-       "Staatliches Bauhaus"
-      ]
+      "front": "What was the name of the German design school founded in Weimar in 1919?",
+      "back": "Bauhaus"
      }
     ]
    }
@@ -131,30 +82,14 @@
     "statement": "The Iliad and the Odyssey are the two ancient Greek epics traditionally attributed to Homer.",
     "detail": "Most researchers think the poems circulated orally before they were written down.",
     "source": "https://en.wikipedia.org/wiki/Literature",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "To whom are the Iliad and the Odyssey traditionally attributed?",
-      "answer": "Homer",
-      "wrong": [
-       "Hesiod",
-       "Sappho",
-       "Herodotus"
-      ]
+      "front": "To whom are the Iliad and the Odyssey traditionally attributed?",
+      "back": "Homer"
      },
      {
-      "format": "list",
-      "prompt": "Name the two surviving ancient Greek epics traditionally attributed to Homer.",
-      "items": [
-       [
-        "Iliad",
-        "The Iliad"
-       ],
-       [
-        "Odyssey",
-        "The Odyssey"
-       ]
-      ]
+      "front": "Name the two surviving ancient Greek epics traditionally attributed to Homer.",
+      "back": "Iliad and Odyssey"
      }
     ]
    },
@@ -165,34 +100,10 @@
     "statement": "The Mahabharata and the Ramayana are two major Sanskrit epics from India.",
     "detail": "They belong to a literary tradition whose early stories were passed down by word of mouth.",
     "source": "https://en.wikipedia.org/wiki/Literature",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair of epics belongs to the Sanskrit tradition of India?",
-      "answer": "Mahabharata and Ramayana",
-      "wrong": [
-       "Iliad and Odyssey",
-       "Works and Days and Theogony",
-       "Beowulf and Poetic Edda"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the two major ancient Sanskrit epics from India.",
-      "items": [
-       [
-        "Mahabharata",
-        "The Mahabharata",
-        "Mahābhārata",
-        "Maha Bharata"
-       ],
-       [
-        "Ramayana",
-        "The Ramayana",
-        "Rāmāyaṇa",
-        "Rama Yana"
-       ]
-      ]
+      "front": "Name the two major ancient Sanskrit epics from India.",
+      "back": "Mahabharata and Ramayana"
      }
     ]
    },
@@ -203,27 +114,14 @@
     "statement": "Alexander Pushkin wrote Eugene Onegin, a novel told in verse.",
     "detail": "Novels are usually written in prose. Pushkin’s use of verse is one reason the book is often cited as an example of the form.",
     "source": "https://en.wikipedia.org/wiki/Literature",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In which form did Alexander Pushkin write Eugene Onegin?",
-      "answer": "Novel in verse",
-      "wrong": [
-       "Collection of fables",
-       "Stage comedy",
-       "Book of sermons"
-      ]
+      "front": "In which form did Alexander Pushkin write Eugene Onegin?",
+      "back": "Novel in verse"
      },
      {
-      "format": "type",
-      "prompt": "Which novel by Alexander Pushkin tells its story in verse?",
-      "accepted": [
-       "Eugene Onegin",
-       "Yevgeny Onegin",
-       "Evgeny Onegin",
-       "Evgenii Onegin",
-       "Yevgeni Onegin"
-      ]
+      "front": "Which novel by Alexander Pushkin tells its story in verse?",
+      "back": "Eugene Onegin"
      }
     ]
    }
@@ -239,21 +137,14 @@
     "statement": "Melody is the sequence of notes you hear as a tune, while harmony is how different pitches fit together.",
     "detail": "A melody can also suggest harmony by playing the notes of a chord one after another.",
     "source": "https://en.wikipedia.org/wiki/Music",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which musical element would you follow if you hummed just the tune of a song?",
-      "answer": "Melody",
-      "wrong": [
-       "Harmony",
-       "Timbre",
-       "Meter"
-      ]
+      "front": "Which musical element would you follow if you hummed just the tune of a song?",
+      "back": "Melody"
      },
      {
-      "format": "recall",
-      "prompt": "What’s the difference between melody and harmony?",
-      "answer": "Melody is the tune formed by pitches heard in sequence. Harmony is how pitches fit together, as in a chord."
+      "front": "What’s the difference between melody and harmony?",
+      "back": "Melody is the tune formed by pitches heard in sequence. Harmony is how pitches fit together, as in a chord."
      }
     ]
    },
@@ -264,37 +155,18 @@
     "statement": "Timbre is the quality that lets listeners tell sounds apart even when they have the same pitch and loudness.",
     "detail": "Playing technique can change timbre, so two players can get different sounds from the same instrument.",
     "source": "https://en.wikipedia.org/wiki/Music",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A piano and a violin play the same note at the same loudness. What still helps you tell them apart?",
-      "answer": "Timbre",
-      "wrong": [
-       "Pitch",
-       "Dynamics",
-       "Tempo"
-      ]
+      "front": "A piano and a violin play the same note at the same loudness. What still helps you tell them apart?",
+      "back": "Timbre"
      },
      {
-      "format": "choice",
-      "prompt": "An electric guitarist switches on a distortion pedal and holds the same note. Which quality is most directly affected?",
-      "answer": "Timbre",
-      "wrong": [
-       "Meter",
-       "Pitch",
-       "Tempo"
-      ]
+      "front": "An electric guitarist switches on a distortion pedal and holds the same note. Which quality is most directly affected?",
+      "back": "Timbre"
      },
      {
-      "format": "type",
-      "prompt": "What’s the musical term for the tone quality that makes an oboe and a violin sound different on the same note?",
-      "accepted": [
-       "Timbre",
-       "Tone color",
-       "Tone colour",
-       "Tone quality",
-       "Sound color"
-      ]
+      "front": "What’s the musical term for the tone quality that makes an oboe and a violin sound different on the same note?",
+      "back": "Timbre"
      }
     ]
    },
@@ -305,24 +177,14 @@
     "statement": "Jazz emerged in African American communities in the Southern United States.",
     "detail": "It grew out of African and European musical traditions, with improvisation and syncopation among its hallmarks.",
     "source": "https://en.wikipedia.org/wiki/Music",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In which region did jazz emerge?",
-      "answer": "Southern United States",
-      "wrong": [
-       "Northeastern United States",
-       "Caribbean",
-       "Western Europe"
-      ]
+      "front": "In which region did jazz emerge?",
+      "back": "Southern United States"
      },
      {
-      "format": "type",
-      "prompt": "Which genre arose in African American communities in the South around the turn of the 20th century and is known for blue notes and improvisation?",
-      "accepted": [
-       "Jazz",
-       "Jazz music"
-      ]
+      "front": "Which genre arose in African American communities in the South around the turn of the 20th century and is known for blue notes and improvisation?",
+      "back": "Jazz"
      }
     ]
    },
@@ -333,25 +195,10 @@
     "statement": "In Western classical music history, the Baroque era came before the Classical era, which was followed by the Romantic era.",
     "detail": "Bach and Vivaldi are associated with the Baroque, which lasted from about 1600 to 1750.",
     "source": "https://en.wikipedia.org/wiki/Music",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which musical era came between the Baroque and Romantic eras?",
-      "answer": "Classical",
-      "wrong": [
-       "Renaissance",
-       "Medieval",
-       "Modernist"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these eras of Western classical music in order from earliest to latest.",
-      "items": [
-       "Baroque",
-       "Classical",
-       "Romantic"
-      ]
+      "front": "Which musical era came between the Baroque and Romantic eras?",
+      "back": "Classical"
      }
     ]
    }
@@ -367,24 +214,14 @@
     "statement": "Opera took shape in Italy in the late 1500s as a form of drama told mainly through singing.",
     "detail": "It soon spread across Europe, where it became a favorite of aristocratic audiences.",
     "source": "https://en.wikipedia.org/wiki/Performing_arts",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where did opera originate in the late 1500s?",
-      "answer": "Italy",
-      "wrong": [
-       "France",
-       "Germany",
-       "England"
-      ]
+      "front": "Where did opera originate in the late 1500s?",
+      "back": "Italy"
      },
      {
-      "format": "type",
-      "prompt": "What performance form began in late Renaissance Italy and tells a dramatic story mainly through singing?",
-      "accepted": [
-       "Opera",
-       "Italian opera"
-      ]
+      "front": "What performance form began in late Renaissance Italy and tells a dramatic story mainly through singing?",
+      "back": "Opera"
      }
     ]
    },
@@ -395,40 +232,18 @@
     "statement": "Three traditional Japanese theater forms are Noh, known for masks and chant, Kabuki, known for elaborate makeup and costumes, and Bunraku, a type of puppetry.",
     "detail": "All three are recognized by UNESCO as intangible cultural heritage.",
     "source": "https://en.wikipedia.org/wiki/Performing_arts",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which stage tradition from East Asia uses large puppets operated by visible puppeteers?",
-      "answer": "Bunraku",
-      "wrong": [
-       "Kabuki",
-       "Noh",
-       "Beijing opera"
-      ]
+      "front": "Which stage tradition from East Asia uses large puppets operated by visible puppeteers?",
+      "back": "Bunraku"
      },
      {
-      "format": "sort",
-      "prompt": "Match each distinctive feature to its traditional Japanese theater form.",
-      "groups": [
-       {
-        "name": "Noh",
-        "items": [
-         "Masks and stylized chanting"
-        ]
-       },
-       {
-        "name": "Kabuki",
-        "items": [
-         "Elaborate makeup and costumes"
-        ]
-       },
-       {
-        "name": "Bunraku",
-        "items": [
-         "Puppets with visible operators"
-        ]
-       }
-      ]
+      "front": "Which Japanese theater form is known for elaborate makeup and costumes?",
+      "back": "Kabuki"
+     },
+     {
+      "front": "Which Japanese theater form features masks and stylized chanting?",
+      "back": "Noh"
      }
     ]
    },
@@ -439,25 +254,14 @@
     "statement": "Modern dance grew partly out of a reaction against the strict techniques of classical ballet.",
     "detail": "Pioneers such as Isadora Duncan and Loie Fuller favored more natural, expressive movement.",
     "source": "https://en.wikipedia.org/wiki/Performing_arts",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which dance form grew partly in response to the restrictions of classical ballet?",
-      "answer": "Modern dance",
-      "wrong": [
-       "Folk dance",
-       "Court ballet",
-       "Hip-hop dance"
-      ]
+      "front": "Which dance form grew partly in response to the restrictions of classical ballet?",
+      "back": "Modern dance"
      },
      {
-      "format": "type",
-      "prompt": "What dance tradition did Isadora Duncan and Loie Fuller help pioneer with freer, more expressive movement?",
-      "accepted": [
-       "Modern dance",
-       "Early modern dance",
-       "American modern dance"
-      ]
+      "front": "What dance tradition did Isadora Duncan and Loie Fuller help pioneer with freer, more expressive movement?",
+      "back": "Modern dance"
      }
     ]
    }
@@ -473,21 +277,14 @@
     "statement": "The applied arts bring design to useful objects, while fine art is usually made chiefly for aesthetic or intellectual ends.",
     "detail": "The boundaries can overlap, as a piece of pottery can be both useful and valued as a work of art.",
     "source": "https://en.wikipedia.org/wiki/The_arts",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which project is the clearest example of applied art?",
-      "answer": "Designing a line of tableware",
-      "wrong": [
-       "Writing a book of poems",
-       "Painting an abstract canvas",
-       "Composing a concert symphony"
-      ]
+      "front": "Is a line of tableware fine art or applied art?",
+      "back": "Applied art, because it's designed for use"
      },
      {
-      "format": "recall",
-      "prompt": "How do the applied arts differ from fine art in their primary purpose?",
-      "answer": "Applied arts bring visual design to functional objects. Fine art usually has a primarily aesthetic, expressive, or intellectual purpose."
+      "front": "How do the applied arts differ from fine art in their primary purpose?",
+      "back": "Applied arts bring visual design to functional objects. Fine art usually has a primarily aesthetic, expressive, or intellectual purpose."
      }
     ]
    },
@@ -498,37 +295,10 @@
     "statement": "Islamic religious art has often expressed religious ideas through calligraphy and geometric patterns.",
     "detail": "In religious settings, artists have often avoided depicting humans and other animals.",
     "source": "https://en.wikipedia.org/wiki/The_arts",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pairing is characteristic of much Islamic religious art?",
-      "answer": "Calligraphy and geometric patterns",
-      "wrong": [
-       "Portraits and narrative figure scenes",
-       "Animal figures and hunting scenes",
-       "Figurative sculptures and painted icons"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the two major visual forms often used in Islamic religious art in place of depictions of humans or animals.",
-      "items": [
-       [
-        "Calligraphy",
-        "Arabic calligraphy",
-        "Islamic calligraphy",
-        "Decorative writing"
-       ],
-       [
-        "Geometric patterns",
-        "Geometry",
-        "Geometric designs",
-        "Geometric forms",
-        "Geometric shapes",
-        "Geometric ornament",
-        "Geometric decoration"
-       ]
-      ]
+      "front": "Name the two major visual forms often used in Islamic religious art in place of depictions of humans or animals.",
+      "back": "Calligraphy and Geometric patterns"
      }
     ]
    },
@@ -539,24 +309,14 @@
     "statement": "In conceptual art, the idea behind a work takes priority over its physical form or appearance.",
     "detail": "Some of the early work associated with the movement in the 1960s was presented as text.",
     "source": "https://en.wikipedia.org/wiki/The_arts",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What takes priority in conceptual art?",
-      "answer": "The idea behind the work",
-      "wrong": [
-       "The realism of the depiction",
-       "The craft of the execution",
-       "The rarity of the materials"
-      ]
+      "front": "What takes priority in conceptual art?",
+      "back": "The idea behind the work"
      },
      {
-      "format": "type",
-      "prompt": "What art movement emerged in the 1960s and treated the idea as more important than the finished object?",
-      "accepted": [
-       "Conceptual art",
-       "Conceptualism"
-      ]
+      "front": "What art movement emerged in the 1960s and treated the idea as more important than the finished object?",
+      "back": "Conceptual art"
      }
     ]
    }
@@ -572,26 +332,14 @@
     "statement": "Ukiyo-e is the Japanese art genre especially associated with woodblock printing.",
     "detail": "Woodblocks were also widely used to print illustrated books in Japan during the Edo period.",
     "source": "https://en.wikipedia.org/wiki/Visual_arts",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which technique is especially associated with Japanese ukiyo-e?",
-      "answer": "Woodblock printing",
-      "wrong": [
-       "Oil painting",
-       "Bronze casting",
-       "Wax painting"
-      ]
+      "front": "Which technique is especially associated with Japanese ukiyo-e?",
+      "back": "Woodblock printing"
      },
      {
-      "format": "type",
-      "prompt": "What Japanese art genre is especially associated with Edo-period woodblock prints?",
-      "accepted": [
-       "Ukiyo-e",
-       "Ukiyo e",
-       "Ukiyoe",
-       "Ukiyo-é"
-      ]
+      "front": "What Japanese art genre is especially associated with Edo-period woodblock prints?",
+      "back": "Ukiyo-e"
      }
     ]
    },
@@ -602,27 +350,14 @@
     "statement": "Plein air painting is painting outdoors, a practice made easier in the 1800s by collapsible paint tubes and portable easels.",
     "detail": "Artists could take their materials out of the studio and paint scenes of nature and modern life on location.",
     "source": "https://en.wikipedia.org/wiki/Visual_arts",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does it mean when a landscape is painted en plein air?",
-      "answer": "It is painted outdoors",
-      "wrong": [
-       "It is painted from memory",
-       "It is painted from photographs",
-       "It is painted from sketches"
-      ]
+      "front": "What does it mean when a landscape is painted en plein air?",
+      "back": "It is painted outdoors"
      },
      {
-      "format": "type",
-      "prompt": "What French term do painters use for working outdoors on location?",
-      "accepted": [
-       "Plein air",
-       "En plein air",
-       "Plein-air painting",
-       "Plein air painting",
-       "Painting en plein air"
-      ]
+      "front": "What French term do painters use for working outdoors on location?",
+      "back": "Plein air"
      }
     ]
    },
@@ -633,24 +368,14 @@
     "statement": "Chiaroscuro uses light and shadow to give a painted figure or object a sense of volume.",
     "detail": "Slow-drying oil paint let artists build up shading and glazes to develop the effect.",
     "source": "https://en.wikipedia.org/wiki/Visual_arts",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does a painter use to create depth with chiaroscuro?",
-      "answer": "Contrasts of light and shadow",
-      "wrong": [
-       "Bands of complementary colors",
-       "A grid of converging lines",
-       "A pattern of repeated shapes"
-      ]
+      "front": "What does a painter use to create depth with chiaroscuro?",
+      "back": "Contrasts of light and shadow"
      },
      {
-      "format": "type",
-      "prompt": "What is the art term for using contrasts of light and shadow to make painted forms look three-dimensional?",
-      "accepted": [
-       "Chiaroscuro",
-       "Chiaroscuro technique"
-      ]
+      "front": "What is the art term for using contrasts of light and shadow to make painted forms look three-dimensional?",
+      "back": "Chiaroscuro"
      }
     ]
    }
@@ -666,29 +391,10 @@
     "statement": "The sari and dhoti are both wrapped garments from the Indian subcontinent, traditionally worn by women and men, respectively.",
     "detail": "Draping cloth allows the same uncut piece to fit wearers of different sizes.",
     "source": "https://en.wikipedia.org/wiki/Clothing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair consists of traditional wrapped garments from the Indian subcontinent?",
-      "answer": "Sari and dhoti",
-      "wrong": [
-       "Kilt and sarong",
-       "Sari and kilt",
-       "Dhoti and sarong"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name two traditional wrapped garments of the Indian subcontinent, one women's and one men's.",
-      "items": [
-       [
-        "Sari",
-        "Saree"
-       ],
-       [
-        "Dhoti"
-       ]
-      ]
+      "front": "Name two traditional wrapped garments of the Indian subcontinent, one women's and one men's.",
+      "back": "Sari and Dhoti"
      }
     ]
    },
@@ -699,24 +405,14 @@
     "statement": "Fast fashion is a business built on manufacturing fashionable clothing in large quantities and selling it cheaply.",
     "detail": "It has become a global phenomenon as Western clothing styles have spread around the world.",
     "source": "https://en.wikipedia.org/wiki/Clothing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which clothing business best illustrates fast fashion?",
-      "answer": "A chain selling cheap mass-produced styles",
-      "wrong": [
-       "A tailor making custom wedding clothes",
-       "A shop reselling donated clothes",
-       "A designer making one-off runway pieces"
-      ]
+      "front": "A chain sells cheap, mass-produced versions of new styles. What is this called?",
+      "back": "Fast fashion"
      },
      {
-      "format": "type",
-      "prompt": "What term describes the global business of selling inexpensive, mass-produced fashionable clothing?",
-      "accepted": [
-       "Fast fashion",
-       "Fast-fashion"
-      ]
+      "front": "What term describes the global business of selling inexpensive, mass-produced fashionable clothing?",
+      "back": "Fast fashion"
      }
     ]
    },
@@ -727,27 +423,14 @@
     "statement": "Sumptuary laws have been used to restrict what people could wear according to their social rank.",
     "detail": "In pre-republican China, for example, yellow was reserved for the emperor.",
     "source": "https://en.wikipedia.org/wiki/Clothing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What did sumptuary laws often control?",
-      "answer": "What people could wear",
-      "wrong": [
-       "What people could read",
-       "Where people could live",
-       "Whom people could marry"
-      ]
+      "front": "What did sumptuary laws often control?",
+      "back": "What people could wear"
      },
      {
-      "format": "type",
-      "prompt": "What is the historical term for laws restricting who could wear certain fabrics, colors, or garments based on rank?",
-      "accepted": [
-       "Sumptuary laws",
-       "Sumptuary law",
-       "Sumptuary legislation",
-       "Sumptuary regulation",
-       "Sumptuary restrictions"
-      ]
+      "front": "What is the historical term for laws restricting who could wear certain fabrics, colors, or garments based on rank?",
+      "back": "Sumptuary laws"
      }
     ]
    }
@@ -763,26 +446,14 @@
     "statement": "Busking is public street performance, often for voluntary contributions from the audience.",
     "detail": "A circle show gathers a crowd for a full act, while passersby can take in only a few seconds of a walk-by act.",
     "source": "https://en.wikipedia.org/wiki/Entertainment",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A violinist plays on a sidewalk and leaves their case open for tips. What’s this called?",
-      "answer": "Busking",
-      "wrong": [
-       "Cabaret",
-       "Vaudeville",
-       "A street parade"
-      ]
+      "front": "A violinist plays on a sidewalk and leaves their case open for tips. What’s this called?",
+      "back": "Busking"
      },
      {
-      "format": "type",
-      "prompt": "What’s the usual term for performing in the street for donations from passersby?",
-      "accepted": [
-       "Busking",
-       "Street performance",
-       "Street performing",
-       "Street entertainment"
-      ]
+      "front": "What’s the usual term for performing in the street for donations from passersby?",
+      "back": "Busking"
      }
     ]
    },
@@ -793,28 +464,14 @@
     "statement": "Newsreels brought filmed reports of current events to movie audiences in the early days of cinema.",
     "detail": "Pathé began distributing them in 1908, when cinema programs could mix filmed news with fiction.",
     "source": "https://en.wikipedia.org/wiki/Entertainment",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What would moviegoers have seen in an early newsreel?",
-      "answer": "Filmed reports of current events",
-      "wrong": [
-       "Previews of upcoming movies",
-       "A chapter of a fictional serial",
-       "Recorded performances of comedy routines"
-      ]
+      "front": "What would moviegoers have seen in an early newsreel?",
+      "back": "Filmed reports of current events"
      },
      {
-      "format": "type",
-      "prompt": "What were the filmed news reports shown at movie theaters in the early days of cinema called?",
-      "accepted": [
-       "Newsreels",
-       "Newsreel",
-       "News reels",
-       "News reel",
-       "Cinema newsreels",
-       "Film newsreels"
-      ]
+      "front": "What were the filmed news reports shown at movie theaters in the early days of cinema called?",
+      "back": "Newsreels"
      }
     ]
    },
@@ -825,24 +482,14 @@
     "statement": "Harry Houdini became famous for performing escapes as entertainment.",
     "detail": "Audiences saw his escapes and other stunts as feats of stage magic.",
     "source": "https://en.wikipedia.org/wiki/Entertainment",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What kind of act is Harry Houdini best known for?",
-      "answer": "Escape acts",
-      "wrong": [
-       "Shadow puppetry",
-       "Comic monologues",
-       "Trapeze routines"
-      ]
+      "front": "What kind of act is Harry Houdini best known for?",
+      "back": "Escape acts"
      },
      {
-      "format": "type",
-      "prompt": "Which famous stage magician built his reputation on escape acts?",
-      "accepted": [
-       "Harry Houdini",
-       "Houdini"
-      ]
+      "front": "Which famous stage magician built his reputation on escape acts?",
+      "back": "Harry Houdini"
      }
     ]
    }
@@ -858,28 +505,14 @@
     "statement": "A blended family or stepfamily forms when a new partnership brings in children from at least one partner’s earlier relationship.",
     "detail": "Children whose parents have separated may split their time between a single-parent household and a blended household.",
     "source": "https://en.wikipedia.org/wiki/Family",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What term applies when two people marry and bring children from previous relationships into the new household?",
-      "answer": "Blended family",
-      "wrong": [
-       "Chosen family",
-       "Single-parent family",
-       "Multigenerational family"
-      ]
+      "front": "What term applies when two people marry and bring children from previous relationships into the new household?",
+      "back": "Blended family"
      },
      {
-      "format": "type",
-      "prompt": "What kind of family forms when a parent remarries and their children become part of the new household?",
-      "accepted": [
-       "Stepfamily",
-       "Step family",
-       "Blended family",
-       "Reconstituted family",
-       "Remarried family",
-       "Bonus family"
-      ]
+      "front": "What kind of family forms when a parent remarries and their children become part of the new household?",
+      "back": "Stepfamily"
      }
     ]
    },
@@ -890,27 +523,14 @@
     "statement": "A chosen family consists of people who take on the roles of family in someone’s life through mutual ties and support.",
     "detail": "The term is common in LGBTQ communities, and a chosen family can include some of the people someone grew up with.",
     "source": "https://en.wikipedia.org/wiki/Family",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which term describes a close circle of friends who deliberately take on family roles for one another?",
-      "answer": "Chosen family",
-      "wrong": [
-       "Family of origin",
-       "Nuclear family",
-       "Stepfamily"
-      ]
+      "front": "Which term describes a close circle of friends who deliberately take on family roles for one another?",
+      "back": "Chosen family"
      },
      {
-      "format": "type",
-      "prompt": "What term is commonly used in LGBTQ communities for a group of people who choose to support one another as family?",
-      "accepted": [
-       "Chosen family",
-       "Family of choice",
-       "Found family",
-       "Families of choice",
-       "Chosen families"
-      ]
+      "front": "What term is commonly used in LGBTQ communities for a group of people who choose to support one another as family?",
+      "back": "Chosen family"
      }
     ]
    },
@@ -921,21 +541,14 @@
     "statement": "A dowry goes from the bride’s side to the groom, while a bride price goes from the groom’s side to the bride’s family.",
     "detail": "A dower goes from the groom to the bride herself and stays under her control.",
     "source": "https://en.wikipedia.org/wiki/Family",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In the custom of paying a bride price, who receives the payment?",
-      "answer": "The bride’s family",
-      "wrong": [
-       "The groom’s family",
-       "The groom directly",
-       "The bride directly"
-      ]
+      "front": "In the custom of paying a bride price, who receives the payment?",
+      "back": "The bride’s family"
      },
      {
-      "format": "recall",
-      "prompt": "What’s the difference between a dowry and a bride price?",
-      "answer": "A dowry passes from the bride or her family to the groom. A bride price is paid by the groom or his family to the bride’s family."
+      "front": "What’s the difference between a dowry and a bride price?",
+      "back": "A dowry passes from the bride or her family to the groom. A bride price is paid by the groom or his family to the bride’s family."
      }
     ]
    }
@@ -951,32 +564,10 @@
     "statement": "Corn, wheat, and rice make up the great majority of the world’s grain production.",
     "detail": "Cereal grains as a group provide more food energy worldwide than any other type of crop.",
     "source": "https://en.wikipedia.org/wiki/Food",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which group makes up the great majority of global cereal grain production?",
-      "answer": "Corn, wheat, and rice",
-      "wrong": [
-       "Oats, barley, and rye",
-       "Millet, rice, and sorghum",
-       "Corn, oats, and barley"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the three cereal grains that together account for most of the world’s grain production.",
-      "items": [
-       [
-        "Corn",
-        "Maize"
-       ],
-       [
-        "Wheat"
-       ],
-       [
-        "Rice"
-       ]
-      ]
+      "front": "Name the three cereal grains that together account for most of the world’s grain production.",
+      "back": "Corn, Wheat and Rice"
      }
     ]
    },
@@ -987,37 +578,10 @@
     "statement": "A whole grain contains all three parts of the original grain kernel: the bran, germ, and endosperm.",
     "detail": "Cereal grains such as oats, wheat, and rice are seeds of grasses.",
     "source": "https://en.wikipedia.org/wiki/Food",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which three parts of a grain kernel are all retained in a whole-grain food?",
-      "answer": "Bran, germ, and endosperm",
-      "wrong": [
-       "Bran, germ, and hull",
-       "Germ, endosperm, and hull",
-       "Bran, endosperm, and hull"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the three parts of a grain kernel found in a whole grain.",
-      "items": [
-       [
-        "Bran",
-        "The bran"
-       ],
-       [
-        "Germ",
-        "The germ",
-        "Embryo",
-        "The embryo",
-        "Wheat germ"
-       ],
-       [
-        "Endosperm",
-        "The endosperm"
-       ]
-      ]
+      "front": "Which three parts of a grain kernel are all retained in a whole-grain food?",
+      "back": "Bran, germ, and endosperm"
      }
     ]
    },
@@ -1028,46 +592,14 @@
     "statement": "The five basic tastes are sweet, sour, salty, bitter, and umami.",
     "detail": "Umami is the savory taste you can pick up in foods such as broth, cooked meat, and mushrooms.",
     "source": "https://en.wikipedia.org/wiki/Food",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which basic taste rounds out the list alongside sweet, sour, salty, and bitter?",
-      "answer": "Umami",
-      "wrong": [
-       "Spicy",
-       "Astringent",
-       "Metallic"
-      ]
+      "front": "Which basic taste rounds out the list alongside sweet, sour, salty, and bitter?",
+      "back": "Umami"
      },
      {
-      "format": "list",
-      "prompt": "Name the five basic tastes humans typically sense.",
-      "items": [
-       [
-        "Sweet",
-        "Sweetness"
-       ],
-       [
-        "Sour",
-        "Sourness"
-       ],
-       [
-        "Salty",
-        "Saltiness",
-        "Salt"
-       ],
-       [
-        "Bitter",
-        "Bitterness"
-       ],
-       [
-        "Umami",
-        "Savory",
-        "Savoury",
-        "Savoriness",
-        "Savouriness"
-       ]
-      ]
+      "front": "Name the five basic tastes humans typically sense.",
+      "back": "Sweet, Sour, Salty, Bitter and Umami"
      }
     ]
    },
@@ -1078,24 +610,14 @@
     "statement": "Microorganisms such as bacteria and fungi are used in the fermentation of familiar foods and drinks, including bread, yogurt, and wine.",
     "detail": "Cheese is another example of a food that can be made with the help of fermentation.",
     "source": "https://en.wikipedia.org/wiki/Food",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What do bread, wine, and yogurt production have in common?",
-      "answer": "Microbes help ferment the ingredients",
-      "wrong": [
-       "Mineral salts preserve the ingredients",
-       "Heat sets the ingredients’ proteins",
-       "Evaporation thickens the ingredients"
-      ]
+      "front": "What do bread, wine, and yogurt production have in common?",
+      "back": "Microbes help ferment the ingredients"
      },
      {
-      "format": "type",
-      "prompt": "What process uses microorganisms and is shared by yogurt making and wine making?",
-      "accepted": [
-       "Fermentation",
-       "Microbial fermentation"
-      ]
+      "front": "What process uses microorganisms and is shared by yogurt making and wine making?",
+      "back": "Fermentation"
      }
     ]
    }
@@ -1111,26 +633,14 @@
     "statement": "Chess traces back to India, where chaturanga was a likely ancestor of the game.",
     "detail": "The game spread through Persia before taking a form close to modern chess in Europe.",
     "source": "https://en.wikipedia.org/wiki/Game",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "To which region do historians trace the origins of chess?",
-      "answer": "The Indian subcontinent",
-      "wrong": [
-       "The Korean Peninsula",
-       "The Italian Peninsula",
-       "The Arabian Peninsula"
-      ]
+      "front": "To which region do historians trace the origins of chess?",
+      "back": "The Indian subcontinent"
      },
      {
-      "format": "type",
-      "prompt": "What early Indian game is considered a likely ancestor of chess?",
-      "accepted": [
-       "Chaturanga",
-       "Chaturaṅga",
-       "Caturanga",
-       "Caturaṅga"
-      ]
+      "front": "What early Indian game is considered a likely ancestor of chess?",
+      "back": "Chaturanga"
      }
     ]
    },
@@ -1141,42 +651,10 @@
     "statement": "Chess and Go depend on player choices alone, backgammon and Parcheesi add dice rolls, and Candy Land is decided by luck.",
     "detail": "Games can also give players several strategies to choose from. Settlers of Catan, for example, allows players to switch between different paths to victory.",
     "source": "https://en.wikipedia.org/wiki/Game",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which board game combines strategic moves with dice rolls?",
-      "answer": "Backgammon",
-      "wrong": [
-       "Chess",
-       "Go",
-       "Candy Land"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort these games by what determines play.",
-      "groups": [
-       {
-        "name": "Player choices only",
-        "items": [
-         "Chess",
-         "Go"
-        ]
-       },
-       {
-        "name": "Choices and dice",
-        "items": [
-         "Backgammon",
-         "Parcheesi"
-        ]
-       },
-       {
-        "name": "Chance only",
-        "items": [
-         "Candy Land"
-        ]
-       }
-      ]
+      "front": "Is backgammon a game of strategy, chance or both?",
+      "back": "Both: strategic moves and dice rolls"
      }
     ]
    },
@@ -1187,27 +665,14 @@
     "statement": "Dungeons & Dragons helped establish tabletop role-playing games, in which players make choices for fictional characters.",
     "detail": "Gary Gygax and Dave Arneson created the game in 1974. A dungeon master handles situations the written rules don’t cover.",
     "source": "https://en.wikipedia.org/wiki/Game",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which game helped establish tabletop role-playing as a format built around players acting as fictional characters?",
-      "answer": "Dungeons & Dragons",
-      "wrong": [
-       "Magic: The Gathering",
-       "Settlers of Catan",
-       "Trivial Pursuit"
-      ]
+      "front": "Which game helped establish tabletop role-playing as a format built around players acting as fictional characters?",
+      "back": "Dungeons & Dragons"
      },
      {
-      "format": "type",
-      "prompt": "What tabletop role-playing game uses a referee called the dungeon master?",
-      "accepted": [
-       "Dungeons & Dragons",
-       "Dungeons and Dragons",
-       "D&D",
-       "DnD",
-       "D and D"
-      ]
+      "front": "What tabletop role-playing game uses a referee called the dungeon master?",
+      "back": "Dungeons & Dragons"
      }
     ]
    },
@@ -1218,24 +683,10 @@
     "statement": "Pong became the first commercially successful arcade video game in the 1970s.",
     "detail": "Electronic games such as Spacewar! and Tennis for Two had already been made before it appeared.",
     "source": "https://en.wikipedia.org/wiki/Game",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which game became the first commercial hit among arcade video games?",
-      "answer": "Pong",
-      "wrong": [
-       "Spacewar!",
-       "Tennis for Two",
-       "Pac-Man"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "Name the arcade video game released in 1972 that became the first commercial hit of its kind.",
-      "accepted": [
-       "Pong",
-       "Atari Pong"
-      ]
+      "front": "Which game became the first commercial hit among arcade video games?",
+      "back": "Pong"
      }
     ]
    }
@@ -1251,27 +702,14 @@
     "statement": "A traditional yurt is a portable, round dwelling used by nomadic peoples in Central Asia.",
     "detail": "Also called a ger, it is built around a lattice frame and traditionally covered in felt or hides.",
     "source": "https://en.wikipedia.org/wiki/Home",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which dwelling is traditionally a round, portable tent with a lattice frame?",
-      "answer": "Yurt",
-      "wrong": [
-       "Longhouse",
-       "Houseboat",
-       "Townhouse"
-      ]
+      "front": "Which dwelling is traditionally a round, portable tent with a lattice frame?",
+      "back": "Yurt"
      },
      {
-      "format": "type",
-      "prompt": "What is the round, portable dwelling used by nomadic peoples on the Central Asian steppes called?",
-      "accepted": [
-       "Yurt",
-       "Ger",
-       "Gher",
-       "Yurta",
-       "Jurt"
-      ]
+      "front": "What is the round, portable dwelling used by nomadic peoples on the Central Asian steppes called?",
+      "back": "Yurt"
      }
     ]
    },
@@ -1282,29 +720,14 @@
     "statement": "A mobile home is built in a factory on a permanent chassis so it can be transported to its site.",
     "detail": "Many stay in the same place for years even though they can be moved.",
     "source": "https://en.wikipedia.org/wiki/Home",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is a mobile home built on, so that it can be moved?",
-      "answer": "A permanent chassis",
-      "wrong": [
-       "A concrete slab",
-       "A set of stilts",
-       "A barge"
-      ]
+      "front": "What is a mobile home built on, so that it can be moved?",
+      "back": "A permanent chassis"
      },
      {
-      "format": "type",
-      "prompt": "What do you call a factory-built home with a permanently attached chassis, often left on one site for years?",
-      "accepted": [
-       "Mobile home",
-       "Manufactured home",
-       "Manufactured house",
-       "House trailer",
-       "Trailer home",
-       "Trailer",
-       "Park home"
-      ]
+      "front": "What do you call a factory-built home with a permanently attached chassis, often left on one site for years?",
+      "back": "Mobile home"
      }
     ]
    },
@@ -1315,25 +738,14 @@
     "statement": "In ancient Rome, many residents lived in apartment blocks called insulae, while affluent households lived in houses called domus.",
     "detail": "A domus could be arranged around an atrium and garden. The apartment blocks could be crowded and vulnerable to fires.",
     "source": "https://en.wikipedia.org/wiki/Home",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What kind of housing was an insula in ancient Rome?",
-      "answer": "A multistory apartment block",
-      "wrong": [
-       "An affluent courtyard house",
-       "A rural manor house",
-       "A fortified palace wing"
-      ]
+      "front": "What kind of housing was an insula in ancient Rome?",
+      "back": "A multistory apartment block"
      },
      {
-      "format": "type",
-      "prompt": "What was the Latin name for the private urban house of a well-off ancient Roman family?",
-      "accepted": [
-       "Domus",
-       "Roman domus",
-       "Domūs"
-      ]
+      "front": "What was the Latin name for the private urban house of a well-off ancient Roman family?",
+      "back": "Domus"
      }
     ]
    }

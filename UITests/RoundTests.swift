@@ -13,34 +13,37 @@ final class RoundTests: XCTestCase {
         add(shot)
     }
 
+    /// Whether the middle of an image holds both light and dark pixels.
+    private func hasInk(_ image: UIImage) -> Bool {
+        var pixels = [UInt8](repeating: 0, count: 32 * 32)
+        let context = CGContext(data: &pixels, width: 32, height: 32, bitsPerComponent: 8, bytesPerRow: 32,
+                                space: CGColorSpaceCreateDeviceGray(), bitmapInfo: CGImageAlphaInfo.none.rawValue)!
+        context.draw(image.cgImage!, in: CGRect(x: 0, y: 0, width: 32, height: 32))
+        let middle = (10..<22).flatMap { pixels[($0 * 32 + 10)..<($0 * 32 + 22)] }
+        return Int(middle.max()!) - Int(middle.min()!) > 80
+    }
+
     func testDailyRoundFromStartToSummary() {
-        // Four cards keep the test short while still covering repeats of missed facts.
+        // Four cards keep the test short while still covering repeats of missed cards.
         app.launchArguments = ["-temporaryProgress", "-roundSize", "4"]
         app.launch()
         XCTAssertTrue(app.buttons["play"].waitForExistence(timeout: 15))
         snap("today")
         app.buttons["play"].tap()
-        let finish = app.buttons["finishRound"], advance = app.buttons["advance"]
-        let option = app.buttons.matching(identifier: "option").firstMatch
-        var answered = 0, rightFirstTime = 0
-        while !finish.exists, answered < 70 {
-            // Pick an option when there is one, otherwise skip. Answers are shuffled,
-            // so some are missed and come back in other formats.
-            if option.exists { option.tap() }
-            else if app.buttons["reveal"].exists { app.buttons["reveal"].tap(); app.buttons["skip"].tap() }
-            else if app.buttons["skip"].exists { app.buttons["skip"].tap() }
-            else { continue }
-            XCTAssertTrue(advance.waitForExistence(timeout: 5))
-            if answered == 0 { snap("feedback") }
-            // "Guessed" is offered only for a right choice on the first try.
-            if app.buttons["alternative"].exists, app.staticTexts["verdict"].label == "Correct" { rightFirstTime += 1 }
-            advance.tap()
-            answered += 1
-            _ = advance.waitForNonExistence(timeout: 3)
+        let flip = app.buttons["flip"], finish = app.buttons["finishRound"]
+        // Miss the first card, rate the others, then recall the first one when it returns.
+        for (number, rating) in ["missed", "shaky", "knew", "instant", "knew"].enumerated() {
+            XCTAssertTrue(flip.waitForExistence(timeout: 5), "card \(number)")
+            if number == 0 { snap("front") }
+            flip.tap()
+            let button = app.buttons[rating]
+            XCTAssertTrue(button.waitForExistence(timeout: 5), rating)
+            XCTAssertEqual(app.buttons["shaky"].exists, number < 4, "a repeat has only two ratings")
+            if number == 0 || number == 4 { sleep(1); snap("back-\(number)") }
+            button.tap()
         }
-        XCTAssertGreaterThanOrEqual(answered, 4)
         XCTAssertTrue(finish.waitForExistence(timeout: 5))
-        XCTAssertTrue(app.staticTexts["score"].label == "\(rightFirstTime) of 4 correct", "expected \(rightFirstTime)")
+        XCTAssertEqual(app.staticTexts["score"].label, "3 of 4 remembered")
         snap("summary")
         finish.tap()
         let streak = app.descendants(matching: .any)["streak"].firstMatch
@@ -70,6 +73,8 @@ final class RoundTests: XCTestCase {
         let back = app.navigationBars.buttons.firstMatch, title = app.navigationBars.staticTexts["Antarctica"]
         XCTAssertEqual(title.frame.midY, back.frame.midY, accuracy: 4)
         XCTAssertEqual(title.frame.midX, app.frame.midX, accuracy: 4)
+        sleep(1)
+        XCTAssertTrue(hasInk(source.screenshot().image), "the icon is blank")
         snap("topic")
         // A long title has to fit beside the Wikipedia button.
         back.tap()
@@ -85,29 +90,25 @@ final class RoundTests: XCTestCase {
         snap("topic-long")
     }
 
-    func testEveryAnswerFormat() {
+    func testCardsFlipAndSwipe() {
         app.launchArguments = ["-temporaryProgress", "-gallery"]
         app.launch()
-        for name in ["choice", "type", "list", "order", "sort", "number", "recall", "map"] {
-            XCTAssertTrue(app.staticTexts["prompt"].waitForExistence(timeout: 15), name)
-            if name == "type" { app.textFields["field"].tap(); app.textFields["field"].typeText("zzz") }
-            if name == "recall" { XCTAssertTrue(app.buttons["reveal"].waitForExistence(timeout: 5)); app.buttons["reveal"].tap() }
-            if name == "map" { sleep(3); app.maps.firstMatch.tap() }
-            snap("format-\(name)")
-            switch name {
-            case "choice": app.buttons["Second-largest"].tap()
-            case "type": app.buttons["Check"].tap()
-            default: app.buttons["skip"].tap()
-            }
-            XCTAssertTrue(app.buttons["advance"].waitForExistence(timeout: 5), name)
-            let verdict = app.staticTexts["verdict"].label
-            XCTAssertEqual(verdict, name == "choice" ? "Correct" : name == "type" || name == "recall" ? "Incorrect" : "Answer")
-            snap("answer-\(name)")
-            app.buttons["advance"].tap()
-            _ = app.buttons["advance"].waitForNonExistence(timeout: 3)
+        // A text card, a map card and the longest card.
+        for name in ["text", "map", "long"] {
+            XCTAssertTrue(app.buttons["flip"].waitForExistence(timeout: 15), name)
+            if name == "map" { sleep(4) }
+            snap("front-\(name)")
+            app.staticTexts["front"].tap()
+            let back = app.staticTexts["back"]
+            XCTAssertTrue(back.waitForExistence(timeout: 5), name)
+            XCTAssertTrue(app.descendants(matching: .any)["Wikipedia"].firstMatch.exists, name)
+            sleep(1)
+            snap("back-\(name)")
+            // Swipe across the card, starting beside the answer.
+            let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: 0.5))
+            start.press(forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 220, dy: 0)))
         }
         XCTAssertTrue(app.buttons["finishRound"].waitForExistence(timeout: 5))
-        // Only the choice question was answered correctly.
-        XCTAssertTrue(app.staticTexts["score"].label.hasPrefix("1 of"))
+        XCTAssertEqual(app.staticTexts["score"].label, "3 of 3 remembered")
     }
 }

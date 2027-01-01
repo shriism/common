@@ -6,44 +6,21 @@ Usage: tools/build_content.py [--check [draft files]]
 import hashlib, json, re, sqlite3, sys
 from library import ROOT, batches, topics
 
-DEMAND = {"choice": 0, "sort": 1, "order": 1, "map": 1, "number": 1, "type": 2, "list": 2, "recall": 2}
 KINDS = {"fact", "set", "place", "date", "quantity", "concept", "process", "distinction"}
-FIELDS = {
-    "choice": {"answer", "wrong"}, "type": {"accepted"}, "list": {"items"}, "order": {"items"},
-    "number": {"value", "tolerance", "unit"}, "map": {"latitude", "longitude", "radiusKm"},
-    "sort": {"groups"}, "recall": {"answer"},
-}
+NEEDS_OPTIONS = re.compile(r"\b(of these|of the following|which (pair|list|statement|description|estimate))\b", re.I)
 
-def question_problems(q):
-    form = q.get("format")
-    if form not in FIELDS:
-        return [f"unknown format {form!r}"]
-    out = []
-    if keys := set(q) ^ (FIELDS[form] | {"format", "prompt"}):
-        return [f"{form}: missing or unexpected fields {sorted(keys)}"]
-    if not 8 <= len(q["prompt"]) <= 160:
-        out.append(f"prompt is {len(q['prompt'])} characters (8-160)")
-    if form == "choice":
-        options = [q["answer"], *q["wrong"]]
-        if len(q["wrong"]) != 3: out.append("choice needs exactly 3 wrong answers")
-        if len({o.casefold() for o in options}) != len(options): out.append("duplicate options")
-        if max(map(len, options)) > 90: out.append("option over 90 characters")
-        if len(q["answer"]) > 25 and len(q["answer"]) > 1.6 * max(map(len, q["wrong"])):
-            out.append("answer is given away by its length")
-    elif form == "type" and (not q["accepted"] or len(q["accepted"][0]) > 40):
-        out.append("typed answer must exist and be 40 characters or fewer")
-    elif form == "list" and not (2 <= len(q["items"]) <= 20 and all(q["items"])):
-        out.append("list needs 2-20 items, each with accepted answers")
-    elif form == "order" and not 3 <= len(q["items"]) <= 7:
-        out.append("order needs 3-7 items")
-    elif form == "number" and q["tolerance"] < 0:
-        out.append("negative tolerance")
-    elif form == "map" and not (abs(q["latitude"]) <= 85 and abs(q["longitude"]) <= 180 and q["radiusKm"] >= 50):
-        out.append("map coordinates out of range or radius under 50 km")
-    elif form == "sort":
-        items = [i for g in q["groups"] for i in g["items"]]
-        if not 2 <= len(q["groups"]) <= 4: out.append("sort needs 2-4 groups")
-        if len(items) != len(set(items)) or not 3 <= len(items) <= 10: out.append("sort needs 3-10 unique items")
+def card_problems(card):
+    if keys := set(card) - {"map"} ^ {"front", "back"}:
+        return [f"missing or unexpected fields {sorted(keys)}"]
+    front, back, out = card["front"], card["back"], []
+    if not 8 <= len(front) <= 160: out.append(f"front is {len(front)} characters (8-160)")
+    if not 1 <= len(back) <= 200: out.append(f"back is {len(back)} characters (1-200)")
+    if NEEDS_OPTIONS.search(front): out.append(f"front only works with options: {front}")
+    if place := card.get("map"):
+        if set(place) != {"latitude", "longitude", "radiusKm"}:
+            out.append("map needs latitude, longitude and radiusKm")
+        elif not (abs(place["latitude"]) <= 85 and abs(place["longitude"]) <= 180 and place["radiusKm"] >= 50):
+            out.append("map coordinates out of range or radius under 50 km")
     return out
 
 def validate(drafts):
@@ -64,12 +41,12 @@ def validate(drafts):
             if fact["importance"] not in (1, 2, 3): fail(f"{fid}: importance must be 1-3")
             if not fact["source"].startswith("https://en.wikipedia.org/wiki/"): fail(f"{fid}: needs a Wikipedia source")
             if len(fact["statement"]) > 240 or len(fact["detail"]) > 400: fail(f"{fid}: statement or detail too long")
-            questions = fact["questions"]
-            for q in questions:
-                for problem in question_problems(q): fail(f"{fid}: {problem}")
-            demands = {DEMAND.get(q.get("format")) for q in questions}
-            if 0 not in demands: fail(f"{fid}: needs a choice question to introduce it")
-            if not demands & {1, 2}: fail(f"{fid}: needs a question that requires recall")
+            cards = fact["cards"]
+            for card in cards:
+                for problem in card_problems(card): fail(f"{fid}: {problem}")
+            if not 1 <= len(cards) <= 4: fail(f"{fid}: needs 1-4 cards")
+            if len({c["front"].casefold() for c in cards}) != len(cards): fail(f"{fid}: repeated front")
+            if all("map" in c for c in cards): fail(f"{fid}: needs a card that works offline, without a map")
         entries.append(entry)
     return entries, errors
 
@@ -81,7 +58,7 @@ def compile_database(entries):
     db.executescript("""
         CREATE TABLE topic (id INTEGER PRIMARY KEY, title TEXT UNIQUE, subject TEXT, level INTEGER, fact_count INTEGER DEFAULT 0);
         CREATE TABLE fact (id TEXT PRIMARY KEY, topic_id INTEGER, kind TEXT, statement TEXT, detail TEXT, source TEXT, importance INTEGER);
-        CREATE TABLE question (id TEXT PRIMARY KEY, fact_id TEXT, prompt TEXT, payload TEXT);
+        CREATE TABLE card (id TEXT PRIMARY KEY, fact_id TEXT, front TEXT, back TEXT, map TEXT);
     """)
     db.executemany("INSERT INTO topic (title, subject, level) VALUES (:title, :subject, :level)", topics())
     ids = dict(db.execute("SELECT title, id FROM topic"))
@@ -91,15 +68,14 @@ def compile_database(entries):
         for f in entry["facts"]:
             db.execute("INSERT INTO fact VALUES (?,?,?,?,?,?,?)",
                        (f["id"], topic_id, f["kind"], f["statement"], f["detail"], f["source"], f["importance"]))
-            for q in f["questions"]:
-                payload = {k: v for k, v in q.items() if k != "prompt"}
-                digest = hashlib.sha256(json.dumps(q, sort_keys=True).encode()).hexdigest()[:10]
-                db.execute("INSERT INTO question VALUES (?,?,?,?)",
-                           (f"{f['id']}#{digest}", f["id"], q["prompt"], json.dumps(payload, ensure_ascii=False)))
+            for card in f["cards"]:
+                digest = hashlib.sha256(card["front"].encode()).hexdigest()[:10]
+                place = json.dumps(card["map"]) if "map" in card else None
+                db.execute("INSERT INTO card VALUES (?,?,?,?,?)", (f"{f['id']}#{digest}", f["id"], card["front"], card["back"], place))
     db.executescript("""
         CREATE INDEX topic_subject ON topic(subject, level);
         CREATE INDEX fact_topic ON fact(topic_id);
-        CREATE INDEX question_fact ON question(fact_id);
+        CREATE INDEX card_fact ON card(fact_id);
     """)
     db.commit(); db.execute("VACUUM"); db.close()
     return target
@@ -109,7 +85,7 @@ entries, errors = validate(sys.argv[2:] if check else [])
 if errors:
     sys.exit("\n".join(errors))
 facts = [f for e in entries for f in e["facts"]]
-print(f"{len(entries)} topics, {len(facts)} facts, {sum(len(f['questions']) for f in facts)} questions: all valid")
+print(f"{len(entries)} topics, {len(facts)} facts, {sum(len(f['cards']) for f in facts)} cards: all valid")
 if not check:
     target = compile_database(entries)
     print(f"wrote {target.relative_to(ROOT)} ({target.stat().st_size / 1e6:.1f} MB)")

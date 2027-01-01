@@ -3,20 +3,20 @@ import Foundation
 public struct SessionBuilder: Sendable {
     let content: ContentStore
     let progress: ProgressStore
-    /// Map questions need a connection to load imagery.
+    /// Map cards need a connection to load imagery.
     let includeMaps: Bool
 
     public init(content: ContentStore, progress: ProgressStore, includeMaps: Bool = true) {
         self.content = content; self.progress = progress; self.includeMaps = includeMaps
     }
 
-    func questions(for factID: String) throws -> [Question] {
-        try content.questions(factID: factID).filter { includeMaps || $0.format.name != "map" }
+    func flashcards(for factID: String) throws -> [Flashcard] {
+        try content.cards(factID: factID).filter { includeMaps || $0.place == nil }
     }
 
     /// A daily round: reviews first, always leaving room for something new, with
     /// subjects mixed.
-    public func daily(size: Int = 12, now: Date) throws -> [QuizCard] {
+    public func daily(size: Int = 12, now: Date) throws -> [StudyCard] {
         let seen = try progress.seenFactIDs()
         let minimumNew = max(1, size / 3)
         let due = try content.facts(ids: progress.dueFactIDs(before: now, limit: size))
@@ -28,19 +28,19 @@ public struct SessionBuilder: Sendable {
     }
 
     /// New facts and due reviews from one topic.
-    public func topic(_ title: String, now: Date) throws -> [QuizCard] {
+    public func topic(_ title: String, now: Date) throws -> [StudyCard] {
         let facts = try content.facts(topic: title)
         let seen = try progress.seenFactIDs()
         return try cards(facts, newIDs: Set(facts.map(\.id)).subtracting(seen))
     }
 
     /// Unseen facts from one subject.
-    public func subject(_ name: String, size: Int = 12) throws -> [QuizCard] {
+    public func subject(_ name: String, size: Int = 12) throws -> [StudyCard] {
         let facts = try content.newFacts(subject: name, excluding: progress.seenFactIDs(), limit: size)
         return try cards(facts, newIDs: Set(facts.map(\.id)))
     }
 
-    public func gaps(size: Int = 12) throws -> [QuizCard] {
+    public func gaps(size: Int = 12) throws -> [StudyCard] {
         try cards(Self.spread(content.facts(ids: progress.gaps(limit: size))), newIDs: [])
     }
 
@@ -73,43 +73,24 @@ public struct SessionBuilder: Sendable {
         return result
     }
 
-    private func cards(_ facts: [Fact], newIDs: Set<String>) throws -> [QuizCard] {
+    private func cards(_ facts: [Fact], newIDs: Set<String>) throws -> [StudyCard] {
         try facts.compactMap { fact in
             let isNew = newIDs.contains(fact.id)
             return try card(for: fact, isNew: isNew)
         }
     }
 
-    /// Another go at a fact that was just missed, using a different question if there is one.
-    public func retry(_ card: QuizCard) throws -> QuizCard {
-        let others = try questions(for: card.fact.id).filter { $0.id != card.question.id }
-        let next = others.min { $0.format.demand < $1.format.demand } ?? card.question
-        return QuizCard(fact: card.fact, question: next, isNew: false)
+    func card(for fact: Fact, isNew: Bool) throws -> StudyCard? {
+        let recent = try progress.recentCardIDs(factID: fact.id)
+        return Self.pick(try flashcards(for: fact.id), recent: recent).map { StudyCard(fact: fact, card: $0, isNew: isNew) }
     }
 
-    func card(for fact: Fact, isNew: Bool) throws -> QuizCard? {
-        let questions = try questions(for: fact.id)
-        let state = try progress.memory(factID: fact.id)
-        let recent = try progress.recentQuestionIDs(factID: fact.id)
-        return Self.pick(questions, stability: state?.stability, recent: recent)
-            .map { QuizCard(fact: fact, question: $0, isNew: isNew) }
-    }
-
-    /// Recognition first, then harder recall as the memory gets stronger. Within the
-    /// right difficulty, the least recently used question wins, so learners meet a
-    /// fact from several angles instead of memorising one card.
-    static func pick(_ questions: [Question], stability: Double?, recent: [String]) -> Question? {
-        let target = switch stability {
-        case nil: 0
-        case .some(..<4): 1
-        default: 2
-        }
-        func staleness(_ q: Question) -> Int { recent.firstIndex(of: q.id) ?? Int.max }
-        return questions.enumerated().min { a, b in
-            let (da, db) = (abs(a.element.format.demand - target), abs(b.element.format.demand - target))
-            if da != db { return da < db }
-            let (sa, sb) = (staleness(a.element), staleness(b.element))
-            return sa != sb ? sa > sb : a.offset < b.offset
+    /// The least recently used card, so learners meet a fact from several angles
+    /// instead of memorising one wording. Unused cards go first, in written order.
+    static func pick(_ cards: [Flashcard], recent: [String]) -> Flashcard? {
+        cards.enumerated().min { a, b in
+            let (x, y) = (recent.firstIndex(of: a.element.id) ?? .max, recent.firstIndex(of: b.element.id) ?? .max)
+            return x != y ? x > y : a.offset < b.offset
         }?.element
     }
 }

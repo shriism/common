@@ -2,8 +2,9 @@
 
 An iOS app that helps U.S. adults learn and keep general knowledge, built on Wikipedia's Vital Articles (levels 1–5, 49,760 topics). "Common" is a working name.
 
-- `App/`: SwiftUI app. `Packages/CommonCore/`: scheduling, answer checking, sessions, storage.
-- `content/`: topic list and question batches. `docs/LEARNING.md`: the learning method and its evidence.
+- The app is **flashcards only**: flip, then rate Again, Hard, Good or Easy. No multiple choice or typed answers.
+- `App/`: SwiftUI app. `Packages/CommonCore/`: scheduling, sessions, storage.
+- `content/`: topic list and flashcard batches. `docs/LEARNING.md`: the learning method and its evidence.
 
 ## Working here
 

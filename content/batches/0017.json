@@ -9,36 +9,10 @@
     "statement": "Anatomy studies how body parts are built and arranged, while physiology studies how they work.",
     "detail": "Mapping the vessels that supply the liver is anatomy. Studying how the liver makes bile is physiology.",
     "source": "https://en.wikipedia.org/wiki/Anatomy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which question is about anatomy?",
-      "answer": "Where do the liver's vessels enter?",
-      "wrong": [
-       "How does the liver make bile?",
-       "How does the heart set its pace?",
-       "How do muscles produce force?"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which questions belong to anatomy and which belong to physiology?",
-      "groups": [
-       {
-        "name": "Anatomy",
-        "items": [
-         "Where are the liver's blood vessels?",
-         "How are muscle fibers arranged?"
-        ]
-       },
-       {
-        "name": "Physiology",
-        "items": [
-         "How does the liver produce bile?",
-         "How does a muscle generate force?"
-        ]
-       }
-      ]
+      "front": "How does anatomy differ from physiology?",
+      "back": "Anatomy studies how the body is built. Physiology studies how it works."
      }
     ]
    },
@@ -49,42 +23,14 @@
     "statement": "Skeletal muscle moves bones, smooth muscle is found in the walls of organs such as the intestines, and cardiac muscle makes the heart contract.",
     "detail": "Skeletal muscles are often paired so they can pull in opposite directions.",
     "source": "https://en.wikipedia.org/wiki/Anatomy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What type of muscle is found in the walls of the intestines?",
-      "answer": "Smooth muscle",
-      "wrong": [
-       "Skeletal muscle",
-       "Cardiac muscle",
-       "Obliquely striated muscle"
-      ]
+      "front": "What type of muscle is found in the walls of the intestines?",
+      "back": "Smooth muscle"
      },
      {
-      "format": "sort",
-      "prompt": "Match the structures to the muscle type that moves them or forms their walls.",
-      "groups": [
-       {
-        "name": "Skeletal muscle",
-        "items": [
-         "Arm bones",
-         "Jaw"
-        ]
-       },
-       {
-        "name": "Smooth muscle",
-        "items": [
-         "Bladder",
-         "Intestines"
-        ]
-       },
-       {
-        "name": "Cardiac muscle",
-        "items": [
-         "Heart"
-        ]
-       }
-      ]
+      "front": "Which type of muscle moves your bones?",
+      "back": "Skeletal muscle"
      }
     ]
    },
@@ -95,26 +41,14 @@
     "statement": "Angiography produces images of blood vessels.",
     "detail": "Some methods use X-rays, while magnetic resonance angiography uses MRI.",
     "source": "https://en.wikipedia.org/wiki/Anatomy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does an angiogram show?",
-      "answer": "Blood vessels",
-      "wrong": [
-       "Muscle fibers",
-       "Joint surfaces",
-       "Nerve pathways"
-      ]
+      "front": "What does an angiogram show?",
+      "back": "Blood vessels"
      },
      {
-      "format": "type",
-      "prompt": "What is the general term for imaging used to map blood vessels with X-rays or magnetic resonance?",
-      "accepted": [
-       "Angiography",
-       "Angiogram",
-       "Angiographic imaging",
-       "Vascular imaging"
-      ]
+      "front": "What is the general term for imaging used to map blood vessels with X-rays or magnetic resonance?",
+      "back": "Angiography"
      }
     ]
    },
@@ -125,25 +59,14 @@
     "statement": "Ignaz Semmelweis showed that having medical trainees wash their hands before exams sharply reduced childbed fever.",
     "detail": "The trainees went from the dissection room to the maternity ward. Semmelweis had them wash with a chlorinated lime solution before examining patients.",
     "source": "https://en.wikipedia.org/wiki/Anatomy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What change did Semmelweis introduce to reduce childbed fever?",
-      "answer": "Handwashing before each exam",
-      "wrong": [
-       "Longer intervals between exams",
-       "Fresh bed linens before delivery",
-       "Separate rooms for each patient"
-      ]
+      "front": "What change did Semmelweis introduce to reduce childbed fever?",
+      "back": "Handwashing before each exam"
      },
      {
-      "format": "type",
-      "prompt": "Which physician showed that handwashing before exams could reduce childbed fever?",
-      "accepted": [
-       "Ignaz Semmelweis",
-       "Semmelweis",
-       "Ignác Semmelweis"
-      ]
+      "front": "Which physician showed that handwashing before exams could reduce childbed fever?",
+      "back": "Ignaz Semmelweis"
      }
     ]
    }
@@ -159,26 +82,10 @@
     "statement": "Hemoglobin is the protein in red blood cells that binds oxygen for transport.",
     "detail": "Blood is bright red when it is rich in oxygen and dark red when it carries less.",
     "source": "https://en.wikipedia.org/wiki/Blood",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What protein carries oxygen in red blood cells?",
-      "answer": "Hemoglobin",
-      "wrong": [
-       "Albumin",
-       "Fibrin",
-       "Collagen"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What protein gives red blood cells their ability to pick up and release oxygen?",
-      "accepted": [
-       "Hemoglobin",
-       "Haemoglobin",
-       "Hb",
-       "Hgb"
-      ]
+      "front": "What protein carries oxygen in red blood cells?",
+      "back": "Hemoglobin"
      }
     ]
    },
@@ -189,26 +96,14 @@
     "statement": "Platelets help stop bleeding by forming a plug at the site of a damaged blood vessel.",
     "detail": "A mesh of fibrin reinforces the platelet plug as the blood clots.",
     "source": "https://en.wikipedia.org/wiki/Blood",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which part of the blood forms the initial plug when a vessel is damaged?",
-      "answer": "Platelets",
-      "wrong": [
-       "Red blood cells",
-       "White blood cells",
-       "Plasma proteins"
-      ]
+      "front": "Which part of the blood forms the initial plug when a vessel is damaged?",
+      "back": "Platelets"
      },
      {
-      "format": "type",
-      "prompt": "What is the common name for thrombocytes, the fragments that help plug a damaged blood vessel?",
-      "accepted": [
-       "Platelets",
-       "Platelet",
-       "Thrombocytes",
-       "Thrombocyte"
-      ]
+      "front": "What is the common name for thrombocytes, the fragments that help plug a damaged blood vessel?",
+      "back": "Platelets"
      }
     ]
    },
@@ -219,23 +114,10 @@
     "statement": "Plasma makes up about 55% of whole blood by volume.",
     "detail": "It is a pale yellow liquid made mostly of water and carries dissolved substances such as glucose and hormones.",
     "source": "https://en.wikipedia.org/wiki/Blood",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which share of whole blood is closest to the amount made up of plasma?",
-      "answer": "About one-half",
-      "wrong": [
-       "About one-quarter",
-       "About three-quarters",
-       "About one-tenth"
-      ]
-     },
-     {
-      "format": "number",
-      "prompt": "About what percentage of whole blood by volume is plasma?",
-      "value": 55,
-      "tolerance": 5,
-      "unit": "%"
+      "front": "About what percentage of whole blood by volume is plasma?",
+      "back": "About 55%"
      }
     ]
    },
@@ -246,24 +128,14 @@
     "statement": "Anemia involves too few red blood cells or red blood cells that cannot carry oxygen effectively.",
     "detail": "Blood loss and nutritional deficiencies can lead to anemia. A blood test can detect it by measuring hemoglobin.",
     "source": "https://en.wikipedia.org/wiki/Blood",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which blood test result can signal anemia?",
-      "answer": "Low hemoglobin",
-      "wrong": [
-       "High blood glucose",
-       "Low platelet count",
-       "High white cell count"
-      ]
+      "front": "What does a blood test show in someone with anemia?",
+      "back": "Low hemoglobin"
      },
      {
-      "format": "type",
-      "prompt": "What condition can develop when blood loss leaves you with too few red blood cells?",
-      "accepted": [
-       "Anemia",
-       "Anaemia"
-      ]
+      "front": "What condition can develop when blood loss leaves you with too few red blood cells?",
+      "back": "Anemia"
      }
     ]
    }
@@ -279,23 +151,10 @@
     "statement": "The standard adult human skeleton has 206 bones, fewer than at birth because some bones fuse during growth.",
     "detail": "A newborn has roughly 300 separate bones. The standard adult count excludes many small bones called sesamoids.",
     "source": "https://en.wikipedia.org/wiki/Bone",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which is closest to the standard number of bones in an adult?",
-      "answer": "200",
-      "wrong": [
-       "150",
-       "250",
-       "300"
-      ]
-     },
-     {
-      "format": "number",
-      "prompt": "How many bones are in the standard adult human skeleton?",
-      "value": 206,
-      "tolerance": 6,
-      "unit": "bones"
+      "front": "How many bones are in the standard adult human skeleton?",
+      "back": "206 bones"
      }
     ]
    },
@@ -306,28 +165,14 @@
     "statement": "Bone marrow makes red blood cells, white blood cells, and platelets.",
     "detail": "New blood cells enter circulation as they mature. Platelets are fragments shed by large cells in the marrow.",
     "source": "https://en.wikipedia.org/wiki/Bone",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where are new red blood cells normally made in adults?",
-      "answer": "Bone marrow",
-      "wrong": [
-       "Liver tissue",
-       "Lymph nodes",
-       "Thymus tissue"
-      ]
+      "front": "Where are new red blood cells normally made in adults?",
+      "back": "Bone marrow"
      },
      {
-      "format": "type",
-      "prompt": "Which tissue inside bones produces the cells that replenish the blood?",
-      "accepted": [
-       "Bone marrow",
-       "Marrow",
-       "Red bone marrow",
-       "Red marrow",
-       "Hematopoietic marrow",
-       "Haematopoietic marrow"
-      ]
+      "front": "Which tissue inside bones produces the cells that replenish the blood?",
+      "back": "Bone marrow"
      }
     ]
    },
@@ -338,25 +183,10 @@
     "statement": "During bone remodeling, cells break down small areas of existing bone and replace them with new tissue.",
     "detail": "This ongoing turnover helps repair tiny areas of damage from everyday stress.",
     "source": "https://en.wikipedia.org/wiki/Bone",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What happens to old bone during normal remodeling?",
-      "answer": "Cells remove and replace it",
-      "wrong": [
-       "Cells turn it into cartilage",
-       "Cells seal it beneath a coating",
-       "Cells move it to the marrow"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put the events in bone remodeling in order.",
-      "items": [
-       "Existing bone is broken down",
-       "A new tissue framework is laid down",
-       "The framework hardens with minerals"
-      ]
+      "front": "What happens to old bone during normal remodeling?",
+      "back": "Cells remove and replace it"
      }
     ]
    },
@@ -367,23 +197,14 @@
     "statement": "Osteoporosis makes bones fragile and raises the risk of fractures.",
     "detail": "Hip and wrist fractures are common examples associated with osteoporosis, and risk of the condition increases with age.",
     "source": "https://en.wikipedia.org/wiki/Bone",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which diagnosis would explain a fracture linked to low bone mineral density?",
-      "answer": "Osteoporosis",
-      "wrong": [
-       "Osteoarthritis",
-       "Tendinitis",
-       "Rheumatoid arthritis"
-      ]
+      "front": "Which disease makes bones fragile and prone to fractures?",
+      "back": "Osteoporosis"
      },
      {
-      "format": "type",
-      "prompt": "What common bone disease involves reduced bone density and a higher risk of fractures?",
-      "accepted": [
-       "Osteoporosis"
-      ]
+      "front": "What common bone disease involves reduced bone density and a higher risk of fractures?",
+      "back": "Osteoporosis"
      }
     ]
    }
@@ -399,30 +220,10 @@
     "statement": "The central nervous system consists of the brain and spinal cord.",
     "detail": "The spinal cord runs inside the spine and directly coordinates some body functions below the head.",
     "source": "https://en.wikipedia.org/wiki/Brain",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair makes up the central nervous system?",
-      "answer": "Brain and spinal cord",
-      "wrong": [
-       "Brain and pituitary gland",
-       "Spinal cord and spinal nerves",
-       "Brain and cranial nerves"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the two parts of the central nervous system.",
-      "items": [
-       [
-        "Brain",
-        "The brain"
-       ],
-       [
-        "Spinal cord",
-        "The spinal cord"
-       ]
-      ]
+      "front": "Name the two parts of the central nervous system.",
+      "back": "Brain and Spinal cord"
      }
     ]
    },
@@ -433,24 +234,14 @@
     "statement": "The cerebellum helps fine-tune movements and refine them with practice.",
     "detail": "It helps the brain retain and reuse the small adjustments that make a practiced movement more precise.",
     "source": "https://en.wikipedia.org/wiki/Brain",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which brain structure is especially involved in fine-tuning practiced movements?",
-      "answer": "Cerebellum",
-      "wrong": [
-       "Hippocampus",
-       "Hypothalamus",
-       "Pituitary gland"
-      ]
+      "front": "Which brain structure is especially involved in fine-tuning practiced movements?",
+      "back": "Cerebellum"
      },
      {
-      "format": "type",
-      "prompt": "Which brain structure is particularly involved in learning the tiny adjustments that make a practiced movement smoother?",
-      "accepted": [
-       "Cerebellum",
-       "The cerebellum"
-      ]
+      "front": "Which brain structure is particularly involved in learning the tiny adjustments that make a practiced movement smoother?",
+      "back": "Cerebellum"
      }
     ]
    },
@@ -461,24 +252,14 @@
     "statement": "The hypothalamus helps keep conditions inside the body stable, including body temperature.",
     "detail": "It receives signals about conditions inside the body and can also send signals to the pituitary gland.",
     "source": "https://en.wikipedia.org/wiki/Brain",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which brain region helps regulate internal conditions such as temperature?",
-      "answer": "Hypothalamus",
-      "wrong": [
-       "Hippocampus",
-       "Cerebellum",
-       "Visual cortex"
-      ]
+      "front": "Which brain region helps regulate internal conditions such as temperature?",
+      "back": "Hypothalamus"
      },
      {
-      "format": "type",
-      "prompt": "What small region at the base of the forebrain receives signals about temperature and helps keep it stable?",
-      "accepted": [
-       "Hypothalamus",
-       "The hypothalamus"
-      ]
+      "front": "What small region at the base of the forebrain receives signals about temperature and helps keep it stable?",
+      "back": "Hypothalamus"
      }
     ]
    }
@@ -494,36 +275,14 @@
     "statement": "Arteries carry blood away from the heart, while veins carry it back.",
     "detail": "The pulmonary arteries carry oxygen-poor blood to the lungs, where it picks up oxygen and returns through the pulmonary veins.",
     "source": "https://en.wikipedia.org/wiki/Circulatory_system",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "The pulmonary artery carries oxygen-poor blood. What makes it an artery?",
-      "answer": "It carries blood away from the heart",
-      "wrong": [
-       "It carries blood back to the heart",
-       "It carries blood low in oxygen",
-       "It carries blood high in oxygen"
-      ]
+      "front": "The pulmonary artery carries oxygen-poor blood. What makes it an artery?",
+      "back": "It carries blood away from the heart"
      },
      {
-      "format": "sort",
-      "prompt": "Sort the vessels by the direction they carry blood relative to the heart.",
-      "groups": [
-       {
-        "name": "Away from the heart",
-        "items": [
-         "Aorta",
-         "Pulmonary artery"
-        ]
-       },
-       {
-        "name": "Toward the heart",
-        "items": [
-         "Pulmonary vein",
-         "Inferior vena cava"
-        ]
-       }
-      ]
+      "front": "Which arteries carry oxygen-poor blood?",
+      "back": "The pulmonary arteries, from the heart to the lungs"
      }
     ]
    },
@@ -534,25 +293,14 @@
     "statement": "Pulmonary circulation takes blood from the heart to the lungs and back, while systemic circulation serves the rest of the body.",
     "detail": "Blood returning from the lungs enters the left side of the heart. Blood returning from the rest of the body enters the right side.",
     "source": "https://en.wikipedia.org/wiki/Circulatory_system",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does the pulmonary circuit connect the heart to?",
-      "answer": "The lungs",
-      "wrong": [
-       "The brain",
-       "The liver",
-       "The kidneys"
-      ]
+      "front": "What does the pulmonary circuit connect the heart to?",
+      "back": "The lungs"
      },
      {
-      "format": "type",
-      "prompt": "What is the name for the loop that carries blood from the heart through most of the body and back, excluding the lung circuit?",
-      "accepted": [
-       "Systemic circulation",
-       "Systemic circuit",
-       "Systemic blood flow"
-      ]
+      "front": "What is the name for the loop that carries blood from the heart through most of the body and back, excluding the lung circuit?",
+      "back": "Systemic circulation"
      }
     ]
    },
@@ -563,25 +311,10 @@
     "statement": "Capillaries are tiny vessels that link the smallest branches of arteries with the smallest branches of veins.",
     "detail": "Blood reaches the capillaries from arterioles and leaves them through venules.",
     "source": "https://en.wikipedia.org/wiki/Circulatory_system",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What vessels form the link between arterioles and venules?",
-      "answer": "Capillaries",
-      "wrong": [
-       "Portal veins",
-       "Elastic arteries",
-       "Lymphatic vessels"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these vessels in the order blood flows through them as it passes from an artery into a vein.",
-      "items": [
-       "Arteriole",
-       "Capillary",
-       "Venule"
-      ]
+      "front": "What vessels form the link between arterioles and venules?",
+      "back": "Capillaries"
      }
     ]
    },
@@ -592,27 +325,14 @@
     "statement": "Deep vein thrombosis is a clot in a deep vein, most often in the leg.",
     "detail": "A piece of the clot can break free and travel to the lungs, causing a pulmonary embolism.",
     "source": "https://en.wikipedia.org/wiki/Circulatory_system",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where do clots from deep vein thrombosis most often start?",
-      "answer": "In the legs",
-      "wrong": [
-       "In the arms",
-       "In the neck",
-       "In the chest"
-      ]
+      "front": "Where do clots from deep vein thrombosis most often start?",
+      "back": "In the legs"
      },
      {
-      "format": "type",
-      "prompt": "What is the name for a clot that forms in a deep leg vein?",
-      "accepted": [
-       "Deep vein thrombosis",
-       "DVT",
-       "Deep venous thrombosis",
-       "Deep vein clot",
-       "Deep venous clot"
-      ]
+      "front": "What is the name for a clot that forms in a deep leg vein?",
+      "back": "Deep vein thrombosis"
      }
     ]
    }
@@ -628,26 +348,14 @@
     "statement": "Sound vibrates the eardrum, which passes the vibrations through three small bones to the cochlea.",
     "detail": "Inside the cochlea, motion in fluid stimulates hair cells, beginning the conversion of vibration into nerve signals.",
     "source": "https://en.wikipedia.org/wiki/Ear",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What carries vibrations from the eardrum toward the cochlea?",
-      "answer": "The middle ear bones",
-      "wrong": [
-       "The semicircular canals",
-       "The auditory nerve",
-       "The Eustachian tube"
-      ]
+      "front": "What carries vibrations from the eardrum toward the cochlea?",
+      "back": "The middle ear bones"
      },
      {
-      "format": "order",
-      "prompt": "Trace the path of a sound vibration through the ear.",
-      "items": [
-       "Ear canal",
-       "Eardrum",
-       "Middle ear bones",
-       "Cochlea"
-      ]
+      "front": "Trace sound through the ear, starting at the ear canal.",
+      "back": "Ear canal, eardrum, middle ear bones, cochlea"
      }
     ]
    },
@@ -658,26 +366,14 @@
     "statement": "The semicircular canals in the inner ear help sense when the head turns.",
     "detail": "The three fluid-filled canals lie at right angles to one another, helping the ear detect motion in different directions.",
     "source": "https://en.wikipedia.org/wiki/Ear",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which inner ear structures detect a turn of the head?",
-      "answer": "Semicircular canals",
-      "wrong": [
-       "Cochlear hair cells",
-       "The Eustachian tube",
-       "The middle ear bones"
-      ]
+      "front": "Which inner ear structures detect a turn of the head?",
+      "back": "Semicircular canals"
      },
      {
-      "format": "type",
-      "prompt": "What are the three fluid-filled loops of the inner ear that sense head rotation?",
-      "accepted": [
-       "Semicircular canals",
-       "Semicircular ducts",
-       "Semicircular canal",
-       "Semicircular ducts of the inner ear"
-      ]
+      "front": "What are the three fluid-filled loops of the inner ear that sense head rotation?",
+      "back": "Semicircular canals"
      }
     ]
    },
@@ -688,37 +384,10 @@
     "statement": "Conductive hearing loss comes from problems transmitting sound through the outer or middle ear, while sensorineural hearing loss can result from damage to the inner ear or auditory nerve.",
     "detail": "A plug of earwax can cause conductive hearing loss, while damage to the cochlea's hair cells can cause sensorineural hearing loss.",
     "source": "https://en.wikipedia.org/wiki/Ear",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which problem can cause conductive hearing loss?",
-      "answer": "A hole in the eardrum",
-      "wrong": [
-       "Damage to cochlear hair cells",
-       "Damage to the auditory nerve",
-       "Noise trauma to the cochlea"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort these causes of hearing loss by type.",
-      "groups": [
-       {
-        "name": "Conductive",
-        "items": [
-         "Ear canal blocked by wax",
-         "Perforated eardrum",
-         "Middle ear fluid buildup"
-        ]
-       },
-       {
-        "name": "Sensorineural",
-        "items": [
-         "Injury to the auditory nerve",
-         "Damage to cochlear hair cells"
-        ]
-       }
-      ]
+      "front": "How do conductive and sensorineural hearing loss differ?",
+      "back": "Conductive loss blocks sound in the outer or middle ear. Sensorineural loss comes from the inner ear or auditory nerve."
      }
     ]
    },
@@ -729,27 +398,14 @@
     "statement": "Tinnitus is hearing a sound that has no external source, often a ring, hiss, or click.",
     "detail": "It can be heard in one ear or both. Noise-related hearing loss is a common cause.",
     "source": "https://en.wikipedia.org/wiki/Ear",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which experience is tinnitus?",
-      "answer": "Hearing a ring in silence",
-      "wrong": [
-       "Hearing speech as muffled",
-       "Feeling a room spin",
-       "Feeling pressure as a plane lands"
-      ]
+      "front": "What is tinnitus?",
+      "back": "Hearing a sound, such as ringing, that has no outside source"
      },
      {
-      "format": "type",
-      "prompt": "What is the name for hearing a ringing or hissing with no sound around you?",
-      "accepted": [
-       "Tinnitus",
-       "Ringing in the ears",
-       "Ringing in the ear",
-       "Phantom ringing",
-       "Phantom sound"
-      ]
+      "front": "What is the name for hearing a ringing or hissing with no sound around you?",
+      "back": "Tinnitus"
      }
     ]
    }
@@ -765,25 +421,14 @@
     "statement": "The retina is the light-sensitive tissue in the eye that turns a focused image into signals for the brain.",
     "detail": "The eye's lens focuses incoming light onto this tissue, where light-sensitive cells pick up the image.",
     "source": "https://en.wikipedia.org/wiki/Eye",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which part of the eye turns a focused image into nerve signals?",
-      "answer": "Retina",
-      "wrong": [
-       "Cornea",
-       "Lens",
-       "Iris"
-      ]
+      "front": "Which part of the eye turns a focused image into nerve signals?",
+      "back": "Retina"
      },
      {
-      "format": "type",
-      "prompt": "What light-sensitive layer of the eye receives the image formed by the lens?",
-      "accepted": [
-       "Retina",
-       "The retina",
-       "Retinal layer"
-      ]
+      "front": "What light-sensitive layer of the eye receives the image formed by the lens?",
+      "back": "Retina"
      }
     ]
    },
@@ -794,36 +439,14 @@
     "statement": "Rods are best for seeing in dim light, while cones let us distinguish colors and work better in brighter light.",
     "detail": "The retina has three types of cones in humans, each responding most strongly to a different range of wavelengths.",
     "source": "https://en.wikipedia.org/wiki/Eye",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which cells contribute most to vision in very dim light?",
-      "answer": "Rods",
-      "wrong": [
-       "Cones",
-       "Retinal ganglion cells",
-       "Optic nerve fibers"
-      ]
+      "front": "Which cells contribute most to vision in very dim light?",
+      "back": "Rods"
      },
      {
-      "format": "sort",
-      "prompt": "Match each feature of vision to rods or cones.",
-      "groups": [
-       {
-        "name": "Rods",
-        "items": [
-         "More sensitive in dim light",
-         "Signal light without distinguishing color"
-        ]
-       },
-       {
-        "name": "Cones",
-        "items": [
-         "Distinguish colors",
-         "Need brighter light to work"
-        ]
-       }
-      ]
+      "front": "Which cells in the eye let you see color?",
+      "back": "Cones"
      }
     ]
    },
@@ -834,26 +457,14 @@
     "statement": "The fovea is the small area of the retina where vision is sharpest.",
     "detail": "Cones cluster in and around it. Looking straight at an object brings its image onto this area.",
     "source": "https://en.wikipedia.org/wiki/Eye",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where on the retina is fine detail seen most sharply?",
-      "answer": "At the fovea",
-      "wrong": [
-       "At the blind spot",
-       "At the outer edge",
-       "Across the entire retina"
-      ]
+      "front": "Where on the retina is fine detail seen most sharply?",
+      "back": "At the fovea"
      },
      {
-      "format": "type",
-      "prompt": "What part of the retina gives the sharpest vision when you look directly at something?",
-      "accepted": [
-       "Fovea",
-       "Fovea centralis",
-       "The fovea",
-       "Central fovea"
-      ]
+      "front": "What part of the retina gives the sharpest vision when you look directly at something?",
+      "back": "Fovea"
      }
     ]
    },
@@ -864,28 +475,14 @@
     "statement": "The optic nerve carries visual signals from the retina to the brain.",
     "detail": "Rods and cones pass their signals through other retinal cells before the signals reach the nerve fibers.",
     "source": "https://en.wikipedia.org/wiki/Eye",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What carries visual signals from the eye to the brain?",
-      "answer": "Optic nerve",
-      "wrong": [
-       "Oculomotor nerve",
-       "Auditory nerve",
-       "Facial nerve"
-      ]
+      "front": "What carries visual signals from the eye to the brain?",
+      "back": "Optic nerve"
      },
      {
-      "format": "type",
-      "prompt": "Which nerve carries information from the retina to the brain?",
-      "accepted": [
-       "Optic nerve",
-       "Cranial nerve II",
-       "Cranial nerve 2",
-       "CN II",
-       "CN 2",
-       "Second cranial nerve"
-      ]
+      "front": "Which nerve carries information from the retina to the brain?",
+      "back": "Optic nerve"
      }
     ]
    }
@@ -901,36 +498,14 @@
     "statement": "Hair grows from a follicle in the skin, while the exposed shaft is made of dead cells rich in keratin.",
     "detail": "The follicle contains stem cells that help it produce another hair after one falls out.",
     "source": "https://en.wikipedia.org/wiki/Hair",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which structure produces each new strand of hair?",
-      "answer": "Hair follicle",
-      "wrong": [
-       "Hair shaft",
-       "Hair cuticle",
-       "Hair cortex"
-      ]
+      "front": "Which structure produces each new strand of hair?",
+      "back": "Hair follicle"
      },
      {
-      "format": "sort",
-      "prompt": "Which features belong to the follicle and which to the shaft?",
-      "groups": [
-       {
-        "name": "Follicle",
-        "items": [
-         "Sits within the skin",
-         "Contains stem cells"
-        ]
-       },
-       {
-        "name": "Shaft",
-        "items": [
-         "Extends above the skin",
-         "Consists of hardened dead cells"
-        ]
-       }
-      ]
+      "front": "What is the visible shaft of a hair made of?",
+      "back": "Dead cells rich in keratin"
      }
     ]
    },
@@ -941,23 +516,14 @@
     "statement": "Hair turns gray as its follicles produce less of the pigment melanin.",
     "detail": "Follicles put melanin into the growing hair. Different types of melanin give natural hair its color.",
     "source": "https://en.wikipedia.org/wiki/Hair",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What change causes hair to turn gray?",
-      "answer": "The follicle makes less melanin",
-      "wrong": [
-       "The follicle makes more melanin",
-       "The shaft builds up more keratin",
-       "The shaft loses its keratin"
-      ]
+      "front": "What change causes hair to turn gray?",
+      "back": "The follicle makes less melanin"
      },
      {
-      "format": "type",
-      "prompt": "What pigment do hair follicles make less of as hair turns gray?",
-      "accepted": [
-       "Melanin"
-      ]
+      "front": "What pigment do hair follicles make less of as hair turns gray?",
+      "back": "Melanin"
      }
     ]
    },
@@ -968,21 +534,14 @@
     "statement": "Individual hairs go through their growth cycles on separate schedules, so only some are actively growing at a given time.",
     "detail": "When a follicle finishes one cycle, it can begin another and produce a new strand.",
     "source": "https://en.wikipedia.org/wiki/Hair",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How do the growth cycles of nearby scalp hairs compare?",
-      "answer": "Cycles run independently",
-      "wrong": [
-       "Cycles start together across the scalp",
-       "Cycles reset after trimming",
-       "Cycles start together within each patch"
-      ]
+      "front": "Do neighboring hairs on your scalp all grow at the same time?",
+      "back": "No, each follows its own growth cycle"
      },
      {
-      "format": "recall",
-      "prompt": "Why aren't all the hairs on your head growing at the same time?",
-      "answer": "Each hair follows its own cycle, so some are in the growing phase while others are in different phases."
+      "front": "Why aren't all the hairs on your head growing at the same time?",
+      "back": "Each hair follows its own cycle, so some are in the growing phase while others are in different phases."
      }
     ]
    },
@@ -993,21 +552,14 @@
     "statement": "Shaving makes regrowth feel coarser by leaving blunt tips, with no increase in the thickness of the hair itself.",
     "detail": "That blunt edge is what you feel when facial stubble pokes through the skin.",
     "source": "https://en.wikipedia.org/wiki/Hair",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why can beard stubble feel thicker after shaving?",
-      "answer": "The hair tips are blunt",
-      "wrong": [
-       "The shafts grow a wider base",
-       "The roots make thicker strands",
-       "The follicles grow closer together"
-      ]
+      "front": "Why can beard stubble feel thicker after shaving?",
+      "back": "The hair tips are blunt"
      },
      {
-      "format": "recall",
-      "prompt": "What does shaving change about the hair that makes the stubble feel thicker?",
-      "answer": "It slices off the tapered tip, leaving a blunt end while the strand stays the same thickness."
+      "front": "What does shaving change about the hair that makes the stubble feel thicker?",
+      "back": "It slices off the tapered tip, leaving a blunt end while the strand stays the same thickness."
      }
     ]
    }
@@ -1023,38 +575,14 @@
     "statement": "The human heart has four chambers: two upper chambers called atria and two lower chambers called ventricles.",
     "detail": "The atria receive blood and pass it to the ventricles, which pump blood out of the heart.",
     "source": "https://en.wikipedia.org/wiki/Heart",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What are the lower chambers of the heart called?",
-      "answer": "Ventricles",
-      "wrong": [
-       "Atria",
-       "Auricles",
-       "Sinuses"
-      ]
+      "front": "What are the lower chambers of the heart called?",
+      "back": "Ventricles"
      },
      {
-      "format": "list",
-      "prompt": "Name the four chambers of the human heart.",
-      "items": [
-       [
-        "Right atrium",
-        "RA"
-       ],
-       [
-        "Right ventricle",
-        "RV"
-       ],
-       [
-        "Left atrium",
-        "LA"
-       ],
-       [
-        "Left ventricle",
-        "LV"
-       ]
-      ]
+      "front": "Name the four chambers of the human heart.",
+      "back": "Right atrium, Right ventricle, Left atrium and Left ventricle"
      }
     ]
    },
@@ -1065,21 +593,14 @@
     "statement": "The heart's valves keep blood moving in one direction by closing against backward flow.",
     "detail": "When a valve leaks, blood can flow backward through it. That backward flow is called regurgitation.",
     "source": "https://en.wikipedia.org/wiki/Heart",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the main job of the heart's valves?",
-      "answer": "Keeping blood from flowing backward",
-      "wrong": [
-       "Setting the pace of each beat",
-       "Feeding the muscle with blood",
-       "Strengthening each muscle contraction"
-      ]
+      "front": "What is the main job of the heart's valves?",
+      "back": "Keeping blood from flowing backward"
      },
      {
-      "format": "recall",
-      "prompt": "How do heart valves keep each beat from pushing blood in the wrong direction?",
-      "answer": "They open to let blood through in one direction and close to keep it from flowing backward."
+      "front": "How do heart valves keep each beat from pushing blood in the wrong direction?",
+      "back": "They open to let blood through in one direction and close to keep it from flowing backward."
      }
     ]
    },
@@ -1090,27 +611,14 @@
     "statement": "A heart attack occurs when part of the heart muscle dies after losing its blood supply.",
     "detail": "A fatty deposit can rupture inside a coronary artery and trigger a clot that blocks blood flow.",
     "source": "https://en.wikipedia.org/wiki/Heart",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which event can directly cause a heart attack?",
-      "answer": "A clot blocks a coronary artery",
-      "wrong": [
-       "A heart valve narrows gradually",
-       "The heart's rhythm briefly speeds up",
-       "Blood leaks backward through a valve"
-      ]
+      "front": "What commonly causes a heart attack?",
+      "back": "A clot blocks a coronary artery"
      },
      {
-      "format": "type",
-      "prompt": "What is the clinical term for the death of heart muscle after its blood supply is cut off?",
-      "accepted": [
-       "Myocardial infarction",
-       "Acute myocardial infarction",
-       "MI",
-       "AMI",
-       "Heart attack"
-      ]
+      "front": "What is the clinical term for the death of heart muscle after its blood supply is cut off?",
+      "back": "Myocardial infarction"
      }
     ]
    },
@@ -1121,28 +629,14 @@
     "statement": "An electrocardiogram, or ECG, records the heart's electrical activity using electrodes on the skin.",
     "detail": "The pattern of electrical signals can help reveal abnormalities in the rhythm of a heartbeat.",
     "source": "https://en.wikipedia.org/wiki/Heart",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does an ECG record?",
-      "answer": "The heart's electrical activity",
-      "wrong": [
-       "Blood flow through the valves",
-       "The thickness of heart walls",
-       "Pressure inside the chambers"
-      ]
+      "front": "What does an ECG record?",
+      "back": "The heart's electrical activity"
      },
      {
-      "format": "type",
-      "prompt": "What test records the heart's electrical signals through electrodes placed on the skin?",
-      "accepted": [
-       "Electrocardiogram",
-       "ECG",
-       "EKG",
-       "Electrocardiography",
-       "12-lead ECG",
-       "12-lead EKG"
-      ]
+      "front": "What test records the heart's electrical signals through electrodes placed on the skin?",
+      "back": "Electrocardiogram"
      }
     ]
    }
@@ -1158,26 +652,14 @@
     "statement": "Urine travels from the kidneys through the ureters to the bladder and leaves the body through the urethra.",
     "detail": "The ureters use waves of muscle contractions to move urine into the bladder.",
     "source": "https://en.wikipedia.org/wiki/Human_body",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where does urine go immediately after passing through the ureters?",
-      "answer": "Bladder",
-      "wrong": [
-       "Urethra",
-       "Kidney",
-       "Renal vein"
-      ]
+      "front": "Where does urine go immediately after passing through the ureters?",
+      "back": "Bladder"
      },
      {
-      "format": "order",
-      "prompt": "Follow urine from where it is made to the passage that lets it leave the body.",
-      "items": [
-       "Kidneys",
-       "Ureters",
-       "Bladder",
-       "Urethra"
-      ]
+      "front": "Trace the path of urine out of the body.",
+      "back": "Kidneys, ureters, bladder, urethra"
      }
     ]
    },
@@ -1188,26 +670,14 @@
     "statement": "The small intestine absorbs nutrients from the mixture of food and digestive juices arriving from the stomach.",
     "detail": "What remains moves into the large intestine, where it loses more water as stool forms.",
     "source": "https://en.wikipedia.org/wiki/Human_body",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where are nutrients absorbed from the mixture that leaves the stomach?",
-      "answer": "Small intestine",
-      "wrong": [
-       "Large intestine",
-       "Gallbladder",
-       "Esophagus"
-      ]
+      "front": "Where are nutrients absorbed from the mixture that leaves the stomach?",
+      "back": "Small intestine"
      },
      {
-      "format": "type",
-      "prompt": "Which section of the digestive tract receives chyme from the stomach and absorbs nutrients from it?",
-      "accepted": [
-       "Small intestine",
-       "Small bowel",
-       "The small intestine",
-       "Small intestines"
-      ]
+      "front": "Which section of the digestive tract receives chyme from the stomach and absorbs nutrients from it?",
+      "back": "Small intestine"
      }
     ]
    },
@@ -1218,23 +688,10 @@
     "statement": "Water makes up about 60% of the body weight of a typical adult man.",
     "detail": "More than half of that water is inside cells. The rest includes fluid between cells and the water in blood plasma.",
     "source": "https://en.wikipedia.org/wiki/Human_body",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What share of a typical adult man's body weight is water?",
-      "answer": "About three-fifths",
-      "wrong": [
-       "About two-fifths",
-       "About one-fifth",
-       "About four-fifths"
-      ]
-     },
-     {
-      "format": "number",
-      "prompt": "About what percent of a typical adult man's body weight is water?",
-      "value": 60,
-      "tolerance": 5,
-      "unit": "%"
+      "front": "About what percent of a typical adult man's body weight is water?",
+      "back": "About 60%"
      }
     ]
    },
@@ -1245,28 +702,14 @@
     "statement": "Alveoli are tiny air sacs in the lungs where oxygen passes into the bloodstream.",
     "detail": "Each sac is surrounded by tiny blood vessels called capillaries.",
     "source": "https://en.wikipedia.org/wiki/Human_body",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where in the lungs does oxygen pass from the air into the blood?",
-      "answer": "Alveoli",
-      "wrong": [
-       "Bronchi",
-       "Trachea",
-       "Pleural space"
-      ]
+      "front": "Where in the lungs does oxygen pass from the air into the blood?",
+      "back": "Alveoli"
      },
      {
-      "format": "type",
-      "prompt": "What are the tiny air sacs in the lungs where oxygen enters the blood called?",
-      "accepted": [
-       "Alveoli",
-       "Alveolus",
-       "Air sacs",
-       "Air sac",
-       "Pulmonary alveoli",
-       "Pulmonary air sacs"
-      ]
+      "front": "What are the tiny air sacs in the lungs where oxygen enters the blood called?",
+      "back": "Alveoli"
      }
     ]
    }
@@ -1282,36 +725,14 @@
     "statement": "Innate immunity responds quickly to broad threats, while adaptive immunity targets specific threats and can remember them.",
     "detail": "After an infection, some B cells and T cells survive as memory cells that help mount a faster response next time.",
     "source": "https://en.wikipedia.org/wiki/Immune_system",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which part of the immune system remembers a specific pathogen after an infection?",
-      "answer": "Adaptive immunity",
-      "wrong": [
-       "Innate immunity",
-       "Chemical barriers",
-       "Physical barriers"
-      ]
+      "front": "Which part of the immune system remembers a specific pathogen after an infection?",
+      "back": "Adaptive immunity"
      },
      {
-      "format": "sort",
-      "prompt": "Match these responses to innate or adaptive immunity.",
-      "groups": [
-       {
-        "name": "Innate",
-        "items": [
-         "Immediate broad response to a breach",
-         "Inflammation as an early response"
-        ]
-       },
-       {
-        "name": "Adaptive",
-        "items": [
-         "Faster response from memory cells",
-         "Targeted antibodies made by B-cell descendants"
-        ]
-       }
-      ]
+      "front": "Which part of the immune system responds first to an infection?",
+      "back": "Innate immunity"
      }
     ]
    },
@@ -1322,31 +743,18 @@
     "statement": "Autoimmunity occurs when the immune system attacks the body's own tissues.",
     "detail": "Hashimoto's thyroiditis, rheumatoid arthritis, type 1 diabetes, and lupus are examples.",
     "source": "https://en.wikipedia.org/wiki/Immune_system",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What makes type 1 diabetes an autoimmune disease?",
-      "answer": "Immune cells attack the body's tissues",
-      "wrong": [
-       "The body produces too few immune cells",
-       "Immune cells fail to recognize a virus",
-       "A virus attacks the body's immune cells"
-      ]
+      "front": "What makes type 1 diabetes an autoimmune disease?",
+      "back": "Immune cells attack the body's tissues"
      },
      {
-      "format": "choice",
-      "prompt": "What is the immune system doing in autoimmune conditions such as Hashimoto's thyroiditis?",
-      "answer": "Mistaking healthy tissue for a threat",
-      "wrong": [
-       "Mounting a weak response to infection",
-       "Reacting to antibodies from a donor",
-       "Failing to recognize cells as foreign"
-      ]
+      "front": "What is the immune system doing in autoimmune conditions such as Hashimoto's thyroiditis?",
+      "back": "Mistaking healthy tissue for a threat"
      },
      {
-      "format": "recall",
-      "prompt": "What goes wrong with the immune system in an autoimmune disease?",
-      "answer": "The immune system treats part of the person's own body as foreign and attacks it."
+      "front": "What goes wrong with the immune system in an autoimmune disease?",
+      "back": "The immune system treats part of the person's own body as foreign and attacks it."
      }
     ]
    },
@@ -1357,21 +765,14 @@
     "statement": "Activated B cells can give rise to antibody-producing cells, while killer T cells destroy infected cells directly.",
     "detail": "An antibody can bind to a pathogen and mark it for destruction by other immune defenses.",
     "source": "https://en.wikipedia.org/wiki/Immune_system",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which cells give rise to cells that release antibodies?",
-      "answer": "B cells",
-      "wrong": [
-       "Killer T cells",
-       "Helper T cells",
-       "Regulatory T cells"
-      ]
+      "front": "Which cells give rise to cells that release antibodies?",
+      "back": "B cells"
      },
      {
-      "format": "recall",
-      "prompt": "How do activated B cells and killer T cells differ in what they do to fight infection?",
-      "answer": "Activated B cells can produce descendants that release antibodies. Killer T cells attack infected cells themselves."
+      "front": "How do activated B cells and killer T cells differ in what they do to fight infection?",
+      "back": "Activated B cells can produce descendants that release antibodies. Killer T cells attack infected cells themselves."
      }
     ]
    },
@@ -1382,31 +783,18 @@
     "statement": "Passive immunity comes from receiving ready-made antibodies from another source and usually lasts only a short time.",
     "detail": "This protection can fade within days or months because the recipient has received antibodies without developing immune memory from the transfer.",
     "source": "https://en.wikipedia.org/wiki/Immune_system",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which example shows a baby receiving passive immunity before birth?",
-      "answer": "Maternal antibodies cross the placenta",
-      "wrong": [
-       "The baby's immune cells form memory",
-       "The baby's skin blocks germs",
-       "The baby makes its own antibodies"
-      ]
+      "front": "How does a baby get passive immunity before birth?",
+      "back": "Its mother's antibodies cross the placenta"
      },
      {
-      "format": "choice",
-      "prompt": "Which is an example of passive immunity after birth?",
-      "answer": "Antibodies pass through breast milk",
-      "wrong": [
-       "A child makes antibodies after infection",
-       "A child develops memory after vaccination",
-       "A child's skin keeps bacteria out"
-      ]
+      "front": "Antibodies pass to a baby through breast milk. What kind of immunity is this?",
+      "back": "Passive immunity"
      },
      {
-      "format": "recall",
-      "prompt": "Why is protection from antibodies passed to a baby called passive immunity?",
-      "answer": "The baby receives antibodies made by someone else instead of making those antibodies itself."
+      "front": "Why is protection from antibodies passed to a baby called passive immunity?",
+      "back": "The baby receives antibodies made by someone else instead of making those antibodies itself."
      }
     ]
    }
@@ -1422,24 +810,14 @@
     "statement": "The liver makes bile, which helps break dietary fat into small droplets for digestion.",
     "detail": "The gallbladder stores and concentrates the bile before it passes into the small intestine.",
     "source": "https://en.wikipedia.org/wiki/Liver",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which organ makes bile?",
-      "answer": "Liver",
-      "wrong": [
-       "Gallbladder",
-       "Pancreas",
-       "Small intestine"
-      ]
+      "front": "Which organ makes bile?",
+      "back": "Liver"
      },
      {
-      "format": "type",
-      "prompt": "What digestive fluid does the liver produce to help break up fats?",
-      "accepted": [
-       "Bile",
-       "Gall"
-      ]
+      "front": "What digestive fluid does the liver produce to help break up fats?",
+      "back": "Bile"
      }
     ]
    },
@@ -1450,26 +828,14 @@
     "statement": "Cirrhosis develops when scarring from liver damage becomes extensive.",
     "detail": "Scarred liver tissue makes it harder for blood to flow through the liver, which can raise pressure in the portal vein.",
     "source": "https://en.wikipedia.org/wiki/Liver",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What change in the liver is characteristic of cirrhosis?",
-      "answer": "Extensive scarring",
-      "wrong": [
-       "Fat buildup alone",
-       "A sudden bile duct blockage",
-       "An isolated fluid-filled cyst"
-      ]
+      "front": "What change in the liver is characteristic of cirrhosis?",
+      "back": "Extensive scarring"
      },
      {
-      "format": "type",
-      "prompt": "What is the term for advanced scarring of the liver, which can develop after chronic hepatitis?",
-      "accepted": [
-       "Cirrhosis",
-       "Liver cirrhosis",
-       "Hepatic cirrhosis",
-       "Cirrhosis of the liver"
-      ]
+      "front": "What is the term for advanced scarring of the liver, which can develop after chronic hepatitis?",
+      "back": "Cirrhosis"
      }
     ]
    },
@@ -1480,23 +846,14 @@
     "statement": "A buildup of bilirubin can cause jaundice, which turns the skin or whites of the eyes yellow.",
     "detail": "Bilirubin forms as old red blood cells break down. The liver normally removes it from the blood and releases it into bile.",
     "source": "https://en.wikipedia.org/wiki/Liver",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which substance builds up and causes the yellow color in jaundice?",
-      "answer": "Bilirubin",
-      "wrong": [
-       "Hemoglobin",
-       "Cholesterol",
-       "Albumin"
-      ]
+      "front": "Which substance builds up and causes the yellow color in jaundice?",
+      "back": "Bilirubin"
      },
      {
-      "format": "type",
-      "prompt": "In jaundice caused by liver disease, what pigment builds up and turns the eyes or skin yellow?",
-      "accepted": [
-       "Bilirubin"
-      ]
+      "front": "In jaundice caused by liver disease, what pigment builds up and turns the eyes or skin yellow?",
+      "back": "Bilirubin"
      }
     ]
    },
@@ -1507,21 +864,14 @@
     "statement": "After part of the liver is removed, the remaining tissue can grow and restore liver function.",
     "detail": "The remaining tissue enlarges without regrowing the exact shape of the missing lobes. This is what makes living-donor liver transplants possible.",
     "source": "https://en.wikipedia.org/wiki/Liver",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What makes it possible to transplant part of a liver from a living donor?",
-      "answer": "The remaining tissue can grow",
-      "wrong": [
-       "The missing lobe regrows in full",
-       "Only the donated portion can grow",
-       "Both portions keep their original size"
-      ]
+      "front": "What makes it possible to transplant part of a liver from a living donor?",
+      "back": "The remaining tissue can grow"
      },
      {
-      "format": "recall",
-      "prompt": "How can a liver recover function after part of it is removed?",
-      "answer": "The liver tissue that remains grows and can restore function without recreating the exact shape of the missing part."
+      "front": "How can a liver recover function after part of it is removed?",
+      "back": "The liver tissue that remains grows and can restore function without recreating the exact shape of the missing part."
      }
     ]
    }

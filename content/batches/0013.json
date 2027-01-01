@@ -9,25 +9,14 @@
     "statement": "In Genesis, God calls Abraham to settle in Canaan and promises the land to his descendants.",
     "detail": "The land and the promise of a great family run through the story of Abraham, who leaves Haran with Sarah and his nephew Lot.",
     "source": "https://en.wikipedia.org/wiki/Abraham",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does God promise Abraham’s descendants in Genesis?",
-      "answer": "The land of Canaan",
-      "wrong": [
-       "The throne of Egypt",
-       "The city of Ur",
-       "The land of Midian"
-      ]
+      "front": "What does God promise Abraham’s descendants in Genesis?",
+      "back": "The land of Canaan"
      },
      {
-      "format": "type",
-      "prompt": "Where does Abraham settle after leaving Haran in Genesis?",
-      "accepted": [
-       "Canaan",
-       "Land of Canaan",
-       "The land of Canaan"
-      ]
+      "front": "Where does Abraham settle after leaving Haran in Genesis?",
+      "back": "Canaan"
      }
     ]
    },
@@ -38,31 +27,10 @@
     "statement": "In Genesis, Sarah and Hagar are the mothers of Abraham’s sons Isaac and Ishmael, respectively.",
     "detail": "Ishmael is born first. In the story, the younger Isaac inherits Abraham’s estate, while Ishmael receives a separate promise that he will become the ancestor of a great nation.",
     "source": "https://en.wikipedia.org/wiki/Abraham",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair of sons does Abraham have with Sarah and Hagar in Genesis?",
-      "answer": "Isaac and Ishmael",
-      "wrong": [
-       "Jacob and Esau",
-       "Cain and Abel",
-       "Moses and Aaron"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the two sons of Abraham born to Sarah and Hagar.",
-      "items": [
-       [
-        "Isaac",
-        "Yitzhak",
-        "Ishaq"
-       ],
-       [
-        "Ishmael",
-        "Ismail"
-       ]
-      ]
+      "front": "Name the two sons of Abraham born to Sarah and Hagar.",
+      "back": "Isaac and Ishmael"
      }
     ]
    },
@@ -73,26 +41,14 @@
     "statement": "In Genesis, Abraham is about to sacrifice Isaac when an angel stops him, and he sacrifices a ram instead.",
     "detail": "Abraham spots the ram caught by its horns in a thicket. The scene became a recurring subject in art.",
     "source": "https://en.wikipedia.org/wiki/Abraham",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does Abraham sacrifice in place of Isaac in Genesis?",
-      "answer": "A ram",
-      "wrong": [
-       "A goat",
-       "A bull",
-       "A dove"
-      ]
+      "front": "What does Abraham sacrifice in place of Isaac in Genesis?",
+      "back": "A ram"
      },
      {
-      "format": "type",
-      "prompt": "Which of Abraham’s sons is spared when an angel stops the sacrifice in Genesis?",
-      "accepted": [
-       "Isaac",
-       "Yitzhak",
-       "Yitzchak",
-       "Ishaq"
-      ]
+      "front": "Which of Abraham’s sons is spared when an angel stops the sacrifice in Genesis?",
+      "back": "Isaac"
      }
     ]
    },
@@ -103,24 +59,14 @@
     "statement": "In Genesis, Abraham buys the Cave of the Patriarchs near Hebron as a burial place for Sarah.",
     "detail": "Abraham is later buried in the same cave by Isaac and Ishmael.",
     "source": "https://en.wikipedia.org/wiki/Abraham",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why does Abraham buy the Cave of the Patriarchs in Genesis?",
-      "answer": "To bury Sarah",
-      "wrong": [
-       "To shelter his flock",
-       "To hide his provisions",
-       "To house his servants"
-      ]
+      "front": "Why does Abraham buy the Cave of the Patriarchs in Genesis?",
+      "back": "To bury Sarah"
      },
      {
-      "format": "type",
-      "prompt": "Whose burial is the reason Abraham buys the Cave of the Patriarchs?",
-      "accepted": [
-       "Sarah",
-       "Sarai"
-      ]
+      "front": "Whose burial is the reason Abraham buys the Cave of the Patriarchs?",
+      "back": "Sarah"
      }
     ]
    }
@@ -136,32 +82,14 @@
     "statement": "The Christian Bible has two main parts, the Old Testament and the New Testament.",
     "detail": "The Old Testament draws on Hebrew scriptures. The New Testament includes Christian writings such as Acts of the Apostles and Paul’s letters.",
     "source": "https://en.wikipedia.org/wiki/Bible",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which two sections make up the Christian Bible?",
-      "answer": "Old and New Testaments",
-      "wrong": [
-       "Law and Prophets",
-       "Torah and Talmud",
-       "Gospels and Epistles"
-      ]
+      "front": "Which two sections make up the Christian Bible?",
+      "back": "Old and New Testaments"
      },
      {
-      "format": "list",
-      "prompt": "Name the two main parts of the Christian Bible.",
-      "items": [
-       [
-        "Old Testament",
-        "The Old Testament",
-        "OT"
-       ],
-       [
-        "New Testament",
-        "The New Testament",
-        "NT"
-       ]
-      ]
+      "front": "Name the two main parts of the Christian Bible.",
+      "back": "Old Testament and New Testament"
      }
     ]
    },
@@ -172,46 +100,10 @@
     "statement": "Matthew, Mark, Luke, and John are the four Gospels in the New Testament.",
     "detail": "The Gospels recount Jesus’ life and teachings. Matthew, Mark, and Luke are often grouped together as the Synoptic Gospels.",
     "source": "https://en.wikipedia.org/wiki/Bible",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these is one of the four New Testament Gospels?",
-      "answer": "The Gospel of Mark",
-      "wrong": [
-       "The Gospel of Thomas",
-       "The Gospel of Peter",
-       "The Gospel of Mary"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the four Gospels in the New Testament.",
-      "items": [
-       [
-        "Matthew",
-        "Gospel of Matthew",
-        "Saint Matthew",
-        "St Matthew"
-       ],
-       [
-        "Mark",
-        "Gospel of Mark",
-        "Saint Mark",
-        "St Mark"
-       ],
-       [
-        "Luke",
-        "Gospel of Luke",
-        "Saint Luke",
-        "St Luke"
-       ],
-       [
-        "John",
-        "Gospel of John",
-        "Saint John",
-        "St John"
-       ]
-      ]
+      "front": "Name the four Gospels in the New Testament.",
+      "back": "Matthew, Mark, Luke and John"
      }
     ]
    },
@@ -222,28 +114,14 @@
     "statement": "Most scholars agree that the New Testament was originally written in Koine Greek.",
     "detail": "Koine Greek was widely used in antiquity. The New Testament was translated early on into languages including Latin, Coptic, and Syriac.",
     "source": "https://en.wikipedia.org/wiki/Bible",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In which language was the New Testament originally written, according to most scholars?",
-      "answer": "Koine Greek",
-      "wrong": [
-       "Biblical Hebrew",
-       "Jewish Aramaic",
-       "Vulgar Latin"
-      ]
+      "front": "In which language was the New Testament originally written, according to most scholars?",
+      "back": "Koine Greek"
      },
      {
-      "format": "type",
-      "prompt": "What ancient language was used to write the New Testament, according to the majority of scholars?",
-      "accepted": [
-       "Greek",
-       "Koine Greek",
-       "Koine",
-       "Ancient Greek",
-       "Common Greek",
-       "Hellenistic Greek"
-      ]
+      "front": "What ancient language was used to write the New Testament, according to the majority of scholars?",
+      "back": "Greek"
      }
     ]
    },
@@ -254,27 +132,14 @@
     "statement": "The Vulgate is a Latin translation of the Bible associated with Jerome.",
     "detail": "The Council of Trent gave the Vulgate official standing in the Latin Church in the 1500s.",
     "source": "https://en.wikipedia.org/wiki/Bible",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "The Vulgate Bible is a translation into which language?",
-      "answer": "Latin",
-      "wrong": [
-       "Greek",
-       "Syriac",
-       "Aramaic"
-      ]
+      "front": "The Vulgate Bible is a translation into which language?",
+      "back": "Latin"
      },
      {
-      "format": "type",
-      "prompt": "What is the name of the Latin Bible translation associated with Jerome?",
-      "accepted": [
-       "Vulgate",
-       "The Vulgate",
-       "Latin Vulgate",
-       "Vulgate Bible",
-       "Biblia Vulgata"
-      ]
+      "front": "What is the name of the Latin Bible translation associated with Jerome?",
+      "back": "Vulgate"
      }
     ]
    }
@@ -290,26 +155,14 @@
     "statement": "The Holy See is the governing authority headed by the pope, while Vatican City is the territory he also rules as a sovereign state.",
     "detail": "The pope exchanges diplomatic representatives with other countries on behalf of the Holy See. Vatican City lies entirely within Rome.",
     "source": "https://en.wikipedia.org/wiki/Catholic_Church",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the governing authority headed by the pope called?",
-      "answer": "The Holy See",
-      "wrong": [
-       "Vatican City State",
-       "The Diocese of Rome",
-       "The College of Cardinals"
-      ]
+      "front": "What is the governing authority headed by the pope called?",
+      "back": "The Holy See"
      },
      {
-      "format": "type",
-      "prompt": "The pope is head of the Holy See and sovereign of which city-state?",
-      "accepted": [
-       "Vatican City",
-       "Vatican City State",
-       "The Vatican",
-       "Vatican"
-      ]
+      "front": "The pope is head of the Holy See and sovereign of which city-state?",
+      "back": "Vatican City"
      }
     ]
    },
@@ -320,27 +173,14 @@
     "statement": "When a pope dies or resigns, Catholic cardinals under age 80 elect his successor in a conclave.",
     "detail": "Popes appoint cardinals, who often serve as bishops in major cities or work in the church’s central administration.",
     "source": "https://en.wikipedia.org/wiki/Catholic_Church",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who elects a new pope in a Catholic conclave?",
-      "answer": "Cardinals under age 80",
-      "wrong": [
-       "All Catholic bishops",
-       "Senior priests of Rome",
-       "Delegates from Catholic dioceses"
-      ]
+      "front": "Who elects a new pope in a Catholic conclave?",
+      "back": "Cardinals under age 80"
      },
      {
-      "format": "type",
-      "prompt": "What is the meeting called at which cardinals elect a pope?",
-      "accepted": [
-       "Conclave",
-       "Papal conclave",
-       "A conclave",
-       "The conclave",
-       "Cardinal conclave"
-      ]
+      "front": "What is the meeting called at which cardinals elect a pope?",
+      "back": "Conclave"
      }
     ]
    },
@@ -351,23 +191,14 @@
     "statement": "Catholics call it transubstantiation when the bread and wine at Mass become the body and blood of Christ while keeping their outward appearance.",
     "detail": "The rite recalls Jesus’ words at the Last Supper, when he offered bread and wine to his apostles.",
     "source": "https://en.wikipedia.org/wiki/Catholic_Church",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What do Catholics believe happens to the bread and wine at Mass?",
-      "answer": "They become Christ’s body and blood",
-      "wrong": [
-       "They only symbolize Christ’s body and blood",
-       "They gain a blessing without changing substance",
-       "The bread alone becomes Christ’s body"
-      ]
+      "front": "What do Catholics believe happens to the bread and wine at Mass?",
+      "back": "They become Christ’s body and blood"
      },
      {
-      "format": "type",
-      "prompt": "What term describes the Catholic teaching that the bread and wine at Mass change in substance?",
-      "accepted": [
-       "Transubstantiation"
-      ]
+      "front": "What term describes the Catholic teaching that the bread and wine at Mass change in substance?",
+      "back": "Transubstantiation"
      }
     ]
    },
@@ -378,27 +209,14 @@
     "statement": "The Second Vatican Council opened the way for Catholic Mass to be celebrated in local languages.",
     "detail": "The council met from 1962 to 1965 and encouraged people in the congregation to take an active part in worship.",
     "source": "https://en.wikipedia.org/wiki/Catholic_Church",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What change to Catholic worship followed from the Second Vatican Council?",
-      "answer": "Mass could use local languages",
-      "wrong": [
-       "Mass had to use Latin",
-       "Mass had to use Greek",
-       "Mass could omit all readings"
-      ]
+      "front": "What change to Catholic worship followed from the Second Vatican Council?",
+      "back": "Mass could use local languages"
      },
      {
-      "format": "type",
-      "prompt": "Which Catholic council of the 1960s opened the way for Mass in local languages?",
-      "accepted": [
-       "Second Vatican Council",
-       "Vatican II",
-       "Vatican 2",
-       "Second Council of the Vatican",
-       "Vatican Two"
-      ]
+      "front": "Which Catholic council of the 1960s opened the way for Mass in local languages?",
+      "back": "Second Vatican Council"
      }
     ]
    }
@@ -414,28 +232,14 @@
     "statement": "Christianity began in the first century as a movement within Judaism in the Roman province of Judea.",
     "detail": "As followers of Jesus spread their teachings around the eastern Mediterranean, the movement attracted Gentiles, or non-Jews, and gradually became distinct from Judaism.",
     "source": "https://en.wikipedia.org/wiki/Christianity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Within which religious tradition did Christianity first take shape?",
-      "answer": "Judaism",
-      "wrong": [
-       "Greek polytheism",
-       "Roman emperor worship",
-       "Zoroastrianism"
-      ]
+      "front": "Within which religious tradition did Christianity first take shape?",
+      "back": "Judaism"
      },
      {
-      "format": "type",
-      "prompt": "In which Roman province did Christianity emerge as a movement within Judaism?",
-      "accepted": [
-       "Judea",
-       "Judaea",
-       "Roman Judea",
-       "Roman Judaea",
-       "Province of Judea",
-       "Province of Judaea"
-      ]
+      "front": "In which Roman province did Christianity emerge as a movement within Judaism?",
+      "back": "Judea"
      }
     ]
    },
@@ -446,26 +250,14 @@
     "statement": "At Easter, Christians celebrate their belief that Jesus rose from the dead.",
     "detail": "Good Friday and Easter Sunday mark two events in the same story, the crucifixion and the resurrection.",
     "source": "https://en.wikipedia.org/wiki/Christianity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which event in the life of Jesus do Christians celebrate at Easter?",
-      "answer": "His resurrection",
-      "wrong": [
-       "His crucifixion",
-       "His birth",
-       "His baptism"
-      ]
+      "front": "Which event in the life of Jesus do Christians celebrate at Easter?",
+      "back": "His resurrection"
      },
      {
-      "format": "type",
-      "prompt": "Which Christian holiday celebrates the resurrection of Jesus?",
-      "accepted": [
-       "Easter",
-       "Easter Sunday",
-       "Resurrection Sunday",
-       "Pascha"
-      ]
+      "front": "Which Christian holiday celebrates the resurrection of Jesus?",
+      "back": "Easter"
      }
     ]
    },
@@ -476,41 +268,10 @@
     "statement": "The Christian doctrine of the Trinity teaches that one God exists in three persons, the Father, the Son, and the Holy Spirit.",
     "detail": "The Son is understood as God incarnate in Jesus Christ. In this teaching, each person is understood to be fully God.",
     "source": "https://en.wikipedia.org/wiki/Christianity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which three persons make up the Trinity in mainstream Christian teaching?",
-      "answer": "Father, Son, and Holy Spirit",
-      "wrong": [
-       "Father, Son, and Virgin Mary",
-       "Father, Son, and John the Baptist",
-       "Father, Son, and Angel Gabriel"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the three persons of the Trinity in mainstream Christianity.",
-      "items": [
-       [
-        "Father",
-        "The Father",
-        "God the Father"
-       ],
-       [
-        "Son",
-        "The Son",
-        "God the Son",
-        "Jesus",
-        "Jesus Christ",
-        "Christ"
-       ],
-       [
-        "Holy Spirit",
-        "The Holy Spirit",
-        "Holy Ghost",
-        "The Holy Ghost"
-       ]
-      ]
+      "front": "Which three persons make up the Trinity in mainstream Christian teaching?",
+      "back": "Father, Son, and Holy Spirit"
      }
     ]
    },
@@ -521,25 +282,10 @@
     "statement": "In the Roman Empire, permission to practice Christianity in 313 preceded the Council of Nicaea in 325 and the adoption of Nicene Christianity as the state religion in 380.",
     "detail": "Constantine was involved in both the Edict of Milan and the Council of Nicaea. The council produced an influential statement of belief called the Nicene Creed.",
     "source": "https://en.wikipedia.org/wiki/Christianity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which event came first in the Roman Empire’s adoption of Christianity?",
-      "answer": "The Edict of Milan",
-      "wrong": [
-       "The Council of Nicaea",
-       "The Edict of Thessalonica",
-       "The Council of Chalcedon"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these events in Roman Christian history in order, earliest first.",
-      "items": [
-       "The Edict of Milan permits Christian worship",
-       "The Council of Nicaea meets",
-       "Nicene Christianity becomes the state religion"
-      ]
+      "front": "What did the Edict of Milan do for Christians in the Roman Empire?",
+      "back": "It allowed them to worship openly"
      }
     ]
    }
@@ -555,27 +301,14 @@
     "statement": "The East–West Schism between the churches of Rome and Constantinople is traditionally dated to 1054.",
     "detail": "The split developed over time and involved disputes about the pope’s authority, as well as political and cultural differences.",
     "source": "https://en.wikipedia.org/wiki/Eastern_Orthodox_Church",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What year traditionally marks the East–West Schism between Rome and Constantinople?",
-      "answer": "1054",
-      "wrong": [
-       "962",
-       "1204",
-       "1453"
-      ]
+      "front": "What year traditionally marks the East–West Schism between Rome and Constantinople?",
+      "back": "1054"
      },
      {
-      "format": "type",
-      "prompt": "Give the year usually used to date the split between the Catholic and Eastern Orthodox churches.",
-      "accepted": [
-       "1054",
-       "1054 CE",
-       "1054 AD",
-       "AD 1054",
-       "CE 1054"
-      ]
+      "front": "Give the year usually used to date the split between the Catholic and Eastern Orthodox churches.",
+      "back": "1054"
      }
     ]
    },
@@ -586,27 +319,14 @@
     "statement": "The Eastern Orthodox Church is a communion of self-governing, or autocephalous, churches led by councils of their own bishops.",
     "detail": "The ecumenical patriarch of Constantinople holds a special rank among those bishops as “first among equals.”",
     "source": "https://en.wikipedia.org/wiki/Eastern_Orthodox_Church",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How is the Eastern Orthodox Church governed?",
-      "answer": "Councils of local bishops",
-      "wrong": [
-       "One patriarch with worldwide authority",
-       "A worldwide council of priests",
-       "Local councils of lay delegates"
-      ]
+      "front": "How is the Eastern Orthodox Church governed?",
+      "back": "Councils of local bishops"
      },
      {
-      "format": "type",
-      "prompt": "What term describes Eastern Orthodox churches that govern themselves under their own bishops?",
-      "accepted": [
-       "Autocephalous churches",
-       "Autocephalous",
-       "Autocephaly",
-       "Self-governing churches",
-       "Independent churches"
-      ]
+      "front": "What term describes Eastern Orthodox churches that govern themselves under their own bishops?",
+      "back": "Autocephalous churches"
      }
     ]
    },
@@ -617,26 +337,14 @@
     "statement": "In an Eastern Orthodox church, an iconostasis is a screen of sacred images between the main worship space and the sanctuary.",
     "detail": "Icons can also hang elsewhere in a church and in spaces set aside for prayer at home.",
     "source": "https://en.wikipedia.org/wiki/Eastern_Orthodox_Church",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does the iconostasis separate in an Eastern Orthodox church?",
-      "answer": "The main worship space and sanctuary",
-      "wrong": [
-       "The entrance and main worship space",
-       "The choir and the congregation",
-       "The baptistery and the entrance"
-      ]
+      "front": "What does the iconostasis separate in an Eastern Orthodox church?",
+      "back": "The main worship space and sanctuary"
      },
      {
-      "format": "type",
-      "prompt": "What is the screen of icons in front of an Eastern Orthodox sanctuary called?",
-      "accepted": [
-       "Iconostasis",
-       "The iconostasis",
-       "Icon screen",
-       "Templon"
-      ]
+      "front": "What is the screen of icons in front of an Eastern Orthodox sanctuary called?",
+      "back": "Iconostasis"
      }
     ]
    },
@@ -647,40 +355,10 @@
     "statement": "The Eastern Orthodox Church is the main religious tradition in countries including Greece, Romania, Serbia, and Bulgaria.",
     "detail": "Eastern Orthodoxy has shaped the history and culture of Eastern and Southeastern Europe.",
     "source": "https://en.wikipedia.org/wiki/Eastern_Orthodox_Church",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In which pair of countries is Eastern Orthodoxy the main religious tradition?",
-      "answer": "Romania and Serbia",
-      "wrong": [
-       "Serbia and Estonia",
-       "Greece and Lebanon",
-       "Bulgaria and Latvia"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort these countries by whether Eastern Orthodoxy is their main religious tradition.",
-      "groups": [
-       {
-        "name": "Main religious tradition",
-        "items": [
-         "Greece",
-         "Romania",
-         "Serbia",
-         "Bulgaria"
-        ]
-       },
-       {
-        "name": "Minority religious tradition",
-        "items": [
-         "Latvia",
-         "Estonia",
-         "Lebanon",
-         "Syria"
-        ]
-       }
-      ]
+      "front": "Name two countries where Eastern Orthodoxy is the main religious tradition.",
+      "back": "Any two of Greece, Romania, Serbia and Bulgaria"
      }
     ]
    }
@@ -696,63 +374,10 @@
     "statement": "The Five Pillars of Islam are the profession of faith, daily prayer, almsgiving, fasting during Ramadan, and pilgrimage to Mecca.",
     "detail": "The pilgrimage is called hajj. Zakat, or almsgiving, is an obligation to give to those in need.",
     "source": "https://en.wikipedia.org/wiki/Islam",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which observance is one of the Five Pillars of Islam?",
-      "answer": "Fasting during Ramadan",
-      "wrong": [
-       "Studying the hadith",
-       "Visiting the Prophet’s Mosque",
-       "Celebrating Eid al-Fitr"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the Five Pillars of Islam. English descriptions or Arabic names are fine.",
-      "items": [
-       [
-        "Profession of faith",
-        "Declaration of faith",
-        "Testimony of faith",
-        "Creed",
-        "Shahada",
-        "Shahadah",
-        "Islamic creed"
-       ],
-       [
-        "Daily prayer",
-        "Prayer",
-        "Five prayers",
-        "Ritual prayer",
-        "Salah",
-        "Salat"
-       ],
-       [
-        "Almsgiving",
-        "Charity",
-        "Giving to charity",
-        "Zakat",
-        "Zakah",
-        "Alms",
-        "Giving alms"
-       ],
-       [
-        "Fasting during Ramadan",
-        "Ramadan fasting",
-        "Fasting",
-        "Fast",
-        "Sawm",
-        "Siyam"
-       ],
-       [
-        "Pilgrimage to Mecca",
-        "Pilgrimage",
-        "Hajj",
-        "Haj",
-        "Pilgrimage to Makkah"
-       ]
-      ]
+      "front": "Name the Five Pillars of Islam.",
+      "back": "Profession of faith, Daily prayer, Almsgiving, Fasting during Ramadan and Pilgrimage to Mecca"
      }
     ]
    },
@@ -763,42 +388,14 @@
     "statement": "Sunni and Shia Islam are the two main branches of Islam, and their division began with a dispute over who should succeed Muhammad.",
     "detail": "Shia Muslims hold that Muhammad designated Ali as his successor. The branches later developed differences in religious law and theology.",
     "source": "https://en.wikipedia.org/wiki/Islam",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What dispute first divided Sunni and Shia Muslims?",
-      "answer": "Who should succeed Muhammad",
-      "wrong": [
-       "Where Muslims should make pilgrimage",
-       "Which month Muslims should fast",
-       "Which language Muslims should pray in"
-      ]
+      "front": "What dispute first divided Sunni and Shia Muslims?",
+      "back": "Who should succeed Muhammad"
      },
      {
-      "format": "list",
-      "prompt": "Name the two largest branches of Islam, whose division began over Muhammad’s succession.",
-      "items": [
-       [
-        "Sunni Islam",
-        "Sunni",
-        "Sunnism",
-        "Sunnis",
-        "Sunnite"
-       ],
-       [
-        "Shia Islam",
-        "Shia",
-        "Shi’a",
-        "Shi'a",
-        "Shiite",
-        "Shiites",
-        "Shi’ite",
-        "Shi'ite",
-        "Shiism",
-        "Shīʿa",
-        "Shiah"
-       ]
-      ]
+      "front": "Name the two largest branches of Islam, whose division began over Muhammad’s succession.",
+      "back": "Sunni Islam and Shia Islam"
      }
     ]
    },
@@ -809,26 +406,14 @@
     "statement": "In Islam, the Sunnah is Muhammad’s example for how to live, while hadith are reports that preserve his words and actions.",
     "detail": "Muslims look to Muhammad’s example for guidance on everyday conduct and for help interpreting the Quran.",
     "source": "https://en.wikipedia.org/wiki/Islam",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What are the individual reports about Muhammad’s words and actions called?",
-      "answer": "Hadith",
-      "wrong": [
-       "Sunnah",
-       "Tafsir",
-       "Fatwas"
-      ]
+      "front": "What are the individual reports about Muhammad’s words and actions called?",
+      "back": "Hadith"
      },
      {
-      "format": "type",
-      "prompt": "What is Muhammad’s example for how to live called in Islam?",
-      "accepted": [
-       "Sunnah",
-       "Sunna",
-       "The Sunnah",
-       "Sunnat"
-      ]
+      "front": "What is Muhammad’s example for how to live called in Islam?",
+      "back": "Sunnah"
      }
     ]
    },
@@ -839,24 +424,10 @@
     "statement": "Indonesia is the world’s most populous Muslim-majority country.",
     "detail": "About one in eight Muslims worldwide lives in Indonesia. Pakistan and India have the next largest Muslim populations.",
     "source": "https://en.wikipedia.org/wiki/Islam",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which country has the largest Muslim population?",
-      "answer": "Indonesia",
-      "wrong": [
-       "Pakistan",
-       "Bangladesh",
-       "Egypt"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "Which Southeast Asian country has the largest Muslim population in the world?",
-      "accepted": [
-       "Indonesia",
-       "Republic of Indonesia"
-      ]
+      "front": "Which country has the largest Muslim population?",
+      "back": "Indonesia"
      }
     ]
    }
@@ -872,44 +443,10 @@
     "statement": "The Hebrew Bible, or Tanakh, has three divisions called the Torah, the Prophets, and the Writings.",
     "detail": "The name Tanakh comes from the first letters of Torah, Nevi’im, and Ketuvim, the three divisions’ Hebrew names.",
     "source": "https://en.wikipedia.org/wiki/Judaism",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these is a major division of the Hebrew Bible?",
-      "answer": "The Prophets",
-      "wrong": [
-       "The Gospels",
-       "The Epistles",
-       "The Talmud"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the three divisions of the Tanakh.",
-      "items": [
-       [
-        "Torah",
-        "The Torah",
-        "Teaching",
-        "Law",
-        "The Law",
-        "Pentateuch",
-        "Five Books of Moses"
-       ],
-       [
-        "Prophets",
-        "The Prophets",
-        "Nevi’im",
-        "Nevi'im",
-        "Neviim"
-       ],
-       [
-        "Writings",
-        "The Writings",
-        "Ketuvim",
-        "Ketubim"
-       ]
-      ]
+      "front": "Name the three divisions of the Tanakh.",
+      "back": "Torah, Prophets and Writings"
      }
     ]
    },
@@ -920,26 +457,14 @@
     "statement": "The Talmud brings together the Mishnah, a written collection of Jewish oral law, and the Gemara, rabbinic discussions of it.",
     "detail": "Two versions emerged from different centers of Jewish scholarship. They are known as the Babylonian Talmud and the Jerusalem Talmud.",
     "source": "https://en.wikipedia.org/wiki/Judaism",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Jewish text combines the Mishnah and the Gemara?",
-      "answer": "The Talmud",
-      "wrong": [
-       "The Tanakh",
-       "The Torah",
-       "The Book of Psalms"
-      ]
+      "front": "Which Jewish text combines the Mishnah and the Gemara?",
+      "back": "The Talmud"
      },
      {
-      "format": "type",
-      "prompt": "Which collection of Jewish oral law is discussed in the Gemara, the other part of the Talmud?",
-      "accepted": [
-       "Mishnah",
-       "The Mishnah",
-       "Mishna",
-       "The Mishna"
-      ]
+      "front": "Which collection of Jewish oral law is discussed in the Gemara, the other part of the Talmud?",
+      "back": "Mishnah"
      }
     ]
    },
@@ -950,30 +475,14 @@
     "statement": "Shabbat is the Jewish day of rest, beginning just before sunset on Friday and ending after nightfall on Saturday.",
     "detail": "A traditional Friday evening observance includes lighting candles and saying blessings over wine and bread.",
     "source": "https://en.wikipedia.org/wiki/Judaism",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "When does the Jewish Sabbath begin?",
-      "answer": "Around sunset on Friday",
-      "wrong": [
-       "Around sunrise on Friday",
-       "Around sunset on Saturday",
-       "Around sunrise on Saturday"
-      ]
+      "front": "When does the Jewish Sabbath begin?",
+      "back": "Around sunset on Friday"
      },
      {
-      "format": "type",
-      "prompt": "What is the Hebrew name for the Jewish weekly day of rest?",
-      "accepted": [
-       "Shabbat",
-       "Shabbos",
-       "Shabbes",
-       "Shabbath",
-       "Shabat",
-       "Shabbas",
-       "Sabbath",
-       "Jewish Sabbath"
-      ]
+      "front": "What is the Hebrew name for the Jewish weekly day of rest?",
+      "back": "Shabbat"
      }
     ]
    },
@@ -984,33 +493,10 @@
     "statement": "In Judaism, Rosh Hashanah marks the New Year and Yom Kippur is the Day of Atonement.",
     "detail": "The first opens a period of reflection. The second is traditionally observed with fasting and prayers for forgiveness.",
     "source": "https://en.wikipedia.org/wiki/Judaism",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Jewish holy day is the Day of Atonement?",
-      "answer": "Yom Kippur",
-      "wrong": [
-       "Rosh Hashanah",
-       "Simchat Torah",
-       "Tisha B’Av"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the Jewish New Year and the Day of Atonement.",
-      "items": [
-       [
-        "Rosh Hashanah",
-        "Rosh HaShanah",
-        "Rosh Hashana",
-        "Rosh HaShana"
-       ],
-       [
-        "Yom Kippur",
-        "Yom Kipur",
-        "Yom HaKippurim"
-       ]
-      ]
+      "front": "Name the Jewish New Year and the Day of Atonement.",
+      "back": "Rosh Hashanah and Yom Kippur"
      }
     ]
    }
@@ -1026,27 +512,14 @@
     "statement": "In Exodus, Pharaoh’s daughter finds the infant Moses by the Nile and adopts him.",
     "detail": "Moses’ mother hides him among reeds after Pharaoh orders Hebrew baby boys killed. Moses then grows up in the Egyptian royal household.",
     "source": "https://en.wikipedia.org/wiki/Moses",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who adopts Moses as a baby in the Book of Exodus?",
-      "answer": "Pharaoh’s daughter",
-      "wrong": [
-       "Pharaoh’s wife",
-       "Pharaoh’s mother",
-       "Pharaoh’s sister"
-      ]
+      "front": "Who adopts Moses as a baby in the Book of Exodus?",
+      "back": "Pharaoh’s daughter"
      },
      {
-      "format": "type",
-      "prompt": "Which member of Egypt’s royal family takes Moses in as a baby in Exodus?",
-      "accepted": [
-       "Pharaoh’s daughter",
-       "Pharaoh's daughter",
-       "The daughter of Pharaoh",
-       "Daughter of Pharaoh",
-       "The Egyptian princess"
-      ]
+      "front": "Which member of Egypt’s royal family takes Moses in as a baby in Exodus?",
+      "back": "Pharaoh’s daughter"
      }
     ]
    },
@@ -1057,24 +530,14 @@
     "statement": "In Exodus, Moses encounters a burning bush through which God calls him to return to Egypt.",
     "detail": "The encounter takes place at Mount Horeb after Moses has fled to Midian.",
     "source": "https://en.wikipedia.org/wiki/Moses",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In Exodus, what does Moses see when God calls him to return to Egypt?",
-      "answer": "A burning bush",
-      "wrong": [
-       "A pillar of cloud",
-       "A river turned to blood",
-       "A staff turned into a snake"
-      ]
+      "front": "In Exodus, what does Moses see when God calls him to return to Egypt?",
+      "back": "A burning bush"
      },
      {
-      "format": "type",
-      "prompt": "To which country is Moses called to return through the burning bush in Exodus?",
-      "accepted": [
-       "Egypt",
-       "Ancient Egypt"
-      ]
+      "front": "To which country is Moses called to return through the burning bush in Exodus?",
+      "back": "Egypt"
      }
     ]
    },
@@ -1085,26 +548,14 @@
     "statement": "In the biblical Exodus, Moses leads the Israelites out of slavery in Egypt.",
     "detail": "In the story, Pharaoh lets them go after the Ten Plagues. His army then pursues them to the Red Sea.",
     "source": "https://en.wikipedia.org/wiki/Moses",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Whom does Moses lead out of slavery in the Book of Exodus?",
-      "answer": "The Israelites",
-      "wrong": [
-       "The Canaanites",
-       "The Midianites",
-       "The Philistines"
-      ]
+      "front": "Whom does Moses lead out of slavery in the Book of Exodus?",
+      "back": "The Israelites"
      },
      {
-      "format": "type",
-      "prompt": "What is the biblical departure from Egypt led by Moses called?",
-      "accepted": [
-       "Exodus",
-       "The Exodus",
-       "Exodus from Egypt",
-       "The Exodus from Egypt"
-      ]
+      "front": "What is the biblical departure from Egypt led by Moses called?",
+      "back": "Exodus"
      }
     ]
    },
@@ -1115,31 +566,14 @@
     "statement": "According to Exodus, Moses receives the Ten Commandments at Mount Sinai.",
     "detail": "In the story, the commandments are written on stone tablets. Moses breaks the first set after finding the people worshipping a golden calf.",
     "source": "https://en.wikipedia.org/wiki/Moses",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does Moses receive at Mount Sinai in the Book of Exodus?",
-      "answer": "The Ten Commandments",
-      "wrong": [
-       "The Ark of the Covenant",
-       "The bronze serpent",
-       "The golden calf"
-      ]
+      "front": "What does Moses receive at Mount Sinai in the Book of Exodus?",
+      "back": "The Ten Commandments"
      },
      {
-      "format": "type",
-      "prompt": "In Exodus, on which mountain does Moses receive the Ten Commandments?",
-      "accepted": [
-       "Mount Sinai",
-       "Sinai",
-       "Mt Sinai",
-       "Mt. Sinai",
-       "Horeb",
-       "Mount Horeb",
-       "Mt Horeb",
-       "Jabal Musa",
-       "Jebel Musa"
-      ]
+      "front": "In Exodus, on which mountain does Moses receive the Ten Commandments?",
+      "back": "Mount Sinai"
      }
     ]
    }
@@ -1155,29 +589,14 @@
     "statement": "Martin Luther challenged abuses in the sale of Catholic indulgences in his Ninety-five Theses of 1517.",
     "detail": "An indulgence concerned the punishment due for sin. Luther objected to practices that made it seem as though people could buy forgiveness.",
     "source": "https://en.wikipedia.org/wiki/Protestantism",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who wrote the Ninety-five Theses challenging abuses in the sale of indulgences?",
-      "answer": "Martin Luther",
-      "wrong": [
-       "John Calvin",
-       "Huldrych Zwingli",
-       "John Knox"
-      ]
+      "front": "Who wrote the Ninety-five Theses challenging abuses in the sale of indulgences?",
+      "back": "Martin Luther"
      },
      {
-      "format": "type",
-      "prompt": "What did Martin Luther write in 1517 to challenge abuses involving indulgences?",
-      "accepted": [
-       "Ninety-five Theses",
-       "95 Theses",
-       "The Ninety-Five Theses",
-       "The 95 Theses",
-       "Ninety Five Theses",
-       "Disputation on the Power of Indulgences",
-       "Disputation on the Power and Efficacy of Indulgences"
-      ]
+      "front": "What did Martin Luther write in 1517 to challenge abuses involving indulgences?",
+      "back": "Ninety-five Theses"
      }
     ]
    },
@@ -1188,29 +607,14 @@
     "statement": "Anglicanism took shape after Henry VIII broke the Church of England’s ties with papal authority.",
     "detail": "The break followed the pope’s refusal to annul Henry’s marriage to Catherine of Aragon. Thomas Cranmer helped shape the new church’s teachings.",
     "source": "https://en.wikipedia.org/wiki/Protestantism",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which monarch broke the Church of England’s ties with papal authority?",
-      "answer": "Henry VIII",
-      "wrong": [
-       "Edward VI",
-       "Mary I",
-       "Elizabeth I"
-      ]
+      "front": "Which monarch broke the Church of England’s ties with papal authority?",
+      "back": "Henry VIII"
      },
      {
-      "format": "type",
-      "prompt": "Which Christian tradition grew out of Henry VIII’s break with Rome and the reform of the Church of England?",
-      "accepted": [
-       "Anglicanism",
-       "Anglican Church",
-       "Anglican Christianity",
-       "Anglican tradition",
-       "The Anglican Church",
-       "Anglican Communion",
-       "The Anglican Communion"
-      ]
+      "front": "Which Christian tradition grew out of Henry VIII’s break with Rome and the reform of the Church of England?",
+      "back": "Anglicanism"
      }
     ]
    },
@@ -1221,23 +625,14 @@
     "statement": "The Protestant principle of sola scriptura holds that the Bible is the final authority for Christian faith and practice.",
     "detail": "Churches that hold this principle can still value tradition. Lutherans, for instance, draw on it to pass on teachings and maintain order.",
     "source": "https://en.wikipedia.org/wiki/Protestantism",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Under the Protestant principle of sola scriptura, which source has final authority?",
-      "answer": "The Bible",
-      "wrong": [
-       "Church councils",
-       "Apostolic tradition",
-       "Papal decrees"
-      ]
+      "front": "Under the Protestant principle of sola scriptura, which source has final authority?",
+      "back": "The Bible"
      },
      {
-      "format": "type",
-      "prompt": "What Latin phrase meaning “scripture alone” names a Protestant principle of biblical authority?",
-      "accepted": [
-       "Sola scriptura"
-      ]
+      "front": "What Latin phrase meaning “scripture alone” names a Protestant principle of biblical authority?",
+      "back": "Sola scriptura"
      }
     ]
    },
@@ -1248,28 +643,14 @@
     "statement": "Baptist churches traditionally practice believer’s baptism, immersing people in water after they profess their own faith.",
     "detail": "Historians trace the earliest church known as Baptist to a congregation led by English Separatist John Smyth in Amsterdam.",
     "source": "https://en.wikipedia.org/wiki/Protestantism",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the traditional Baptist approach to baptism?",
-      "answer": "Immersing people who profess faith",
-      "wrong": [
-       "Immersing infants of church members",
-       "Sprinkling people who profess faith",
-       "Sprinkling infants of church members"
-      ]
+      "front": "What is the traditional Baptist approach to baptism?",
+      "back": "Immersing people who profess faith"
      },
      {
-      "format": "type",
-      "prompt": "What is the practice of baptizing people only after they profess their own faith called?",
-      "accepted": [
-       "Believer’s baptism",
-       "Believer's baptism",
-       "Believers baptism",
-       "Believers’ baptism",
-       "Credobaptism",
-       "Professing believer’s baptism"
-      ]
+      "front": "What is the practice of baptizing people only after they profess their own faith called?",
+      "back": "Believer’s baptism"
      }
     ]
    }
@@ -1285,29 +666,14 @@
     "statement": "Muslims believe that God revealed the Quran, Islam’s central scripture, to Muhammad through the angel Gabriel over about 23 years.",
     "detail": "In Islamic tradition, Muhammad received the revelations orally, beginning on a night observed as Laylat al-Qadr and continuing until the year he died.",
     "source": "https://en.wikipedia.org/wiki/Quran",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which angel do Muslims believe conveyed the Quran to Muhammad?",
-      "answer": "Gabriel",
-      "wrong": [
-       "Michael",
-       "Raphael",
-       "Azrael"
-      ]
+      "front": "Which angel do Muslims believe conveyed the Quran to Muhammad?",
+      "back": "Gabriel"
      },
      {
-      "format": "type",
-      "prompt": "Who do Muslims believe received the Quran through the angel Gabriel?",
-      "accepted": [
-       "Muhammad",
-       "The Prophet Muhammad",
-       "Mohammed",
-       "Mohammad",
-       "Mohamed",
-       "Muhammed",
-       "Muhamad"
-      ]
+      "front": "Who do Muslims believe received the Quran through the angel Gabriel?",
+      "back": "Muhammad"
      }
     ]
    },
@@ -1318,23 +684,14 @@
     "statement": "The Quran contains 114 chapters called surahs.",
     "detail": "The chapters are made up of verses known as ayahs. The opening chapter, Al-Fatiha, has seven verses.",
     "source": "https://en.wikipedia.org/wiki/Quran",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What are the chapters of the Quran called?",
-      "answer": "Surahs",
-      "wrong": [
-       "Ayahs",
-       "Hadith",
-       "Tafsirs"
-      ]
+      "front": "What are the chapters of the Quran called?",
+      "back": "Surahs"
      },
      {
-      "format": "number",
-      "prompt": "How many chapters does the Quran contain?",
-      "value": 114,
-      "tolerance": 0,
-      "unit": "chapters"
+      "front": "How many chapters does the Quran contain?",
+      "back": "114 chapters"
      }
     ]
    },
@@ -1345,26 +702,14 @@
     "statement": "Muslims recite the Quran in Arabic during ritual prayers.",
     "detail": "Translations are used to help people understand the text. A person who has memorized the entire Quran is called a hafiz or hafiza.",
     "source": "https://en.wikipedia.org/wiki/Quran",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In what language is the Quran recited during Muslim ritual prayers?",
-      "answer": "Arabic",
-      "wrong": [
-       "Persian",
-       "Urdu",
-       "Turkish"
-      ]
+      "front": "In what language is the Quran recited during Muslim ritual prayers?",
+      "back": "Arabic"
      },
      {
-      "format": "type",
-      "prompt": "What language is used to recite Quranic verses during Islamic ritual prayer?",
-      "accepted": [
-       "Arabic",
-       "Classical Arabic",
-       "Quranic Arabic",
-       "Qur’anic Arabic"
-      ]
+      "front": "What language is used to recite Quranic verses during Islamic ritual prayer?",
+      "back": "Arabic"
      }
     ]
    },
@@ -1375,25 +720,10 @@
     "statement": "According to Islamic tradition, Abu Bakr ordered the Quran collected after Muhammad’s death, and the later caliph Uthman established a standard version.",
     "detail": "The collection drew on passages people had written down or memorized. Some scholars argue that the text took shape through a more gradual process.",
     "source": "https://en.wikipedia.org/wiki/Quran",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "According to Islamic tradition, which caliph established a standard version of the Quran?",
-      "answer": "Uthman",
-      "wrong": [
-       "Abu Bakr",
-       "Umar",
-       "Ali"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these stages in the traditional account of the Quran’s early history in order.",
-      "items": [
-       "Companions write down or memorize passages",
-       "Abu Bakr orders a collection",
-       "Uthman establishes a standard text"
-      ]
+      "front": "According to Islamic tradition, which caliph established a standard version of the Quran?",
+      "back": "Uthman"
      }
     ]
    }

@@ -109,7 +109,7 @@ struct TopicView: View {
             Section {
                 ForEach(facts, id: \.fact.id) { item in
                     VStack(alignment: .leading, spacing: 6) {
-                        // Unmet facts stay hidden so that the first question is a real test.
+                        // Unmet facts stay hidden so that the first card is a real test.
                         if let memory = item.memory {
                             Text(item.fact.statement)
                             Label(memory.due.formatted(.relative(presentation: .named)), systemImage: "clock")
@@ -125,7 +125,7 @@ struct TopicView: View {
         .toolbar {
             if let source = facts.first?.fact.source {
                 ToolbarItem(placement: .topBarTrailing) {
-                    Link("Wikipedia", destination: source)
+                    Link(destination: source) { Image(.wikipedia) }
                 }
             }
         }

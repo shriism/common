@@ -1,4 +1,5 @@
 import CommonCore
+import MapKit
 import SwiftUI
 
 struct SessionView: View {
@@ -7,25 +8,24 @@ struct SessionView: View {
     var body: some View {
         ZStack {
             Color(.systemGroupedBackground).ignoresSafeArea()
-            if let card = session.card {
-                VStack(spacing: 0) {
-                    header(card)
-                    QuestionView(card: card, session: session).id(session.index)
+            if let current = session.current {
+                VStack(spacing: 16) {
+                    header(current)
+                    CardView(study: current, session: session).id(session.index)
+                        .transition(.asymmetric(insertion: .scale(scale: 0.94).combined(with: .opacity), removal: .opacity))
                 }
-                .transition(.opacity)
+                .padding(.bottom, 12)
             } else {
                 SummaryView(session: session)
             }
         }
         .animation(.snappy(duration: 0.3), value: session.index)
-        .sensoryFeedback(trigger: session.verdict) { _, new in
-            new.map { $0.outcome == .missed ? .error : .success }
-        }
+        .sensoryFeedback(.impact(weight: .light), trigger: session.isFlipped)
     }
 
-    private func header(_ card: QuizCard) -> some View {
-        let style = SubjectStyle.of(card.fact.subject)
-        return VStack(alignment: .leading, spacing: 14) {
+    private func header(_ current: StudyCard) -> some View {
+        let style = SubjectStyle.of(current.fact.subject)
+        return VStack(alignment: .leading, spacing: 10) {
             HStack(spacing: 14) {
                 Button { session.close() } label: {
                     Image(systemName: "xmark").font(.headline).foregroundStyle(.secondary)
@@ -39,7 +39,7 @@ struct SessionView: View {
             HStack {
                 Label(style.short, systemImage: style.symbol).foregroundStyle(style.accent)
                 Spacer()
-                Text(session.isRetry ? "Retry" : card.isNew ? "New" : "").foregroundStyle(.secondary)
+                Text(session.isRetry ? "Retry" : current.isNew ? "New" : "").foregroundStyle(.secondary)
             }
             .font(.subheadline.weight(.semibold))
         }
@@ -47,132 +47,194 @@ struct SessionView: View {
     }
 }
 
-struct QuestionView: View {
-    let card: QuizCard
+/// One flashcard. Tap to flip, then rate it with the buttons or swipe: right for Good, left for Again.
+private struct CardView: View {
+    let study: StudyCard
     let session: Session
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var drag: CGFloat = 0
 
-    private var tint: Color { SubjectStyle.of(card.fact.subject).fill }
+    private static let swipeDistance: CGFloat = 110
 
     var body: some View {
-        Group {
-            if case .map(let latitude, let longitude, let radius) = card.question.format {
-                VStack(alignment: .leading, spacing: 14) {
-                    prompt.padding(.horizontal, 20)
-                    MapAnswer(latitude: latitude, longitude: longitude, radiusKm: radius, tint: tint, session: session)
-                }
-                .padding(.top, 18)
-            } else {
-                ScrollView {
-                    VStack(alignment: .leading, spacing: 28) {
-                        prompt
-                        answerArea
+        VStack(spacing: 16) {
+            ZStack {
+                face(isBack: false)
+                face(isBack: true)
+            }
+            .overlay { swipeHint }
+            .offset(x: drag)
+            .rotationEffect(.degrees(reduceMotion ? 0 : drag / 28), anchor: .bottom)
+            .onTapGesture { session.flip() }
+            .gesture(swipe, isEnabled: session.isFlipped)
+            .animation(reduceMotion ? .easeInOut(duration: 0.2) : .spring(duration: 0.45), value: session.isFlipped)
+            controls
+        }
+        .padding(.horizontal, 20)
+    }
+
+    private func face(isBack: Bool) -> some View {
+        let isShowing = session.isFlipped == isBack
+        return Group { if isBack { back } else { front } }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .background(Color(.secondarySystemGroupedBackground))
+            .clipShape(.rect(cornerRadius: 28, style: .continuous))
+            .shadow(color: .black.opacity(0.08), radius: 16, y: 6)
+            .rotation3DEffect(.degrees(reduceMotion || isShowing ? 0 : isBack ? -180 : 180), axis: (0, 1, 0), perspective: 0.4)
+            .opacity(isShowing ? 1 : 0)
+            .accessibilityHidden(!isShowing)
+            .allowsHitTesting(isShowing)
+    }
+
+    private var front: some View {
+        VStack(spacing: 0) {
+            if let place = study.card.place { PlaceMap(place: place) }
+            CenteredScroll {
+                Text(study.card.front)
+                    .font(.title2.bold()).multilineTextAlignment(.center)
+                    .accessibilityAddTraits(.isHeader)
+                    .accessibilityIdentifier("front")
+            }
+            .frame(maxHeight: study.card.place == nil ? .infinity : 130)
+        }
+    }
+
+    private var back: some View {
+        CenteredScroll {
+            VStack(spacing: 20) {
+                Text(study.card.front).font(.subheadline).foregroundStyle(.secondary)
+                Text(study.card.back)
+                    .font(study.card.back.count > 60 ? .title3.weight(.semibold) : .title.bold())
+                    .accessibilityIdentifier("back")
+                Text(study.fact.detail).font(.callout).foregroundStyle(.secondary)
+            }
+            .multilineTextAlignment(.center)
+            .padding(.vertical, 28)
+        }
+        .overlay(alignment: .topTrailing) {
+            if let source = study.fact.source {
+                Link(destination: source) { Image(.wikipedia).frame(width: 44, height: 44).contentShape(.rect) }
+                    .foregroundStyle(.secondary).padding(8)
+            }
+        }
+    }
+
+    @ViewBuilder private var controls: some View {
+        if !session.isFlipped {
+            Button("Flip") { session.flip() }
+                .buttonStyle(ActionStyle(.filled(SubjectStyle.of(study.fact.subject).fill)))
+                .frame(height: 64)
+                .accessibilityIdentifier("flip")
+        } else {
+            HStack(spacing: 8) {
+                // A repeat is only practice, so it's either recalled or not.
+                ForEach(session.isRetry ? [.missed, .knew] : Outcome.allCases, id: \.self) { outcome in
+                    Button { session.rate(outcome) } label: {
+                        VStack(spacing: 2) {
+                            Text(outcome.title).font(.subheadline.weight(.semibold)).foregroundStyle(outcome.color)
+                            if let wait = wait(outcome) {
+                                Text(wait).font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+                            }
+                        }
+                        .lineLimit(1).minimumScaleFactor(0.7)
+                        .frame(maxWidth: .infinity, minHeight: 64)
+                        .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 16))
+                        .contentShape(.rect)
                     }
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(20)
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier(outcome.rawValue)
                 }
-                .scrollDismissesKeyboard(.interactively)
-                .scrollBounceBehavior(.basedOnSize)
             }
         }
-        .safeAreaInset(edge: .bottom, spacing: 0) {
-            if let verdict = session.verdict {
-                FeedbackPanel(card: card, verdict: verdict, session: session)
-                    .transition(.move(edge: .bottom).combined(with: .opacity))
+    }
+
+    /// How long until the card returns. A missed card also returns this round.
+    private func wait(_ outcome: Outcome) -> String? {
+        if outcome == .missed { return "Soon" }
+        guard let due = session.options[outcome]?.due else { return nil }
+        let days = max(1, Int((due.timeIntervalSinceNow / 86_400).rounded()))
+        return days < 30 ? "\(days)d" : days < 365 ? "\(Int((Double(days) / 30.4).rounded()))mo" : String(format: "%.1fy", Double(days) / 365)
+    }
+
+    private var swipe: some Gesture {
+        DragGesture(minimumDistance: 20)
+            .onChanged { value in
+                // Mostly vertical drags belong to scrolling.
+                if drag != 0 || abs(value.translation.width) > abs(value.translation.height) { drag = value.translation.width }
             }
-        }
-        .animation(.snappy(duration: 0.3), value: session.verdict)
+            .onEnded { _ in
+                let distance = drag
+                if abs(distance) > Self.swipeDistance {
+                    withAnimation(.easeOut(duration: 0.2)) { drag = distance > 0 ? 600 : -600 } completion: {
+                        session.rate(distance > 0 ? .knew : .missed)
+                    }
+                } else {
+                    withAnimation(.snappy) { drag = 0 }
+                }
+            }
     }
 
-    private var prompt: some View {
-        Text(card.question.prompt)
-            .font(.title2.bold())
-            .fixedSize(horizontal: false, vertical: true)
-            .accessibilityAddTraits(.isHeader)
-            .accessibilityIdentifier("prompt")
-    }
-
-    @ViewBuilder private var answerArea: some View {
-        switch card.question.format {
-        case .choice(let answer, let wrong): ChoiceAnswer(answer: answer, wrong: wrong, tint: tint, session: session)
-        case .type(let accepted): TypedAnswer(accepted: accepted, tint: tint, session: session)
-        case .list(let items): ListAnswer(items: items, tint: tint, session: session)
-        case .order(let items): OrderAnswer(items: items, tint: tint, session: session)
-        case .number(let value, let tolerance, let unit):
-            NumberAnswer(value: value, tolerance: tolerance, unit: unit, tint: tint, session: session)
-        case .sort(let groups): SortAnswer(groups: groups, tint: tint, session: session)
-        case .recall(let answer): RecallAnswer(answer: answer, tint: tint, session: session)
-        case .map: EmptyView()
+    @ViewBuilder private var swipeHint: some View {
+        if drag != 0 {
+            let outcome: Outcome = drag > 0 ? .knew : .missed
+            RoundedRectangle(cornerRadius: 28, style: .continuous)
+                .strokeBorder(outcome.color, lineWidth: 4)
+                .overlay(alignment: .top) { Text(outcome.title).font(.headline).foregroundStyle(outcome.color).padding(20) }
+                .opacity(min(1, abs(drag) / Self.swipeDistance))
+                .allowsHitTesting(false)
         }
     }
 }
 
-struct FeedbackPanel: View {
-    let card: QuizCard
-    let verdict: Session.Verdict
-    let session: Session
+extension Outcome {
+    var title: String {
+        switch self {
+        case .missed: "Again"
+        case .shaky: "Hard"
+        case .knew: "Good"
+        case .instant: "Easy"
+        }
+    }
 
-    private var isTyped: Bool { if case .type = card.question.format { true } else { false } }
-    private var isChoice: Bool { card.question.format.demand == 0 }
+    var color: Color {
+        switch self {
+        case .missed: .red
+        case .shaky: .orange
+        case .knew: .green
+        case .instant: .blue
+        }
+    }
+}
+
+/// Centres short text, and scrolls when it's too tall to fit.
+private struct CenteredScroll<Content: View>: View {
+    @ViewBuilder let content: Content
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            Label(verdict.skipped ? "Answer" : heading, systemImage: verdict.skipped ? "lightbulb.fill" : symbol)
-                .font(.headline)
-                .foregroundStyle(verdict.skipped ? Color.primary : verdict.outcome == .missed ? .red : verdict.outcome == .shaky ? .orange : .green)
-                .accessibilityIdentifier("verdict")
-            if verdict.outcome == .missed, let given = verdict.given {
-                Text("You: \(given)").font(.subheadline).foregroundStyle(.secondary)
+        GeometryReader { geometry in
+            ScrollView {
+                content.padding(24).frame(maxWidth: .infinity, minHeight: geometry.size.height)
             }
-            Text(card.fact.statement).font(.body.weight(.medium)).fixedSize(horizontal: false, vertical: true)
-            Text(card.fact.detail).font(.subheadline).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
-            if let source = card.fact.source {
-                Link(destination: source) { Label("Wikipedia", systemImage: "arrow.up.right") }
-                    .font(.subheadline)
-            }
-            buttons.padding(.top, 4)
-        }
-        .padding(20)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color(.secondarySystemGroupedBackground), in: .rect(topLeadingRadius: 28, topTrailingRadius: 28))
-        .background(alignment: .bottom) { Color(.secondarySystemGroupedBackground).frame(height: 60).offset(y: 50) }
-    }
-
-    @ViewBuilder private var buttons: some View {
-        if isChoice, verdict.outcome.isCorrect, !session.isRetry {
-            HStack {
-                button("Guessed", .shaky, prominent: false)
-                button("Knew it", card.isNew ? .instant : .knew)
-            }
-        } else if isTyped, verdict.outcome == .missed, verdict.given != nil {
-            HStack {
-                button("I was right", .knew, prominent: false)
-                button("Next", nil)
-            }
-        } else {
-            button("Next", nil)
+            .scrollBounceBehavior(.basedOnSize)
         }
     }
+}
 
-    @ViewBuilder private func button(_ title: String, _ outcome: Outcome?, prominent: Bool = true) -> some View {
-        Button(title) { session.advance(as: outcome) }
-            .buttonStyle(ActionStyle(prominent ? .filled(SubjectStyle.of(card.fact.subject).fill) : .plain))
-            .accessibilityIdentifier(prominent ? "advance" : "alternative")
-    }
+/// Satellite imagery carries no place names, so it can't give the answer away.
+private struct PlaceMap: View {
+    let place: Flashcard.Place
 
-    private var heading: String {
-        switch verdict.outcome {
-        case .missed: "Incorrect"
-        case .shaky: "Almost"
-        default: "Correct"
+    var body: some View {
+        let center = CLLocationCoordinate2D(latitude: place.latitude, longitude: place.longitude)
+        let span = min(max(place.radiusKm * 7, 1500), 9000) * 1000
+        Map(initialPosition: .region(MKCoordinateRegion(center: center, latitudinalMeters: span, longitudinalMeters: span)), interactionModes: []) {
+            Annotation("", coordinate: center) {
+                Image(systemName: "mappin.circle.fill").font(.largeTitle).foregroundStyle(.white, .red).shadow(radius: 3)
+            }
         }
-    }
-
-    private var symbol: String {
-        switch verdict.outcome {
-        case .missed: "xmark.circle.fill"
-        case .shaky: "circle.lefthalf.filled"
-        default: "checkmark.circle.fill"
-        }
+        .mapStyle(.imagery(elevation: .flat))
+        .allowsHitTesting(false)
+        .accessibilityLabel("Map")
     }
 }
 
@@ -187,14 +249,14 @@ struct SummaryView: View {
                 VStack(spacing: 4) {
                     Text("\(remembered)/\(session.results.count)")
                         .font(.system(size: 64, weight: .bold, design: .rounded).monospacedDigit())
-                        .accessibilityLabel("\(remembered) of \(session.results.count) correct")
+                        .accessibilityLabel("\(remembered) of \(session.results.count) remembered")
                         .accessibilityIdentifier("score")
-                    Text("Correct").foregroundStyle(.secondary)
+                    Text("Remembered").foregroundStyle(.secondary)
                 }
                 .frame(maxWidth: .infinity)
-                section("Missed", session.results.filter { !$0.outcome.isCorrect })
-                section("Shaky", session.results.filter { $0.outcome == .shaky })
-                section("Known", session.results.filter { $0.outcome == .knew || $0.outcome == .instant })
+                ForEach(Outcome.allCases, id: \.self) { outcome in
+                    section(outcome.title, session.results.filter { $0.outcome == outcome }.map(\.fact))
+                }
             }
             .padding(20)
             .padding(.top, 24)
@@ -207,17 +269,16 @@ struct SummaryView: View {
         }
     }
 
-    @ViewBuilder
-    private func section(_ title: String, _ items: [(fact: Fact, outcome: Outcome, wasNew: Bool)]) -> some View {
-        if !items.isEmpty {
+    @ViewBuilder private func section(_ title: String, _ facts: [Fact]) -> some View {
+        if !facts.isEmpty {
             VStack(alignment: .leading, spacing: 14) {
                 Text(title).font(.headline)
-                ForEach(items, id: \.fact.id) { item in
-                    let style = SubjectStyle.of(item.fact.subject)
+                ForEach(facts) { fact in
+                    let style = SubjectStyle.of(fact.subject)
                     HStack(alignment: .firstTextBaseline, spacing: 12) {
                         Image(systemName: style.symbol).foregroundStyle(style.accent).frame(width: 24)
                             .accessibilityHidden(true)
-                        Text(item.fact.statement).font(.subheadline)
+                        Text(fact.statement).font(.subheadline)
                     }
                 }
             }

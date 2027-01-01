@@ -9,31 +9,18 @@
     "statement": "The graph of an equation in x and y consists of every point whose coordinates make the equation true.",
     "detail": "A graph can turn two equations into a picture: where their graphs cross, both equations hold at once.",
     "source": "https://en.wikipedia.org/wiki/Algebra",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A line graphs the equation y = 0.5x − 1. What do all the points on that line have in common?",
-      "answer": "Their coordinates satisfy the equation",
-      "wrong": [
-       "Their coordinates are equal",
-       "They share the same x-coordinate",
-       "They share the same y-coordinate"
-      ]
+      "front": "A line graphs the equation y = 0.5x − 1. What do all the points on that line have in common?",
+      "back": "Their coordinates satisfy the equation"
      },
      {
-      "format": "choice",
-      "prompt": "On a graph, two lines cross once. What does that point represent for their equations?",
-      "answer": "The solution they share",
-      "wrong": [
-       "The slope they share",
-       "The y-intercept they share",
-       "The change in their slopes"
-      ]
+      "front": "On a graph, two lines cross once. What does that point represent for their equations?",
+      "back": "The solution they share"
      },
      {
-      "format": "recall",
-      "prompt": "How can you tell whether a point belongs on the graph of an equation?",
-      "answer": "Put its coordinates into the equation and check whether the equality holds."
+      "front": "How can you tell whether a point belongs on the graph of an equation?",
+      "back": "Put its coordinates into the equation and check whether the equality holds."
      }
     ]
    },
@@ -44,24 +31,14 @@
     "statement": "The quadratic formula gives the solutions of a second-degree polynomial equation in one variable.",
     "detail": "In the standard form ax² + bx + c = 0, the formula uses the coefficients a, b, and c.",
     "source": "https://en.wikipedia.org/wiki/Algebra",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "For which kind of equation is the quadratic formula designed?",
-      "answer": "Second-degree polynomial equation",
-      "wrong": [
-       "First-degree polynomial equation",
-       "Third-degree polynomial equation",
-       "Fourth-degree polynomial equation"
-      ]
+      "front": "For which kind of equation is the quadratic formula designed?",
+      "back": "Second-degree polynomial equation"
      },
      {
-      "format": "type",
-      "prompt": "What is the standard formula for solving ax² + bx + c = 0 called?",
-      "accepted": [
-       "Quadratic formula",
-       "The quadratic formula"
-      ]
+      "front": "What is the standard formula for solving ax² + bx + c = 0 called?",
+      "back": "Quadratic formula"
      }
     ]
    },
@@ -72,28 +49,14 @@
     "statement": "In the 800s, Persian mathematician Al-Khwarizmi wrote a book that gave systematic rules for solving equations.",
     "detail": "He classified equations into six standard forms and gave step-by-step methods for each.",
     "source": "https://en.wikipedia.org/wiki/Algebra",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which mathematician wrote Calculation by Completion and Balancing?",
-      "answer": "Al-Khwarizmi",
-      "wrong": [
-       "Omar Khayyam",
-       "Brahmagupta",
-       "Diophantus"
-      ]
+      "front": "Which mathematician wrote Calculation by Completion and Balancing?",
+      "back": "Al-Khwarizmi"
      },
      {
-      "format": "type",
-      "prompt": "Which Persian mathematician classified algebraic equations into six standard forms in a book published around 825?",
-      "accepted": [
-       "Al-Khwarizmi",
-       "Al Khwarizmi",
-       "Al-Khwārizmī",
-       "Muhammad ibn Musa al-Khwarizmi",
-       "Muhammad al-Khwarizmi",
-       "Khwarizmi"
-      ]
+      "front": "Which Persian mathematician classified algebraic equations into six standard forms in a book published around 825?",
+      "back": "Al-Khwarizmi"
      }
     ]
    }
@@ -109,27 +72,14 @@
     "statement": "Binary, the numeral system used extensively in computing, uses base two.",
     "detail": "A single binary digit is called a bit. Binary place values go up by powers of two.",
     "source": "https://en.wikipedia.org/wiki/Arithmetic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which base does binary use?",
-      "answer": "Base two",
-      "wrong": [
-       "Base eight",
-       "Base ten",
-       "Base sixteen"
-      ]
+      "front": "Which base does binary use?",
+      "back": "Base two"
      },
      {
-      "format": "type",
-      "prompt": "What numeral system uses 0 and 1 as its only digits?",
-      "accepted": [
-       "Binary",
-       "Binary system",
-       "Binary numeral system",
-       "Base two",
-       "Base 2"
-      ]
+      "front": "What numeral system uses 0 and 1 as its only digits?",
+      "back": "Binary"
      }
     ]
    },
@@ -140,23 +90,14 @@
     "statement": "The ancient Babylonians used a place-value numeral system with a base of 60.",
     "detail": "It is the earliest known positional numeral system, in which a digit's position affects its value.",
     "source": "https://en.wikipedia.org/wiki/Arithmetic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What base did the ancient Babylonian place-value system use?",
-      "answer": "60",
-      "wrong": [
-       "10",
-       "12",
-       "20"
-      ]
+      "front": "What base did the ancient Babylonian place-value system use?",
+      "back": "60"
      },
      {
-      "format": "number",
-      "prompt": "How many units of one place value made one unit of the next place in the Babylonian system?",
-      "value": 60,
-      "tolerance": 0,
-      "unit": ""
+      "front": "How many units of one place value made one unit of the next place in the Babylonian system?",
+      "back": "60"
      }
     ]
    },
@@ -167,24 +108,14 @@
     "statement": "An abacus represents numbers and lets you calculate by moving beads along rods.",
     "detail": "On a typical abacus, moving beads changes the quantities counted and the resulting bead pattern displays the answer.",
     "source": "https://en.wikipedia.org/wiki/Arithmetic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How does a traditional abacus display a calculation's result?",
-      "answer": "By the positions of beads",
-      "wrong": [
-       "By the alignment of scales",
-       "By the rotation of dials",
-       "By the pattern of notches"
-      ]
+      "front": "How does a traditional abacus display a calculation's result?",
+      "back": "By the positions of beads"
      },
      {
-      "format": "type",
-      "prompt": "What is the traditional calculating device with beads that slide along rods called?",
-      "accepted": [
-       "Abacus",
-       "An abacus"
-      ]
+      "front": "What is the traditional calculating device with beads that slide along rods called?",
+      "back": "Abacus"
      }
     ]
    },
@@ -195,21 +126,14 @@
     "statement": "A logarithm asks what exponent raises a given base to a target number, while exponentiation gives the result of raising a base to a given exponent.",
     "detail": "For example, 10³ = 1,000 and log₁₀(1,000) = 3 express the same relationship from different directions.",
     "source": "https://en.wikipedia.org/wiki/Arithmetic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "When a logarithm is evaluated, what does its result tell you?",
-      "answer": "The exponent of the base",
-      "wrong": [
-       "The reciprocal of the base",
-       "The product of two bases",
-       "The remainder after division"
-      ]
+      "front": "When a logarithm is evaluated, what does its result tell you?",
+      "back": "The exponent of the base"
      },
      {
-      "format": "recall",
-      "prompt": "How do a base-10 logarithm and raising 10 to a power reverse each other?",
-      "answer": "Raising 10 to a power turns an exponent into a number. Taking the base-10 logarithm of that number gives back the exponent."
+      "front": "How do a base-10 logarithm and raising 10 to a power reverse each other?",
+      "back": "Raising 10 to a power turns an exponent into a number. Taking the base-10 logarithm of that number gives back the exponent."
      }
     ]
    }
@@ -225,26 +149,14 @@
     "statement": "Euclid's Elements organized geometry around definitions, assumptions, and results proved from them.",
     "detail": "Much of the material was already known. Euclid brought it together around 300 BCE in a framework whose results are still taught in geometry classes.",
     "source": "https://en.wikipedia.org/wiki/Geometry",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which ancient work organized geometry around definitions, axioms, and proofs?",
-      "answer": "Euclid's Elements",
-      "wrong": [
-       "Diophantus's Arithmetica",
-       "Plato's Republic",
-       "Aristotle's Organon"
-      ]
+      "front": "Which ancient work organized geometry around definitions, axioms, and proofs?",
+      "back": "Euclid's Elements"
      },
      {
-      "format": "type",
-      "prompt": "What is the title of Euclid's influential geometry textbook?",
-      "accepted": [
-       "Elements",
-       "The Elements",
-       "Euclid’s Elements",
-       "Euclid's Elements"
-      ]
+      "front": "What is the title of Euclid's influential geometry textbook?",
+      "back": "Elements"
      }
     ]
    },
@@ -255,21 +167,14 @@
     "statement": "Congruent figures have the same shape and size, while similar figures can have the same shape at different sizes.",
     "detail": "Scaling a figure up preserves similarity. Turning a figure without resizing it preserves congruence.",
     "source": "https://en.wikipedia.org/wiki/Geometry",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Two copies of a triangle differ only because one is printed twice as large. How are they related?",
-      "answer": "Similar only",
-      "wrong": [
-       "Congruent only",
-       "Both similar and congruent",
-       "Neither similar nor congruent"
-      ]
+      "front": "Two copies of a triangle differ only because one is printed twice as large. How are they related?",
+      "back": "Similar only"
      },
      {
-      "format": "recall",
-      "prompt": "What extra requirement does congruence have beyond similarity?",
-      "answer": "The figures must also be the same size."
+      "front": "What extra requirement does congruence have beyond similarity?",
+      "back": "The figures must also be the same size."
      }
     ]
    },
@@ -280,21 +185,14 @@
     "statement": "In geometry, a sphere is the round surface that encloses a ball, while the ball includes the space inside.",
     "detail": "The distinction is between a two-dimensional surface and a three-dimensional solid.",
     "source": "https://en.wikipedia.org/wiki/Geometry",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the geometric name for just the outer surface of a ball?",
-      "answer": "A sphere",
-      "wrong": [
-       "A circle",
-       "A disk",
-       "A hemisphere"
-      ]
+      "front": "What is the geometric name for just the outer surface of a ball?",
+      "back": "A sphere"
      },
      {
-      "format": "recall",
-      "prompt": "What is the geometric difference between a sphere and a ball?",
-      "answer": "A sphere is just the surface. A ball includes the interior that the surface encloses."
+      "front": "What is the geometric difference between a sphere and a ball?",
+      "back": "A sphere is just the surface. A ball includes the interior that the surface encloses."
      }
     ]
    },
@@ -305,35 +203,10 @@
     "statement": "Classical geometric constructions use a compass and a straightedge.",
     "detail": "The compass can trace a circle and the straightedge can draw a line. Classical constructions must finish in finitely many steps.",
     "source": "https://en.wikipedia.org/wiki/Geometry",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair of tools is used in classical geometric construction?",
-      "answer": "Compass and straightedge",
-      "wrong": [
-       "Compass and protractor",
-       "Straightedge and set square",
-       "Protractor and set square"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the two instruments used in classical geometric construction.",
-      "items": [
-       [
-        "Compass",
-        "Drawing compass",
-        "Pair of compasses",
-        "Compasses"
-       ],
-       [
-        "Straightedge",
-        "Straight edge",
-        "Unmarked ruler",
-        "Unmarked straightedge",
-        "Ruler"
-       ]
-      ]
+      "front": "Name the two instruments used in classical geometric construction.",
+      "back": "Compass and Straightedge"
      }
     ]
    }
@@ -349,24 +222,14 @@
     "statement": "A prime number is a whole number greater than one whose only positive divisors are one and itself.",
     "detail": "The first few primes are 2, 3, 5, 7, and 11. Euclid showed there are infinitely many.",
     "source": "https://en.wikipedia.org/wiki/Number",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What makes a whole number greater than one prime?",
-      "answer": "It has exactly two positive divisors",
-      "wrong": [
-       "It has exactly one positive divisor",
-       "It has only odd positive divisors",
-       "It has more than two positive divisors"
-      ]
+      "front": "What makes a whole number greater than one prime?",
+      "back": "It has exactly two positive divisors"
      },
      {
-      "format": "type",
-      "prompt": "What is the only even prime number?",
-      "accepted": [
-       "2",
-       "Two"
-      ]
+      "front": "What is the only even prime number?",
+      "back": "2"
      }
     ]
    },
@@ -377,35 +240,14 @@
     "statement": "Rational numbers have decimal expansions that end or repeat, while irrational numbers have decimal expansions that do neither.",
     "detail": "The decimal for 3/11 repeats 27 forever. The decimal for the square root of two continues without a repeating pattern.",
     "source": "https://en.wikipedia.org/wiki/Number",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "The decimal 0.272727… repeats 27 forever. What kind of number is it?",
-      "answer": "A rational number",
-      "wrong": [
-       "An irrational number",
-       "An imaginary number",
-       "A whole number"
-      ]
+      "front": "The decimal 0.272727… repeats 27 forever. What kind of number is it?",
+      "back": "A rational number"
      },
      {
-      "format": "sort",
-      "prompt": "Which of these representations describe rational or irrational numbers?",
-      "groups": [
-       {
-        "name": "Rational",
-        "items": [
-         "One third",
-         "0.25"
-        ]
-       },
-       {
-        "name": "Irrational",
-        "items": [
-         "The square root of 2"
-        ]
-       }
-      ]
+      "front": "Is the square root of 2 rational or irrational?",
+      "back": "Irrational. It can't be written as a fraction of whole numbers."
      }
     ]
    },
@@ -416,23 +258,14 @@
     "statement": "The Indian mathematician Brahmagupta recorded rules for treating zero as a number in the seventh century.",
     "detail": "Some earlier systems used a symbol for zero to mark an empty place. Brahmagupta discussed what happens when zero is added to positive or negative numbers.",
     "source": "https://en.wikipedia.org/wiki/Number",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which mathematician recorded rules for doing arithmetic with zero in 628 CE?",
-      "answer": "Brahmagupta",
-      "wrong": [
-       "Al-Khwarizmi",
-       "Fibonacci",
-       "Eratosthenes"
-      ]
+      "front": "Which mathematician recorded rules for doing arithmetic with zero in 628 CE?",
+      "back": "Brahmagupta"
      },
      {
-      "format": "type",
-      "prompt": "Which Indian mathematician set out rules for arithmetic with zero in the seventh century?",
-      "accepted": [
-       "Brahmagupta"
-      ]
+      "front": "Which Indian mathematician set out rules for arithmetic with zero in the seventh century?",
+      "back": "Brahmagupta"
      }
     ]
    },
@@ -443,23 +276,14 @@
     "statement": "The imaginary unit i has a square of −1, which no real number has.",
     "detail": "Complex numbers combine a real part and an imaginary part, as in a + bi with real numbers a and b.",
     "source": "https://en.wikipedia.org/wiki/Number",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the defining property of the imaginary unit i?",
-      "answer": "Its square is −1",
-      "wrong": [
-       "Its square is 1",
-       "Its square is 0",
-       "Its square is i"
-      ]
+      "front": "What is the defining property of the imaginary unit i?",
+      "back": "Its square is −1"
      },
      {
-      "format": "type",
-      "prompt": "What letter usually denotes the imaginary unit in mathematics?",
-      "accepted": [
-       "i"
-      ]
+      "front": "What letter usually denotes the imaginary unit in mathematics?",
+      "back": "i"
      }
     ]
    }
@@ -475,21 +299,14 @@
     "statement": "A census aims to collect data from every member of a population, while a sample collects data from a subset.",
     "detail": "To draw conclusions about the whole population from a sample, statisticians look at how well the sample represents it.",
     "source": "https://en.wikipedia.org/wiki/Statistics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A poll interviews 1,000 voters to learn what all voters think. Which kind of data collection is this?",
-      "answer": "A sample survey",
-      "wrong": [
-       "A full census",
-       "A laboratory experiment",
-       "An administrative count"
-      ]
+      "front": "A poll interviews 1,000 voters to learn what all voters think. Which kind of data collection is this?",
+      "back": "A sample survey"
      },
      {
-      "format": "recall",
-      "prompt": "How does studying a sample differ from taking a census?",
-      "answer": "A sample studies part of a population. A census aims to cover the entire population."
+      "front": "How does studying a sample differ from taking a census?",
+      "back": "A sample studies part of a population. A census aims to cover the entire population."
      }
     ]
    },
@@ -500,36 +317,14 @@
     "statement": "Experimenters deliberately change a study condition, while observational researchers record conditions as they find them.",
     "detail": "Researchers can study smoking and lung cancer by observing people who already smoke and people who do not.",
     "source": "https://en.wikipedia.org/wiki/Statistics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Researchers record who already smokes and track lung cancer diagnoses. What kind of study is this?",
-      "answer": "An observational study",
-      "wrong": [
-       "A randomized experiment",
-       "A controlled lab experiment",
-       "A clinical treatment trial"
-      ]
+      "front": "Researchers record who already smokes and track lung cancer diagnoses. What kind of study is this?",
+      "back": "An observational study"
      },
      {
-      "format": "sort",
-      "prompt": "Did researchers assign a condition or only observe it?",
-      "groups": [
-       {
-        "name": "Experiment",
-        "items": [
-         "Assign different light levels at work",
-         "Assign a new or standard treatment"
-        ]
-       },
-       {
-        "name": "Observational study",
-        "items": [
-         "Record existing smoking habits",
-         "Survey past exposures after diagnosis"
-        ]
-       }
-      ]
+      "front": "Researchers assign people to a new or a standard treatment. What kind of study is this?",
+      "back": "An experiment"
      }
     ]
    },
@@ -540,21 +335,14 @@
     "statement": "A method that produces 95% confidence intervals will capture the true population value in about 95% of repeated samples under the same conditions.",
     "detail": "After one interval has been calculated, the true value either lies inside it or outside it. The percentage describes the procedure over repeated samples.",
     "source": "https://en.wikipedia.org/wiki/Statistics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does the 95% describe in a 95% confidence interval?",
-      "answer": "How often repeated intervals capture the true value",
-      "wrong": [
-       "How often samples match the population exactly",
-       "The share of observations inside the interval",
-       "The share of the population in the sample"
-      ]
+      "front": "What does the 95% describe in a 95% confidence interval?",
+      "back": "How often repeated intervals capture the true value"
      },
      {
-      "format": "recall",
-      "prompt": "If you repeatedly sampled the same population and made a 95% confidence interval each time, what would you expect?",
-      "answer": "About 95% of the resulting intervals would contain the true population value, assuming the method's conditions hold."
+      "front": "If you repeatedly sampled the same population and made a 95% confidence interval each time, what would you expect?",
+      "back": "About 95% of the resulting intervals would contain the true population value, assuming the method's conditions hold."
      }
     ]
    },
@@ -565,21 +353,14 @@
     "statement": "A statistically significant result can be too small to matter in practice.",
     "detail": "A large drug study could detect an effect that patients barely notice. The size of the effect helps put the finding in context.",
     "source": "https://en.wikipedia.org/wiki/Statistics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A large trial finds a statistically significant drug benefit. What is a sound reading of that result?",
-      "answer": "The benefit may be very small",
-      "wrong": [
-       "The benefit must be substantial",
-       "The benefit must apply to everyone",
-       "The result states the benefit's size"
-      ]
+      "front": "A large trial finds a statistically significant drug benefit. What is a sound reading of that result?",
+      "back": "The benefit may be very small"
      },
      {
-      "format": "recall",
-      "prompt": "Why does statistical significance leave open whether a finding matters in practice?",
-      "answer": "Statistical significance alone does not tell you how large the effect is. A detectable difference can have little practical impact."
+      "front": "Why does statistical significance leave open whether a finding matters in practice?",
+      "back": "Statistical significance alone does not tell you how large the effect is. A detectable difference can have little practical impact."
      }
     ]
    }
@@ -595,23 +376,14 @@
     "statement": "Jupiter was the Roman counterpart of Zeus, the Greek king of the gods.",
     "detail": "Jupiter was also called Jove. The Romans identified many of their gods with Greek deities.",
     "source": "https://en.wikipedia.org/wiki/Deity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Roman god corresponds to the Greek god Zeus?",
-      "answer": "Jupiter",
-      "wrong": [
-       "Neptune",
-       "Mercury",
-       "Mars"
-      ]
+      "front": "Which Roman god corresponds to the Greek god Zeus?",
+      "back": "Jupiter"
      },
      {
-      "format": "type",
-      "prompt": "Jupiter corresponds to which Greek king of the gods?",
-      "accepted": [
-       "Zeus"
-      ]
+      "front": "Jupiter corresponds to which Greek king of the gods?",
+      "back": "Zeus"
      }
     ]
    },
@@ -622,39 +394,14 @@
     "statement": "Zeus, Hera, Athena, and Apollo belonged to the Twelve Olympians, a principal group of gods in ancient Greek religion.",
     "detail": "The Greeks also worshipped deities outside that group, including Hades and Pan.",
     "source": "https://en.wikipedia.org/wiki/Deity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these Greek deities belonged to the Twelve Olympians?",
-      "answer": "Athena",
-      "wrong": [
-       "Hades",
-       "Heracles",
-       "Pan"
-      ]
+      "front": "Name four of the Twelve Olympians.",
+      "back": "Any four of Zeus, Hera, Poseidon, Athena, Apollo, Artemis, Ares, Aphrodite, Hermes, Demeter, Hephaestus, Dionysus and Hestia"
      },
      {
-      "format": "sort",
-      "prompt": "Which figures are among the principal Twelve Olympians, and which are other Greek figures?",
-      "groups": [
-       {
-        "name": "Olympians",
-        "items": [
-         "Zeus",
-         "Hera",
-         "Athena",
-         "Apollo"
-        ]
-       },
-       {
-        "name": "Other Greek figures",
-        "items": [
-         "Hades",
-         "Heracles",
-         "Pan"
-        ]
-       }
-      ]
+      "front": "Why isn't Hades usually counted among the Olympians?",
+      "back": "He ruled the underworld, not Mount Olympus"
      }
     ]
    },
@@ -665,23 +412,14 @@
     "statement": "Inti was the Inca sun god, associated with agricultural prosperity.",
     "detail": "In Inca tradition he was also regarded as the father of the first Inca king.",
     "source": "https://en.wikipedia.org/wiki/Deity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What did Inti represent in Inca religion?",
-      "answer": "The Sun",
-      "wrong": [
-       "The Moon",
-       "The dawn",
-       "The sea"
-      ]
+      "front": "What did Inti represent in Inca religion?",
+      "back": "The Sun"
      },
      {
-      "format": "type",
-      "prompt": "What was the name of the Inca sun god?",
-      "accepted": [
-       "Inti"
-      ]
+      "front": "What was the name of the Inca sun god?",
+      "back": "Inti"
      }
     ]
    },
@@ -692,27 +430,14 @@
     "statement": "The Maya revered Kukulkan as a creator deity and built stepped pyramid temples in his honor.",
     "detail": "Kukulkan also had roles connected to water, wind, and fertility. The Aztec god Quetzalcoatl had similar aspects.",
     "source": "https://en.wikipedia.org/wiki/Deity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Maya creator deity was honored with stepped pyramid temples?",
-      "answer": "Kukulkan",
-      "wrong": [
-       "Xib Chac",
-       "Ixchel",
-       "Viracocha"
-      ]
+      "front": "Which Maya creator deity was honored with stepped pyramid temples?",
+      "back": "Kukulkan"
      },
      {
-      "format": "type",
-      "prompt": "Which Maya creator deity had a counterpart in the Aztec god Quetzalcoatl?",
-      "accepted": [
-       "Kukulkan",
-       "Kukulkán",
-       "K'uk'ulkan",
-       "K’uk’ulkan",
-       "Kukulcan"
-      ]
+      "front": "Which Maya creator deity had a counterpart in the Aztec god Quetzalcoatl?",
+      "back": "Kukulkan"
      }
     ]
    }
@@ -728,31 +453,18 @@
     "statement": "Classical utilitarianism judges an action by how much overall happiness it produces and how much suffering it prevents.",
     "detail": "Jeremy Bentham developed the theory and John Stuart Mill built on it, distinguishing higher pleasures such as reading from sensory pleasures such as eating.",
     "source": "https://en.wikipedia.org/wiki/Ethics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A public health official favors the policy expected to produce the most well-being overall. Which theory best fits that reasoning?",
-      "answer": "Classical utilitarianism",
-      "wrong": [
-       "Kantian ethics",
-       "Aristotelian virtue ethics",
-       "Ethical egoism"
-      ]
+      "front": "A public health official favors the policy expected to produce the most well-being overall. Which theory best fits that reasoning?",
+      "back": "Classical utilitarianism"
      },
      {
-      "format": "choice",
-      "prompt": "Which argument for funding a public library is most clearly utilitarian?",
-      "answer": "It yields the greatest overall benefit",
-      "wrong": [
-       "It fulfills a duty to voters",
-       "It shows generosity of character",
-       "It serves my own interests"
-      ]
+      "front": "A library is funded because it yields the greatest overall benefit. Which ethical theory is that?",
+      "back": "Utilitarianism"
      },
      {
-      "format": "recall",
-      "prompt": "How does classical utilitarianism decide which action is morally best?",
-      "answer": "It favors the action that produces the most overall happiness, taking suffering into account."
+      "front": "How does classical utilitarianism decide which action is morally best?",
+      "back": "It favors the action that produces the most overall happiness, taking suffering into account."
      }
     ]
    },
@@ -763,31 +475,18 @@
     "statement": "Virtue ethics puts character traits such as courage, honesty, and compassion at the center of moral life.",
     "detail": "Aristotle treated courage as a balance between cowardice and recklessness. Practical wisdom helps you judge how to act courageously in a given situation.",
     "source": "https://en.wikipedia.org/wiki/Ethics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A coach talks about developing courage while avoiding both cowardice and recklessness. Which approach does this reflect?",
-      "answer": "Aristotelian virtue ethics",
-      "wrong": [
-       "Classical utilitarianism",
-       "Kantian duty ethics",
-       "Ethical egoism"
-      ]
+      "front": "A coach talks about developing courage while avoiding both cowardice and recklessness. Which approach does this reflect?",
+      "back": "Aristotelian virtue ethics"
      },
      {
-      "format": "choice",
-      "prompt": "Which reason for admitting an error best illustrates virtue ethics?",
-      "answer": "It builds an honest character",
-      "wrong": [
-       "It produces the most happiness",
-       "It follows a binding duty",
-       "It protects my own interests"
-      ]
+      "front": "Someone admits an error because it builds an honest character. Which approach to ethics is that?",
+      "back": "Virtue ethics"
      },
      {
-      "format": "recall",
-      "prompt": "What does virtue ethics put at the center of moral judgment?",
-      "answer": "It focuses on good character and how traits such as courage and honesty are expressed in action."
+      "front": "What does virtue ethics put at the center of moral judgment?",
+      "back": "It focuses on good character and how traits such as courage and honesty are expressed in action."
      }
     ]
    },
@@ -798,25 +497,14 @@
     "statement": "The Hippocratic Oath is an early text that lays out ethical duties for medical practitioners.",
     "detail": "One of the duties it sets out is to avoid harming the patient.",
     "source": "https://en.wikipedia.org/wiki/Ethics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which early text sets out ethical duties for physicians?",
-      "answer": "Hippocratic Oath",
-      "wrong": [
-       "Code of Hammurabi",
-       "Twelve Tables",
-       "Edict of Milan"
-      ]
+      "front": "Which early text sets out ethical duties for physicians?",
+      "back": "Hippocratic Oath"
      },
      {
-      "format": "type",
-      "prompt": "What is the ancient oath associated with physicians' duty to avoid harming patients?",
-      "accepted": [
-       "Hippocratic Oath",
-       "The Hippocratic Oath",
-       "Oath of Hippocrates"
-      ]
+      "front": "What is the ancient oath associated with physicians' duty to avoid harming patients?",
+      "back": "Hippocratic Oath"
      }
     ]
    }
@@ -832,36 +520,10 @@
     "statement": "Knowing how to do something is practical knowledge, while knowing that something is true is factual knowledge.",
     "detail": "Knowing how to swim or ride a bike means having an ability. Knowing who is coming to dinner is knowledge of a fact.",
     "source": "https://en.wikipedia.org/wiki/Knowledge",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Someone can ride a bicycle but can't explain how to balance on it. What do they clearly have?",
-      "answer": "Practical know-how",
-      "wrong": [
-       "A theory of balance",
-       "A description of the skill",
-       "A proof of the technique"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which examples show a skill, and which show knowledge of a fact?",
-      "groups": [
-       {
-        "name": "Knowing how",
-        "items": [
-         "Being able to swim",
-         "Being able to ride a bike"
-        ]
-       },
-       {
-        "name": "Knowing that",
-        "items": [
-         "Knowing who is coming to dinner",
-         "Knowing that kangaroos hop"
-        ]
-       }
-      ]
+      "front": "Someone can ride a bicycle but can't explain how to balance on it. What do they clearly have?",
+      "back": "Practical know-how"
      }
     ]
    },
@@ -872,21 +534,14 @@
     "statement": "Knowledge by acquaintance is familiarity gained through direct experience, which can differ from knowing facts about the same thing.",
     "detail": "Bertrand Russell introduced the idea. You can read about Lake Taupō before you have ever seen it for yourself.",
     "source": "https://en.wikipedia.org/wiki/Knowledge",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which example gives you knowledge by acquaintance with the taste of chocolate?",
-      "answer": "Tasting a piece of chocolate",
-      "wrong": [
-       "Reading a review of chocolate",
-       "Checking a chocolate ingredient list",
-       "Hearing a description of chocolate"
-      ]
+      "front": "What is knowledge by acquaintance?",
+      "back": "Knowing something through direct experience, such as the taste of chocolate"
      },
      {
-      "format": "recall",
-      "prompt": "How would visiting Lake Taupō give you a different kind of knowledge from reading about it?",
-      "answer": "Visiting gives you firsthand familiarity with the place. Reading can give you facts about it."
+      "front": "How would visiting Lake Taupō give you a different kind of knowledge from reading about it?",
+      "back": "Visiting gives you firsthand familiarity with the place. Reading can give you facts about it."
      }
     ]
    },
@@ -897,21 +552,14 @@
     "statement": "A priori knowledge can be justified without observation, while empirical knowledge relies on experience.",
     "detail": "A basic mathematical truth is a standard example of a priori knowledge. Hearing a baby cry is a way to learn a fact empirically.",
     "source": "https://en.wikipedia.org/wiki/Knowledge",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which statement is a standard example of something knowable a priori?",
-      "answer": "Two plus two equals four",
-      "wrong": [
-       "It is raining outside",
-       "The baby is crying",
-       "Leaves are changing color"
-      ]
+      "front": "Why is \"two plus two equals four\" called a priori knowledge?",
+      "back": "You can know it by reason alone, without checking the world"
      },
      {
-      "format": "recall",
-      "prompt": "What is the difference between knowing a fact empirically and knowing it a priori?",
-      "answer": "Empirical knowledge depends on experience or observation. A priori knowledge can be justified without it."
+      "front": "What is the difference between knowing a fact empirically and knowing it a priori?",
+      "back": "Empirical knowledge depends on experience or observation. A priori knowledge can be justified without it."
      }
     ]
    },
@@ -922,31 +570,14 @@
     "statement": "People can learn facts through testimony, by relying on someone else's account in speech or writing.",
     "detail": "A newspaper or a personal letter can provide testimony. Philosophers often point to the reliability of the source when asking when testimony gives knowledge.",
     "source": "https://en.wikipedia.org/wiki/Knowledge",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which is an example of learning through spoken testimony?",
-      "answer": "Hearing a witness describe an event",
-      "wrong": [
-       "Seeing the event take place",
-       "Remembering the event yourself",
-       "Inferring what happened from tracks"
-      ]
+      "front": "A friend's letter tells you they visited the Czech Republic. What is your source of knowledge?",
+      "back": "The friend's testimony"
      },
      {
-      "format": "choice",
-      "prompt": "A friend's letter tells you they visited the Czech Republic. What is your source of knowledge?",
-      "answer": "The friend's testimony",
-      "wrong": [
-       "Your firsthand perception",
-       "Your memory of the trip",
-       "A mathematical deduction"
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "How can testimony give you knowledge of an event you did not see?",
-      "answer": "You can learn from another person's account, provided it is sufficiently reliable. Their account can be spoken or written."
+      "front": "How can testimony give you knowledge of an event you did not see?",
+      "back": "You can learn from another person's account, provided it is sufficiently reliable. Their account can be spoken or written."
      }
     ]
    }
@@ -962,26 +593,14 @@
     "statement": "A traditional Aristotelian syllogism has two premises and a conclusion.",
     "detail": "A term shared by the two premises links them. For example, from all frogs being amphibians and no cats being amphibians, it follows that no cats are frogs.",
     "source": "https://en.wikipedia.org/wiki/Logic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which structure describes a traditional Aristotelian syllogism?",
-      "answer": "Two premises and one conclusion",
-      "wrong": [
-       "One premise and two conclusions",
-       "Three premises and one conclusion",
-       "One premise and three conclusions"
-      ]
+      "front": "Which structure describes a traditional Aristotelian syllogism?",
+      "back": "Two premises and one conclusion"
      },
      {
-      "format": "type",
-      "prompt": "What is Aristotle's traditional two-premise form of argument called?",
-      "accepted": [
-       "Syllogism",
-       "A syllogism",
-       "Categorical syllogism",
-       "Aristotelian syllogism"
-      ]
+      "front": "What is Aristotle's traditional two-premise form of argument called?",
+      "back": "Syllogism"
      }
     ]
    },
@@ -992,31 +611,18 @@
     "statement": "A fallacy is a flaw in reasoning, and an argument can contain one even if it reaches a true conclusion.",
     "detail": "A mistake can come from irrelevant evidence or from switching between two meanings of a word.",
     "source": "https://en.wikipedia.org/wiki/Logic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Someone says, “It's sunny, so spiders have eight legs.” What is wrong with the argument?",
-      "answer": "The evidence is irrelevant",
-      "wrong": [
-       "The conclusion is false",
-       "The premise contradicts itself",
-       "The premise repeats the conclusion"
-      ]
+      "front": "Someone says, “It's sunny, so spiders have eight legs.” What is wrong with the argument?",
+      "back": "The evidence is irrelevant"
      },
      {
-      "format": "choice",
-      "prompt": "Someone says, “Feathers are light, and light things can't be dark, so feathers can't be dark.” What is the reasoning error?",
-      "answer": "The meaning of light shifts",
-      "wrong": [
-       "The conclusion repeats the premise",
-       "The sample is too small",
-       "The causes are reversed"
-      ]
+      "front": "Someone says, “Feathers are light, and light things can't be dark, so feathers can't be dark.” What is the reasoning error?",
+      "back": "The meaning of light shifts"
      },
      {
-      "format": "recall",
-      "prompt": "How can reasoning be fallacious even if it reaches a true conclusion?",
-      "answer": "The premises can fail to support the conclusion, even though the conclusion is true for other reasons."
+      "front": "How can reasoning be fallacious even if it reaches a true conclusion?",
+      "back": "The premises can fail to support the conclusion, even though the conclusion is true for other reasons."
      }
     ]
    },
@@ -1027,31 +633,18 @@
     "statement": "Abductive reasoning picks the explanation that best accounts for the evidence available.",
     "detail": "It is often called inference to the best explanation. A plausible alternative can exist without being as well supported.",
     "source": "https://en.wikipedia.org/wiki/Logic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "You see bread crumbs on the counter and infer your housemate had a snack. What sort of reasoning is that?",
-      "answer": "Abductive inference",
-      "wrong": [
-       "Statistical generalization",
-       "Deductive proof",
-       "Reasoning by analogy"
-      ]
+      "front": "You see bread crumbs on the counter and infer your housemate had a snack. What sort of reasoning is that?",
+      "back": "Abductive inference"
      },
      {
-      "format": "choice",
-      "prompt": "A doctor settles on the diagnosis that best explains a patient's symptoms. What kind of reasoning is that?",
-      "answer": "Abductive inference",
-      "wrong": [
-       "Deductive proof",
-       "Statistical generalization",
-       "Reasoning by analogy"
-      ]
+      "front": "A doctor settles on the diagnosis that best explains a patient's symptoms. What kind of reasoning is that?",
+      "back": "Abductive inference"
      },
      {
-      "format": "recall",
-      "prompt": "How do you go from evidence to a conclusion in abductive reasoning?",
-      "answer": "Choose the candidate explanation that best accounts for the evidence, recognizing that other explanations may be possible."
+      "front": "How do you go from evidence to a conclusion in abductive reasoning?",
+      "back": "Choose the candidate explanation that best accounts for the evidence, recognizing that other explanations may be possible."
      }
     ]
    },
@@ -1062,25 +655,14 @@
     "statement": "Claude Shannon showed how Boolean logic could be used to design and understand electronic switching circuits.",
     "detail": "Electronic logic gates represent truth values with voltage levels and produce outputs based on their inputs.",
     "source": "https://en.wikipedia.org/wiki/Logic",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who showed how Boolean logic could be used to analyze and build switching circuits?",
-      "answer": "Claude Shannon",
-      "wrong": [
-       "George Boole",
-       "Gottlob Frege",
-       "Bertrand Russell"
-      ]
+      "front": "Who showed how Boolean logic could be used to analyze and build switching circuits?",
+      "back": "Claude Shannon"
      },
      {
-      "format": "type",
-      "prompt": "Which kind of logic did Claude Shannon apply to switching circuits?",
-      "accepted": [
-       "Boolean logic",
-       "Boolean algebra",
-       "Boolean"
-      ]
+      "front": "Which kind of logic did Claude Shannon apply to switching circuits?",
+      "back": "Boolean logic"
      }
     ]
    }
@@ -1096,34 +678,10 @@
     "statement": "Judaism, Christianity, and Islam are Abrahamic religions, traditions that trace a spiritual lineage to Abraham.",
     "detail": "Judaism is the oldest of the three. Other traditions, such as the Bahá’í Faith, also trace a lineage to the Abrahamic religions.",
     "source": "https://en.wikipedia.org/wiki/Religion",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these religions belongs to the Abrahamic family?",
-      "answer": "Judaism",
-      "wrong": [
-       "Sikhism",
-       "Jainism",
-       "Shinto"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the three largest Abrahamic religions.",
-      "items": [
-       [
-        "Judaism",
-        "Jewish"
-       ],
-       [
-        "Christianity",
-        "Christian"
-       ],
-       [
-        "Islam",
-        "Muslim"
-       ]
-      ]
+      "front": "Name the three largest Abrahamic religions.",
+      "back": "Judaism, Christianity and Islam"
      }
     ]
    },
@@ -1134,25 +692,14 @@
     "statement": "The Vedas are sacred texts in Hinduism.",
     "detail": "Hinduism is also called Vaidika Dharma, meaning the dharma of the Vedas, and encompasses traditions such as Vaishnavism and Shaivism.",
     "source": "https://en.wikipedia.org/wiki/Religion",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which religion regards the Vedas as sacred texts?",
-      "answer": "Hinduism",
-      "wrong": [
-       "Judaism",
-       "Christianity",
-       "Islam"
-      ]
+      "front": "Which religion regards the Vedas as sacred texts?",
+      "back": "Hinduism"
      },
      {
-      "format": "type",
-      "prompt": "What are Hinduism's ancient sacred texts, which include the Rigveda, called?",
-      "accepted": [
-       "Vedas",
-       "The Vedas",
-       "Veda"
-      ]
+      "front": "What are Hinduism's ancient sacred texts, which include the Rigveda, called?",
+      "back": "Vedas"
      }
     ]
    },
@@ -1163,27 +710,14 @@
     "statement": "Sikhism began in Punjab with the teachings of Guru Nanak.",
     "detail": "An important Sikh principle is sevā, or selfless service to others.",
     "source": "https://en.wikipedia.org/wiki/Religion",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Whose teachings are at the origin of Sikhism?",
-      "answer": "Guru Nanak",
-      "wrong": [
-       "Mahavira",
-       "Siddhartha Gautama",
-       "Bahá’u’lláh"
-      ]
+      "front": "Whose teachings are at the origin of Sikhism?",
+      "back": "Guru Nanak"
      },
      {
-      "format": "type",
-      "prompt": "In what region did Sikhism begin?",
-      "accepted": [
-       "Punjab",
-       "The Punjab",
-       "Punjab region",
-       "The Punjab region",
-       "Panjab"
-      ]
+      "front": "In what region did Sikhism begin?",
+      "back": "Punjab"
      }
     ]
    },
@@ -1194,27 +728,14 @@
     "statement": "Rastafari began in Jamaica in the 1930s after Ethiopia crowned Haile Selassie I emperor.",
     "detail": "The movement draws on the Old Testament and Pan-Africanism. Some Rastafaris regard Haile Selassie as an incarnation of God.",
     "source": "https://en.wikipedia.org/wiki/Religion",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In which country did Rastafari begin?",
-      "answer": "Jamaica",
-      "wrong": [
-       "Ethiopia",
-       "Haiti",
-       "Ghana"
-      ]
+      "front": "In which country did Rastafari begin?",
+      "back": "Jamaica"
      },
      {
-      "format": "type",
-      "prompt": "The coronation of which Ethiopian emperor helped inspire the Rastafari movement?",
-      "accepted": [
-       "Haile Selassie I",
-       "Haile Selassie",
-       "Hailé Selassié",
-       "Ras Tafari",
-       "Tafari Makonnen"
-      ]
+      "front": "The coronation of which Ethiopian emperor helped inspire the Rastafari movement?",
+      "back": "Haile Selassie I"
      }
     ]
    }
@@ -1230,30 +751,14 @@
     "statement": "The Brothers Grimm published a collection of European folktales starting in 1812.",
     "detail": "Their collection came out of an era when European scholars were recording the oral traditions of rural communities.",
     "source": "https://en.wikipedia.org/wiki/Folklore",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who published the collection Kinder- und Hausmärchen beginning in 1812?",
-      "answer": "The Brothers Grimm",
-      "wrong": [
-       "Hans Christian Andersen",
-       "Antti Aarne",
-       "Franz Boas"
-      ]
+      "front": "Who published the collection Kinder- und Hausmärchen beginning in 1812?",
+      "back": "The Brothers Grimm"
      },
      {
-      "format": "type",
-      "prompt": "Which pair of brothers published an influential collection of folktales starting in 1812?",
-      "accepted": [
-       "Brothers Grimm",
-       "The Brothers Grimm",
-       "Grimm brothers",
-       "The Grimm brothers",
-       "Jacob and Wilhelm Grimm",
-       "Jacob Grimm and Wilhelm Grimm",
-       "Wilhelm and Jacob Grimm",
-       "Grimm"
-      ]
+      "front": "Which brothers published an influential collection of folktales starting in 1812?",
+      "back": "Brothers Grimm"
      }
     ]
    },
@@ -1264,36 +769,10 @@
     "statement": "Folklore includes tangible objects such as dreidels and traditional actions such as making a wish before blowing out birthday candles.",
     "detail": "An object can count as folklore even when it is mass-produced, because what matters is its customary use and history.",
     "source": "https://en.wikipedia.org/wiki/Folklore",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which item is an example of material folklore?",
-      "answer": "A dreidel",
-      "wrong": [
-       "A traditional riddle",
-       "A birthday wish",
-       "A folk dance"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Match each example to the kind of folklore it illustrates.",
-      "groups": [
-       {
-        "name": "Traditional objects",
-        "items": [
-         "A dreidel",
-         "A birthday cake"
-        ]
-       },
-       {
-        "name": "Traditional actions",
-        "items": [
-         "Wishing before blowing out candles",
-         "Shaking hands as a greeting"
-        ]
-       }
-      ]
+      "front": "Is a dreidel an example of material folklore or a traditional custom?",
+      "back": "Material folklore, because it's a traditional object"
      }
     ]
    },
@@ -1304,31 +783,18 @@
     "statement": "Childlore is folklore that children pass on to one another, such as playground games or rhymes.",
     "detail": "Iona and Peter Opie studied these traditions where children played. A game originally taught by an adult can become childlore as children pass it on themselves.",
     "source": "https://en.wikipedia.org/wiki/Folklore",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which example most directly shows childlore being passed along?",
-      "answer": "Children teach classmates a jump-rope chant",
-      "wrong": [
-       "A teacher assigns a poem to memorize",
-       "A coach teaches a team's warmup",
-       "A parent teaches a bedtime prayer"
-      ]
+      "front": "Children teach classmates a jump-rope chant. What kind of folklore is this?",
+      "back": "Childlore"
      },
      {
-      "format": "choice",
-      "prompt": "Children learn a game from adults. Which later event shows the game becoming childlore?",
-      "answer": "When children pass it to each other",
-      "wrong": [
-       "When adults publish the official rules",
-       "When a school adds it to class",
-       "When a museum keeps its equipment"
-      ]
+      "front": "Children learn a game from adults. Which later event shows the game becoming childlore?",
+      "back": "When children pass it to each other"
      },
      {
-      "format": "recall",
-      "prompt": "What makes a playground game part of childlore?",
-      "answer": "Children teach or share it with other children as part of their own traditions."
+      "front": "What makes a playground game part of childlore?",
+      "back": "Children teach or share it with other children as part of their own traditions."
      }
     ]
    },
@@ -1339,27 +805,14 @@
     "statement": "The Smithsonian Folklife Festival showcases traditional arts and customs on the National Mall in Washington, D.C.",
     "detail": "Public folklorists help document and present living traditions at festivals like this one.",
     "source": "https://en.wikipedia.org/wiki/Folklore",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "At which U.S. landmark is the Smithsonian Folklife Festival held?",
-      "answer": "The National Mall",
-      "wrong": [
-       "The National Cathedral",
-       "The Library of Congress",
-       "The Kennedy Center"
-      ]
+      "front": "At which U.S. landmark is the Smithsonian Folklife Festival held?",
+      "back": "The National Mall"
      },
      {
-      "format": "type",
-      "prompt": "What Smithsonian festival on the National Mall celebrates living cultural traditions?",
-      "accepted": [
-       "Smithsonian Folklife Festival",
-       "The Smithsonian Folklife Festival",
-       "Folklife Festival",
-       "The Folklife Festival",
-       "Smithsonian Folk Life Festival"
-      ]
+      "front": "What Smithsonian festival on the National Mall celebrates living cultural traditions?",
+      "back": "Smithsonian Folklife Festival"
      }
     ]
    }

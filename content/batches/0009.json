@@ -9,24 +9,14 @@
     "statement": "An element’s atomic number is the number of protons in each of its atoms.",
     "detail": "Every oxygen nucleus contains eight protons. A nuclear reaction can change the element by changing its proton count.",
     "source": "https://en.wikipedia.org/wiki/Chemical_element",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does the atomic number on the periodic table count?",
-      "answer": "Protons in the nucleus",
-      "wrong": [
-       "Neutrons in the nucleus",
-       "Protons and neutrons combined",
-       "Occupied electron shells"
-      ]
+      "front": "What does the atomic number on the periodic table count?",
+      "back": "Protons in the nucleus"
      },
      {
-      "format": "type",
-      "prompt": "What particles are counted by oxygen’s atomic number of 8?",
-      "accepted": [
-       "Protons",
-       "Proton"
-      ]
+      "front": "What particles are counted by oxygen’s atomic number of 8?",
+      "back": "Protons"
      }
     ]
    },
@@ -37,21 +27,14 @@
     "statement": "Isotopes of the same element have the same number of protons and different numbers of neutrons.",
     "detail": "Carbon-12 and carbon-14 each have six protons. Carbon-12 has six neutrons and carbon-14 has eight.",
     "source": "https://en.wikipedia.org/wiki/Chemical_element",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why are carbon-12 and carbon-14 different isotopes?",
-      "answer": "They have different neutron counts",
-      "wrong": [
-       "They have different proton counts",
-       "They have different electron counts",
-       "They have different kinds of protons"
-      ]
+      "front": "Why are carbon-12 and carbon-14 different isotopes?",
+      "back": "They have different neutron counts"
      },
      {
-      "format": "recall",
-      "prompt": "What stays the same and what differs between isotopes of an element?",
-      "answer": "Their proton counts are the same and their neutron counts differ."
+      "front": "What stays the same and what differs between isotopes of an element?",
+      "back": "Their proton counts are the same and their neutron counts differ."
      }
     ]
    },
@@ -62,28 +45,14 @@
     "statement": "The modern periodic table orders elements by atomic number and puts elements with similar chemical properties in columns.",
     "detail": "Dmitri Mendeleev published the first recognizable version in 1869. The repeating patterns let chemists predict how unfamiliar elements might behave.",
     "source": "https://en.wikipedia.org/wiki/Chemical_element",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How does the periodic table group elements with similar chemical behavior?",
-      "answer": "In vertical columns",
-      "wrong": [
-       "In horizontal rows",
-       "Along diagonal lines",
-       "In alphabetical blocks"
-      ]
+      "front": "How does the periodic table group elements with similar chemical behavior?",
+      "back": "In vertical columns"
      },
      {
-      "format": "type",
-      "prompt": "What number increases as you read the modern periodic table from left to right across each row?",
-      "accepted": [
-       "Atomic number",
-       "Proton number",
-       "Number of protons",
-       "Proton count",
-       "Number of protons in the nucleus",
-       "Z"
-      ]
+      "front": "What number increases as you read the modern periodic table from left to right across each row?",
+      "back": "Atomic number"
      }
     ]
    },
@@ -94,24 +63,14 @@
     "statement": "Diamond and graphite are both forms of carbon with different arrangements of atoms.",
     "detail": "Graphite has flat layers of carbon atoms, while each carbon atom in diamond bonds to four neighbors in a three-dimensional structure.",
     "source": "https://en.wikipedia.org/wiki/Chemical_element",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What accounts for the difference between pure diamond and pure graphite?",
-      "answer": "Their carbon atoms bond differently",
-      "wrong": [
-       "They contain different isotopes of carbon",
-       "Their carbon atoms have different charges",
-       "They contain different chemical elements"
-      ]
+      "front": "What accounts for the difference between pure diamond and pure graphite?",
+      "back": "Their carbon atoms bond differently"
      },
      {
-      "format": "type",
-      "prompt": "Which element makes up both pure diamond and pure graphite?",
-      "accepted": [
-       "Carbon",
-       "C"
-      ]
+      "front": "Which element makes up both pure diamond and pure graphite?",
+      "back": "Carbon"
      }
     ]
    }
@@ -127,41 +86,14 @@
     "statement": "A compound has different elements chemically joined in a fixed composition, while a mixture contains separate substances.",
     "detail": "Pure water always has the same composition. Air contains multiple substances together, and alloys are another familiar example of mixtures.",
     "source": "https://en.wikipedia.org/wiki/Chemistry",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which description fits air?",
-      "answer": "A mixture of substances",
-      "wrong": [
-       "A single chemical compound",
-       "A single chemical element",
-       "One kind of molecule"
-      ]
+      "front": "Is air an element, a compound or a mixture?",
+      "back": "A mixture"
      },
      {
-      "format": "sort",
-      "prompt": "Is each example a compound or a mixture?",
-      "groups": [
-       {
-        "name": "Compound",
-        "items": [
-         "Pure water",
-         "Pure sodium chloride"
-        ]
-       },
-       {
-        "name": "Mixture",
-        "items": [
-         "Air",
-         "An alloy with variable composition"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "What is the difference between a compound and a mixture?",
-      "answer": "A compound has different elements chemically joined in fixed proportions. A mixture contains substances combined without forming a single compound."
+      "front": "What is the difference between a compound and a mixture?",
+      "back": "A compound has different elements chemically joined in fixed proportions. A mixture contains substances combined without forming a single compound."
      }
     ]
    },
@@ -172,21 +104,14 @@
     "statement": "A crystal of table salt is a repeating arrangement of positive sodium ions and negative chloride ions.",
     "detail": "The electric attraction between the two kinds of ions holds the crystal together.",
     "source": "https://en.wikipedia.org/wiki/Chemistry",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What makes up a crystal of pure table salt?",
-      "answer": "Sodium and chloride ions",
-      "wrong": [
-       "Neutral sodium and chlorine atoms",
-       "Metallic sodium and chlorine molecules",
-       "Hydrogen and chloride ions"
-      ]
+      "front": "What makes up a crystal of pure table salt?",
+      "back": "Sodium and chloride ions"
      },
      {
-      "format": "recall",
-      "prompt": "How are the sodium and chlorine in a crystal of table salt arranged?",
-      "answer": "Positive sodium ions and negative chloride ions form a repeating structure."
+      "front": "How are the sodium and chlorine in a crystal of table salt arranged?",
+      "back": "Positive sodium ions and negative chloride ions form a repeating structure."
      }
     ]
    },
@@ -197,21 +122,14 @@
     "statement": "An ordinary chemical reaction rearranges existing atoms into different substances, while a nuclear reaction changes atomic nuclei.",
     "detail": "A balanced chemical equation has the same count of each kind of atom on both sides.",
     "source": "https://en.wikipedia.org/wiki/Chemistry",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "When sodium and chlorine react to form table salt, what happens to their atoms?",
-      "answer": "They rearrange into a new substance",
-      "wrong": [
-       "They merge into one element",
-       "They turn into different elements",
-       "Some are consumed as energy"
-      ]
+      "front": "When sodium and chlorine react to form table salt, what happens to their atoms?",
+      "back": "They rearrange into a new substance"
      },
      {
-      "format": "recall",
-      "prompt": "Why must a balanced chemical equation show the same number of atoms of each element on both sides?",
-      "answer": "Chemical reactions rearrange atoms by changing bonds, so the count of each kind of atom stays the same."
+      "front": "Why must a balanced chemical equation show the same number of atoms of each element on both sides?",
+      "back": "Chemical reactions rearrange atoms by changing bonds, so the count of each kind of atom stays the same."
      }
     ]
    },
@@ -222,25 +140,14 @@
     "statement": "A lower pH means a solution is more acidic.",
     "detail": "The pH scale tracks the concentration of hydronium ions in water. More of those ions means a lower pH.",
     "source": "https://en.wikipedia.org/wiki/Chemistry",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Two solutions have pH values of 3 and 6. What does that tell you?",
-      "answer": "The pH 3 solution is more acidic",
-      "wrong": [
-       "The pH 6 solution is more acidic",
-       "Both solutions are equally acidic",
-       "The readings do not compare acidity"
-      ]
+      "front": "Two solutions have pH values of 3 and 6. What does that tell you?",
+      "back": "The pH 3 solution is more acidic"
      },
      {
-      "format": "type",
-      "prompt": "What measure of a water-based solution goes down as its acidity rises?",
-      "accepted": [
-       "pH",
-       "pH level",
-       "pH value"
-      ]
+      "front": "What measure of a water-based solution goes down as its acidity rises?",
+      "back": "pH"
      }
     ]
    }
@@ -256,21 +163,14 @@
     "statement": "Ordinary matter has mass and takes up space, while light consists of massless particles called photons.",
     "detail": "A gas such as water vapor counts as matter even when it is invisible.",
     "source": "https://en.wikipedia.org/wiki/Matter",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why does the air in a room count as ordinary matter?",
-      "answer": "It has mass and occupies space",
-      "wrong": [
-       "Its particles have no mass",
-       "It can carry light through the room",
-       "It always has a fixed volume"
-      ]
+      "front": "Why does the air in a room count as ordinary matter?",
+      "back": "It has mass and occupies space"
      },
      {
-      "format": "recall",
-      "prompt": "Why does water vapor count as ordinary matter while a beam of light is treated differently?",
-      "answer": "Water vapor consists of molecules that have mass and occupy space. Light consists of massless photons."
+      "front": "Why does water vapor count as ordinary matter while a beam of light is treated differently?",
+      "back": "Water vapor consists of molecules that have mass and occupy space. Light consists of massless photons."
      }
     ]
    },
@@ -281,27 +181,14 @@
     "statement": "A particle and its antimatter counterpart can annihilate on contact, converting into other particles.",
     "detail": "The products can include gamma-ray photons. Naturally occurring antimatter on Earth is scarce and generally short-lived.",
     "source": "https://en.wikipedia.org/wiki/Matter",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What can happen when a particle encounters its own antiparticle?",
-      "answer": "They turn into other particles",
-      "wrong": [
-       "They form a stable isotope",
-       "They become identical atoms",
-       "They lose mass but stay intact"
-      ]
+      "front": "What can happen when a particle encounters its own antiparticle?",
+      "back": "They turn into other particles"
      },
      {
-      "format": "type",
-      "prompt": "What is the process called when a particle meets its antiparticle and the pair converts into other particles?",
-      "accepted": [
-       "Annihilation",
-       "Particle annihilation",
-       "Particle–antiparticle annihilation",
-       "Matter-antimatter annihilation",
-       "Pair annihilation"
-      ]
+      "front": "What is the process called when a particle meets its antiparticle and the pair converts into other particles?",
+      "back": "Annihilation"
      }
     ]
    },
@@ -312,21 +199,14 @@
     "statement": "Astronomers infer the presence of dark matter from its gravitational effects on visible matter.",
     "detail": "Dark matter emits or reflects too little light for current instruments to observe it directly, and its composition remains unknown.",
     "source": "https://en.wikipedia.org/wiki/Matter",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What gives astronomers evidence of dark matter?",
-      "answer": "Its gravity affects visible matter",
-      "wrong": [
-       "It emits visible light",
-       "It reflects radio waves strongly",
-       "It produces a distinctive color"
-      ]
+      "front": "What gives astronomers evidence of dark matter?",
+      "back": "Its gravity affects visible matter"
      },
      {
-      "format": "recall",
-      "prompt": "How can astronomers infer dark matter is there if they cannot see it directly?",
-      "answer": "They can look for gravitational effects on the matter they can observe."
+      "front": "How can astronomers infer dark matter is there if they cannot see it directly?",
+      "back": "They can look for gravitational effects on the matter they can observe."
      }
     ]
    }
@@ -342,24 +222,14 @@
     "statement": "Iron is a chemical element, while steel is an alloy based on iron and carbon.",
     "detail": "Changing how much carbon is in steel changes how easily it bends or stretches without breaking.",
     "source": "https://en.wikipedia.org/wiki/Metal",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which description fits ordinary carbon steel?",
-      "answer": "An alloy of iron and carbon",
-      "wrong": [
-       "An alloy of copper and zinc",
-       "A pure form of iron",
-       "A pure form of carbon"
-      ]
+      "front": "What is ordinary carbon steel made of?",
+      "back": "Iron and carbon"
      },
      {
-      "format": "type",
-      "prompt": "What element is added to iron to make ordinary carbon steel?",
-      "accepted": [
-       "Carbon",
-       "C"
-      ]
+      "front": "What element is added to iron to make ordinary carbon steel?",
+      "back": "Carbon"
      }
     ]
    },
@@ -370,25 +240,14 @@
     "statement": "Chromium helps stainless steel resist corrosion.",
     "detail": "Some stainless steels also contain nickel or molybdenum. Changing the ingredients of an alloy changes its properties.",
     "source": "https://en.wikipedia.org/wiki/Metal",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does chromium help stainless steel resist?",
-      "answer": "Corrosion",
-      "wrong": [
-       "Thermal expansion",
-       "Electrical conduction",
-       "Magnetization"
-      ]
+      "front": "What does chromium help stainless steel resist?",
+      "back": "Corrosion"
      },
      {
-      "format": "type",
-      "prompt": "Which metal is the characteristic addition that makes stainless steel more resistant to corrosion?",
-      "accepted": [
-       "Chromium",
-       "Cr",
-       "Chrome"
-      ]
+      "front": "Which metal is the characteristic addition that makes stainless steel more resistant to corrosion?",
+      "back": "Chromium"
      }
     ]
    },
@@ -399,24 +258,14 @@
     "statement": "Brass combines copper with zinc, while traditional tin bronze combines copper with tin.",
     "detail": "Early bronzes could also contain arsenic in place of tin. Bronze made it possible to make harder, more durable objects than those made of pure copper.",
     "source": "https://en.wikipedia.org/wiki/Metal",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair gives the usual additions to copper in brass and bronze, respectively?",
-      "answer": "Zinc, then tin",
-      "wrong": [
-       "Tin, then zinc",
-       "Tin, then iron",
-       "Zinc, then iron"
-      ]
+      "front": "What is added to copper to make brass, and to make bronze?",
+      "back": "Zinc for brass, tin for bronze"
      },
      {
-      "format": "type",
-      "prompt": "What base metal do brass and tin bronze share?",
-      "accepted": [
-       "Copper",
-       "Cu"
-      ]
+      "front": "What base metal do brass and tin bronze share?",
+      "back": "Copper"
      }
     ]
    },
@@ -427,40 +276,14 @@
     "statement": "A ductile metal can be drawn into wire, while a malleable metal can be shaped by hammering or pressing.",
     "detail": "Many metals have both traits. Aluminum, for example, is used in thin foil.",
     "source": "https://en.wikipedia.org/wiki/Metal",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which property are you using when you draw a metal into wire?",
-      "answer": "Ductility",
-      "wrong": [
-       "Malleability",
-       "Conductivity",
-       "Elasticity"
-      ]
+      "front": "Which property are you using when you draw a metal into wire?",
+      "back": "Ductility"
      },
      {
-      "format": "sort",
-      "prompt": "Which property does each operation rely on?",
-      "groups": [
-       {
-        "name": "Ductility",
-        "items": [
-         "Drawing metal into wire"
-        ]
-       },
-       {
-        "name": "Malleability",
-        "items": [
-         "Hammering metal into shape",
-         "Pressing metal into a sheet"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "How does ductility differ from malleability when shaping a metal?",
-      "answer": "Ductility allows it to be drawn into wire. Malleability allows it to be hammered or pressed into shape."
+      "front": "How does ductility differ from malleability when shaping a metal?",
+      "back": "Ductility allows it to be drawn into wire. Malleability allows it to be hammered or pressed into shape."
      }
     ]
    }
@@ -476,31 +299,18 @@
     "statement": "Water expands as it freezes, making ice less dense than liquid water.",
     "detail": "Ice forms at the surface of a lake and acts like an insulating lid over the water below.",
     "source": "https://en.wikipedia.org/wiki/Water",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why can water burst a pipe when it freezes inside?",
-      "answer": "It expands as it freezes",
-      "wrong": [
-       "It contracts as it freezes",
-       "It turns into pressurized vapor",
-       "It becomes much heavier"
-      ]
+      "front": "Why can water burst a pipe when it freezes inside?",
+      "back": "It expands as it freezes"
      },
      {
-      "format": "choice",
-      "prompt": "Why does the ice on a lake stay at the surface?",
-      "answer": "It is less dense than water",
-      "wrong": [
-       "It is denser than water",
-       "Its density matches the water",
-       "Its temperature matches the water"
-      ]
+      "front": "Why does the ice on a lake stay at the surface?",
+      "back": "It is less dense than water"
      },
      {
-      "format": "recall",
-      "prompt": "How does the change in water’s volume when it freezes explain why ice floats?",
-      "answer": "The same mass occupies more space after freezing, so ice is less dense than liquid water."
+      "front": "How does the change in water’s volume when it freezes explain why ice floats?",
+      "back": "The same mass occupies more space after freezing, so ice is less dense than liquid water."
      }
     ]
    },
@@ -511,31 +321,18 @@
     "statement": "Water boils at a lower temperature under lower pressure and at a higher temperature under higher pressure.",
     "detail": "At sea level, pure water boils at about 212°F (100°C). In a vacuum, it can boil at room temperature.",
     "source": "https://en.wikipedia.org/wiki/Water",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How does the temperature of boiling water in an open pot high in the mountains compare with sea level?",
-      "answer": "It is lower in the mountains",
-      "wrong": [
-       "It is higher in the mountains",
-       "It is the same in both places",
-       "It varies only with the burner setting"
-      ]
+      "front": "How does the temperature of boiling water in an open pot high in the mountains compare with sea level?",
+      "back": "It is lower in the mountains"
      },
      {
-      "format": "choice",
-      "prompt": "What happens to water’s boiling point inside a pressure cooker?",
-      "answer": "It rises as pressure rises",
-      "wrong": [
-       "It falls as pressure rises",
-       "It stays at 212°F",
-       "It rises only as pressure falls"
-      ]
+      "front": "What happens to water’s boiling point inside a pressure cooker?",
+      "back": "It rises as pressure rises"
      },
      {
-      "format": "recall",
-      "prompt": "Why can a pressure cooker cook food faster than an open pot?",
-      "answer": "Higher pressure raises the boiling point, so the water can get hotter before boiling."
+      "front": "Why can a pressure cooker cook food faster than an open pot?",
+      "back": "Higher pressure raises the boiling point, so the water can get hotter before boiling."
      }
     ]
    },
@@ -546,26 +343,10 @@
     "statement": "Water can evaporate from the ocean, condense in the air, fall as precipitation and run back to the ocean.",
     "detail": "On land, runoff often collects in rivers, and plants return some water to the air through transpiration.",
     "source": "https://en.wikipedia.org/wiki/Water",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the flow of rainwater over land toward rivers or the ocean called?",
-      "answer": "Runoff",
-      "wrong": [
-       "Condensation",
-       "Transpiration",
-       "Precipitation"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Follow this route through the water cycle, starting at the ocean surface.",
-      "items": [
-       "Ocean water evaporates",
-       "Vapor condenses in the air",
-       "Rain falls inland",
-       "Runoff flows back to the ocean"
-      ]
+      "front": "What is the flow of rainwater over land toward rivers or the ocean called?",
+      "back": "Runoff"
      }
     ]
    },
@@ -576,21 +357,14 @@
     "statement": "Pure water conducts electricity poorly, while dissolved salts make water more conductive.",
     "detail": "Even a small amount of dissolved table salt can raise water’s conductivity because it adds mobile ions.",
     "source": "https://en.wikipedia.org/wiki/Water",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What happens to electrical conductivity when table salt dissolves in pure water?",
-      "answer": "It increases",
-      "wrong": [
-       "It decreases",
-       "It stays the same",
-       "It drops to zero"
-      ]
+      "front": "What happens to electrical conductivity when table salt dissolves in pure water?",
+      "back": "It increases"
      },
      {
-      "format": "recall",
-      "prompt": "Why does salt water conduct electricity better than pure water?",
-      "answer": "Dissolved salt adds mobile ions that can carry electric charge."
+      "front": "Why does salt water conduct electricity better than pure water?",
+      "back": "Dissolved salt adds mobile ions that can carry electric charge."
      }
     ]
    }
@@ -606,31 +380,18 @@
     "statement": "An ordinary flame sustains itself with heat from combustion as long as it has a continuing supply of fuel and oxygen.",
     "detail": "Once lit, the reaction releases enough heat to keep itself going without the original spark.",
     "source": "https://en.wikipedia.org/wiki/Fire",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why does a gas flame go out when its gas supply stops?",
-      "answer": "It loses its fuel",
-      "wrong": [
-       "It loses its oxygen",
-       "It loses its ignition spark",
-       "It gains too much carbon dioxide"
-      ]
+      "front": "Why does a gas flame go out when its gas supply stops?",
+      "back": "It loses its fuel"
      },
      {
-      "format": "choice",
-      "prompt": "Why does a flame go out if it is completely cut off from fresh air?",
-      "answer": "It uses up the available oxygen",
-      "wrong": [
-       "It uses up the available fuel",
-       "It runs out of nitrogen",
-       "It stops producing carbon dioxide"
-      ]
+      "front": "Why does a flame go out if it is completely cut off from fresh air?",
+      "back": "It uses up the available oxygen"
      },
      {
-      "format": "recall",
-      "prompt": "How does an ordinary flame keep burning after the original spark is gone?",
-      "answer": "The reaction supplies its own heat as long as enough fuel and oxygen keep reaching it."
+      "front": "How does an ordinary flame keep burning after the original spark is gone?",
+      "back": "The reaction supplies its own heat as long as enough fuel and oxygen keep reaching it."
      }
     ]
    },
@@ -641,21 +402,14 @@
     "statement": "Glowing soot often gives wood fires their orange color, while gas burning completely can give a blue flame.",
     "detail": "Soot consists of tiny solid particles. A blue gas flame gets its color from light given off by excited molecules.",
     "source": "https://en.wikipedia.org/wiki/Fire",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What usually produces the orange glow in the flames of a wood fire?",
-      "answer": "Hot soot particles",
-      "wrong": [
-       "Hot water vapor",
-       "Glowing oxygen atoms",
-       "Glowing carbon dioxide"
-      ]
+      "front": "What usually produces the orange glow in the flames of a wood fire?",
+      "back": "Hot soot particles"
      },
      {
-      "format": "recall",
-      "prompt": "Why can a wood flame glow orange while clean-burning gas gives a blue flame?",
-      "answer": "Hot soot particles give off the orange light, while excited molecules emit the blue light in a clean-burning gas flame."
+      "front": "Why can a wood flame glow orange while clean-burning gas gives a blue flame?",
+      "back": "Hot soot particles give off the orange light, while excited molecules emit the blue light in a clean-burning gas flame."
      }
     ]
    },
@@ -666,21 +420,14 @@
     "statement": "Natural fires can support biodiversity by creating a patchwork of habitats at different stages of recovery.",
     "detail": "Different plants, animals and microbes thrive at different stages as the burned areas regrow.",
     "source": "https://en.wikipedia.org/wiki/Fire",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How can natural fire help maintain biodiversity across a landscape?",
-      "answer": "It creates habitats at different recovery stages",
-      "wrong": [
-       "It makes habitats more uniform",
-       "It keeps burned areas from changing",
-       "It favors one recovery stage everywhere"
-      ]
+      "front": "How can natural fire help maintain biodiversity across a landscape?",
+      "back": "It creates habitats at different recovery stages"
      },
      {
-      "format": "recall",
-      "prompt": "How can a landscape with both recently burned patches and older growth support more species?",
-      "answer": "Different species thrive at different stages of recovery, so the patches provide a wider range of habitats."
+      "front": "How can a landscape with both recently burned patches and older growth support more species?",
+      "back": "Different species thrive at different stages of recovery, so the patches provide a wider range of habitats."
      }
     ]
    },
@@ -691,33 +438,14 @@
     "statement": "Cooking equipment, especially when left unattended, is the leading cause of U.S. home fires.",
     "detail": "Smoking materials are another cause and account for many deaths in fires that start in upholstered furniture.",
     "source": "https://en.wikipedia.org/wiki/Fire",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the leading cause of home fires in the United States?",
-      "answer": "Cooking equipment",
-      "wrong": [
-       "Heating equipment",
-       "Electrical wiring",
-       "Smoking materials"
-      ]
+      "front": "What is the leading cause of home fires in the United States?",
+      "back": "Cooking equipment"
      },
      {
-      "format": "type",
-      "prompt": "What everyday kitchen activity is the leading source of U.S. home fires, especially when left unattended?",
-      "accepted": [
-       "Cooking",
-       "Unattended cooking",
-       "Cooking food",
-       "Leaving cooking unattended",
-       "Unattended use of cooking equipment",
-       "Cooking on the stove",
-       "Stovetop cooking",
-       "Using cooking equipment",
-       "Using the stove",
-       "Using the oven",
-       "Preparing food with heat"
-      ]
+      "front": "What everyday kitchen activity is the leading source of U.S. home fires, especially when left unattended?",
+      "back": "Cooking"
      }
     ]
    }
@@ -733,21 +461,14 @@
     "statement": "Direct current flows in one direction, while alternating current repeatedly reverses direction.",
     "detail": "A battery supplies direct current, the kind that most electronic devices need.",
     "source": "https://en.wikipedia.org/wiki/Electricity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How does current from a battery flow in a simple circuit?",
-      "answer": "In one direction",
-      "wrong": [
-       "Back and forth repeatedly",
-       "Both ways at once",
-       "In random directions"
-      ]
+      "front": "How does current from a battery flow in a simple circuit?",
+      "back": "In one direction"
      },
      {
-      "format": "recall",
-      "prompt": "What does the direction of flow do in alternating current compared with direct current?",
-      "answer": "Alternating current repeatedly reverses direction. Direct current flows in one direction."
+      "front": "What does the direction of flow do in alternating current compared with direct current?",
+      "back": "Alternating current repeatedly reverses direction. Direct current flows in one direction."
      }
     ]
    },
@@ -758,41 +479,14 @@
     "statement": "Voltage measures the energy transferred per unit of charge between two points, while current measures charge flow per unit of time.",
     "detail": "Voltage is measured in volts and current in amperes. A voltage can exist even when no current is flowing.",
     "source": "https://en.wikipedia.org/wiki/Electricity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does a battery’s voltage describe?",
-      "answer": "Energy per unit of charge",
-      "wrong": [
-       "Charge flowing per second",
-       "Energy delivered per second",
-       "Total charge delivered"
-      ]
+      "front": "What does a battery’s voltage describe?",
+      "back": "Energy per unit of charge"
      },
      {
-      "format": "sort",
-      "prompt": "Which descriptions go with voltage, and which go with current?",
-      "groups": [
-       {
-        "name": "Voltage",
-        "items": [
-         "Measured in volts",
-         "Energy per unit of charge"
-        ]
-       },
-       {
-        "name": "Current",
-        "items": [
-         "Measured in amperes",
-         "Charge passing per unit of time"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "What do voltage and current tell you about a circuit?",
-      "answer": "Voltage tells you the energy transferred per unit of charge between two points. Current tells you how much charge flows past a point each second."
+      "front": "What do voltage and current tell you about a circuit?",
+      "back": "Voltage tells you the energy transferred per unit of charge between two points. Current tells you how much charge flows past a point each second."
      }
     ]
    },
@@ -803,21 +497,14 @@
     "statement": "Static electricity is a buildup of unbalanced charge, while electric current is charge in motion.",
     "detail": "Rubbing two different materials together can transfer charge from one to the other. A spark is a brief discharge.",
     "source": "https://en.wikipedia.org/wiki/Electricity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What builds up on amber when it is rubbed with fur and starts attracting feathers?",
-      "answer": "An imbalance of electric charge",
-      "wrong": [
-       "A steady current through the amber",
-       "A permanent magnetic field",
-       "An increase in atomic mass"
-      ]
+      "front": "What builds up on amber when it is rubbed with fur and starts attracting feathers?",
+      "back": "An imbalance of electric charge"
      },
      {
-      "format": "recall",
-      "prompt": "What changes when built-up static charge jumps across a gap as a spark?",
-      "answer": "The charge moves across the gap. That brief flow of charge is a current."
+      "front": "What changes when built-up static charge jumps across a gap as a spark?",
+      "back": "The charge moves across the gap. That brief flow of charge is a current."
      }
     ]
    },
@@ -828,21 +515,14 @@
     "statement": "A typical turbine-driven generator uses a changing magnetic field to produce electricity, while a solar panel converts light directly into electricity.",
     "detail": "Steam, wind and flowing water can all provide the motion to drive a generator.",
     "source": "https://en.wikipedia.org/wiki/Electricity",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What produces the voltage in a wind turbine’s generator?",
-      "answer": "A changing magnetic field",
-      "wrong": [
-       "Light falling on solar cells",
-       "A reaction inside a battery",
-       "Heat from electrical resistance"
-      ]
+      "front": "What produces the voltage in a wind turbine’s generator?",
+      "back": "A changing magnetic field"
      },
      {
-      "format": "recall",
-      "prompt": "How does a solar panel generate electricity differently from a turbine-driven generator?",
-      "answer": "A solar panel converts light directly to electricity. A turbine turns a generator, where a changing magnetic field produces a voltage."
+      "front": "How does a solar panel generate electricity differently from a turbine-driven generator?",
+      "back": "A solar panel converts light directly to electricity. A turbine turns a generator, where a changing magnetic field produces a voltage."
      }
     ]
    }
@@ -858,43 +538,14 @@
     "statement": "A watt measures the rate of energy transfer, while a kilowatt-hour measures an amount of energy.",
     "detail": "One watt equals one joule per second. One kilowatt-hour is the energy transferred at one kilowatt for one hour.",
     "source": "https://en.wikipedia.org/wiki/Energy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which unit describes how fast a light bulb uses energy while it is on?",
-      "answer": "Watts",
-      "wrong": [
-       "Joules",
-       "Kilowatt-hours",
-       "Calories"
-      ]
+      "front": "Which unit describes how fast a light bulb uses energy while it is on?",
+      "back": "Watts"
      },
      {
-      "format": "sort",
-      "prompt": "Does each unit measure energy or power?",
-      "groups": [
-       {
-        "name": "Energy",
-        "items": [
-         "Joules",
-         "Kilowatt-hours",
-         "Food calories"
-        ]
-       },
-       {
-        "name": "Power",
-        "items": [
-         "Watts",
-         "Kilowatts",
-         "Horsepower"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "What does a reading in kilowatt-hours tell you that a reading in watts does not?",
-      "answer": "Kilowatt-hours tell you the amount of energy transferred. Watts tell you the rate of transfer."
+      "front": "What does a reading in kilowatt-hours tell you that a reading in watts does not?",
+      "back": "Kilowatt-hours tell you the amount of energy transferred. Watts tell you the rate of transfer."
      }
     ]
    },
@@ -905,21 +556,14 @@
     "statement": "Kinetic energy comes from motion, while gravitational potential energy depends on position in a gravitational field.",
     "detail": "A pendulum has its greatest speed at the bottom of its swing and its greatest height at the ends.",
     "source": "https://en.wikipedia.org/wiki/Energy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where in a swing does a pendulum have the most kinetic energy?",
-      "answer": "At the bottom of the swing",
-      "wrong": [
-       "At the highest point on either side",
-       "Halfway down from the highest point",
-       "At every point equally"
-      ]
+      "front": "Where in a swing does a pendulum have the most kinetic energy?",
+      "back": "At the bottom of the swing"
      },
      {
-      "format": "recall",
-      "prompt": "As a pendulum swings from its highest point to the bottom, how do its gravitational potential energy and kinetic energy change?",
-      "answer": "Gravitational potential energy decreases as it loses height, and kinetic energy increases as it speeds up."
+      "front": "As a pendulum swings from its highest point to the bottom, how do its gravitational potential energy and kinetic energy change?",
+      "back": "Gravitational potential energy decreases as it loses height, and kinetic energy increases as it speeds up."
      }
     ]
    },
@@ -930,31 +574,18 @@
     "statement": "Energy can change form, but the total stays the same in an isolated system.",
     "detail": "When a falling object hits the ground, some of its energy can end up as heat.",
     "source": "https://en.wikipedia.org/wiki/Energy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A falling weight hits the ground and warms it slightly. Where did that heat energy come from?",
-      "answer": "Energy the falling weight transferred",
-      "wrong": [
-       "Energy created by the impact",
-       "Energy stored in the ground beforehand",
-       "Energy released by splitting atoms"
-      ]
+      "front": "A falling weight hits the ground and warms it slightly. Where did that heat energy come from?",
+      "back": "Energy the falling weight transferred"
      },
      {
-      "format": "choice",
-      "prompt": "A pendulum gradually stops. If you also account for the energy transferred to its surroundings, what happens to the total energy?",
-      "answer": "It stays the same",
-      "wrong": [
-       "It drops to zero",
-       "It decreases slightly",
-       "It increases slightly"
-      ]
+      "front": "A pendulum gradually stops. If you also account for the energy transferred to its surroundings, what happens to the total energy?",
+      "back": "It stays the same"
      },
      {
-      "format": "recall",
-      "prompt": "What does conservation of energy say about an isolated system even when energy changes form?",
-      "answer": "The total energy stays the same."
+      "front": "What does conservation of energy say about an isolated system even when energy changes form?",
+      "back": "The total energy stays the same."
      }
     ]
    },
@@ -965,26 +596,10 @@
     "statement": "A hydroelectric dam turns the energy of elevated water into electricity by using moving water to spin a turbine.",
     "detail": "The turbine drives a generator, which converts the spinning motion into electrical energy.",
     "source": "https://en.wikipedia.org/wiki/Energy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What form of energy drives the turbine in a hydroelectric dam?",
-      "answer": "Kinetic energy of moving water",
-      "wrong": [
-       "Thermal energy of heated water",
-       "Chemical energy of dissolved minerals",
-       "Electrical energy stored in the reservoir"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Follow energy through a hydroelectric dam, starting with the stored water.",
-      "items": [
-       "Elevated water stores energy",
-       "Water flows downhill",
-       "Moving water spins a turbine",
-       "The generator produces electricity"
-      ]
+      "front": "What form of energy drives the turbine in a hydroelectric dam?",
+      "back": "Kinetic energy of moving water"
      }
     ]
    }
@@ -1000,27 +615,14 @@
     "statement": "Isaac Newton brought the laws of motion and universal gravitation together in one framework.",
     "detail": "The same framework describes motion on Earth and the motion of planets.",
     "source": "https://en.wikipedia.org/wiki/Physics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Who unified the laws of motion with a law of universal gravitation?",
-      "answer": "Isaac Newton",
-      "wrong": [
-       "Johannes Kepler",
-       "Galileo Galilei",
-       "James Clerk Maxwell"
-      ]
+      "front": "Who unified the laws of motion with a law of universal gravitation?",
+      "back": "Isaac Newton"
      },
      {
-      "format": "type",
-      "prompt": "What force did Newton describe with a universal law that applies on Earth and to the planets?",
-      "accepted": [
-       "Gravity",
-       "Gravitation",
-       "Gravitational force",
-       "Universal gravitation",
-       "Force of gravity"
-      ]
+      "front": "What force did Newton describe with a universal law that applies on Earth and to the planets?",
+      "back": "Gravity"
      }
     ]
    },
@@ -1031,46 +633,14 @@
     "statement": "Classical mechanics works well for everyday motion, while relativity matters near light speed and quantum mechanics describes effects at atomic scales.",
     "detail": "Classical physics remains adequate for most applications even after the discoveries that launched modern physics.",
     "source": "https://en.wikipedia.org/wiki/Physics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which situation calls for special relativity over classical mechanics?",
-      "answer": "A body moving near light speed",
-      "wrong": [
-       "A planet in an ordinary orbit",
-       "A ball falling to the floor",
-       "A cart rolling down a ramp"
-      ]
+      "front": "Which situation calls for special relativity over classical mechanics?",
+      "back": "A body moving near light speed"
      },
      {
-      "format": "sort",
-      "prompt": "Which theory best fits each problem?",
-      "groups": [
-       {
-        "name": "Classical mechanics",
-        "items": [
-         "Motion of a ball falling to the floor",
-         "Motion of a cart rolling down a ramp"
-        ]
-       },
-       {
-        "name": "Special relativity",
-        "items": [
-         "Motion of a body near light speed in free space"
-        ]
-       },
-       {
-        "name": "Quantum mechanics",
-        "items": [
-         "Discrete energy levels of electrons in atoms"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "Where do relativity and quantum mechanics become important compared with everyday classical mechanics?",
-      "answer": "Relativity matters for motion near light speed, and quantum mechanics describes behavior at atomic and subatomic scales."
+      "front": "Where do relativity and quantum mechanics become important compared with everyday classical mechanics?",
+      "back": "Relativity matters for motion near light speed, and quantum mechanics describes behavior at atomic and subatomic scales."
      }
     ]
    },
@@ -1081,28 +651,14 @@
     "statement": "Einstein’s special relativity says that observers moving at different constant speeds measure the same speed of light in a vacuum.",
     "detail": "Classical mechanics had suggested that the observer’s motion would change the measured value. Special relativity resolved that conflict with electromagnetism.",
     "source": "https://en.wikipedia.org/wiki/Physics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "One observer moves toward a pulse of light in a vacuum and another moves away. How do their measurements of its speed compare?",
-      "answer": "They measure the same speed",
-      "wrong": [
-       "The approaching observer measures more",
-       "The receding observer measures more",
-       "The faster observer measures more"
-      ]
+      "front": "One observer moves toward a pulse of light in a vacuum and another moves away. How do their measurements of its speed compare?",
+      "back": "They measure the same speed"
      },
      {
-      "format": "type",
-      "prompt": "Which of Einstein’s theories first made the constancy of light speed part of its description of motion?",
-      "accepted": [
-       "Special relativity",
-       "Special theory of relativity",
-       "Theory of special relativity",
-       "Einstein’s special relativity",
-       "Einstein special relativity",
-       "SR"
-      ]
+      "front": "Which of Einstein’s theories first made the constancy of light speed part of its description of motion?",
+      "back": "Special relativity"
      }
     ]
    },
@@ -1113,27 +669,14 @@
     "statement": "In 2012 CERN announced evidence for the Higgs boson, a particle predicted by the Standard Model.",
     "detail": "The boson is associated with the Higgs mechanism, part of the Standard Model’s account of elementary particles.",
     "source": "https://en.wikipedia.org/wiki/Physics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which particle did CERN report evidence for in 2012?",
-      "answer": "The Higgs boson",
-      "wrong": [
-       "The W boson",
-       "The Z boson",
-       "The gluon"
-      ]
+      "front": "Which particle did CERN report evidence for in 2012?",
+      "back": "The Higgs boson"
      },
      {
-      "format": "type",
-      "prompt": "Which European particle physics laboratory announced evidence for the Higgs boson in 2012?",
-      "accepted": [
-       "CERN",
-       "European Organization for Nuclear Research",
-       "European Organisation for Nuclear Research",
-       "European Laboratory for Particle Physics",
-       "Conseil européen pour la recherche nucléaire"
-      ]
+      "front": "Which European particle physics laboratory announced evidence for the Higgs boson in 2012?",
+      "back": "CERN"
      }
     ]
    }

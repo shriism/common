@@ -9,31 +9,18 @@
     "statement": "Banks can earn money by charging borrowers a higher interest rate than they pay to obtain the funds they lend.",
     "detail": "The gap between those rates is called the spread. Banks also bring in revenue from transaction fees and financial advice.",
     "source": "https://en.wikipedia.org/wiki/Bank",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair of rates gives a bank a positive spread on lending?",
-      "answer": "Loans 7%, funding 3%",
-      "wrong": [
-       "Loans 3%, funding 7%",
-       "Loans 5%, funding 5%",
-       "Loans 4%, funding 6%"
-      ]
+      "front": "A bank funds itself at 3% and lends at 7%. What is the difference called?",
+      "back": "The spread"
      },
      {
-      "format": "choice",
-      "prompt": "A bank pays more interest on deposits but leaves its higher loan rates unchanged. What happens to its spread?",
-      "answer": "The gap narrows",
-      "wrong": [
-       "The gap widens",
-       "The gap stays unchanged",
-       "The gap drops to zero"
-      ]
+      "front": "A bank pays more interest on deposits but leaves its higher loan rates unchanged. What happens to its spread?",
+      "back": "The gap narrows"
      },
      {
-      "format": "recall",
-      "prompt": "How can the difference between loan and deposit rates earn a bank money?",
-      "answer": "The bank collects interest on loans at a higher rate than it pays depositors for their funds."
+      "front": "How can the difference between loan and deposit rates earn a bank money?",
+      "back": "The bank collects interest on loans at a higher rate than it pays depositors for their funds."
      }
     ]
    },
@@ -44,37 +31,18 @@
     "statement": "An overdraft occurs when a payment goes through for more than the available balance in a bank account.",
     "detail": "The account balance becomes negative, and the customer owes the shortfall to the bank.",
     "source": "https://en.wikipedia.org/wiki/Bank",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A check for $100 clears from an account with $80 in it. What has happened?",
-      "answer": "An overdraft",
-      "wrong": [
-       "A returned check",
-       "A cash advance",
-       "A deposit hold"
-      ]
+      "front": "A check for $100 clears from an account with $80 in it. What has happened?",
+      "back": "An overdraft"
      },
      {
-      "format": "choice",
-      "prompt": "A debit payment goes through and leaves your checking account below zero. Who owes the shortfall?",
-      "answer": "You owe your bank",
-      "wrong": [
-       "Your bank owes you",
-       "The merchant owes you",
-       "The merchant owes your bank"
-      ]
+      "front": "A debit payment goes through and leaves your checking account below zero. Who owes the shortfall?",
+      "back": "You owe your bank"
      },
      {
-      "format": "type",
-      "prompt": "What is it called when a payment goes through and takes your checking account below zero?",
-      "accepted": [
-       "Overdraft",
-       "Bank overdraft",
-       "Account overdraft",
-       "Overdrawing",
-       "Overdrawn"
-      ]
+      "front": "What is it called when a payment goes through and takes your checking account below zero?",
+      "back": "Overdraft"
      }
     ]
    },
@@ -85,27 +53,14 @@
     "statement": "The Federal Deposit Insurance Corporation (FDIC) insures deposits at participating U.S. banks.",
     "detail": "The FDIC also regulates banks whose deposits it insures.",
     "source": "https://en.wikipedia.org/wiki/Bank",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which federal agency insures deposits at participating U.S. banks?",
-      "answer": "Federal Deposit Insurance Corporation",
-      "wrong": [
-       "Consumer Financial Protection Bureau",
-       "Office of the Comptroller of the Currency",
-       "Securities and Exchange Commission"
-      ]
+      "front": "Which federal agency insures deposits at participating U.S. banks?",
+      "back": "Federal Deposit Insurance Corporation"
      },
      {
-      "format": "type",
-      "prompt": "What is the name or abbreviation of the federal agency that insures bank deposits?",
-      "accepted": [
-       "FDIC",
-       "F.D.I.C.",
-       "Federal Deposit Insurance Corporation",
-       "Federal Deposit Insurance Corp.",
-       "Federal Deposit Insurance Corp"
-      ]
+      "front": "What is the name or abbreviation of the federal agency that insures bank deposits?",
+      "back": "FDIC"
      }
     ]
    },
@@ -116,36 +71,14 @@
     "statement": "For a bank, liquidity risk includes running short of funds for withdrawals, while credit risk is the chance that borrowers will fail to repay.",
     "detail": "Banks often fund long-term loans with money they have borrowed for shorter periods or that depositors can withdraw on demand.",
     "source": "https://en.wikipedia.org/wiki/Bank",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Borrowers keep making payments, but too many customers want their deposits back at once. Which risk is the bank facing?",
-      "answer": "Liquidity risk",
-      "wrong": [
-       "Credit risk",
-       "Operational risk",
-       "Reputational risk"
-      ]
+      "front": "Borrowers keep making payments, but too many customers want their deposits back at once. Which risk is the bank facing?",
+      "back": "Liquidity risk"
      },
      {
-      "format": "sort",
-      "prompt": "Sort these banking problems by the risk they illustrate.",
-      "groups": [
-       {
-        "name": "Liquidity risk",
-        "items": [
-         "Cash runs short during a wave of withdrawals",
-         "Assets cannot be sold fast enough to meet withdrawals"
-        ]
-       },
-       {
-        "name": "Credit risk",
-        "items": [
-         "Borrowers default on business loans",
-         "Mortgage borrowers stop making payments"
-        ]
-       }
-      ]
+      "front": "Many borrowers stop making payments. Which risk is the bank facing?",
+      "back": "Credit risk"
      }
     ]
    }
@@ -161,36 +94,14 @@
     "statement": "A franchise lets a business operator buy the right to open and run a business under a larger company's system.",
     "detail": "Franchising is widespread in U.S. retail.",
     "source": "https://en.wikipedia.org/wiki/Business",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A local operator pays a national restaurant chain for the right to open and run one of its locations. What is this arrangement?",
-      "answer": "Franchise",
-      "wrong": [
-       "Merger",
-       "Cooperative",
-       "Company-owned branch"
-      ]
+      "front": "A local operator pays a national restaurant chain for the right to open and run one of its locations. What is this arrangement?",
+      "back": "Franchise"
      },
      {
-      "format": "choice",
-      "prompt": "A retailer expands by selling local operators the right to open and run stores in its system. How is it expanding?",
-      "answer": "By selling franchises",
-      "wrong": [
-       "By acquiring rival stores",
-       "By opening company-owned stores",
-       "By forming a cooperative"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What is a business called when its operator buys the right to run a location under a larger company's system?",
-      "accepted": [
-       "Franchise",
-       "Franchised business",
-       "Franchised outlet",
-       "Franchise business"
-      ]
+      "front": "What is a business called when its operator buys the right to run a location under a larger company's system?",
+      "back": "Franchise"
      }
     ]
    },
@@ -201,26 +112,14 @@
     "statement": "In an initial public offering (IPO), a company offers its shares to the public for the first time.",
     "detail": "Going public brings new disclosure obligations for the business.",
     "source": "https://en.wikipedia.org/wiki/Business",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does an IPO give the public its first opportunity to do?",
-      "answer": "Buy publicly offered shares",
-      "wrong": [
-       "Buy the company's products",
-       "Bid on the company's assets",
-       "Buy the company's bonds"
-      ]
+      "front": "What does an IPO give the public its first opportunity to do?",
+      "back": "Buy publicly offered shares"
      },
      {
-      "format": "type",
-      "prompt": "What is the name or abbreviation for a company's first public sale of shares?",
-      "accepted": [
-       "Initial public offering",
-       "IPO",
-       "I.P.O.",
-       "Initial public stock offering"
-      ]
+      "front": "What is the name or abbreviation for a company's first public sale of shares?",
+      "back": "Initial public offering"
      }
     ]
    },
@@ -231,36 +130,10 @@
     "statement": "A parent company owns enough voting stock in a subsidiary to control that company's management and operations.",
     "detail": "A subsidiary can still have a board of directors of its own.",
     "source": "https://en.wikipedia.org/wiki/Business",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A retailer owns enough voting shares in a delivery firm to control it. What is the delivery firm in that relationship?",
-      "answer": "A subsidiary",
-      "wrong": [
-       "A parent company",
-       "A franchisee",
-       "A general partner"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which side of the relationship does each description show?",
-      "groups": [
-       {
-        "name": "Parent company",
-        "items": [
-         "Holds controlling voting stock",
-         "Can influence the other firm's board through its votes"
-        ]
-       },
-       {
-        "name": "Subsidiary",
-        "items": [
-         "Is controlled through another firm's voting shares",
-         "Can retain its own board under a controlling owner"
-        ]
-       }
-      ]
+      "front": "A retailer owns enough voting shares in a delivery firm to control it. What is the delivery firm in that relationship?",
+      "back": "A subsidiary"
      }
     ]
    },
@@ -271,36 +144,14 @@
     "statement": "A business can use trademarks to protect its brand identifiers, such as a name or logo.",
     "detail": "Businesses also use patents, copyrights, and trade secrets to protect other kinds of intellectual property.",
     "source": "https://en.wikipedia.org/wiki/Business",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A coffee company wants to protect the name it uses on its bags. Which protection is designed for brand names?",
-      "answer": "Trademark",
-      "wrong": [
-       "Patent",
-       "Trade secret",
-       "Copyright"
-      ]
+      "front": "A coffee company wants to protect the name it uses on its bags. Which protection is designed for brand names?",
+      "back": "Trademark"
      },
      {
-      "format": "choice",
-      "prompt": "Which asset is the clearest candidate for trademark protection?",
-      "answer": "A retailer's brand logo",
-      "wrong": [
-       "A secret manufacturing formula",
-       "A new machine mechanism",
-       "A novel's original text"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What kind of intellectual property protection is designed for a company's brand name or logo?",
-      "accepted": [
-       "Trademark",
-       "Trademarks",
-       "Trademark protection",
-       "Trademark registration"
-      ]
+      "front": "What kind of intellectual property protection is designed for a company's brand name or logo?",
+      "back": "Trademark"
      }
     ]
    }
@@ -316,36 +167,14 @@
     "statement": "Zoning governs how land may be used, while building codes set requirements for how a building is constructed.",
     "detail": "Municipal inspectors typically check work against both the building code and the approved plans during construction.",
     "source": "https://en.wikipedia.org/wiki/Construction",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A developer wants to add shops to a site designated for housing. Which rules determine whether that land use is allowed?",
-      "answer": "Zoning rules",
-      "wrong": [
-       "Building codes",
-       "Inspection schedules",
-       "Contract bidding rules"
-      ]
+      "front": "A developer wants to add shops to a site designated for housing. Which rules determine whether that land use is allowed?",
+      "back": "Zoning rules"
      },
      {
-      "format": "sort",
-      "prompt": "Which kind of rule would typically govern each issue?",
-      "groups": [
-       {
-        "name": "Zoning",
-        "items": [
-         "Whether retail is allowed in a residential district",
-         "Whether homes and shops can share a site"
-        ]
-       },
-       {
-        "name": "Building codes",
-        "items": [
-         "Whether a building meets structural safety requirements",
-         "Whether construction meets fire protection requirements"
-        ]
-       }
-      ]
+      "front": "Which rules set structural and fire safety requirements for buildings?",
+      "back": "Building codes"
      }
     ]
    },
@@ -356,25 +185,10 @@
     "statement": "In design–bid–build, the owner has the project designed, seeks competing bids, and then hires a contractor to build it.",
     "detail": "The main contractor can hire subcontractors directly for specialized work.",
     "source": "https://en.wikipedia.org/wiki/Construction",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "An owner has drawings prepared, then invites builders to compete for the job. Which delivery method is this?",
-      "answer": "Design–bid–build",
-      "wrong": [
-       "Design–build",
-       "Construction management",
-       "Direct delivery by owner"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put the main stages of design–bid–build in order.",
-      "items": [
-       "Prepare the design",
-       "Solicit construction bids",
-       "Build the project"
-      ]
+      "front": "An owner has drawings prepared, then invites builders to compete for the job. Which delivery method is this?",
+      "back": "Design–bid–build"
      }
     ]
    }
@@ -390,31 +204,18 @@
     "statement": "Limited liability generally limits a passive shareholder's exposure to corporate losses to the money invested.",
     "detail": "The corporation is a legal entity in its own right, with obligations separate from those of its shareholders.",
     "source": "https://en.wikipedia.org/wiki/Corporation",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A corporation goes bust owing its suppliers money. What does limited liability generally mean for an ordinary passive shareholder?",
-      "answer": "Losses generally stop at their investment",
-      "wrong": [
-       "They cover the suppliers' unpaid bills",
-       "They take on the company's loans",
-       "They must contribute additional capital"
-      ]
+      "front": "A corporation goes bust owing its suppliers money. What does limited liability generally mean for an ordinary passive shareholder?",
+      "back": "Losses generally stop at their investment"
      },
      {
-      "format": "choice",
-      "prompt": "A corporation is ordered to pay damages. What generally protects a passive investor's personal assets from that corporate obligation?",
-      "answer": "Limited liability",
-      "wrong": [
-       "Dividend policy",
-       "Voting rights",
-       "A stock buyback"
-      ]
+      "front": "A corporation is ordered to pay damages. What generally protects a passive investor's personal assets from that corporate obligation?",
+      "back": "Limited liability"
      },
      {
-      "format": "recall",
-      "prompt": "What does limited liability generally mean for someone who passively owns shares in a corporation?",
-      "answer": "They can lose their investment, but they generally are not personally responsible for the corporation's obligations."
+      "front": "What does limited liability generally mean for someone who passively owns shares in a corporation?",
+      "back": "They can lose their investment, but they generally are not personally responsible for the corporation's obligations."
      }
     ]
    },
@@ -425,36 +226,10 @@
     "statement": "Shareholders typically elect or appoint a corporation's board of directors to govern the company on their behalf.",
     "detail": "In a common board structure, non-executive directors supervise the managers who run the company.",
     "source": "https://en.wikipedia.org/wiki/Corporation",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "When shareholders vote on who will oversee a corporation, which body are they usually selecting?",
-      "answer": "Board of directors",
-      "wrong": [
-       "Executive management team",
-       "Internal audit department",
-       "Bondholder committee"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort each role by who typically performs it.",
-      "groups": [
-       {
-        "name": "Shareholders",
-        "items": [
-         "Own shares in the company",
-         "Vote to elect directors"
-        ]
-       },
-       {
-        "name": "Directors",
-        "items": [
-         "Supervise executives on behalf of owners",
-         "Take responsibility for governing the company"
-        ]
-       }
-      ]
+      "front": "When shareholders vote on who will oversee a corporation, which body are they usually selecting?",
+      "back": "Board of directors"
      }
     ]
    },
@@ -465,39 +240,18 @@
     "statement": "In a stock buyback, a corporation purchases its own shares from investors, reducing the number of shares outstanding.",
     "detail": "The company can hold repurchased shares as treasury stock.",
     "source": "https://en.wikipedia.org/wiki/Corporation",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A company purchases shares of its own stock from investors. What transaction is that?",
-      "answer": "A stock buyback",
-      "wrong": [
-       "A stock split",
-       "A cash dividend",
-       "A stock offering"
-      ]
+      "front": "A company purchases shares of its own stock from investors. What transaction is that?",
+      "back": "A stock buyback"
      },
      {
-      "format": "choice",
-      "prompt": "A company repurchases some of its own shares and holds them as treasury stock. What happens to the outstanding share count?",
-      "answer": "It falls",
-      "wrong": [
-       "It rises",
-       "It stays unchanged",
-       "It becomes the authorized share count"
-      ]
+      "front": "A company repurchases some of its own shares and holds them as treasury stock. What happens to the outstanding share count?",
+      "back": "It falls"
      },
      {
-      "format": "type",
-      "prompt": "What is the common term for a company buying its own shares back from shareholders?",
-      "accepted": [
-       "Stock buyback",
-       "Share buyback",
-       "Buyback",
-       "Stock repurchase",
-       "Share repurchase",
-       "Share repurchase program",
-       "Repurchase"
-      ]
+      "front": "What is the common term for a company buying its own shares back from shareholders?",
+      "back": "Stock buyback"
      }
     ]
    },
@@ -508,36 +262,14 @@
     "statement": "Articles of incorporation are generally filed to form a corporation, while bylaws lay out how the corporation runs internally.",
     "detail": "The articles can specify how much stock the corporation may issue. Bylaws can cover meeting procedures and officer roles.",
     "source": "https://en.wikipedia.org/wiki/Corporation",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which document would normally lay out a corporation's internal meeting procedures?",
-      "answer": "Corporate bylaws",
-      "wrong": [
-       "Articles of incorporation",
-       "An annual report",
-       "A stock prospectus"
-      ]
+      "front": "Which document would normally lay out a corporation's internal meeting procedures?",
+      "back": "Corporate bylaws"
      },
      {
-      "format": "sort",
-      "prompt": "Match these typical contents to the corporate document.",
-      "groups": [
-       {
-        "name": "Articles of incorporation",
-        "items": [
-         "Authorized share count",
-         "General nature of the corporation"
-        ]
-       },
-       {
-        "name": "Bylaws",
-        "items": [
-         "Internal meeting procedures",
-         "Officer positions"
-        ]
-       }
-      ]
+      "front": "Which document creates a corporation and states its authorized share count?",
+      "back": "The articles of incorporation"
      }
     ]
    }
@@ -553,35 +285,18 @@
     "statement": "Gross domestic product (GDP) measures the market value of final goods and services produced within an economy over a period.",
     "detail": "Dividing GDP by the population gives GDP per capita, or output per person.",
     "source": "https://en.wikipedia.org/wiki/Economy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which measure summarizes the value of final goods and services produced in the U.S. last quarter?",
-      "answer": "Gross domestic product",
-      "wrong": [
-       "Consumer price index",
-       "Median household income",
-       "National debt"
-      ]
+      "front": "Which measure summarizes the value of final goods and services produced in the U.S. last quarter?",
+      "back": "Gross domestic product"
      },
      {
-      "format": "choice",
-      "prompt": "A carmaker buys steel and uses it to make cars for households. Which sale counts as final output for GDP?",
-      "answer": "The sale of the cars",
-      "wrong": [
-       "The sale of the steel",
-       "Both sales",
-       "Neither sale"
-      ]
+      "front": "A carmaker buys steel, then sells cars to households. Which sale counts as final output in GDP?",
+      "back": "The sale of the cars"
      },
      {
-      "format": "type",
-      "prompt": "What is the name or abbreviation of the measure of the market value of final goods and services produced within a country?",
-      "accepted": [
-       "Gross domestic product",
-       "GDP",
-       "G.D.P."
-      ]
+      "front": "What is the name or abbreviation of the measure of the market value of final goods and services produced within a country?",
+      "back": "Gross domestic product"
      }
     ]
    },
@@ -592,36 +307,10 @@
     "statement": "Real GDP adjusts the value of output for inflation, while nominal GDP measures it at current prices.",
     "detail": "If prices rise but production stays the same, nominal GDP can rise while real GDP stays flat.",
     "source": "https://en.wikipedia.org/wiki/Economy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which measure should you compare across years to see how output changed after accounting for inflation?",
-      "answer": "Real GDP",
-      "wrong": [
-       "Nominal GDP",
-       "The inflation rate",
-       "The unemployment rate"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort the GDP comparisons by the measure they use.",
-      "groups": [
-       {
-        "name": "Real GDP",
-        "items": [
-         "Comparing output with prices held constant",
-         "Measuring growth after adjusting for inflation"
-        ]
-       },
-       {
-        "name": "Nominal GDP",
-        "items": [
-         "Valuing each year's output at that year's prices",
-         "Comparing the dollar totals before inflation adjustment"
-        ]
-       }
-      ]
+      "front": "Which GDP measure shows how output changed after accounting for inflation?",
+      "back": "Real GDP"
      }
     ]
    },
@@ -632,35 +321,14 @@
     "statement": "The gig economy centers on short-term jobs that workers take or are assigned as demand arises.",
     "detail": "A gig is an individual assignment, which can be as short as a single job for a customer.",
     "source": "https://en.wikipedia.org/wiki/Economy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A driver takes individual delivery jobs whenever orders come in. Which term describes this kind of work?",
-      "answer": "Gig work",
-      "wrong": [
-       "Tenured employment",
-       "Job sharing",
-       "Collective bargaining"
-      ]
+      "front": "A driver takes individual delivery jobs whenever orders come in. Which term describes this kind of work?",
+      "back": "Gig work"
      },
      {
-      "format": "choice",
-      "prompt": "Which arrangement best illustrates the gig economy?",
-      "answer": "A designer picks up one-off jobs",
-      "wrong": [
-       "A clerk works a fixed weekly shift",
-       "An apprentice joins a training program",
-       "Two employees share a permanent role"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What is the term for the part of the economy built around short-term, on-demand jobs?",
-      "accepted": [
-       "Gig economy",
-       "The gig economy",
-       "On-demand gig economy"
-      ]
+      "front": "What is the term for the part of the economy built around short-term, on-demand jobs?",
+      "back": "Gig economy"
      }
     ]
    },
@@ -671,36 +339,14 @@
     "statement": "Supply and demand guide what is produced and exchanged in a market economy, while political authorities direct those decisions in a planned economy.",
     "detail": "Market exchange can use currency or barter.",
     "source": "https://en.wikipedia.org/wiki/Economy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A government directly decides which goods factories make and where those goods go. Which system does this illustrate?",
-      "answer": "A planned economy",
-      "wrong": [
-       "A market economy",
-       "A gig economy",
-       "An informal economy"
-      ]
+      "front": "A government directly decides which goods factories make and where those goods go. Which system does this illustrate?",
+      "back": "A planned economy"
      },
      {
-      "format": "sort",
-      "prompt": "Sort each example by the system it illustrates.",
-      "groups": [
-       {
-        "name": "Market economy",
-        "items": [
-         "Shops order more of what customers buy",
-         "Producers decide what to sell based on demand"
-        ]
-       },
-       {
-        "name": "Planned economy",
-        "items": [
-         "Government officials assign factories their output",
-         "A central authority directs where output is distributed"
-        ]
-       }
-      ]
+      "front": "Producers decide what to make based on what customers buy. What kind of economy is this?",
+      "back": "A market economy"
      }
     ]
    }
@@ -716,36 +362,14 @@
     "statement": "Buying a company's stock gives an investor an ownership stake, while buying its bond makes the investor a lender to the company.",
     "detail": "Selling either instrument can raise money for the company. On a bond, the investor can earn interest.",
     "source": "https://en.wikipedia.org/wiki/Finance",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "An investor wants to lend money to a company without becoming a part owner. Which security does that directly?",
-      "answer": "A corporate bond",
-      "wrong": [
-       "A common share",
-       "A preferred share",
-       "A stock option"
-      ]
+      "front": "An investor wants to lend money to a company without becoming a part owner. Which security does that directly?",
+      "back": "A corporate bond"
      },
      {
-      "format": "sort",
-      "prompt": "Sort these descriptions of corporate financing.",
-      "groups": [
-       {
-        "name": "Stocks",
-        "items": [
-         "Give investors an ownership stake",
-         "Raise money through equity"
-        ]
-       },
-       {
-        "name": "Bonds",
-        "items": [
-         "Put the company in debt to investors",
-         "Let investors earn interest as lenders"
-        ]
-       }
-      ]
+      "front": "What does buying a company's stock give you?",
+      "back": "A share of its ownership"
      }
     ]
    },
@@ -756,38 +380,18 @@
     "statement": "Local governments can borrow for public works by issuing municipal bonds.",
     "detail": "Bond buyers are lending money. Governments can also fund spending from taxes and other revenue.",
     "source": "https://en.wikipedia.org/wiki/Finance",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A city wants to borrow from investors to improve its public infrastructure. What could it issue?",
-      "answer": "Municipal bonds",
-      "wrong": [
-       "Corporate bonds",
-       "Treasury bonds",
-       "Common stock"
-      ]
+      "front": "A city wants to borrow from investors to improve its public infrastructure. What could it issue?",
+      "back": "Municipal bonds"
      },
      {
-      "format": "choice",
-      "prompt": "A town sells municipal bonds to fund public works. What role do the buyers take?",
-      "answer": "Lenders to the town",
-      "wrong": [
-       "Owners of the project",
-       "Municipal tax collectors",
-       "Contractors on the project"
-      ]
+      "front": "A town sells municipal bonds to fund public works. What role do the buyers take?",
+      "back": "Lenders to the town"
      },
      {
-      "format": "type",
-      "prompt": "What class of bonds can a city issue to borrow for public works?",
-      "accepted": [
-       "Municipal bonds",
-       "Municipal bond",
-       "Munis",
-       "Muni bonds",
-       "Muni bond",
-       "Municipals"
-      ]
+      "front": "What class of bonds can a city issue to borrow for public works?",
+      "back": "Municipal bonds"
      }
     ]
    },
@@ -798,31 +402,14 @@
     "statement": "Diversification spreads investment risk across different holdings so that any one investment has less influence on the portfolio.",
     "detail": "Investors can diversify both within a category, such as stocks, and across categories, such as stocks and bonds.",
     "source": "https://en.wikipedia.org/wiki/Finance",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "An investor replaces stock in one company with stocks in many companies to spread risk. What is this called?",
-      "answer": "Diversification",
-      "wrong": [
-       "Market timing",
-       "Leverage",
-       "Short selling"
-      ]
+      "front": "An investor replaces stock in one company with stocks in many companies to spread risk. What is this called?",
+      "back": "Diversification"
      },
      {
-      "format": "choice",
-      "prompt": "Which change most directly reduces a retirement portfolio's dependence on one company?",
-      "answer": "Spread holdings across stocks and bonds",
-      "wrong": [
-       "Buy more of that company's stock",
-       "Borrow to buy the same stock",
-       "Hold that company's stock longer"
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "Why can spreading money across different investments reduce portfolio risk?",
-      "answer": "The portfolio relies less on the performance of any single holding."
+      "front": "Why can spreading money across different investments reduce portfolio risk?",
+      "back": "The portfolio relies less on the performance of any single holding."
      }
     ]
    },
@@ -833,36 +420,18 @@
     "statement": "A dividend is a distribution a company makes to its shareholders.",
     "detail": "A company can use available funds to pay shareholders or reinvest the money in the business.",
     "source": "https://en.wikipedia.org/wiki/Finance",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A company sends a cash payment to people who hold its shares. What is that payment called?",
-      "answer": "A dividend",
-      "wrong": [
-       "A capital gain",
-       "An interest payment",
-       "A brokerage commission"
-      ]
+      "front": "A company sends a cash payment to people who hold its shares. What is that payment called?",
+      "back": "A dividend"
      },
      {
-      "format": "choice",
-      "prompt": "A company keeps its excess funds to invest in expansion. What is the alternative if it wants to distribute those funds to current shareholders?",
-      "answer": "Pay a dividend",
-      "wrong": [
-       "Issue new shares",
-       "Sell corporate bonds",
-       "Split its stock"
-      ]
+      "front": "A company keeps its excess funds to invest in expansion. What is the alternative if it wants to distribute those funds to current shareholders?",
+      "back": "Pay a dividend"
      },
      {
-      "format": "type",
-      "prompt": "What is the term for a payment a company distributes to its shareholders in their role as owners?",
-      "accepted": [
-       "Dividend",
-       "Dividends",
-       "Cash dividend",
-       "Dividend payment"
-      ]
+      "front": "What is the term for a payment a company distributes to its shareholders in their role as owners?",
+      "back": "Dividend"
      }
     ]
    }
@@ -878,36 +447,10 @@
     "statement": "A fish farm raises fish commercially, usually for food, while a hatchery can raise young fish to release into the wild.",
     "detail": "Hatchery releases can stock waters for recreational fishing or supplement a wild population.",
     "source": "https://en.wikipedia.org/wiki/Fishing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A facility raises young trout to release into streams for anglers. What is that facility usually called?",
-      "answer": "A fish hatchery",
-      "wrong": [
-       "A seafood processor",
-       "A commercial fleet",
-       "A commercial fish farm"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Match each operation to the facility described.",
-      "groups": [
-       {
-        "name": "Food fish farm",
-        "items": [
-         "Raises tilapia in tanks for sale as food",
-         "Raises salmon in enclosures for market"
-        ]
-       },
-       {
-        "name": "Stocking hatchery",
-        "items": [
-         "Raises young trout to stock fishing waters",
-         "Releases juveniles to supplement a wild population"
-        ]
-       }
-      ]
+      "front": "A facility raises young trout to release into streams for anglers. What is that facility usually called?",
+      "back": "A fish hatchery"
      }
     ]
    },
@@ -918,25 +461,14 @@
     "statement": "A fishing trawler catches fish by towing a net through the water.",
     "detail": "Nineteenth-century trawlers from Brixham, England, could tow large nets in deep water and helped make ocean trawling practical at scale.",
     "source": "https://en.wikipedia.org/wiki/Fishing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does a fishing trawler tow to catch fish?",
-      "answer": "A large fishing net",
-      "wrong": [
-       "A string of baited hooks",
-       "A row of baited traps",
-       "A set of artificial lures"
-      ]
+      "front": "What does a fishing trawler tow to catch fish?",
+      "back": "A large fishing net"
      },
      {
-      "format": "type",
-      "prompt": "What is the name for fishing by towing a net from a boat?",
-      "accepted": [
-       "Trawling",
-       "Trawl fishing",
-       "Net trawling"
-      ]
+      "front": "What is the name for fishing by towing a net from a boat?",
+      "back": "Trawling"
      }
     ]
    },
@@ -947,38 +479,18 @@
     "statement": "Bycatch is marine wildlife caught unintentionally while fishers are targeting something else.",
     "detail": "Fishing rules can aim to reduce unintended catches, which are a concern for the long-term sustainability of fisheries.",
     "source": "https://en.wikipedia.org/wiki/Fishing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A boat fishing for one species unintentionally catches a different species in its net. What is that incidental catch called?",
-      "answer": "Bycatch",
-      "wrong": [
-       "Fish stock",
-       "Catch quota",
-       "Overfishing"
-      ]
+      "front": "A boat fishing for one species unintentionally catches a different species in its net. What is that incidental catch called?",
+      "back": "Bycatch"
      },
      {
-      "format": "choice",
-      "prompt": "A regulation aims to keep nontarget animals out of commercial fishing nets. What does it aim to reduce?",
-      "answer": "Bycatch",
-      "wrong": [
-       "Fishing effort",
-       "Demand for seafood",
-       "Fish farm output"
-      ]
+      "front": "A regulation aims to keep nontarget animals out of commercial fishing nets. What does it aim to reduce?",
+      "back": "Bycatch"
      },
      {
-      "format": "type",
-      "prompt": "What term refers to marine animals incidentally caught when a fishing operation targets other species?",
-      "accepted": [
-       "Bycatch",
-       "By-catch",
-       "By catch",
-       "Incidental catch",
-       "Accidental catch",
-       "Unintended catch"
-      ]
+      "front": "What term refers to marine animals incidentally caught when a fishing operation targets other species?",
+      "back": "Bycatch"
      }
     ]
    },
@@ -989,23 +501,14 @@
     "statement": "In 2021, roughly six in ten fish stocks were fished at biologically sustainable levels, down from nine in ten in 1974.",
     "detail": "Some fisheries have to limit their catches or stop fishing to keep stocks viable in the future.",
     "source": "https://en.wikipedia.org/wiki/Fishing",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How did the share of fish stocks fished at sustainable levels change from 1974 to 2021?",
-      "answer": "It fell from about 90% to 60%",
-      "wrong": [
-       "It fell from about 90% to 80%",
-       "It rose from about 60% to 90%",
-       "It rose from about 30% to 60%"
-      ]
+      "front": "How did the share of fish stocks fished at sustainable levels change from 1974 to 2021?",
+      "back": "It fell from about 90% to 60%"
      },
      {
-      "format": "number",
-      "prompt": "Give the approximate percentage of fish stocks fished at biologically sustainable levels in 2021.",
-      "value": 62,
-      "tolerance": 4,
-      "unit": "%"
+      "front": "Give the approximate percentage of fish stocks fished at biologically sustainable levels in 2021.",
+      "back": "About 62%"
      }
     ]
    }
@@ -1021,42 +524,14 @@
     "statement": "A finished bicycle sold to a consumer is a final good, a component sold for assembly is an intermediate good, and factory machinery is a capital good.",
     "detail": "Capital goods last and are used to make other goods. Intermediate goods become inputs for finished products.",
     "source": "https://en.wikipedia.org/wiki/Goods",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A clothing maker buys cloth to turn into shirts. What kind of good is the cloth in this transaction?",
-      "answer": "Intermediate good",
-      "wrong": [
-       "Final consumer good",
-       "Capital good",
-       "Free good"
-      ]
+      "front": "A clothing maker buys cloth to turn into shirts. What kind of good is the cloth in this transaction?",
+      "back": "Intermediate good"
      },
      {
-      "format": "sort",
-      "prompt": "Match each item to its economic role in the example.",
-      "groups": [
-       {
-        "name": "Final consumer goods",
-        "items": [
-         "Microwave sold to a household",
-         "Bicycle sold to a rider"
-        ]
-       },
-       {
-        "name": "Intermediate goods",
-        "items": [
-         "Transistors sold for electronics assembly",
-         "Textiles sold to a clothing maker"
-        ]
-       },
-       {
-        "name": "Capital goods",
-        "items": [
-         "Long-lasting machinery used to make products"
-        ]
-       }
-      ]
+      "front": "Long-lasting machinery used to make other products is what kind of good?",
+      "back": "A capital good"
      }
     ]
    },
@@ -1067,21 +542,14 @@
     "statement": "Substitutes can fill in for one another, while complementary goods tend to be used together.",
     "detail": "A rise in the price of beef can lower demand for hamburger buns even if the price of buns stays the same.",
     "source": "https://en.wikipedia.org/wiki/Goods",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Pen prices rise and some shoppers buy pencils instead. What are pens and pencils in this example?",
-      "answer": "Substitutes",
-      "wrong": [
-       "Complements",
-       "Capital goods",
-       "Public goods"
-      ]
+      "front": "Pen prices rise and some shoppers buy pencils instead. What are pens and pencils in this example?",
+      "back": "Substitutes"
      },
      {
-      "format": "recall",
-      "prompt": "How can a higher price for one good affect demand for a substitute compared with a complement?",
-      "answer": "Demand can rise for the substitute as buyers switch, while demand for the complement can fall as buyers use less of the original item."
+      "front": "How can a higher price for one good affect demand for a substitute compared with a complement?",
+      "back": "Demand can rise for the substitute as buyers switch, while demand for the complement can fall as buyers use less of the original item."
      }
     ]
    },
@@ -1092,36 +560,14 @@
     "statement": "Demand is more price elastic when a given price change causes a larger change in how much buyers purchase, and more inelastic when buyers change their purchases less.",
     "detail": "Goods with few good substitutes, such as insulin for people who need it, can have inelastic demand.",
     "source": "https://en.wikipedia.org/wiki/Goods",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A small price increase leads customers to buy much less of a product. How does its demand respond to price?",
-      "answer": "Relatively elastically",
-      "wrong": [
-       "Relatively inelastically",
-       "With no change",
-       "With greater quantity demanded"
-      ]
+      "front": "A small price increase leads customers to buy much less of a product. How does its demand respond to price?",
+      "back": "Relatively elastically"
      },
      {
-      "format": "sort",
-      "prompt": "Sort each case by how strongly buyers respond to price.",
-      "groups": [
-       {
-        "name": "More elastic demand",
-        "items": [
-         "A small pen price increase sends many buyers to pencils",
-         "Sales fall sharply after a small price increase"
-        ]
-       },
-       {
-        "name": "More inelastic demand",
-        "items": [
-         "Insulin purchases barely change after a price increase",
-         "Quantity sold changes little after a price increase"
-        ]
-       }
-      ]
+      "front": "Insulin purchases barely change when the price rises. What kind of demand is this?",
+      "back": "Inelastic demand"
      }
     ]
    },
@@ -1132,36 +578,14 @@
     "statement": "Public goods and common-pool resources can both be hard to restrict, but using a common-pool resource leaves less for others.",
     "detail": "Fish caught in a shared fishery are gone for everyone else. One person's view of a public fireworks display leaves the same display for others.",
     "source": "https://en.wikipedia.org/wiki/Goods",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Many boats can enter a shared fishery, but fish one boat catches are unavailable to the rest. What is the fish stock in this example?",
-      "answer": "A common-pool resource",
-      "wrong": [
-       "A public good",
-       "A club good",
-       "A private good"
-      ]
+      "front": "Many boats can enter a shared fishery, but fish one boat catches are unavailable to the rest. What is the fish stock in this example?",
+      "back": "A common-pool resource"
      },
      {
-      "format": "sort",
-      "prompt": "Which category fits each example?",
-      "groups": [
-       {
-        "name": "Public good",
-        "items": [
-         "A fireworks display visible to everyone nearby",
-         "A benefit hard to restrict that one user cannot use up"
-        ]
-       },
-       {
-        "name": "Common-pool resource",
-        "items": [
-         "A shared fish stock depleted by catches",
-         "A resource hard to restrict that one user can use up"
-        ]
-       }
-      ]
+      "front": "A fireworks display that everyone nearby can watch is what kind of good?",
+      "back": "A public good"
      }
     ]
    }
@@ -1177,36 +601,10 @@
     "statement": "A bag limit controls how many animals may be taken, while an open or closed season controls when hunting a species is permitted.",
     "detail": "Bag limits can apply per day or per season. A closed season can protect animals during breeding.",
     "source": "https://en.wikipedia.org/wiki/Hunting",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A wildlife rule caps how many animals of a species one hunter may take in a day. What kind of rule is it?",
-      "answer": "A bag limit",
-      "wrong": [
-       "A closed season",
-       "A license requirement",
-       "A hunting area boundary"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort these rules by what they limit.",
-      "groups": [
-       {
-        "name": "Bag limit",
-        "items": [
-         "Maximum number per hunter per day",
-         "Maximum number per hunter for the season"
-        ]
-       },
-       {
-        "name": "Hunting season",
-        "items": [
-         "No hunting of a species during its breeding period",
-         "Hunting of a species allowed only during designated months"
-        ]
-       }
-      ]
+      "front": "A wildlife rule caps how many animals of a species one hunter may take in a day. What kind of rule is it?",
+      "back": "A bag limit"
      }
     ]
    },
@@ -1217,36 +615,14 @@
     "statement": "Poaching is hunting or harvesting wildlife in violation of conservation or wildlife laws.",
     "detail": "Penalties can include fines, equipment confiscation, or imprisonment.",
     "source": "https://en.wikipedia.org/wiki/Hunting",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A person knowingly takes a protected wild animal in violation of a wildlife law. What is the offense commonly called?",
-      "answer": "Poaching",
-      "wrong": [
-       "Trespassing",
-       "Unlicensed guiding",
-       "Illegal stocking"
-      ]
+      "front": "A person knowingly takes a protected wild animal in violation of a wildlife law. What is the offense commonly called?",
+      "back": "Poaching"
      },
      {
-      "format": "choice",
-      "prompt": "Which action is an example of poaching?",
-      "answer": "Hunting during a species' closed season",
-      "wrong": [
-       "Buying a hunting license for next season",
-       "Reporting a wildlife violation to officials",
-       "Hunting within a legal bag limit"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What is the common term for illegally hunting or taking wildlife?",
-      "accepted": [
-       "Poaching",
-       "Illegal poaching",
-       "Wildlife poaching",
-       "Poach"
-      ]
+      "front": "What is the common term for illegally hunting or taking wildlife?",
+      "back": "Poaching"
      }
     ]
    },
@@ -1257,29 +633,14 @@
     "statement": "Sales of U.S. Federal Duck Stamps help buy or lease wetlands for the National Wildlife Refuge System.",
     "detail": "The program began under Franklin D. Roosevelt in 1934. Duck Stamps also serve as passes to national wildlife refuges.",
     "source": "https://en.wikipedia.org/wiki/Hunting",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What do Federal Duck Stamp sales mainly help pay for?",
-      "answer": "Acquiring and leasing wetland habitat",
-      "wrong": [
-       "Building commercial duck farms",
-       "Subsidizing hunting equipment purchases",
-       "Expanding city recreation facilities"
-      ]
+      "front": "What do Federal Duck Stamp sales mainly help pay for?",
+      "back": "Acquiring and leasing wetland habitat"
      },
      {
-      "format": "type",
-      "prompt": "What federal stamp sold to hunters and collectors helps fund wetlands for national wildlife refuges?",
-      "accepted": [
-       "Federal Duck Stamp",
-       "Duck Stamp",
-       "Federal Duck Stamps",
-       "Duck Stamps",
-       "Migratory Bird Hunting and Conservation Stamp",
-       "Federal Migratory Bird Hunting and Conservation Stamp",
-       "Migratory Bird Hunting Stamp"
-      ]
+      "front": "What federal stamp sold to hunters and collectors helps fund wetlands for national wildlife refuges?",
+      "back": "Federal Duck Stamp"
      }
     ]
    },
@@ -1290,21 +651,14 @@
     "statement": "Commercial hunting for hides helped reduce the North American bison population from millions in the early 1800s to a few hundred by the 1880s.",
     "detail": "The huge herds once ranged over much of western North America. Conservation efforts helped the population recover.",
     "source": "https://en.wikipedia.org/wiki/Hunting",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What were commercial hunters after when they slaughtered large numbers of American bison in the 1800s?",
-      "answer": "Hides for sale",
-      "wrong": [
-       "Meat for canning",
-       "Horns for trophies",
-       "Animals for breeding"
-      ]
+      "front": "What were commercial hunters after when they slaughtered large numbers of American bison in the 1800s?",
+      "back": "Hides for sale"
      },
      {
-      "format": "recall",
-      "prompt": "Explain how commercial hunting changed the American bison population in the 1800s.",
-      "answer": "Commercial hunters killed bison for their hides. Numbers fell from millions early in the century to only a few hundred by the 1880s."
+      "front": "Explain how commercial hunting changed the American bison population in the 1800s.",
+      "back": "Commercial hunters killed bison for their hides. Numbers fell from millions early in the century to only a few hundred by the 1880s."
      }
     ]
    }
@@ -1320,36 +674,14 @@
     "statement": "A premium is what you pay to keep insurance coverage, while a deductible is the part of a covered loss you pay before insurance contributes.",
     "detail": "A policy spells out the terms of coverage. You may pay premiums without ever filing a claim.",
     "source": "https://en.wikipedia.org/wiki/Insurance",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Your policy says you must cover the first $500 of a covered repair. What is that $500 called?",
-      "answer": "The deductible",
-      "wrong": [
-       "The premium",
-       "The coverage limit",
-       "The claim payment"
-      ]
+      "front": "Your policy says you must cover the first $500 of a covered repair. What is that $500 called?",
+      "back": "The deductible"
      },
      {
-      "format": "sort",
-      "prompt": "Sort these payments by their role in an insurance policy.",
-      "groups": [
-       {
-        "name": "Premium",
-        "items": [
-         "Monthly charge for keeping coverage",
-         "Yearly payment for the policy itself"
-        ]
-       },
-       {
-        "name": "Deductible",
-        "items": [
-         "First part of a covered car repair",
-         "Amount you cover before the insurer contributes to a claim"
-        ]
-       }
-      ]
+      "front": "What do you call the regular payment for keeping insurance coverage?",
+      "back": "The premium"
      }
     ]
    },
@@ -1360,36 +692,10 @@
     "statement": "Auto liability insurance covers legal responsibility for harm to others, while auto property coverage can cover damage to or theft of your own car.",
     "detail": "Auto policies can also include medical coverage for treatment or rehabilitation.",
     "source": "https://en.wikipedia.org/wiki/Insurance",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "You are legally responsible for damaging someone else's car. Which part of your auto insurance addresses that responsibility?",
-      "answer": "Liability coverage",
-      "wrong": [
-       "Property coverage",
-       "Medical coverage",
-       "Gap coverage"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Match each auto insurance example to the coverage it illustrates.",
-      "groups": [
-       {
-        "name": "Liability coverage",
-        "items": [
-         "Damage you are liable for to another person's vehicle",
-         "Injury to another person that you are legally responsible for"
-        ]
-       },
-       {
-        "name": "Property coverage",
-        "items": [
-         "Theft of your insured car",
-         "Covered physical damage to your own car"
-        ]
-       }
-      ]
+      "front": "You are legally responsible for damaging someone else's car. Which part of your auto insurance addresses that responsibility?",
+      "back": "Liability coverage"
      }
     ]
    },
@@ -1400,36 +706,18 @@
     "statement": "Gap insurance can cover the difference when a car insurance payout falls short of the amount still owed on the auto loan.",
     "detail": "This coverage is often marketed to buyers who make small down payments or take out longer loans.",
     "source": "https://en.wikipedia.org/wiki/Insurance",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Your car is a total loss, and its insurance payout is less than the balance on your loan. What coverage can help with the shortfall?",
-      "answer": "Gap insurance",
-      "wrong": [
-       "Liability insurance",
-       "Medical payments coverage",
-       "Roadside assistance coverage"
-      ]
+      "front": "Your car is a total loss, and its insurance payout is less than the balance on your loan. What coverage can help with the shortfall?",
+      "back": "Gap insurance"
      },
      {
-      "format": "choice",
-      "prompt": "A buyer adds gap insurance after financing most of a car purchase. What risk is the buyer addressing?",
-      "answer": "A claim payout below the loan balance",
-      "wrong": [
-       "A rise in the loan interest rate",
-       "A repair bill from normal wear",
-       "An injury to another driver"
-      ]
+      "front": "A buyer adds gap insurance after financing most of a car purchase. What risk is the buyer addressing?",
+      "back": "A claim payout below the loan balance"
      },
      {
-      "format": "type",
-      "prompt": "What kind of auto insurance can cover the shortfall when a claim payout is smaller than the outstanding loan balance?",
-      "accepted": [
-       "Gap insurance",
-       "GAP",
-       "Gap coverage",
-       "Guaranteed Asset Protection"
-      ]
+      "front": "What kind of auto insurance can cover the shortfall when a claim payout is smaller than the outstanding loan balance?",
+      "back": "Gap insurance"
      }
     ]
    },
@@ -1440,36 +728,10 @@
     "statement": "Life insurance can pay a beneficiary when the insured person dies, while a lifetime annuity can keep paying as long as the recipient lives.",
     "detail": "A life insurance beneficiary may be able to take the proceeds as a lump sum or as a stream of payments.",
     "source": "https://en.wikipedia.org/wiki/Insurance",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A retiree wants payments that continue for the rest of their life even if they live much longer than expected. Which product provides that feature?",
-      "answer": "A lifetime annuity",
-      "wrong": [
-       "A standard life insurance benefit",
-       "A fixed-term savings certificate",
-       "An accidental death benefit"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Match each financial goal to the product designed for it.",
-      "groups": [
-       {
-        "name": "Life insurance",
-        "items": [
-         "Leave a benefit to your family when you die",
-         "Cover final expenses with a death benefit"
-        ]
-       },
-       {
-        "name": "Lifetime annuity",
-        "items": [
-         "Receive payments as long as you live",
-         "Protect yourself against outliving your income"
-        ]
-       }
-      ]
+      "front": "A retiree wants payments that continue for the rest of their life even if they live much longer than expected. Which product provides that feature?",
+      "back": "A lifetime annuity"
      }
     ]
    },
@@ -1480,35 +742,14 @@
     "statement": "Reinsurance lets an insurer transfer part of its risk to another insurance company.",
     "detail": "It can help protect the original insurer from losses too large for it to take on alone.",
     "source": "https://en.wikipedia.org/wiki/Insurance",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A home insurer pays another insurer to take on part of its exposure to a major disaster. What is this arrangement called?",
-      "answer": "Reinsurance",
-      "wrong": [
-       "Self-insurance",
-       "Coinsurance with the homeowner",
-       "Claims adjustment"
-      ]
+      "front": "A home insurer pays another insurer to take on part of its exposure to a major disaster. What is this arrangement called?",
+      "back": "Reinsurance"
      },
      {
-      "format": "choice",
-      "prompt": "Which transaction is an example of reinsurance?",
-      "answer": "An insurer buys coverage for its own losses",
-      "wrong": [
-       "A homeowner renews a property policy",
-       "A broker sells a customer flood coverage",
-       "An employer raises its policy deductible"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What is the term for insurance that an insurance company buys to pass on part of its risk?",
-      "accepted": [
-       "Reinsurance",
-       "Re-insurance",
-       "Re insurance"
-      ]
+      "front": "What is the term for insurance that an insurance company buys to pass on part of its risk?",
+      "back": "Reinsurance"
      }
     ]
    }

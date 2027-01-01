@@ -9,56 +9,14 @@
     "statement": "The contiguous United States has four time zones: Eastern, Central, Mountain and Pacific.",
     "detail": "That is their order from east to west. In standard time, each zone is one hour behind the one to its east.",
     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How many time zones cover the contiguous United States?",
-      "answer": "Four",
-      "wrong": [
-       "Three",
-       "Five",
-       "Six"
-      ]
+      "front": "How many time zones cover the contiguous United States?",
+      "back": "Four"
      },
      {
-      "format": "order",
-      "prompt": "Put these time zones in order from east to west.",
-      "items": [
-       "Eastern",
-       "Central",
-       "Mountain",
-       "Pacific"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the four time zones of the contiguous United States.",
-      "items": [
-       [
-        "Eastern",
-        "Eastern Time",
-        "ET",
-        "EST"
-       ],
-       [
-        "Central",
-        "Central Time",
-        "CT",
-        "CST"
-       ],
-       [
-        "Mountain",
-        "Mountain Time",
-        "MT",
-        "MST"
-       ],
-       [
-        "Pacific",
-        "Pacific Time",
-        "PT",
-        "PST"
-       ]
-      ]
+      "front": "Name the four time zones of the contiguous United States.",
+      "back": "Eastern, Central, Mountain and Pacific"
      }
     ]
    },
@@ -69,33 +27,14 @@
     "statement": "Alaska and Hawaii each have their own time zone: Alaska Time and Hawaii–Aleutian Time.",
     "detail": "Most of the Aleutian Islands, though part of Alaska, share Hawaii's zone. Hawaii does not observe daylight saving time.",
     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which time zone does Hawaii use?",
-      "answer": "Hawaii–Aleutian Time",
-      "wrong": [
-       "Pacific Time",
-       "Alaska Time",
-       "Samoa Time"
-      ]
+      "front": "Which time zone does Hawaii use?",
+      "back": "Hawaii–Aleutian Time"
      },
      {
-      "format": "list",
-      "prompt": "Which two time zones cover the states outside the contiguous U.S.?",
-      "items": [
-       [
-        "Alaska",
-        "Alaska Time"
-       ],
-       [
-        "Hawaii–Aleutian",
-        "Hawaii Aleutian Time",
-        "Hawaii",
-        "Hawaii Time",
-        "Aleutian"
-       ]
-      ]
+      "front": "Which two time zones cover the states outside the contiguous U.S.?",
+      "back": "Alaska and Hawaii–Aleutian"
      }
     ]
    },
@@ -106,38 +45,10 @@
     "statement": "California and Washington are entirely in Pacific Time, as is nearly all of Nevada.",
     "detail": "Most of Oregon and northern Idaho are also on Pacific Time. In Nevada, a small area on the Utah border uses Mountain Time.",
     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these states is entirely in the Pacific Time Zone?",
-      "answer": "Washington",
-      "wrong": [
-       "Oregon",
-       "Idaho",
-       "Arizona"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which time zone covers all or nearly all of each state?",
-      "groups": [
-       {
-        "name": "Pacific",
-        "items": [
-         "California",
-         "Washington",
-         "Nevada"
-        ]
-       },
-       {
-        "name": "Mountain",
-        "items": [
-         "Colorado",
-         "Utah",
-         "Montana"
-        ]
-       }
-      ]
+      "front": "Which time zone do California, Washington and most of Nevada use?",
+      "back": "Pacific Time"
      }
     ]
    },
@@ -148,40 +59,14 @@
     "statement": "Six states are entirely in Mountain Time: Arizona, Colorado, Montana, New Mexico, Utah and Wyoming.",
     "detail": "Parts of Idaho, Oregon, Kansas, Nebraska, the Dakotas and Texas are on Mountain Time too.",
     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these states is entirely in the Mountain Time Zone?",
-      "answer": "Utah",
-      "wrong": [
-       "Idaho",
-       "Kansas",
-       "Oklahoma"
-      ]
+      "front": "Which time zone do Utah and Colorado use?",
+      "back": "Mountain Time"
      },
      {
-      "format": "list",
-      "prompt": "Name the six states that are entirely in Mountain Time.",
-      "items": [
-       [
-        "Arizona"
-       ],
-       [
-        "Colorado"
-       ],
-       [
-        "Montana"
-       ],
-       [
-        "New Mexico"
-       ],
-       [
-        "Utah"
-       ],
-       [
-        "Wyoming"
-       ]
-      ]
+      "front": "Which time zone does Arizona use?",
+      "back": "Mountain Time"
      }
     ]
    },
@@ -192,81 +77,14 @@
     "statement": "Ten states are entirely in Central Time, forming a band from Minnesota and Wisconsin down to Louisiana and Alabama.",
     "detail": "They are Alabama, Arkansas, Illinois, Iowa, Louisiana, Minnesota, Mississippi, Missouri, Oklahoma and Wisconsin.",
     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these states is entirely in the Central Time Zone?",
-      "answer": "Illinois",
-      "wrong": [
-       "Ohio",
-       "Kentucky",
-       "Colorado"
-      ]
+      "front": "Which time zone does Illinois use?",
+      "back": "Central Time"
      },
      {
-      "format": "sort",
-      "prompt": "Which time zone covers all of each state?",
-      "groups": [
-       {
-        "name": "Central",
-        "items": [
-         "Louisiana",
-         "Minnesota",
-         "Alabama"
-        ]
-       },
-       {
-        "name": "Eastern",
-        "items": [
-         "Georgia",
-         "Ohio",
-         "Pennsylvania"
-        ]
-       },
-       {
-        "name": "Mountain",
-        "items": [
-         "Colorado",
-         "New Mexico"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the ten states that are entirely in Central Time.",
-      "items": [
-       [
-        "Alabama"
-       ],
-       [
-        "Arkansas"
-       ],
-       [
-        "Illinois"
-       ],
-       [
-        "Iowa"
-       ],
-       [
-        "Louisiana"
-       ],
-       [
-        "Minnesota"
-       ],
-       [
-        "Mississippi"
-       ],
-       [
-        "Missouri"
-       ],
-       [
-        "Oklahoma"
-       ],
-       [
-        "Wisconsin"
-       ]
-      ]
+      "front": "Which time zone do Minnesota and Louisiana use?",
+      "back": "Central Time"
      }
     ]
    },
@@ -277,45 +95,10 @@
     "statement": "Seventeen states are entirely in Eastern Time, including every state on the Atlantic coast except Florida.",
     "detail": "They are the six New England states plus New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, West Virginia, North Carolina, South Carolina, Georgia and Ohio.",
     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Atlantic coast state is not entirely in the Eastern Time Zone?",
-      "answer": "Florida",
-      "wrong": [
-       "Georgia",
-       "Maine",
-       "South Carolina"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "Which Atlantic coast state is split between Eastern and Central Time?",
-      "accepted": [
-       "Florida"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Is each state entirely in Eastern Time, or split with Central?",
-      "groups": [
-       {
-        "name": "All Eastern",
-        "items": [
-         "Ohio",
-         "Georgia",
-         "Virginia"
-        ]
-       },
-       {
-        "name": "Split",
-        "items": [
-         "Florida",
-         "Indiana",
-         "Kentucky"
-        ]
-       }
-      ]
+      "front": "Which Atlantic coast state is split between Eastern and Central Time?",
+      "back": "Florida"
      }
     ]
    },
@@ -326,37 +109,14 @@
     "statement": "Five states are split between Eastern and Central Time: Florida, Indiana, Kentucky, Michigan and Tennessee.",
     "detail": "In Florida it's the western Panhandle that's on Central Time. In Michigan it's only four counties beside Wisconsin.",
     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these states is split between Eastern and Central Time?",
-      "answer": "Tennessee",
-      "wrong": [
-       "Alabama",
-       "Ohio",
-       "Mississippi"
-      ]
+      "front": "Which two time zones split Tennessee?",
+      "back": "Eastern and Central"
      },
      {
-      "format": "list",
-      "prompt": "Name the five states split between Eastern and Central Time.",
-      "items": [
-       [
-        "Florida"
-       ],
-       [
-        "Indiana"
-       ],
-       [
-        "Kentucky"
-       ],
-       [
-        "Michigan"
-       ],
-       [
-        "Tennessee"
-       ]
-      ]
+      "front": "Name the five states split between Eastern and Central Time.",
+      "back": "Florida, Indiana, Kentucky, Michigan and Tennessee"
      }
     ]
    },
@@ -367,39 +127,14 @@
     "statement": "Five states are split between Central and Mountain Time: North Dakota, South Dakota, Nebraska, Kansas and Texas.",
     "detail": "The line runs down the Great Plains. In Texas, only the far western tip around El Paso is on Mountain Time.",
     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these states is split between Central and Mountain Time?",
-      "answer": "Nebraska",
-      "wrong": [
-       "Oklahoma",
-       "New Mexico",
-       "Iowa"
-      ]
+      "front": "Which two time zones split Nebraska?",
+      "back": "Central and Mountain"
      },
      {
-      "format": "list",
-      "prompt": "Name the five states split between Central and Mountain Time.",
-      "items": [
-       [
-        "North Dakota",
-        "N Dakota"
-       ],
-       [
-        "South Dakota",
-        "S Dakota"
-       ],
-       [
-        "Nebraska"
-       ],
-       [
-        "Kansas"
-       ],
-       [
-        "Texas"
-       ]
-      ]
+      "front": "Name the five states split between Central and Mountain Time.",
+      "back": "North Dakota, South Dakota, Nebraska, Kansas and Texas"
      }
     ]
    },
@@ -410,28 +145,10 @@
     "statement": "Idaho and Oregon are both split between Mountain and Pacific Time.",
     "detail": "Northern Idaho is on Pacific Time and the south on Mountain. Oregon is Pacific, apart from most of one county, Malheur, on the Idaho border.",
     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which two states are substantially split between Mountain and Pacific Time?",
-      "answer": "Idaho and Oregon",
-      "wrong": [
-       "Utah and Nevada",
-       "Arizona and California",
-       "Montana and Washington"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Which two neighboring states are split between Mountain and Pacific Time?",
-      "items": [
-       [
-        "Idaho"
-       ],
-       [
-        "Oregon"
-       ]
-      ]
+      "front": "Which two neighboring states are split between Mountain and Pacific Time?",
+      "back": "Idaho and Oregon"
      }
     ]
    }
@@ -447,31 +164,18 @@
     "statement": "A credit score is a number that estimates how likely a person is to repay debts.",
     "detail": "It is worked out from the person's credit history. Lenders use it to decide whether to lend and on what terms.",
     "source": "https://en.wikipedia.org/wiki/Credit_score_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does a credit score estimate?",
-      "answer": "How likely you are to repay debts",
-      "wrong": [
-       "How much money you earn",
-       "How much you have saved",
-       "How much tax you owe"
-      ]
+      "front": "What does a credit score estimate?",
+      "back": "How likely you are to repay debts"
      },
      {
-      "format": "choice",
-      "prompt": "Who would most likely check your credit score?",
-      "answer": "A bank deciding on your mortgage",
-      "wrong": [
-       "A doctor before treating you",
-       "The IRS before sending a refund",
-       "A judge before a jury trial"
-      ]
+      "front": "Why would a bank check your credit score?",
+      "back": "To judge how likely you are to repay a loan"
      },
      {
-      "format": "recall",
-      "prompt": "In your own words, what is a credit score and who uses it?",
-      "answer": "A number, based on your credit history, that estimates how likely you are to repay debts. Lenders use it to decide whether to lend and on what terms."
+      "front": "In your own words, what is a credit score and who uses it?",
+      "back": "A number, based on your credit history, that estimates how likely you are to repay debts. Lenders use it to decide whether to lend and on what terms."
      }
     ]
    },
@@ -482,32 +186,10 @@
     "statement": "The three national credit bureaus in the U.S. are Equifax, Experian and TransUnion.",
     "detail": "Each keeps its own file on you, so your score can differ from one bureau to another.",
     "source": "https://en.wikipedia.org/wiki/Credit_score_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these is a national credit bureau?",
-      "answer": "Experian",
-      "wrong": [
-       "Fannie Mae",
-       "Visa",
-       "Moody's"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the three national credit bureaus.",
-      "items": [
-       [
-        "Equifax"
-       ],
-       [
-        "Experian"
-       ],
-       [
-        "TransUnion",
-        "Trans Union"
-       ]
-      ]
+      "front": "Name the three national credit bureaus.",
+      "back": "Equifax, Experian and TransUnion"
      }
     ]
    },
@@ -518,34 +200,10 @@
     "statement": "Payment history is the biggest factor in a FICO credit score, at 35%.",
     "detail": "Next is debt burden, which includes how much of your available credit you use, at 30%. Length of credit history counts for 15%.",
     "source": "https://en.wikipedia.org/wiki/Credit_score_in_the_United_States",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What counts most toward a FICO credit score?",
-      "answer": "Payment history",
-      "wrong": [
-       "Amount of debt",
-       "Length of credit history",
-       "Recent credit applications"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these FICO score factors in order, starting with the biggest.",
-      "items": [
-       "Payment history",
-       "Amount of debt",
-       "Length of credit history",
-       "New credit applications"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "Complete the phrase: the biggest factor in a FICO score is your ______ history.",
-      "accepted": [
-       "payment",
-       "payments"
-      ]
+      "front": "What counts most toward a FICO credit score?",
+      "back": "Payment history"
      }
     ]
    }
@@ -561,41 +219,18 @@
     "statement": "Inflation is a general rise in prices, which means each unit of money buys less.",
     "detail": "A price rise in one product isn't inflation by itself. The opposite, a general fall in prices, is called deflation.",
     "source": "https://en.wikipedia.org/wiki/Inflation",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is inflation?",
-      "answer": "A general rise in prices",
-      "wrong": [
-       "A fall in unemployment",
-       "A rise in the value of money",
-       "An increase in exports"
-      ]
+      "front": "What is inflation?",
+      "back": "A general rise in prices"
      },
      {
-      "format": "choice",
-      "prompt": "Prices rise 5% but your pay stays the same. What happens to your purchasing power?",
-      "answer": "It falls",
-      "wrong": [
-       "It rises",
-       "It stays the same",
-       "It doubles"
-      ]
+      "front": "Prices rise 5% but your pay stays the same. What happens to your purchasing power?",
+      "back": "It falls"
      },
      {
-      "format": "choice",
-      "prompt": "Which of these is the best example of inflation?",
-      "answer": "Most goods and services cost more than last year",
-      "wrong": [
-       "Concert tickets cost more after a band gets famous",
-       "A store raises prices after moving downtown",
-       "One company's stock price goes up"
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "Explain inflation and what it does to the value of money.",
-      "answer": "A general rise in prices across the economy. Each dollar buys less, so its purchasing power falls."
+      "front": "Explain inflation and what it does to the value of money.",
+      "back": "A general rise in prices across the economy. Each dollar buys less, so its purchasing power falls."
      }
     ]
    },
@@ -606,23 +241,14 @@
     "statement": "A general fall in prices is called deflation.",
     "detail": "Inflation reduces the purchasing power of money; deflation increases it.",
     "source": "https://en.wikipedia.org/wiki/Inflation",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is a general fall in prices called?",
-      "answer": "Deflation",
-      "wrong": [
-       "Recession",
-       "Inflation",
-       "Devaluation"
-      ]
+      "front": "What is a general fall in prices called?",
+      "back": "Deflation"
      },
      {
-      "format": "type",
-      "prompt": "What is the opposite of inflation?",
-      "accepted": [
-       "deflation"
-      ]
+      "front": "What is the opposite of inflation?",
+      "back": "Deflation"
      }
     ]
    },
@@ -633,31 +259,14 @@
     "statement": "Central banks fight inflation mainly by raising interest rates.",
     "detail": "Higher rates make borrowing more expensive, so people and businesses spend less. In the U.S. the central bank is the Federal Reserve.",
     "source": "https://en.wikipedia.org/wiki/Inflation",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How do central banks usually fight high inflation?",
-      "answer": "By raising interest rates",
-      "wrong": [
-       "By lowering interest rates",
-       "By printing more money",
-       "By raising wages"
-      ]
+      "front": "How do central banks usually fight high inflation?",
+      "back": "By raising interest rates"
      },
      {
-      "format": "order",
-      "prompt": "Put the steps in order: how raising rates slows inflation.",
-      "items": [
-       "Central bank raises interest rates",
-       "Borrowing costs more",
-       "People and businesses spend less",
-       "Prices rise more slowly"
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "How does raising interest rates help slow inflation?",
-      "answer": "It makes borrowing more expensive, so people and businesses borrow and spend less, which eases the pressure on prices."
+      "front": "How does raising interest rates help slow inflation?",
+      "back": "It makes borrowing more expensive, so people and businesses borrow and spend less, which eases the pressure on prices."
      }
     ]
    }
@@ -673,63 +282,14 @@
     "statement": "The three branches of the U.S. government are the legislative, executive and judicial branches.",
     "detail": "They are Congress, the President, and the courts headed by the Supreme Court.",
     "source": "https://en.wikipedia.org/wiki/Separation_of_powers",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which branch of the U.S. government is Congress?",
-      "answer": "Legislative",
-      "wrong": [
-       "Executive",
-       "Judicial",
-       "Administrative"
-      ]
+      "front": "Which branch of the U.S. government is Congress?",
+      "back": "Legislative"
      },
      {
-      "format": "sort",
-      "prompt": "Match each part of government to its branch.",
-      "groups": [
-       {
-        "name": "Legislative",
-        "items": [
-         "Senate",
-         "House of Representatives"
-        ]
-       },
-       {
-        "name": "Executive",
-        "items": [
-         "President",
-         "Cabinet"
-        ]
-       },
-       {
-        "name": "Judicial",
-        "items": [
-         "Supreme Court",
-         "Federal judges"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the three branches of the U.S. government.",
-      "items": [
-       [
-        "Legislative",
-        "Legislature",
-        "Congress"
-       ],
-       [
-        "Executive",
-        "President"
-       ],
-       [
-        "Judicial",
-        "Judiciary",
-        "Courts"
-       ]
-      ]
+      "front": "Name the three branches of the U.S. government.",
+      "back": "Legislative, Executive and Judicial"
      }
     ]
    },
@@ -740,48 +300,14 @@
     "statement": "The legislative branch makes laws, the executive branch carries them out, and the judicial branch interprets them.",
     "detail": "Dividing the jobs keeps any one group from holding all the power.",
     "source": "https://en.wikipedia.org/wiki/Separation_of_powers",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the main job of the judicial branch?",
-      "answer": "Interpreting laws",
-      "wrong": [
-       "Making laws",
-       "Enforcing laws",
-       "Paying for laws"
-      ]
+      "front": "What is the main job of the judicial branch?",
+      "back": "Interpreting laws"
      },
      {
-      "format": "sort",
-      "prompt": "Which branch does each job?",
-      "groups": [
-       {
-        "name": "Legislative",
-        "items": [
-         "Passes laws",
-         "Sets taxes"
-        ]
-       },
-       {
-        "name": "Executive",
-        "items": [
-         "Enforces laws",
-         "Commands the military"
-        ]
-       },
-       {
-        "name": "Judicial",
-        "items": [
-         "Interprets laws",
-         "Tries cases"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "What does each branch of government do with laws?",
-      "answer": "The legislative branch makes them, the executive branch enforces them, and the judicial branch interprets them."
+      "front": "What does each branch of government do with laws?",
+      "back": "The legislative branch makes them, the executive branch enforces them, and the judicial branch interprets them."
      }
     ]
    },
@@ -792,31 +318,18 @@
     "statement": "Checks and balances let each branch of government limit the others.",
     "detail": "For example, the President can veto a bill, Congress can override the veto, and courts can strike down a law as unconstitutional.",
     "source": "https://en.wikipedia.org/wiki/Separation_of_powers",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these is an example of checks and balances?",
-      "answer": "The President vetoes a bill",
-      "wrong": [
-       "A state sets its own speed limit",
-       "A senator runs for reelection",
-       "The Treasury prints money"
-      ]
+      "front": "The President vetoes a bill. What principle is this an example of?",
+      "back": "Checks and balances"
      },
      {
-      "format": "choice",
-      "prompt": "Which of these lets the courts limit Congress?",
-      "answer": "Striking down a law as unconstitutional",
-      "wrong": [
-       "Vetoing a bill",
-       "Ordering a new election",
-       "Removing a senator from office"
-      ]
+      "front": "How can the courts limit Congress?",
+      "back": "By striking down a law as unconstitutional"
      },
      {
-      "format": "recall",
-      "prompt": "What are checks and balances? Give one example.",
-      "answer": "Powers that let each branch limit the others, such as a presidential veto, Congress overriding it, or courts striking down a law."
+      "front": "What are checks and balances? Give one example.",
+      "back": "Powers that let each branch limit the others, such as a presidential veto, Congress overriding it, or courts striking down a law."
      }
     ]
    }
@@ -832,50 +345,18 @@
     "statement": "In photosynthesis, plants use light to turn carbon dioxide and water into sugar, releasing oxygen.",
     "detail": "Algae and some bacteria do it too. It supplies most of the oxygen in the air and the energy for most life on Earth.",
     "source": "https://en.wikipedia.org/wiki/Photosynthesis",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which gas do plants take in for photosynthesis?",
-      "answer": "Carbon dioxide",
-      "wrong": [
-       "Oxygen",
-       "Nitrogen",
-       "Hydrogen"
-      ]
+      "front": "Which gas do plants take in for photosynthesis?",
+      "back": "Carbon dioxide"
      },
      {
-      "format": "sort",
-      "prompt": "Does photosynthesis use it or make it?",
-      "groups": [
-       {
-        "name": "Uses",
-        "items": [
-         "Carbon dioxide",
-         "Water",
-         "Light"
-        ]
-       },
-       {
-        "name": "Makes",
-        "items": [
-         "Sugar",
-         "Oxygen"
-        ]
-       }
-      ]
+      "front": "Which gas do plants release during photosynthesis?",
+      "back": "Oxygen"
      },
      {
-      "format": "type",
-      "prompt": "Which gas do plants release during photosynthesis?",
-      "accepted": [
-       "oxygen",
-       "O2"
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "What goes into photosynthesis, and what comes out?",
-      "answer": "In: carbon dioxide, water and light. Out: sugar and oxygen."
+      "front": "What goes into photosynthesis, and what comes out?",
+      "back": "In: carbon dioxide, water and light. Out: sugar and oxygen."
      }
     ]
    },
@@ -886,23 +367,14 @@
     "statement": "In plants, photosynthesis takes place in chloroplasts, using a green pigment called chlorophyll.",
     "detail": "Chlorophyll absorbs light and makes plants look green.",
     "source": "https://en.wikipedia.org/wiki/Photosynthesis",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In which part of a plant cell does photosynthesis happen?",
-      "answer": "Chloroplast",
-      "wrong": [
-       "Nucleus",
-       "Mitochondrion",
-       "Cell wall"
-      ]
+      "front": "In which part of a plant cell does photosynthesis happen?",
+      "back": "Chloroplast"
      },
      {
-      "format": "type",
-      "prompt": "What green pigment do plants use to absorb light?",
-      "accepted": [
-       "chlorophyll"
-      ]
+      "front": "What green pigment do plants use to absorb light?",
+      "back": "Chlorophyll"
      }
     ]
    }
@@ -918,30 +390,18 @@
     "statement": "World War II lasted from 1939 to 1945.",
     "detail": "Most historians date its start to Germany's invasion of Poland on September 1, 1939. Japan signed its surrender on September 2, 1945.",
     "source": "https://en.wikipedia.org/wiki/World_War_II",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "When was World War II fought?",
-      "answer": "1939–1945",
-      "wrong": [
-       "1914–1918",
-       "1929–1939",
-       "1950–1953"
-      ]
+      "front": "When was World War II fought?",
+      "back": "1939–1945"
      },
      {
-      "format": "number",
-      "prompt": "In what year did World War II begin in Europe?",
-      "value": 1939,
-      "tolerance": 0,
-      "unit": ""
+      "front": "In what year did World War II begin in Europe?",
+      "back": "1939"
      },
      {
-      "format": "number",
-      "prompt": "In what year did World War II end?",
-      "value": 1945,
-      "tolerance": 0,
-      "unit": ""
+      "front": "In what year did World War II end?",
+      "back": "1945"
      }
     ]
    },
@@ -952,23 +412,10 @@
     "statement": "World War II began in Europe when Germany invaded Poland.",
     "detail": "Britain and France declared war on Germany two days later.",
     "source": "https://en.wikipedia.org/wiki/World_War_II",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which country's invasion by Germany began World War II in Europe?",
-      "answer": "Poland",
-      "wrong": [
-       "France",
-       "Austria",
-       "Belgium"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "Germany's invasion of which country began World War II in Europe?",
-      "accepted": [
-       "Poland"
-      ]
+      "front": "Which country's invasion by Germany began World War II in Europe?",
+      "back": "Poland"
      }
     ]
    },
@@ -979,30 +426,23 @@
     "statement": "The United States entered World War II after Japan attacked Pearl Harbor in Hawaii in December 1941.",
     "detail": "The war in Europe had already been going on for more than two years.",
     "source": "https://en.wikipedia.org/wiki/World_War_II",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What brought the United States into World War II?",
-      "answer": "The attack on Pearl Harbor",
-      "wrong": [
-       "The invasion of Poland",
-       "The sinking of the Lusitania",
-       "The fall of France"
-      ]
+      "front": "What brought the United States into World War II?",
+      "back": "The attack on Pearl Harbor"
      },
      {
-      "format": "type",
-      "prompt": "The attack on which naval base brought the U.S. into World War II?",
-      "accepted": [
-       "Pearl Harbor"
-      ]
+      "front": "The attack on which naval base brought the U.S. into World War II?",
+      "back": "Pearl Harbor"
      },
      {
-      "format": "map",
-      "prompt": "Tap the place where Japan attacked the U.S. fleet in December 1941.",
-      "latitude": 21.35,
-      "longitude": -157.97,
-      "radiusKm": 600
+      "front": "Which U.S. naval base was attacked here in December 1941?",
+      "back": "Pearl Harbor",
+      "map": {
+       "latitude": 21.35,
+       "longitude": -157.97,
+       "radiusKm": 600
+      }
      }
     ]
    },
@@ -1013,27 +453,14 @@
     "statement": "Key events of World War II ran from the invasion of Poland (1939) and Pearl Harbor (1941) to D-Day (1944) and Hiroshima (1945).",
     "detail": "Germany surrendered in May 1945. The atomic bombings of Hiroshima and Nagasaki came that August, and Japan surrendered soon after.",
     "source": "https://en.wikipedia.org/wiki/World_War_II",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these World War II events happened last?",
-      "answer": "The bombing of Hiroshima",
-      "wrong": [
-       "The D-Day landings",
-       "Germany's surrender",
-       "The attack on Pearl Harbor"
-      ]
+      "front": "Which came first, D-Day or the attack on Pearl Harbor?",
+      "back": "Pearl Harbor, in 1941. D-Day was in 1944."
      },
      {
-      "format": "order",
-      "prompt": "Put these World War II events in order, earliest first.",
-      "items": [
-       "Germany invades Poland",
-       "Japan attacks Pearl Harbor",
-       "D-Day landings in Normandy",
-       "Germany surrenders",
-       "Atomic bombing of Hiroshima"
-      ]
+      "front": "Which surrendered first in World War II, Germany or Japan?",
+      "back": "Germany, in May 1945. Japan surrendered that August."
      }
     ]
    }
@@ -1049,30 +476,18 @@
     "statement": "Africa is the second-largest continent, in both area and population. Asia is first in both.",
     "detail": "It covers about 20% of Earth's land area and straddles the equator.",
     "source": "https://en.wikipedia.org/wiki/Africa",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How does Africa rank among the continents by size?",
-      "answer": "Second-largest",
-      "wrong": [
-       "Largest",
-       "Third-largest",
-       "Fourth-largest"
-      ]
+      "front": "How does Africa rank among the continents by size?",
+      "back": "Second-largest"
      },
      {
-      "format": "type",
-      "prompt": "Which is the only continent larger than Africa?",
-      "accepted": [
-       "Asia"
-      ]
+      "front": "Which is the only continent larger than Africa?",
+      "back": "Asia"
      },
      {
-      "format": "number",
-      "prompt": "About what percentage of Earth's land area is in Africa?",
-      "value": 20,
-      "tolerance": 5,
-      "unit": "%"
+      "front": "About what percentage of Earth's land area is in Africa?",
+      "back": "About 20%"
      }
     ]
    },
@@ -1083,23 +498,10 @@
     "statement": "Africa has 54 fully recognized countries.",
     "detail": "Nigeria has the most people, and Algeria is the largest by area.",
     "source": "https://en.wikipedia.org/wiki/Africa",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "About how many countries are there in Africa?",
-      "answer": "54",
-      "wrong": [
-       "24",
-       "37",
-       "81"
-      ]
-     },
-     {
-      "format": "number",
-      "prompt": "How many fully recognized countries are there in Africa?",
-      "value": 54,
-      "tolerance": 4,
-      "unit": ""
+      "front": "How many fully recognized countries are there in Africa?",
+      "back": "54"
      }
     ]
    },
@@ -1110,30 +512,23 @@
     "statement": "Nigeria, in West Africa, is Africa's most populous country.",
     "detail": "It lies on the Gulf of Guinea, north of the equator.",
     "source": "https://en.wikipedia.org/wiki/Africa",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which African country has the most people?",
-      "answer": "Nigeria",
-      "wrong": [
-       "Egypt",
-       "South Africa",
-       "Algeria"
-      ]
+      "front": "Which African country has the most people?",
+      "back": "Nigeria"
      },
      {
-      "format": "map",
-      "prompt": "Tap Nigeria, Africa's most populous country.",
-      "latitude": 9.1,
-      "longitude": 8.7,
-      "radiusKm": 600
+      "front": "What is the most populous country in Africa?",
+      "back": "Nigeria"
      },
      {
-      "format": "type",
-      "prompt": "What is the most populous country in Africa?",
-      "accepted": [
-       "Nigeria"
-      ]
+      "front": "Which African country is marked?",
+      "back": "Nigeria",
+      "map": {
+       "latitude": 9.1,
+       "longitude": 8.7,
+       "radiusKm": 600
+      }
      }
     ]
    }
@@ -1149,31 +544,18 @@
     "statement": "A vaccine trains the immune system to recognize a disease before the body meets the real thing.",
     "detail": "It often contains a weakened, killed or partial form of the germ, or instructions for making part of it.",
     "source": "https://en.wikipedia.org/wiki/Vaccine",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How does a vaccine protect you?",
-      "answer": "It trains your immune system to recognize a germ",
-      "wrong": [
-       "It kills germs already in your blood",
-       "It replaces your white blood cells",
-       "It coats your cells so germs can't stick"
-      ]
+      "front": "How does a vaccine protect you?",
+      "back": "It trains your immune system to recognize a germ"
      },
      {
-      "format": "choice",
-      "prompt": "Why is a vaccine usually given before someone is exposed to a disease?",
-      "answer": "The immune system needs time to prepare",
-      "wrong": [
-       "It only works on people with a fever",
-       "Germs make the vaccine expire",
-       "It cures only the first infection"
-      ]
+      "front": "Why is a vaccine usually given before someone is exposed to a disease?",
+      "back": "The immune system needs time to prepare"
      },
      {
-      "format": "recall",
-      "prompt": "In your own words, how does a vaccine work?",
-      "answer": "It shows the immune system a harmless form or part of a germ, so the body can recognize and fight the real one quickly."
+      "front": "In your own words, how does a vaccine work?",
+      "back": "It shows the immune system a harmless form or part of a germ, so the body can recognize and fight the real one quickly."
      }
     ]
    },
@@ -1184,31 +566,18 @@
     "statement": "Smallpox was the first disease to have a vaccine, and vaccination went on to eradicate it.",
     "detail": "English doctor Edward Jenner created the vaccine in the 1790s, using the milder disease cowpox.",
     "source": "https://en.wikipedia.org/wiki/Vaccine",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which human disease has been eradicated worldwide by vaccination?",
-      "answer": "Smallpox",
-      "wrong": [
-       "Measles",
-       "Tuberculosis",
-       "Influenza"
-      ]
+      "front": "Which human disease has been eradicated worldwide by vaccination?",
+      "back": "Smallpox"
      },
      {
-      "format": "type",
-      "prompt": "Which disease was the first to have a vaccine?",
-      "accepted": [
-       "smallpox"
-      ]
+      "front": "Which disease was the first to have a vaccine?",
+      "back": "Smallpox"
      },
      {
-      "format": "type",
-      "prompt": "Which English doctor created the first vaccine?",
-      "accepted": [
-       "Edward Jenner",
-       "Jenner"
-      ]
+      "front": "Which English doctor created the first vaccine?",
+      "back": "Edward Jenner"
      }
     ]
    }
@@ -1224,57 +593,14 @@
     "statement": "The eight planets in order from the Sun are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
     "detail": "The four small rocky planets come first, then the four giants.",
     "source": "https://en.wikipedia.org/wiki/Planet",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which planet is closest to the Sun?",
-      "answer": "Mercury",
-      "wrong": [
-       "Venus",
-       "Mars",
-       "Earth"
-      ]
+      "front": "Which planet is closest to the Sun?",
+      "back": "Mercury"
      },
      {
-      "format": "order",
-      "prompt": "Put these planets in order, starting closest to the Sun.",
-      "items": [
-       "Venus",
-       "Earth",
-       "Mars",
-       "Jupiter",
-       "Saturn"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name all eight planets in the Solar System.",
-      "items": [
-       [
-        "Mercury"
-       ],
-       [
-        "Venus"
-       ],
-       [
-        "Earth"
-       ],
-       [
-        "Mars"
-       ],
-       [
-        "Jupiter"
-       ],
-       [
-        "Saturn"
-       ],
-       [
-        "Uranus"
-       ],
-       [
-        "Neptune"
-       ]
-      ]
+      "front": "Name all eight planets in the Solar System.",
+      "back": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune"
      }
     ]
    },
@@ -1285,38 +611,14 @@
     "statement": "Mercury, Venus, Earth and Mars are rocky planets. Jupiter, Saturn, Uranus and Neptune are giants.",
     "detail": "Rocky planets are also called terrestrial planets. Earth is the largest of them.",
     "source": "https://en.wikipedia.org/wiki/Planet",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these is a rocky planet?",
-      "answer": "Mars",
-      "wrong": [
-       "Saturn",
-       "Neptune",
-       "Jupiter"
-      ]
+      "front": "Which planets are rocky?",
+      "back": "Mercury, Venus, Earth and Mars"
      },
      {
-      "format": "sort",
-      "prompt": "Is each planet rocky or a giant?",
-      "groups": [
-       {
-        "name": "Rocky",
-        "items": [
-         "Mercury",
-         "Venus",
-         "Mars"
-        ]
-       },
-       {
-        "name": "Giant",
-        "items": [
-         "Jupiter",
-         "Uranus",
-         "Neptune"
-        ]
-       }
-      ]
+      "front": "Which planets are giants?",
+      "back": "Jupiter, Saturn, Uranus and Neptune"
      }
     ]
    },
@@ -1327,23 +629,10 @@
     "statement": "Jupiter is the largest planet in the Solar System.",
     "detail": "It has about 318 times the mass of Earth.",
     "source": "https://en.wikipedia.org/wiki/Planet",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the largest planet in the Solar System?",
-      "answer": "Jupiter",
-      "wrong": [
-       "Saturn",
-       "Neptune",
-       "Earth"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What is the largest planet in the Solar System?",
-      "accepted": [
-       "Jupiter"
-      ]
+      "front": "What is the largest planet in the Solar System?",
+      "back": "Jupiter"
      }
     ]
    },
@@ -1354,23 +643,14 @@
     "statement": "Pluto was reclassified as a dwarf planet in 2006.",
     "detail": "That was when the International Astronomical Union adopted its definition of a planet, leaving eight in the Solar System.",
     "source": "https://en.wikipedia.org/wiki/Planet",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What has Pluto officially been classified as since 2006?",
-      "answer": "A dwarf planet",
-      "wrong": [
-       "A moon",
-       "An asteroid",
-       "A comet"
-      ]
+      "front": "What has Pluto officially been classified as since 2006?",
+      "back": "A dwarf planet"
      },
      {
-      "format": "type",
-      "prompt": "Which former ninth planet was reclassified as a dwarf planet in 2006?",
-      "accepted": [
-       "Pluto"
-      ]
+      "front": "Which former ninth planet was reclassified as a dwarf planet in 2006?",
+      "back": "Pluto"
      }
     ]
    }
@@ -1386,28 +666,14 @@
     "statement": "Pi is the ratio of a circle's circumference to its diameter.",
     "detail": "The ratio is the same for every circle, whatever its size.",
     "source": "https://en.wikipedia.org/wiki/Pi",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Pi is the ratio of a circle's circumference to its what?",
-      "answer": "Diameter",
-      "wrong": [
-       "Radius",
-       "Area",
-       "Arc"
-      ]
+      "front": "Pi is the ratio of a circle's circumference to its what?",
+      "back": "Diameter"
      },
      {
-      "format": "type",
-      "prompt": "Pi equals a circle's circumference divided by its ______.",
-      "accepted": [
-       "diameter"
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "What does pi tell you about every circle?",
-      "answer": "The distance around it is always pi (about 3.14) times the distance across it."
+      "front": "What does pi tell you about every circle?",
+      "back": "The distance around it is always pi (about 3.14) times the distance across it."
      }
     ]
    },
@@ -1418,23 +684,10 @@
     "statement": "Pi is approximately 3.14.",
     "detail": "To five decimal places it is 3.14159. It is irrational, so its decimals never end or settle into a repeating pattern.",
     "source": "https://en.wikipedia.org/wiki/Pi",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which number is closest to pi?",
-      "answer": "3.14",
-      "wrong": [
-       "2.72",
-       "1.62",
-       "3.41"
-      ]
-     },
-     {
-      "format": "number",
-      "prompt": "What is pi, to two decimal places?",
-      "value": 3.14,
-      "tolerance": 0.0021,
-      "unit": ""
+      "front": "What is pi, to two decimal places?",
+      "back": "3.14"
      }
     ]
    }
@@ -1450,24 +703,14 @@
     "statement": "William Shakespeare was an English playwright and poet, widely regarded as the greatest writer in the English language.",
     "detail": "He wrote some 39 plays and 154 sonnets. He is often called \"the Bard.\"",
     "source": "https://en.wikipedia.org/wiki/William_Shakespeare",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which writer is known as \"the Bard\"?",
-      "answer": "William Shakespeare",
-      "wrong": [
-       "Charles Dickens",
-       "Geoffrey Chaucer",
-       "John Milton"
-      ]
+      "front": "Which writer is known as \"the Bard\"?",
+      "back": "William Shakespeare"
      },
      {
-      "format": "type",
-      "prompt": "Who wrote Hamlet, Macbeth, and Romeo and Juliet?",
-      "accepted": [
-       "William Shakespeare",
-       "Shakespeare"
-      ]
+      "front": "Who wrote Hamlet, Macbeth, and Romeo and Juliet?",
+      "back": "William Shakespeare"
      }
     ]
    },
@@ -1478,23 +721,14 @@
     "statement": "Shakespeare lived from 1564 to 1616.",
     "detail": "His career spanned the reigns of Elizabeth I and James I.",
     "source": "https://en.wikipedia.org/wiki/William_Shakespeare",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "When did Shakespeare live?",
-      "answer": "1564–1616",
-      "wrong": [
-       "1343–1400",
-       "1770–1850",
-       "1812–1870"
-      ]
+      "front": "When did Shakespeare live?",
+      "back": "1564–1616"
      },
      {
-      "format": "number",
-      "prompt": "Shakespeare was active around the year 1600. In what year did he die?",
-      "value": 1616,
-      "tolerance": 10,
-      "unit": ""
+      "front": "Shakespeare was active around the year 1600. In what year did he die?",
+      "back": "1616"
      }
     ]
    },
@@ -1505,25 +739,14 @@
     "statement": "Shakespeare was born in Stratford-upon-Avon, England.",
     "detail": "He made his career in London, where his company built the Globe Theatre in 1599.",
     "source": "https://en.wikipedia.org/wiki/William_Shakespeare",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In which English town was Shakespeare born?",
-      "answer": "Stratford-upon-Avon",
-      "wrong": [
-       "Oxford",
-       "Canterbury",
-       "Bath"
-      ]
+      "front": "In which English town was Shakespeare born?",
+      "back": "Stratford-upon-Avon"
      },
      {
-      "format": "type",
-      "prompt": "What was the name of the London theatre built by Shakespeare's company in 1599?",
-      "accepted": [
-       "The Globe",
-       "Globe Theatre",
-       "Globe Theater"
-      ]
+      "front": "What was the name of the London theatre built by Shakespeare's company in 1599?",
+      "back": "The Globe"
      }
     ]
    }
@@ -1539,25 +762,14 @@
     "statement": "Buddhism is based on the teachings of Siddhartha Gautama, known as the Buddha.",
     "detail": "He lived in what is now northern India and Nepal, sometime between the 6th and 4th centuries BCE.",
     "source": "https://en.wikipedia.org/wiki/Buddhism",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "On whose teachings is Buddhism based?",
-      "answer": "Siddhartha Gautama",
-      "wrong": [
-       "Confucius",
-       "Laozi",
-       "Guru Nanak"
-      ]
+      "front": "On whose teachings is Buddhism based?",
+      "back": "Siddhartha Gautama"
      },
      {
-      "format": "type",
-      "prompt": "By what title is Siddhartha Gautama known?",
-      "accepted": [
-       "The Buddha",
-       "Buddha",
-       "Gautama Buddha"
-      ]
+      "front": "By what title is Siddhartha Gautama known?",
+      "back": "The Buddha"
      }
     ]
    },
@@ -1568,31 +780,14 @@
     "statement": "The Four Noble Truths say that life involves suffering, that craving causes it, that it can end, and that there is a path to ending it.",
     "detail": "That path is the Noble Eightfold Path. The end of suffering is called nirvana.",
     "source": "https://en.wikipedia.org/wiki/Buddhism",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "According to the Four Noble Truths, what causes suffering?",
-      "answer": "Craving",
-      "wrong": [
-       "Fate",
-       "Other people",
-       "Angry gods"
-      ]
+      "front": "According to the Four Noble Truths, what causes suffering?",
+      "back": "Craving"
      },
      {
-      "format": "order",
-      "prompt": "Put the Four Noble Truths in order.",
-      "items": [
-       "Life involves suffering",
-       "Craving causes suffering",
-       "Suffering can end",
-       "A path leads to its end"
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "What do the Four Noble Truths say?",
-      "answer": "Life involves suffering; craving causes it; it can end; and the Noble Eightfold Path leads to its end."
+      "front": "What do the Four Noble Truths say?",
+      "back": "Life involves suffering; craving causes it; it can end; and the Noble Eightfold Path leads to its end."
      }
     ]
    }
@@ -1608,31 +803,18 @@
     "statement": "The internet grew out of ARPANET, a network funded by the U.S. Defense Department and first connected in 1969.",
     "detail": "The first link joined UCLA and the Stanford Research Institute.",
     "source": "https://en.wikipedia.org/wiki/Internet",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which U.S. government network was the forerunner of the internet?",
-      "answer": "ARPANET",
-      "wrong": [
-       "Ethernet",
-       "Telnet",
-       "Intranet"
-      ]
+      "front": "Which U.S. government network was the forerunner of the internet?",
+      "back": "ARPANET"
      },
      {
-      "format": "type",
-      "prompt": "What was the name of the 1960s U.S. network that led to the internet?",
-      "accepted": [
-       "ARPANET",
-       "ARPA net"
-      ]
+      "front": "What was the name of the 1960s U.S. network that led to the internet?",
+      "back": "ARPANET"
      },
      {
-      "format": "number",
-      "prompt": "In what year was ARPANET, the forerunner of the internet, first connected?",
-      "value": 1969,
-      "tolerance": 3,
-      "unit": ""
+      "front": "In what year was ARPANET, the forerunner of the internet, first connected?",
+      "back": "1969"
      }
     ]
    },
@@ -1643,42 +825,14 @@
     "statement": "The internet is the global network of connected computers. The World Wide Web is one service that runs on it.",
     "detail": "Email, for example, uses the internet but isn't part of the Web.",
     "source": "https://en.wikipedia.org/wiki/Internet",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How does the World Wide Web relate to the internet?",
-      "answer": "It's a service that runs on the internet",
-      "wrong": [
-       "It's another name for the internet",
-       "It's an older version of the internet",
-       "It's the cables that carry the internet"
-      ]
+      "front": "How does the World Wide Web relate to the internet?",
+      "back": "It's a service that runs on the internet"
      },
      {
-      "format": "sort",
-      "prompt": "Is it the network itself, or a service that runs on it?",
-      "groups": [
-       {
-        "name": "Network",
-        "items": [
-         "Undersea cables",
-         "Routers"
-        ]
-       },
-       {
-        "name": "Service",
-        "items": [
-         "World Wide Web",
-         "Email",
-         "Video calls"
-        ]
-       }
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "What's the difference between the internet and the Web?",
-      "answer": "The internet is the worldwide network of computers. The Web is a system of linked pages that runs on it, as email also does."
+      "front": "What's the difference between the internet and the Web?",
+      "back": "The internet is the worldwide network of computers. The Web is a system of linked pages that runs on it, as email also does."
      }
     ]
    }

@@ -9,26 +9,14 @@
     "statement": "At the Neolithic village of Skara Brae in Scotland, people made beds, dressers, and cupboards out of stone.",
     "detail": "Wood was scarce in Orkney, where the village stood. In each home, the stone dresser faced the entrance.",
     "source": "https://en.wikipedia.org/wiki/Furniture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What material was used for the beds and dressers at Skara Brae?",
-      "answer": "Worked stone",
-      "wrong": [
-       "Woven reeds",
-       "Carved wood",
-       "Animal bone"
-      ]
+      "front": "What material was used for the beds and dressers at Skara Brae?",
+      "back": "Worked stone"
      },
      {
-      "format": "type",
-      "prompt": "What material did the people of Skara Brae use to build beds and cupboards when wood was scarce?",
-      "accepted": [
-       "Stone",
-       "Rock",
-       "Worked stone",
-       "Carved stone"
-      ]
+      "front": "What material did the people of Skara Brae use to build beds and cupboards when wood was scarce?",
+      "back": "Stone"
      }
     ]
    },
@@ -39,26 +27,14 @@
     "statement": "Ancient Greeks could recline at meals on a couch called a kline, which also served as a bed.",
     "detail": "The kline had a rectangular frame, sometimes with two taller legs supporting an armrest or headboard.",
     "source": "https://en.wikipedia.org/wiki/Furniture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "At an ancient Greek meal, what was a kline used for?",
-      "answer": "Reclining while eating",
-      "wrong": [
-       "Displaying serving dishes",
-       "Storing spare tableware",
-       "Holding lamps overhead"
-      ]
+      "front": "At an ancient Greek meal, what was a kline used for?",
+      "back": "Reclining while eating"
      },
      {
-      "format": "type",
-      "prompt": "What was the ancient Greek couch used both for sleeping and for reclining at meals called?",
-      "accepted": [
-       "Kline",
-       "Klinē",
-       "Klinai",
-       "Cline"
-      ]
+      "front": "What was the ancient Greek couch used both for sleeping and for reclining at meals called?",
+      "back": "Kline"
      }
     ]
    },
@@ -69,25 +45,14 @@
     "statement": "Wood veneer gives furniture a thin surface of one wood over a body that can be made from another.",
     "detail": "Ancient Egyptian craftspeople used inexpensive wood underneath a thin layer of more costly wood.",
     "source": "https://en.wikipedia.org/wiki/Furniture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How would an ancient Egyptian furniture maker use an expensive wood as veneer?",
-      "answer": "Lay it thinly over cheaper wood",
-      "wrong": [
-       "Carve the whole frame from it",
-       "Use it only for the joints",
-       "Hide it under cheaper wood"
-      ]
+      "front": "How would an ancient Egyptian furniture maker use an expensive wood as veneer?",
+      "back": "Lay it thinly over cheaper wood"
      },
      {
-      "format": "type",
-      "prompt": "What is the thin surface layer of wood applied over another material on furniture called?",
-      "accepted": [
-       "Veneer",
-       "Wood veneer",
-       "Veneering"
-      ]
+      "front": "What is the thin surface layer of wood applied over another material on furniture called?",
+      "back": "Veneer"
      }
     ]
    },
@@ -98,25 +63,14 @@
     "statement": "London furniture maker Thomas Chippendale published an influential catalog of furniture designs in 1754.",
     "detail": "The Gentleman and Cabinet Maker's Director helped create a mass market for furniture.",
     "source": "https://en.wikipedia.org/wiki/Furniture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What did Thomas Chippendale publish to help bring furniture designs to a wider market?",
-      "answer": "A furniture trade catalog",
-      "wrong": [
-       "A guide to timber grading",
-       "A history of cabinetmaking",
-       "A directory of London shops"
-      ]
+      "front": "What did Thomas Chippendale publish to help bring furniture designs to a wider market?",
+      "back": "A furniture trade catalog"
      },
      {
-      "format": "type",
-      "prompt": "Which London cabinetmaker published The Gentleman and Cabinet Maker's Director?",
-      "accepted": [
-       "Thomas Chippendale",
-       "Chippendale",
-       "T Chippendale"
-      ]
+      "front": "Which London cabinetmaker published The Gentleman and Cabinet Maker's Director?",
+      "back": "Thomas Chippendale"
      }
     ]
    }
@@ -132,24 +86,14 @@
     "statement": "Some of the oldest known jewelry consists of pierced shell beads found in a cave in Morocco.",
     "detail": "The Bizmoune Cave beads date back at least 142,000 years. The holes show that people deliberately worked the shells.",
     "source": "https://en.wikipedia.org/wiki/Jewellery",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What material was used to make the ancient beads found at Bizmoune Cave in Morocco?",
-      "answer": "Seashell",
-      "wrong": [
-       "Ostrich eggshell",
-       "Mammoth ivory",
-       "Carved stone"
-      ]
+      "front": "What material was used to make the ancient beads found at Bizmoune Cave in Morocco?",
+      "back": "Seashell"
      },
      {
-      "format": "type",
-      "prompt": "In which modern country were the roughly 142,000-year-old shell beads from Bizmoune Cave found?",
-      "accepted": [
-       "Morocco",
-       "Kingdom of Morocco"
-      ]
+      "front": "In which modern country were the roughly 142,000-year-old shell beads from Bizmoune Cave found?",
+      "back": "Morocco"
      }
     ]
    },
@@ -160,21 +104,10 @@
     "statement": "Karats express the gold content of an alloy, while carats measure the weight of gemstones.",
     "detail": "Gold is soft, so jewelry makers often mix it with other metals. The uncut Cullinan Diamond weighed more than 3,100 carats.",
     "source": "https://en.wikipedia.org/wiki/Jewellery",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does a karat rating tell you about a gold ring?",
-      "answer": "How much of the alloy is gold",
-      "wrong": [
-       "How much the ring weighs",
-       "How large the gemstone is",
-       "How hard the metal is"
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "What does a karat rating tell you about gold, and what does a carat count tell you about a diamond?",
-      "answer": "Karats express the gold content of the metal alloy. Carats measure the weight of the diamond."
+      "front": "What does a karat rating tell you about gold, and what does a carat count tell you about a diamond?",
+      "back": "Karats express the gold content of the metal alloy. Carats measure the weight of the diamond."
      }
     ]
    },
@@ -185,30 +118,14 @@
     "statement": "Peter Carl Fabergé made his famous jeweled eggs for the Russian imperial court.",
     "detail": "Fabergé's eggs and jewelry are celebrated examples of the goldsmith's craft.",
     "source": "https://en.wikipedia.org/wiki/Jewellery",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "For which imperial court did Peter Carl Fabergé make his famous eggs?",
-      "answer": "Russian imperial court",
-      "wrong": [
-       "Austrian imperial court",
-       "French imperial court",
-       "German imperial court"
-      ]
+      "front": "For which imperial court did Peter Carl Fabergé make his famous eggs?",
+      "back": "Russian imperial court"
      },
      {
-      "format": "type",
-      "prompt": "Which goldsmith made the famous jeweled eggs for the Russian imperial court?",
-      "accepted": [
-       "Peter Carl Fabergé",
-       "Peter Carl Faberge",
-       "Carl Fabergé",
-       "Carl Faberge",
-       "Fabergé",
-       "Faberge",
-       "Karl Fabergé",
-       "Karl Faberge"
-      ]
+      "front": "Which goldsmith made the famous jeweled eggs for the Russian imperial court?",
+      "back": "Peter Carl Fabergé"
      }
     ]
    }
@@ -224,31 +141,14 @@
     "statement": "The liking gap is the tendency to underestimate how much other people like you.",
     "detail": "Expecting more acceptance can narrow the gap and make it easier to form friendships.",
     "source": "https://en.wikipedia.org/wiki/Friendship",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which reaction after a conversation at a new job illustrates the liking gap?",
-      "answer": "You underestimate how much they liked you",
-      "wrong": [
-       "You overestimate how much they liked you",
-       "You mistake agreement for personal liking",
-       "You change your mind about liking them"
-      ]
+      "front": "Two neighbors enjoy meeting each other, but each comes away thinking the other enjoyed it less. What does that illustrate?",
+      "back": "The liking gap"
      },
      {
-      "format": "choice",
-      "prompt": "Two neighbors enjoy meeting each other, but each comes away thinking the other enjoyed it less. What does that illustrate?",
-      "answer": "The liking gap",
-      "wrong": [
-       "A difference in interests",
-       "A conflict of loyalties",
-       "A decline in contact"
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "After a first conversation, how does someone's estimate differ from the other person's feelings in the liking gap?",
-      "answer": "They think the other person liked them less than the other person actually did."
+      "front": "After a first conversation, how does someone's estimate differ from the other person's feelings in the liking gap?",
+      "back": "They think the other person liked them less than the other person actually did."
      }
     ]
    },
@@ -259,21 +159,14 @@
     "statement": "Childhood friendships often start with proximity and play, while adolescent friendships put more weight on loyalty and shared values.",
     "detail": "Younger children often describe friends in terms of sharing. Teenagers tend to look for friends who return their support and openness.",
     "source": "https://en.wikipedia.org/wiki/Friendship",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What generally matters more in adolescent friendships than in friendships between younger children?",
-      "answer": "Loyalty and shared values",
-      "wrong": [
-       "Closeness of playgrounds",
-       "Access to the same toys",
-       "Living near each other"
-      ]
+      "front": "What generally matters more in adolescent friendships than in friendships between younger children?",
+      "back": "Loyalty and shared values"
      },
      {
-      "format": "recall",
-      "prompt": "How do the usual foundations of friendship shift from early childhood to the teenage years?",
-      "answer": "Younger children often become friends through shared play and being near each other. Teenagers tend to give more weight to loyalty and shared values."
+      "front": "How do the usual foundations of friendship shift from early childhood to the teenage years?",
+      "back": "Younger children often become friends through shared play and being near each other. Teenagers tend to give more weight to loyalty and shared values."
      }
     ]
    },
@@ -284,40 +177,14 @@
     "statement": "Aristotle distinguished friendships based on pleasure, usefulness, and virtue.",
     "detail": "The three kinds distinguish enjoying another person's company, benefiting from the relationship, and valuing the other person's good character.",
     "source": "https://en.wikipedia.org/wiki/Friendship",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In Aristotle's account, what kind of friendship centers on the other person's good character?",
-      "answer": "Friendship of virtue",
-      "wrong": [
-       "Friendship of pleasure",
-       "Friendship of usefulness",
-       "Friendship of obligation"
-      ]
+      "front": "In Aristotle's account, what kind of friendship centers on the other person's good character?",
+      "back": "Friendship of virtue"
      },
      {
-      "format": "list",
-      "prompt": "What three things can a friendship be based on, according to Aristotle?",
-      "items": [
-       [
-        "Pleasure",
-        "Enjoyment",
-        "Fun"
-       ],
-       [
-        "Usefulness",
-        "Utility",
-        "Advantage",
-        "Benefit",
-        "Mutual benefit"
-       ],
-       [
-        "Virtue",
-        "Good character",
-        "Goodness",
-        "Character"
-       ]
-      ]
+      "front": "What three things can a friendship be based on, according to Aristotle?",
+      "back": "Pleasure, Usefulness and Virtue"
      }
     ]
    }
@@ -333,27 +200,14 @@
     "statement": "In Loving v. Virginia, the U.S. Supreme Court struck down state bans on interracial marriage.",
     "detail": "The 1967 decision was unanimous and ended bans in the 16 states that still had them.",
     "source": "https://en.wikipedia.org/wiki/Marriage",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What kind of state law did the U.S. Supreme Court strike down in Loving v. Virginia?",
-      "answer": "Bans on interracial marriage",
-      "wrong": [
-       "Bans on same-sex marriage",
-       "Bans on no-fault divorce",
-       "Bans on common-law marriage"
-      ]
+      "front": "What kind of state law did the U.S. Supreme Court strike down in Loving v. Virginia?",
+      "back": "Bans on interracial marriage"
      },
      {
-      "format": "type",
-      "prompt": "Which U.S. Supreme Court case struck down state bans on interracial marriage?",
-      "accepted": [
-       "Loving v. Virginia",
-       "Loving v Virginia",
-       "Loving versus Virginia",
-       "Loving vs. Virginia",
-       "Loving"
-      ]
+      "front": "Which U.S. Supreme Court case struck down state bans on interracial marriage?",
+      "back": "Loving v. Virginia"
      }
     ]
    },
@@ -364,21 +218,14 @@
     "statement": "A divorce ends a marriage, while an annulment declares that the marriage was invalid from the start.",
     "detail": "The Catholic Church can declare a marriage invalid from the beginning through its own annulment process.",
     "source": "https://en.wikipedia.org/wiki/Marriage",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the formal decision called when an authority declares a marriage invalid from the start?",
-      "answer": "Marriage annulment",
-      "wrong": [
-       "No-fault divorce",
-       "Legal separation",
-       "Marriage dissolution"
-      ]
+      "front": "What is the formal decision called when an authority declares a marriage invalid from the start?",
+      "back": "Marriage annulment"
      },
      {
-      "format": "recall",
-      "prompt": "What does an annulment establish about a marriage that a divorce does not?",
-      "answer": "An annulment declares the marriage invalid from the start. A divorce ends an existing marriage."
+      "front": "What does an annulment establish about a marriage that a divorce does not?",
+      "back": "An annulment declares the marriage invalid from the start. A divorce ends an existing marriage."
      }
     ]
    },
@@ -389,26 +236,14 @@
     "statement": "China's 1950 New Marriage Law gave people the right to choose whom to marry and established monogamy and equality between spouses.",
     "detail": "Before the law, arranged marriages had been the most common form of marriage in China.",
     "source": "https://en.wikipedia.org/wiki/Marriage",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What did China's New Marriage Law of 1950 establish?",
-      "answer": "Freedom to choose a spouse",
-      "wrong": [
-       "Workplace approval of marriage",
-       "A requirement for arranged matches",
-       "A right to take multiple spouses"
-      ]
+      "front": "What did China's New Marriage Law of 1950 establish?",
+      "back": "Freedom to choose a spouse"
      },
      {
-      "format": "type",
-      "prompt": "Which country adopted a New Marriage Law in 1950 that established freedom to choose a spouse?",
-      "accepted": [
-       "China",
-       "People's Republic of China",
-       "PRC",
-       "Mainland China"
-      ]
+      "front": "Which country adopted a New Marriage Law in 1950 that established freedom to choose a spouse?",
+      "back": "China"
      }
     ]
    }
@@ -424,36 +259,14 @@
     "statement": "Authoritative parenting combines clear limits with support and discussion, while authoritarian parenting emphasizes strict obedience.",
     "detail": "In Diana Baumrind's framework, authoritarian parents place high demands on children and give little weight to their point of view.",
     "source": "https://en.wikipedia.org/wiki/Parenting",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "A parent keeps a curfew but listens to objections and explains the reason for the rule. Which style does this illustrate?",
-      "answer": "Authoritative parenting",
-      "wrong": [
-       "Authoritarian parenting",
-       "Permissive parenting",
-       "Uninvolved parenting"
-      ]
+      "front": "A parent keeps a curfew but listens to objections and explains the reason for the rule. Which style does this illustrate?",
+      "back": "Authoritative parenting"
      },
      {
-      "format": "sort",
-      "prompt": "Which examples fit authoritative parenting, and which fit authoritarian parenting?",
-      "groups": [
-       {
-        "name": "Authoritative",
-        "items": [
-         "Explaining a bedtime rule and hearing objections",
-         "Setting homework limits and discussing difficulties"
-        ]
-       },
-       {
-        "name": "Authoritarian",
-        "items": [
-         "Punishing a missed curfew without discussion",
-         "Demanding obedience to rules without explanation"
-        ]
-       }
-      ]
+      "front": "A parent punishes a missed curfew and allows no discussion. Which parenting style is this?",
+      "back": "Authoritarian parenting"
      }
     ]
    },
@@ -464,31 +277,14 @@
     "statement": "In many Indigenous American communities, children learn everyday skills by watching adults work and gradually joining in.",
     "detail": "In some Maya communities, girls watch their mothers make tortillas and then practice the hand movements on other materials.",
     "source": "https://en.wikipedia.org/wiki/Parenting",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How do girls in some Maya communities first learn the movements used to make tortillas?",
-      "answer": "By watching and imitating their mothers",
-      "wrong": [
-       "By following illustrated recipe cards",
-       "By getting step-by-step verbal lessons",
-       "By practicing with a demonstration video"
-      ]
+      "front": "How do girls in some Maya communities first learn the movements used to make tortillas?",
+      "back": "By watching and imitating their mothers"
      },
      {
-      "format": "choice",
-      "prompt": "Which example best shows a child learning by observing and pitching in?",
-      "answer": "Watching relatives garden, then helping them plant",
-      "wrong": [
-       "Reading a handbook, then planting alone",
-       "Reciting the names of plants in class",
-       "Following written instructions in a garden"
-      ]
-     },
-     {
-      "format": "recall",
-      "prompt": "How does learning by observing and pitching in teach children practical skills?",
-      "answer": "Children see how adults do everyday work and learn to do it themselves by observing and helping."
+      "front": "How does learning by observing and pitching in teach children practical skills?",
+      "back": "Children see how adults do everyday work and learn to do it themselves by observing and helping."
      }
     ]
    },
@@ -499,21 +295,14 @@
     "statement": "Research comparing infant care found more face-to-face interaction among German parents and more outward-facing interaction among West African parents in the communities studied.",
     "detail": "In the West African examples, parents spent more time talking to babies about other people and holding them so they could see what the caregiver saw.",
     "source": "https://en.wikipedia.org/wiki/Parenting",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In the comparison with German parents, which way of holding babies was more common among the West African parents studied?",
-      "answer": "Facing outward to see others",
-      "wrong": [
-       "Facing inward toward the parent",
-       "Lying flat in the parent's arms",
-       "Facing a mirror beside the parent"
-      ]
+      "front": "In the comparison with German parents, which way of holding babies was more common among the West African parents studied?",
+      "back": "Facing outward to see others"
      },
      {
-      "format": "recall",
-      "prompt": "How did the German and West African examples of infant interaction differ in where babies typically faced?",
-      "answer": "The German parents spent more time face-to-face with babies. The West African parents spent more time with babies facing outward."
+      "front": "How did the German and West African examples of infant interaction differ in where babies typically faced?",
+      "back": "The German parents spent more time face-to-face with babies. The West African parents spent more time with babies facing outward."
      }
     ]
    }
@@ -529,25 +318,10 @@
     "statement": "To make distilled spirits, producers first ferment sugars into alcohol and then concentrate the alcohol by distillation.",
     "detail": "Whiskey and vodka commonly contain around 40% alcohol by volume.",
     "source": "https://en.wikipedia.org/wiki/Alcoholic_beverage",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What step gives whiskey a higher concentration of alcohol than the fermented mash it starts with?",
-      "answer": "Distilling the mash",
-      "wrong": [
-       "Adding more yeast",
-       "Aging it in barrels",
-       "Filtering out the grain"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put the stages of making a grain spirit in order.",
-      "items": [
-       "Start with grain mash",
-       "Ferment sugars into alcohol",
-       "Distill to concentrate the alcohol"
-      ]
+      "front": "What step gives whiskey a higher concentration of alcohol than the fermented mash it starts with?",
+      "back": "Distilling the mash"
      }
     ]
    },
@@ -558,38 +332,10 @@
     "statement": "Fortified wines such as port and sherry are made by adding a spirit to wine, while brandy is itself a distilled spirit.",
     "detail": "Brandy is often used to fortify wine. Madeira and vermouth are also fortified wines.",
     "source": "https://en.wikipedia.org/wiki/Alcoholic_beverage",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What do port and sherry have in common?",
-      "answer": "A spirit is added to the wine",
-      "wrong": [
-       "The wine itself is distilled",
-       "The alcohol comes from honey",
-       "The wine is made from grain"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which drinks are fortified wines, and which are distilled spirits?",
-      "groups": [
-       {
-        "name": "Fortified wine",
-        "items": [
-         "Port",
-         "Sherry",
-         "Madeira"
-        ]
-       },
-       {
-        "name": "Distilled spirit",
-        "items": [
-         "Brandy",
-         "Vodka",
-         "Whiskey"
-        ]
-       }
-      ]
+      "front": "What do port and sherry have in common?",
+      "back": "A spirit is added to the wine"
      }
     ]
    },
@@ -600,27 +346,14 @@
     "statement": "Researchers found evidence of beer brewing from about 13,000 years ago in a burial cave near Haifa, Israel.",
     "detail": "The wheat-and-barley residue was found in stone mortars in the cave floor. The beer may have been served at feasts honoring the dead.",
     "source": "https://en.wikipedia.org/wiki/Alcoholic_beverage",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What did researchers conclude people had done with grain at a prehistoric burial cave near Haifa?",
-      "answer": "Brewing beer",
-      "wrong": [
-       "Distilling spirits",
-       "Baking bread",
-       "Making porridge"
-      ]
+      "front": "What did researchers conclude people had done with grain at a prehistoric burial cave near Haifa?",
+      "back": "Brewing beer"
      },
      {
-      "format": "type",
-      "prompt": "Which kind of alcoholic drink was identified in 13,000-year-old wheat and barley residue near Haifa?",
-      "accepted": [
-       "Beer",
-       "Wheat and barley beer",
-       "Wheat beer",
-       "Barley beer",
-       "Grain beer"
-      ]
+      "front": "Which kind of alcoholic drink was identified in 13,000-year-old wheat and barley residue near Haifa?",
+      "back": "Beer"
      }
     ]
    }
@@ -636,23 +369,14 @@
     "statement": "The oldest known evidence of breadmaking comes from a site in Jordan about 14,500 years old, before agriculture spread.",
     "detail": "Grain became the mainstay of breadmaking later, as agriculture spread around 10,000 BCE.",
     "source": "https://en.wikipedia.org/wiki/Bread",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What prepared food did researchers identify at a site in Jordan dating back about 14,500 years?",
-      "answer": "Bread",
-      "wrong": [
-       "Cheese",
-       "Beer",
-       "Wine"
-      ]
+      "front": "What prepared food did researchers identify at a site in Jordan dating back about 14,500 years?",
+      "back": "Bread"
      },
      {
-      "format": "number",
-      "prompt": "Roughly how many years ago was bread being made at the ancient site in Jordan?",
-      "value": 14500,
-      "tolerance": 1500,
-      "unit": "years ago"
+      "front": "Roughly how many years ago was bread being made at the ancient site in Jordan?",
+      "back": "About 14,500 years ago"
      }
     ]
    },
@@ -663,25 +387,10 @@
     "statement": "Yeast makes bread dough rise by turning sugars into carbon dioxide, which forms bubbles in the dough.",
     "detail": "Those bubbles create the small pockets you see when you cut into the loaf.",
     "source": "https://en.wikipedia.org/wiki/Bread",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What gas produced by yeast makes bubbles in bread dough?",
-      "answer": "Carbon dioxide",
-      "wrong": [
-       "Oxygen",
-       "Nitrogen",
-       "Hydrogen"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put the stages in order for a bread that rises with baker's yeast.",
-      "items": [
-       "Mix yeast into the dough",
-       "Let gas bubbles build as the dough rises",
-       "Bake the risen dough"
-      ]
+      "front": "What gas produced by yeast makes bubbles in bread dough?",
+      "back": "Carbon dioxide"
      }
     ]
    },
@@ -692,37 +401,14 @@
     "statement": "A sourdough starter keeps naturally occurring yeasts and bacteria alive in a mixture of flour and water.",
     "detail": "Regular additions of flour and water can keep a starter going for generations. Lactic acid from the bacteria gives sourdough its usual tang.",
     "source": "https://en.wikipedia.org/wiki/Bread",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which microbes are chiefly responsible for fermenting a traditional sourdough starter?",
-      "answer": "Wild yeasts and bacteria",
-      "wrong": [
-       "Baker's yeast alone",
-       "Molds and wild yeasts",
-       "Bacteria and molds"
-      ]
+      "front": "Which microbes are chiefly responsible for fermenting a traditional sourdough starter?",
+      "back": "Wild yeasts and bacteria"
      },
      {
-      "format": "list",
-      "prompt": "Name the two ingredients used to feed a traditional sourdough starter.",
-      "items": [
-       [
-        "Flour",
-        "Wheat flour",
-        "Rye flour",
-        "Bread flour",
-        "All-purpose flour",
-        "Whole wheat flour",
-        "White flour",
-        "Spelt flour"
-       ],
-       [
-        "Water",
-        "Tap water",
-        "Filtered water"
-       ]
-      ]
+      "front": "Name the two ingredients used to feed a traditional sourdough starter.",
+      "back": "Flour and Water"
      }
     ]
    }
@@ -738,25 +424,10 @@
     "statement": "Malting lets cereal grains start to sprout so their enzymes begin turning starches into sugars, then dries the grain.",
     "detail": "Malted barley is the grain most commonly used in brewing beer.",
     "source": "https://en.wikipedia.org/wiki/Cereal",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the purpose of starting germination when grain is malted?",
-      "answer": "To convert starches to sugars",
-      "wrong": [
-       "To wash starches out of the grain",
-       "To ferment sugars into alcohol",
-       "To separate the bran from the grain"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these stages of malting grain in order.",
-      "items": [
-       "Allow the grain to begin sprouting",
-       "Let enzymes start converting starch to sugar",
-       "Dry the grain"
-      ]
+      "front": "What is the purpose of starting germination when grain is malted?",
+      "back": "To convert starches to sugars"
      }
     ]
    },
@@ -767,38 +438,10 @@
     "statement": "Cereals such as wheat and rice are grasses, while quinoa and buckwheat come from other plant families.",
     "detail": "Quinoa, buckwheat, and amaranth are called pseudocereals because their edible grains are used like cereal grains.",
     "source": "https://en.wikipedia.org/wiki/Cereal",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these edible grains comes from a plant outside the grass family?",
-      "answer": "Quinoa",
-      "wrong": [
-       "Wheat",
-       "Barley",
-       "Oats"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort the grains by whether they come from grasses.",
-      "groups": [
-       {
-        "name": "From grasses",
-        "items": [
-         "Wheat",
-         "Rice",
-         "Oats"
-        ]
-       },
-       {
-        "name": "From other plants",
-        "items": [
-         "Quinoa",
-         "Buckwheat",
-         "Amaranth"
-        ]
-       }
-      ]
+      "front": "Is quinoa a true cereal?",
+      "back": "No. It isn't a grass, so it's called a pseudocereal."
      }
     ]
    },
@@ -809,25 +452,14 @@
     "statement": "Teff is a traditional Ethiopian grain whose flour is often used to make injera.",
     "detail": "Teff is high in fiber and protein and can also be prepared as a hot breakfast cereal.",
     "source": "https://en.wikipedia.org/wiki/Cereal",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pairing of a grain and a food is traditional in Ethiopian cooking?",
-      "answer": "Teff and injera",
-      "wrong": [
-       "Oats and muesli",
-       "Wheat and pasta",
-       "Maize and tamales"
-      ]
+      "front": "Which Ethiopian food is often made from teff flour?",
+      "back": "Injera"
      },
      {
-      "format": "type",
-      "prompt": "Which Ethiopian staple grain is commonly ground into flour for injera?",
-      "accepted": [
-       "Teff",
-       "Tef",
-       "Eragrostis tef"
-      ]
+      "front": "Which Ethiopian staple grain is commonly ground into flour for injera?",
+      "back": "Teff"
      }
     ]
    }
@@ -843,25 +475,10 @@
     "statement": "In typical cheesemaking, milk is acidified and set with rennet before the solid curds are separated from the liquid whey.",
     "detail": "Starter bacteria commonly supply the acid by turning milk sugars into lactic acid.",
     "source": "https://en.wikipedia.org/wiki/Cheese",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What is the liquid separated from the solid curds in cheesemaking?",
-      "answer": "Whey",
-      "wrong": [
-       "Buttermilk",
-       "Skim milk",
-       "Cream"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put the stages of making a typical rennet-set cheese in order.",
-      "items": [
-       "Acidify the milk",
-       "Set the curds with rennet",
-       "Drain the whey from the curds"
-      ]
+      "front": "What is the liquid separated from the solid curds in cheesemaking?",
+      "back": "Whey"
      }
     ]
    },
@@ -872,26 +489,14 @@
     "statement": "The holes in Emmental cheese form as bacteria release carbon dioxide during aging.",
     "detail": "Cheesemakers call these holes eyes.",
     "source": "https://en.wikipedia.org/wiki/Cheese",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What makes the holes in Emmental cheese during aging?",
-      "answer": "Gas released by bacteria",
-      "wrong": [
-       "Air whipped into the milk",
-       "Steam from heating the curds",
-       "Liquid draining between curds"
-      ]
+      "front": "What makes the holes in Emmental cheese during aging?",
+      "back": "Gas released by bacteria"
      },
      {
-      "format": "type",
-      "prompt": "What gas produced by bacteria forms the holes in Emmental cheese?",
-      "accepted": [
-       "Carbon dioxide",
-       "CO2",
-       "CO₂",
-       "Carbon dioxide gas"
-      ]
+      "front": "What gas produced by bacteria forms the holes in Emmental cheese?",
+      "back": "Carbon dioxide"
      }
     ]
    },
@@ -902,37 +507,10 @@
     "statement": "Mozzarella and provolone get their fibrous texture from curds stretched in hot water, while cheeses such as Gouda, Edam, and Colby use curds washed in warm water.",
     "detail": "Washing the curds lowers their acidity and gives the cheese a milder taste.",
     "source": "https://en.wikipedia.org/wiki/Cheese",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which cheese is made by stretching curd in hot water?",
-      "answer": "Mozzarella",
-      "wrong": [
-       "Cheddar",
-       "Gouda",
-       "Edam"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Match these cheeses to their characteristic curd treatment.",
-      "groups": [
-       {
-        "name": "Stretched in hot water",
-        "items": [
-         "Mozzarella",
-         "Provolone"
-        ]
-       },
-       {
-        "name": "Washed in warm water",
-        "items": [
-         "Gouda",
-         "Edam",
-         "Colby"
-        ]
-       }
-      ]
+      "front": "Which is made by stretching the curd, mozzarella or Gouda?",
+      "back": "Mozzarella. Gouda's curds are washed in warm water."
      }
     ]
    },
@@ -943,25 +521,14 @@
     "statement": "The oldest preserved cheese yet found was discovered on mummies in a desert cemetery in what is now China.",
     "detail": "The mummies were at Xiaohe Cemetery in the Taklamakan Desert. The cheese dates back as far as about 1615 BCE.",
     "source": "https://en.wikipedia.org/wiki/Cheese",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where did archaeologists find the oldest preserved cheese yet discovered?",
-      "answer": "On mummies in a desert cemetery",
-      "wrong": [
-       "In jars aboard a sunken ship",
-       "In pots in a Roman kitchen",
-       "On shelves in a mountain cellar"
-      ]
+      "front": "Where did archaeologists find the oldest preserved cheese yet discovered?",
+      "back": "On mummies in a desert cemetery"
      },
      {
-      "format": "type",
-      "prompt": "In what modern country did archaeologists find ancient cheese on mummies at Xiaohe Cemetery?",
-      "accepted": [
-       "China",
-       "People's Republic of China",
-       "PRC"
-      ]
+      "front": "In what modern country did archaeologists find ancient cheese on mummies at Xiaohe Cemetery?",
+      "back": "China"
      }
     ]
    }
@@ -977,24 +544,14 @@
     "statement": "Coffee drinking was well established among Sufi communities in Yemen by the late 1400s.",
     "detail": "Sufis used the drink to stay awake during religious rituals. The Yemeni port of Mocha later became a major center of the coffee trade.",
     "source": "https://en.wikipedia.org/wiki/Coffee",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where was coffee drinking well established among Sufi communities by the late 1400s?",
-      "answer": "Yemen",
-      "wrong": [
-       "Egypt",
-       "Turkey",
-       "Iraq"
-      ]
+      "front": "Where was coffee drinking well established among Sufi communities by the late 1400s?",
+      "back": "Yemen"
      },
      {
-      "format": "type",
-      "prompt": "The port of Mocha was an early coffee trading center in which country, where Sufis were drinking coffee by the late 1400s?",
-      "accepted": [
-       "Yemen",
-       "Republic of Yemen"
-      ]
+      "front": "The port of Mocha was an early coffee trading center in which country, where Sufis were drinking coffee by the late 1400s?",
+      "back": "Yemen"
      }
     ]
    },
@@ -1005,27 +562,14 @@
     "statement": "Robusta coffee generally has more caffeine and a more bitter taste than arabica.",
     "detail": "Robusta can grow at lower elevations and in warmer conditions than arabica can tolerate. Some traditional Italian espresso blends use it for body and foam.",
     "source": "https://en.wikipedia.org/wiki/Coffee",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How does robusta generally compare with arabica?",
-      "answer": "More caffeine and more bitterness",
-      "wrong": [
-       "Less caffeine and more bitterness",
-       "More caffeine and less bitterness",
-       "Less caffeine and less bitterness"
-      ]
+      "front": "How does robusta generally compare with arabica?",
+      "back": "More caffeine and more bitterness"
      },
      {
-      "format": "type",
-      "prompt": "Which of the two main commercial coffee varieties generally has more caffeine?",
-      "accepted": [
-       "Robusta",
-       "Coffea canephora",
-       "C. canephora",
-       "C canephora",
-       "Canephora"
-      ]
+      "front": "Which of the two main commercial coffee varieties generally has more caffeine?",
+      "back": "Robusta"
      }
     ]
    },
@@ -1036,25 +580,10 @@
     "statement": "Espresso is brewed by forcing hot water through finely ground coffee under pressure.",
     "detail": "The result is more concentrated than drip coffee. A well-made espresso has a reddish-brown foam called crema.",
     "source": "https://en.wikipedia.org/wiki/Coffee",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How does an espresso machine brew coffee?",
-      "answer": "Forces hot water through fine grounds",
-      "wrong": [
-       "Drips hot water through by gravity",
-       "Steeps coarse grounds in cold water",
-       "Brings fine grounds to a boil"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put the steps for brewing a shot of espresso in order.",
-      "items": [
-       "Grind the coffee finely",
-       "Force hot water through the grounds",
-       "Collect the concentrated shot"
-      ]
+      "front": "How does an espresso machine brew coffee?",
+      "back": "Forces hot water through fine grounds"
      }
     ]
    },
@@ -1065,26 +594,14 @@
     "statement": "Kopi luwak is made from beans recovered after Asian palm civets eat the coffee fruit and pass the seeds.",
     "detail": "The beans are collected from the civets' droppings. The resulting coffee can sell at particularly high prices.",
     "source": "https://en.wikipedia.org/wiki/Coffee",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which animal eats the coffee fruits used to produce kopi luwak?",
-      "answer": "Asian palm civet",
-      "wrong": [
-       "Asian elephant",
-       "Common palm squirrel",
-       "Rhesus macaque"
-      ]
+      "front": "Which animal eats the coffee fruits used to produce kopi luwak?",
+      "back": "Asian palm civet"
      },
      {
-      "format": "type",
-      "prompt": "What is the name of the coffee made from beans recovered from palm civet droppings?",
-      "accepted": [
-       "Kopi luwak",
-       "Civet coffee",
-       "Palm civet coffee",
-       "Luwak coffee"
-      ]
+      "front": "What is the name of the coffee made from beans recovered from palm civet droppings?",
+      "back": "Kopi luwak"
      }
     ]
    }
@@ -1100,36 +617,14 @@
     "statement": "Sous vide cooks food sealed in a precisely heated water bath, while cooking en papillote bakes food in a pouch so it steams in its own moisture.",
     "detail": "A sous vide container can be a sealed bag or glass jar, and the cooking time can be longer than with other methods.",
     "source": "https://en.wikipedia.org/wiki/Cooking",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which method uses a precisely controlled water bath to cook food in a sealed bag or jar?",
-      "answer": "Sous vide",
-      "wrong": [
-       "En papillote",
-       "Pressure cooking",
-       "Oven braising"
-      ]
+      "front": "Which method uses a precisely controlled water bath to cook food in a sealed bag or jar?",
+      "back": "Sous vide"
      },
      {
-      "format": "sort",
-      "prompt": "Which technique is used in each example?",
-      "groups": [
-       {
-        "name": "Sous vide",
-        "items": [
-         "Cooking sealed chicken in a temperature-controlled water bath",
-         "Cooking vegetables in a sealed jar in a temperature-controlled bath"
-        ]
-       },
-       {
-        "name": "En papillote",
-        "items": [
-         "Baking fish in a pouch that traps its steam",
-         "Baking vegetables in a pouch so their moisture steams them"
-        ]
-       }
-      ]
+      "front": "What does it mean to cook fish en papillote?",
+      "back": "To bake it in a pouch so it steams in its own moisture"
      }
     ]
    },
@@ -1140,24 +635,14 @@
     "statement": "A roux made with butter and flour thickens sauces and stews.",
     "detail": "Starch supplies the thickening power. A mixture of cornstarch and water can serve a similar purpose.",
     "source": "https://en.wikipedia.org/wiki/Cooking",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which mixture is a classic roux for thickening a sauce?",
-      "answer": "Butter and flour",
-      "wrong": [
-       "Butter and egg yolks",
-       "Flour and milk",
-       "Cream and egg yolks"
-      ]
+      "front": "Which two ingredients make a classic roux?",
+      "back": "Butter and flour"
      },
      {
-      "format": "type",
-      "prompt": "What is the butter-and-flour mixture used to thicken sauces and stews called?",
-      "accepted": [
-       "Roux",
-       "A roux"
-      ]
+      "front": "What is the butter-and-flour mixture used to thicken sauces and stews called?",
+      "back": "Roux"
      }
     ]
    },
@@ -1168,21 +653,14 @@
     "statement": "The Maillard reaction involves sugars reacting with amino acids, while caramelization comes from sugars breaking down under heat.",
     "detail": "Both reactions develop flavor. Maillard reactions also contribute to the familiar colors and aromas of cooked food.",
     "source": "https://en.wikipedia.org/wiki/Cooking",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair reacts in Maillard browning?",
-      "answer": "Sugars and amino acids",
-      "wrong": [
-       "Fats and amino acids",
-       "Sugars and cooking oils",
-       "Starches and cooking oils"
-      ]
+      "front": "Which two substances react in Maillard browning?",
+      "back": "Sugars and amino acids"
      },
      {
-      "format": "recall",
-      "prompt": "How does Maillard browning differ from caramelizing plain sugar?",
-      "answer": "Maillard browning involves a reaction between sugars and amino acids. In caramelization, heat breaks down sugars."
+      "front": "How does Maillard browning differ from caramelizing plain sugar?",
+      "back": "Maillard browning involves a reaction between sugars and amino acids. In caramelization, heat breaks down sugars."
      }
     ]
    }

@@ -1,7 +1,7 @@
 import Foundation
 import GRDB
 
-/// Read-only access to the compiled question library.
+/// Read-only access to the compiled card library.
 public final class ContentStore: Sendable {
     private let db: DatabaseQueue
 
@@ -69,12 +69,12 @@ public final class ContentStore: Sendable {
             """, [subject, Self.json(Array(seen)), limit])
     }
 
-    public func questions(factID: String) throws -> [Question] {
+    public func cards(factID: String) throws -> [Flashcard] {
         try db.read { db in
-            try Row.fetchAll(db, sql: "SELECT id, prompt, payload FROM question WHERE fact_id = ? ORDER BY rowid", arguments: [factID]).map { row in
-                let payload: String = row["payload"]
-                return Question(id: row["id"], factID: factID, prompt: row["prompt"],
-                                format: try JSONDecoder().decode(Question.Format.self, from: Data(payload.utf8)))
+            try Row.fetchAll(db, sql: "SELECT id, front, back, map FROM card WHERE fact_id = ? ORDER BY rowid", arguments: [factID]).map { row in
+                let map: String? = row["map"]
+                return Flashcard(id: row["id"], factID: factID, front: row["front"], back: row["back"],
+                                 place: try map.map { try JSONDecoder().decode(Flashcard.Place.self, from: Data($0.utf8)) })
             }
         }
     }

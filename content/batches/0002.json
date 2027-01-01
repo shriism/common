@@ -9,25 +9,14 @@
     "statement": "Every living human belongs to the species Homo sapiens.",
     "detail": "Several species once belonged to the genus Homo. Homo sapiens is the only one still alive.",
     "source": "https://en.wikipedia.org/wiki/Human",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which species includes all people alive today?",
-      "answer": "Homo sapiens",
-      "wrong": [
-       "Homo erectus",
-       "Homo habilis",
-       "Homo neanderthalensis"
-      ]
+      "front": "Which species includes all people alive today?",
+      "back": "Homo sapiens"
      },
      {
-      "format": "type",
-      "prompt": "What is the two-word scientific name of modern humans?",
-      "accepted": [
-       "Homo sapiens",
-       "H. sapiens",
-       "H sapiens"
-      ]
+      "front": "What is the two-word scientific name of modern humans?",
+      "back": "Homo sapiens"
      }
     ]
    },
@@ -38,46 +27,10 @@
     "statement": "Chimpanzees and bonobos are humans’ closest living relatives.",
     "detail": "Both belong to the genus Pan. Their lineage and ours split from a shared ancestor roughly 4 to 8 million years ago.",
     "source": "https://en.wikipedia.org/wiki/Human",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pair are humans’ closest living relatives?",
-      "answer": "Chimpanzees and bonobos",
-      "wrong": [
-       "Gorillas and orangutans",
-       "Chimpanzees and gorillas",
-       "Orangutans and gibbons"
-      ]
-     },
-     {
-      "format": "list",
-      "prompt": "Name the two living ape species most closely related to humans.",
-      "items": [
-       [
-        "Chimpanzee",
-        "Chimpanzees",
-        "Chimp",
-        "Chimps",
-        "Common chimpanzee",
-        "Common chimpanzees"
-       ],
-       [
-        "Bonobo",
-        "Bonobos",
-        "Pygmy chimpanzee",
-        "Pygmy chimpanzees"
-       ]
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Order these apes from most distantly to most closely related to humans.",
-      "items": [
-       "Gibbons",
-       "Orangutans",
-       "Gorillas",
-       "Chimpanzees and bonobos"
-      ]
+      "front": "Name the two living ape species most closely related to humans.",
+      "back": "Chimpanzee and Bonobo"
      }
     ]
    },
@@ -88,23 +41,14 @@
     "statement": "Homo sapiens emerged in Africa roughly 300,000 years ago.",
     "detail": "When our species spread out of Africa, some groups interbred with other humans, including Neanderthals.",
     "source": "https://en.wikipedia.org/wiki/Human",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where did Homo sapiens first emerge?",
-      "answer": "Africa",
-      "wrong": [
-       "Europe",
-       "Asia",
-       "Australia"
-      ]
+      "front": "Where did Homo sapiens first emerge?",
+      "back": "Africa"
      },
      {
-      "format": "number",
-      "prompt": "Roughly how many years ago did Homo sapiens emerge?",
-      "value": 300000,
-      "tolerance": 60000,
-      "unit": "years ago"
+      "front": "Roughly how many years ago did Homo sapiens emerge?",
+      "back": "About 300,000 years ago"
      }
     ]
    },
@@ -115,23 +59,14 @@
     "statement": "A typical human body cell with a nucleus has 23 pairs of chromosomes.",
     "detail": "One set comes from each parent. Human egg and sperm cells normally carry a single set of 23.",
     "source": "https://en.wikipedia.org/wiki/Human",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "How many chromosomes does a typical human body cell with a nucleus have in total?",
-      "answer": "46",
-      "wrong": [
-       "23",
-       "44",
-       "48"
-      ]
+      "front": "How many chromosomes does a typical human body cell with a nucleus have in total?",
+      "back": "46"
      },
      {
-      "format": "number",
-      "prompt": "How many pairs of chromosomes are in a typical human body cell with a nucleus?",
-      "value": 23,
-      "tolerance": 0,
-      "unit": "pairs"
+      "front": "How many pairs of chromosomes are in a typical human body cell with a nucleus?",
+      "back": "23 pairs"
      }
     ]
    },
@@ -142,31 +77,18 @@
     "statement": "Human language lets us combine a limited set of symbols to express an unlimited range of meanings.",
     "detail": "Language also lets us talk about things far away or events that have yet to happen. Speech, signs, and writing can convey the same meanings.",
     "source": "https://en.wikipedia.org/wiki/Human",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What ability lets people express a thought they have never put into words before?",
-      "answer": "Combining familiar words in new ways",
-      "wrong": [
-       "Repeating a phrase learned as a whole",
-       "Matching each thought to a fixed signal",
-       "Copying a sentence they heard earlier"
-      ]
+      "front": "What ability lets people express a thought they have never put into words before?",
+      "back": "Combining familiar words in new ways"
      },
      {
-      "format": "choice",
-      "prompt": "\"We should visit Rome next year.\" What ability of human language does this show?",
-      "answer": "Describing things that are not here and now",
-      "wrong": [
-       "Repeating a fixed set of signals",
-       "Expressing emotion through tone",
-       "Copying sounds from nature"
-      ]
+      "front": "\"We should visit Rome next year.\" What ability of human language does this show?",
+      "back": "Describing things that are not here and now"
      },
      {
-      "format": "recall",
-      "prompt": "How can a human language express new ideas without needing a new word for each one?",
-      "answer": "People can combine familiar words or signs in new ways to express meanings they have never expressed before."
+      "front": "How can a human language express new ideas without needing a new word for each one?",
+      "back": "People can combine familiar words or signs in new ways to express meanings they have never expressed before."
      }
     ]
    }
@@ -182,26 +104,14 @@
     "statement": "Every living organism is made of one or more cells.",
     "detail": "A bacterium is a single cell, while animals and plants contain many cells. New cells come from existing ones dividing.",
     "source": "https://en.wikipedia.org/wiki/Life",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What basic unit do a bacterium and an animal have in common?",
-      "answer": "A cell",
-      "wrong": [
-       "A tissue",
-       "An organ",
-       "A nucleus"
-      ]
+      "front": "What basic unit do a bacterium and an animal have in common?",
+      "back": "A cell"
      },
      {
-      "format": "type",
-      "prompt": "What is the basic structural unit of living organisms?",
-      "accepted": [
-       "Cell",
-       "A cell",
-       "Cells",
-       "The cell"
-      ]
+      "front": "What is the basic structural unit of living organisms?",
+      "back": "Cell"
      }
     ]
    },
@@ -212,24 +122,14 @@
     "statement": "DNA carries the inherited instructions that cells use to grow and function.",
     "detail": "Most DNA consists of two strands twisted into a double helix. In animals and plants, most DNA is stored in the cell nucleus.",
     "source": "https://en.wikipedia.org/wiki/Life",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What shape do the two strands in most DNA molecules form?",
-      "answer": "A double helix",
-      "wrong": [
-       "A folded sheet",
-       "A single spiral",
-       "A hollow tube"
-      ]
+      "front": "What shape do the two strands in most DNA molecules form?",
+      "back": "A double helix"
      },
      {
-      "format": "type",
-      "prompt": "What molecule carries the inherited instructions in living cells?",
-      "accepted": [
-       "DNA",
-       "Deoxyribonucleic acid"
-      ]
+      "front": "What molecule carries the inherited instructions in living cells?",
+      "back": "DNA"
      }
     ]
    },
@@ -240,21 +140,14 @@
     "statement": "Bacteria are cells, while viruses can make copies only inside a host cell.",
     "detail": "Viruses have genes and evolve, but they lack their own metabolism. That combination is one reason scientists disagree about whether viruses count as alive.",
     "source": "https://en.wikipedia.org/wiki/Life",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does a virus need in order to make more copies of itself?",
-      "answer": "A host cell",
-      "wrong": [
-       "A second virus",
-       "A supply of oxygen",
-       "A source of sunlight"
-      ]
+      "front": "What does a virus need in order to make more copies of itself?",
+      "back": "A host cell"
      },
      {
-      "format": "recall",
-      "prompt": "Why is a bacterium considered alive while the status of a virus is debated?",
-      "answer": "A bacterium is a cell with its own metabolism. A virus has genes and evolves, but it has no metabolism of its own and relies on host cells to reproduce."
+      "front": "Why is a bacterium considered alive while the status of a virus is debated?",
+      "back": "A bacterium is a cell with its own metabolism. A virus has genes and evolves, but it has no metabolism of its own and relies on host cells to reproduce."
      }
     ]
    },
@@ -265,23 +158,14 @@
     "statement": "Life on Earth dates back at least 3.5 billion years.",
     "detail": "One line of evidence is fossilized microbial mats in ancient sandstone from Western Australia.",
     "source": "https://en.wikipedia.org/wiki/Life",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which find provides evidence of life more than 3 billion years ago?",
-      "answer": "Fossilized microbial mats",
-      "wrong": [
-       "Fossilized animal skeletons",
-       "Fossilized tree trunks",
-       "Fossilized plant leaves"
-      ]
+      "front": "What evidence shows that life existed more than 3 billion years ago?",
+      "back": "Fossilized microbial mats"
      },
      {
-      "format": "number",
-      "prompt": "Life on Earth goes back at least how many billion years?",
-      "value": 3.5,
-      "tolerance": 0.3,
-      "unit": "billion years"
+      "front": "Life on Earth goes back at least how many billion years?",
+      "back": "About 3.5 billion years"
      }
     ]
    },
@@ -292,31 +176,18 @@
     "statement": "Biological evolution happens when inherited traits change in frequency in a population across generations.",
     "detail": "Natural selection and genetic drift can both shift how common a trait is. Over time, evolutionary changes can give rise to new species.",
     "source": "https://en.wikipedia.org/wiki/Life",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which change in a population would count as evolution?",
-      "answer": "An inherited color becomes more common over generations",
-      "wrong": [
-       "Adults grow larger as they mature during a single season",
-       "Individuals move to a new habitat in search of food",
-       "Young animals learn to find food by watching adults"
-      ]
+      "front": "What changes in a population when it evolves?",
+      "back": "How common its inherited traits are"
      },
      {
-      "format": "choice",
-      "prompt": "What would show that a plant population is evolving?",
-      "answer": "An inherited trait spreads through successive generations",
-      "wrong": [
-       "Plants wilt on a hot afternoon and recover overnight",
-       "Many plants drop their leaves as temperatures fall",
-       "Plants grow faster after a week of abundant rain"
-      ]
+      "front": "What would show that a plant population is evolving?",
+      "back": "An inherited trait spreads through successive generations"
      },
      {
-      "format": "recall",
-      "prompt": "Why does an individual growing or learning during its lifetime differ from biological evolution?",
-      "answer": "Evolution is a change in how common inherited traits are across generations in a population. Growth or learning changes the individual during its lifetime."
+      "front": "Why does an individual growing or learning during its lifetime differ from biological evolution?",
+      "back": "Evolution is a change in how common inherited traits are across generations in a population. Growth or learning changes the individual during its lifetime."
      }
     ]
    }
@@ -332,36 +203,14 @@
     "statement": "The shift from foraging to farming let many people put down roots and build permanent settlements.",
     "detail": "Known as the Neolithic Revolution, the shift began around 10,000 BCE. Farming arose independently in several regions, from Mesopotamia to China and the Americas.",
     "source": "https://en.wikipedia.org/wiki/Human_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What change in how people got food helped lead to permanent villages?",
-      "answer": "Growing crops and raising animals",
-      "wrong": [
-       "Hunting across a wider territory",
-       "Gathering from more kinds of wild plants",
-       "Moving camps with the seasons"
-      ]
+      "front": "What change in how people got food helped lead to permanent villages?",
+      "back": "Growing crops and raising animals"
      },
      {
-      "format": "order",
-      "prompt": "Put these ways of getting food and living in order during the transition to farming.",
-      "items": [
-       "Live by hunting and gathering",
-       "Begin cultivating crops and raising animals",
-       "Live as farmers in permanent settlements"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What revolution marks the prehistoric shift from hunting and gathering to farming?",
-      "accepted": [
-       "Neolithic Revolution",
-       "The Neolithic Revolution",
-       "First Agricultural Revolution",
-       "Agricultural Revolution",
-       "Neolithic transition"
-      ]
+      "front": "What revolution marks the prehistoric shift from hunting and gathering to farming?",
+      "back": "Neolithic Revolution"
      }
     ]
    },
@@ -372,27 +221,14 @@
     "statement": "Cuneiform in Mesopotamia is the earliest known writing system.",
     "detail": "Writing appeared in Mesopotamia around 3300 BCE. Cuneiform began with picture signs that gradually took on more abstract shapes.",
     "source": "https://en.wikipedia.org/wiki/Human_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which early writing system developed in Mesopotamia?",
-      "answer": "Cuneiform",
-      "wrong": [
-       "Egyptian hieroglyphs",
-       "Early Chinese script",
-       "Maya script"
-      ]
+      "front": "Which early writing system developed in Mesopotamia?",
+      "back": "Cuneiform"
      },
      {
-      "format": "type",
-      "prompt": "In which ancient region did cuneiform originate?",
-      "accepted": [
-       "Mesopotamia",
-       "Ancient Mesopotamia",
-       "Sumer",
-       "Ancient Sumer",
-       "Southern Mesopotamia"
-      ]
+      "front": "In which ancient region did cuneiform originate?",
+      "back": "Mesopotamia"
      }
     ]
    },
@@ -403,24 +239,14 @@
     "statement": "European colonization of the Americas set off the Columbian Exchange of plants, animals, people, and diseases across the Atlantic.",
     "detail": "The exchange followed Columbus’s arrival in 1492 and included the forced movement of enslaved people.",
     "source": "https://en.wikipedia.org/wiki/Human_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which two parts of the world were linked by the Columbian Exchange?",
-      "answer": "The Americas and the Old World",
-      "wrong": [
-       "East Asia and the Indian subcontinent",
-       "Northern Europe and the Mediterranean",
-       "East Africa and the Arabian Peninsula"
-      ]
+      "front": "Which two parts of the world were linked by the Columbian Exchange?",
+      "back": "The Americas and the Old World"
      },
      {
-      "format": "type",
-      "prompt": "What is the name for the transfer of crops, animals, peoples, and diseases between the Old World and the Americas after 1492?",
-      "accepted": [
-       "Columbian Exchange",
-       "The Columbian Exchange"
-      ]
+      "front": "What is the name for the transfer of crops, animals, peoples, and diseases between the Old World and the Americas after 1492?",
+      "back": "Columbian Exchange"
      }
     ]
    },
@@ -431,28 +257,14 @@
     "statement": "The Industrial Revolution began in Great Britain in the late 1700s and shifted production toward factories and machines.",
     "detail": "Mechanization let producers make a wide range of goods faster and with less labor.",
     "source": "https://en.wikipedia.org/wiki/Human_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What replaced much handmade production during the Industrial Revolution?",
-      "answer": "Machines in factories",
-      "wrong": [
-       "Robots on assembly lines",
-       "Guild workshops",
-       "Farm cooperatives"
-      ]
+      "front": "What replaced much handmade production during the Industrial Revolution?",
+      "back": "Machines in factories"
      },
      {
-      "format": "type",
-      "prompt": "Where did the Industrial Revolution begin in the late 1700s?",
-      "accepted": [
-       "Great Britain",
-       "Britain",
-       "United Kingdom",
-       "UK",
-       "U.K.",
-       "England"
-      ]
+      "front": "Where did the Industrial Revolution begin in the late 1700s?",
+      "back": "Great Britain"
      }
     ]
    },
@@ -463,36 +275,14 @@
     "statement": "The Cold War was the rivalry between the United States and the Soviet Union and their allies after World War II.",
     "detail": "The rivalry drove an arms race and proxy wars. It ended in 1991 as the Soviet Union collapsed.",
     "source": "https://en.wikipedia.org/wiki/Human_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which two powers led the opposing sides in the Cold War?",
-      "answer": "United States and Soviet Union",
-      "wrong": [
-       "United States and China",
-       "United Kingdom and Soviet Union",
-       "United Kingdom and China"
-      ]
+      "front": "Which two powers led the opposing sides in the Cold War?",
+      "back": "United States and Soviet Union"
      },
      {
-      "format": "order",
-      "prompt": "Put these milestones in order, earliest to latest.",
-      "items": [
-       "End of World War II",
-       "Cuban Missile Crisis",
-       "Collapse of the Soviet Union"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "Which of the two Cold War superpowers collapsed in 1991?",
-      "accepted": [
-       "Soviet Union",
-       "The Soviet Union",
-       "USSR",
-       "U.S.S.R.",
-       "Union of Soviet Socialist Republics"
-      ]
+      "front": "Which of the two Cold War superpowers collapsed in 1991?",
+      "back": "Soviet Union"
      }
     ]
    },
@@ -503,25 +293,10 @@
     "statement": "The United Nations was founded in 1945 to help prevent future wars.",
     "detail": "Its predecessor in that role, the League of Nations, was formed after World War I. The UN adopted the Universal Declaration of Human Rights in 1948.",
     "source": "https://en.wikipedia.org/wiki/Human_history",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which organization was founded at the end of World War II to help prevent future wars?",
-      "answer": "United Nations",
-      "wrong": [
-       "League of Nations",
-       "European Union",
-       "North Atlantic Treaty Organization"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these milestones in order, earliest to latest.",
-      "items": [
-       "Formation of the League of Nations",
-       "Founding of the United Nations",
-       "Adoption of the Universal Declaration of Human Rights"
-      ]
+      "front": "Which organization was founded at the end of World War II to help prevent future wars?",
+      "back": "United Nations"
      }
     ]
    }
@@ -537,31 +312,18 @@
     "statement": "A mathematical proof uses logical steps from accepted starting points or established results to show that a claim follows.",
     "detail": "Euclid organized geometry this way in Elements around 300 BCE. Mathematicians call the basic assumptions axioms or postulates.",
     "source": "https://en.wikipedia.org/wiki/Mathematics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "You measure 50 triangles and every set of angles adds up to 180°. What have you shown?",
-      "answer": "Strong evidence, but not a proof",
-      "wrong": [
-       "A proof for all triangles",
-       "A proof for large triangles only",
-       "Nothing of any use"
-      ]
+      "front": "You measure 50 triangles and every set of angles adds up to 180°. What have you shown?",
+      "back": "Strong evidence, but not a proof"
      },
      {
-      "format": "choice",
-      "prompt": "A number rule works in hundreds of test cases. What establishes it for every case?",
-      "answer": "An argument showing why the rule must always hold",
-      "wrong": [
-       "A larger sample that includes very large numbers",
-       "A second computer test that agrees with the first",
-       "A check of the examples by a different researcher"
-      ]
+      "front": "A number rule works in hundreds of test cases. What establishes it for every case?",
+      "back": "An argument showing why the rule must always hold"
      },
      {
-      "format": "recall",
-      "prompt": "Why is checking examples different from proving a mathematical claim?",
-      "answer": "Examples show the claim works in those cases. A proof gives a logical argument that shows it must hold under the stated assumptions."
+      "front": "Why is checking examples different from proving a mathematical claim?",
+      "back": "Examples show the claim works in those cases. A proof gives a logical argument that shows it must hold under the stated assumptions."
      }
     ]
    },
@@ -572,30 +334,14 @@
     "statement": "The Hindu–Arabic numeral system used worldwide today developed in India and reached the West through Islamic mathematics.",
     "detail": "The system took shape over the first millennium CE, and mathematicians in the Islamic world later added the decimal point.",
     "source": "https://en.wikipedia.org/wiki/Mathematics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Where did the numeral system now used worldwide first develop?",
-      "answer": "India",
-      "wrong": [
-       "Egypt",
-       "Greece",
-       "China"
-      ]
+      "front": "Where did the numeral system now used worldwide first develop?",
+      "back": "India"
      },
      {
-      "format": "type",
-      "prompt": "What is the name of the numeral system that developed in India and reached the West through Islamic mathematics?",
-      "accepted": [
-       "Hindu–Arabic numeral system",
-       "Hindu Arabic numerals",
-       "Hindu Arabic numeral system",
-       "Hindu-Arabic numerals",
-       "Arabic numerals",
-       "Arabic numeral system",
-       "Indo-Arabic numerals",
-       "Indo-Arabic numeral system"
-      ]
+      "front": "What is the name of the numeral system that developed in India and reached the West through Islamic mathematics?",
+      "back": "Hindu–Arabic numeral system"
      }
     ]
    },
@@ -606,37 +352,18 @@
     "statement": "Cartesian coordinates specify a position on a flat plane with a pair of numbers.",
     "detail": "René Descartes introduced this way to connect geometry and algebra. It lets you describe a point’s position with numbers instead of a drawing alone.",
     "source": "https://en.wikipedia.org/wiki/Mathematics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What does a pair like (3, 5) specify on a Cartesian grid?",
-      "answer": "The position of one point",
-      "wrong": [
-       "The length of one line",
-       "The slope of one line",
-       "The size of one angle"
-      ]
+      "front": "What does a pair like (3, 5) specify on a Cartesian grid?",
+      "back": "The position of one point"
      },
      {
-      "format": "choice",
-      "prompt": "On a standard graph, how do you get from the center to the point (3, 5)?",
-      "answer": "Right 3, then up 5",
-      "wrong": [
-       "Up 3, then right 5",
-       "Left 3, then up 5",
-       "Right 3, then down 5"
-      ]
+      "front": "On a standard graph, how do you get from the center to the point (3, 5)?",
+      "back": "Right 3, then up 5"
      },
      {
-      "format": "type",
-      "prompt": "What is the name for the coordinate system associated with René Descartes?",
-      "accepted": [
-       "Cartesian coordinates",
-       "Cartesian coordinate system",
-       "Cartesian",
-       "Rectangular coordinates",
-       "Rectangular coordinate system"
-      ]
+      "front": "What is the name for the coordinate system associated with René Descartes?",
+      "back": "Cartesian coordinates"
      }
     ]
    },
@@ -647,34 +374,14 @@
     "statement": "Isaac Newton and Gottfried Wilhelm Leibniz independently developed calculus in the 1600s.",
     "detail": "Calculus gives mathematicians a way to work with continuously changing quantities. Its two main parts are differential and integral calculus.",
     "source": "https://en.wikipedia.org/wiki/Mathematics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What did Newton and Leibniz develop independently?",
-      "answer": "Calculus",
-      "wrong": [
-       "Symbolic algebra",
-       "Cartesian coordinates",
-       "Logarithms"
-      ]
+      "front": "What did Newton and Leibniz develop independently?",
+      "back": "Calculus"
      },
      {
-      "format": "list",
-      "prompt": "Name the two mathematicians who independently developed calculus in the 17th century.",
-      "items": [
-       [
-        "Isaac Newton",
-        "Newton",
-        "Sir Isaac Newton"
-       ],
-       [
-        "Gottfried Wilhelm Leibniz",
-        "Gottfried Leibniz",
-        "Leibniz",
-        "Leibnitz",
-        "Gottfried Wilhelm Leibnitz"
-       ]
-      ]
+      "front": "Name the two mathematicians who independently developed calculus in the 17th century.",
+      "back": "Isaac Newton and Gottfried Wilhelm Leibniz"
      }
     ]
    },
@@ -685,35 +392,18 @@
     "statement": "A variable is a symbol that can stand for an unknown or unspecified number in an equation or formula.",
     "detail": "Using variables lets one formula describe a relationship for many numbers. Mathematicians often use letters as variable symbols.",
     "source": "https://en.wikipedia.org/wiki/Mathematics",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In the equation x + 4 = 11, what job does x do?",
-      "answer": "Stands for the unknown number",
-      "wrong": [
-       "Tells you which operation to use",
-       "Shows the result of the addition",
-       "Identifies the unit of measurement"
-      ]
+      "front": "In the equation x + 4 = 11, what job does x do?",
+      "back": "Stands for the unknown number"
      },
      {
-      "format": "choice",
-      "prompt": "Why use a letter for the side length in a formula for the area of a square?",
-      "answer": "The formula can work for different side lengths",
-      "wrong": [
-       "The formula can turn any area into a length",
-       "The letter fixes the side length at one value",
-       "The letter sets the unit for every measurement"
-      ]
+      "front": "Why use a letter for the side length in a formula for the area of a square?",
+      "back": "The formula can work for different side lengths"
      },
      {
-      "format": "type",
-      "prompt": "What is the mathematical term for a symbol that stands for an unspecified number in a formula?",
-      "accepted": [
-       "Variable",
-       "A variable",
-       "Variables"
-      ]
+      "front": "What is the mathematical term for a symbol that stands for an unspecified number in a formula?",
+      "back": "Variable"
      }
     ]
    }
@@ -729,25 +419,14 @@
     "statement": "Socrates, Plato, and Aristotle helped shape ancient Greek philosophy around questions of conduct, knowledge, and reality.",
     "detail": "Socrates urged people to examine their own lives, a practical example of the Greek turn toward questions about how people should live.",
     "source": "https://en.wikipedia.org/wiki/Philosophy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which Greek philosopher argued that a life without self-examination is not worth living?",
-      "answer": "Socrates",
-      "wrong": [
-       "Plato",
-       "Aristotle",
-       "Thales"
-      ]
+      "front": "Which Greek philosopher argued that a life without self-examination is not worth living?",
+      "back": "Socrates"
      },
      {
-      "format": "order",
-      "prompt": "Order these classical Greek philosophers by when they were born, earliest first.",
-      "items": [
-       "Socrates",
-       "Plato",
-       "Aristotle"
-      ]
+      "front": "Put Aristotle, Plato and Socrates in order, earliest first.",
+      "back": "Socrates, Plato, Aristotle. Each taught the next."
      }
     ]
    },
@@ -758,29 +437,14 @@
     "statement": "Confucianism traces back to Confucius and teaches that moral virtues help create harmony in society.",
     "detail": "It arose in ancient China during an era of political turmoil, when several schools were asking how people and governments ought to act.",
     "source": "https://en.wikipedia.org/wiki/Philosophy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which tradition founded in ancient China emphasizes how moral virtues help produce social harmony?",
-      "answer": "Confucianism",
-      "wrong": [
-       "Daoism",
-       "Mohism",
-       "Legalism"
-      ]
+      "front": "Which tradition founded in ancient China emphasizes how moral virtues help produce social harmony?",
+      "back": "Confucianism"
      },
      {
-      "format": "type",
-      "prompt": "Which ancient Chinese thinker gave his name to a philosophy of moral conduct and social harmony?",
-      "accepted": [
-       "Confucius",
-       "Kong Fuzi",
-       "Kongzi",
-       "Kong Qiu",
-       "K’ung Fu-tzu",
-       "Kung Fu Tzu",
-       "Master Kong"
-      ]
+      "front": "Which ancient Chinese thinker gave his name to a philosophy of moral conduct and social harmony?",
+      "back": "Confucius"
      }
     ]
    },
@@ -791,36 +455,10 @@
     "statement": "Consequentialism judges actions by their results, while duty-based ethics judges them by whether they follow moral duties.",
     "detail": "Utilitarianism is one form of consequentialism. It asks which action would increase overall happiness and reduce suffering.",
     "source": "https://en.wikipedia.org/wiki/Philosophy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "One person asks whether lying will do more good than harm. What would a duty-based approach ask instead?",
-      "answer": "Whether telling the truth is a moral obligation",
-      "wrong": [
-       "Whether the lie helps more people than it harms",
-       "Whether an honest answer would cause more harm",
-       "Whether lying can produce a better outcome"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Which approach is each person using to judge a decision?",
-      "groups": [
-       {
-        "name": "Consequences",
-        "items": [
-         "Choose the action that reduces overall suffering",
-         "Judge a policy by how it affects people’s well-being"
-        ]
-       },
-       {
-        "name": "Duties",
-        "items": [
-         "Refuse to lie because honesty is an obligation",
-         "Keep a promise because you have a duty to honor it"
-        ]
-       }
-      ]
+      "front": "One person asks whether a lie will do more good than harm. What would a duty-based approach ask instead?",
+      "back": "Whether telling the truth is a moral obligation"
      }
     ]
    },
@@ -831,36 +469,14 @@
     "statement": "A valid deduction guarantees its conclusion if its starting statements are true, while an inductive generalization can be wrong even when the examples are accurate.",
     "detail": "Seeing many black ravens supports a generalization about raven color. A broader conclusion from those observations still leaves room for a counterexample.",
     "source": "https://en.wikipedia.org/wiki/Philosophy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Seeing many black ravens, someone concludes that all ravens are black. What kind of reasoning is this?",
-      "answer": "Induction",
-      "wrong": [
-       "Deduction",
-       "A definition",
-       "An analogy"
-      ]
+      "front": "Seeing many black ravens, someone concludes that all ravens are black. What kind of reasoning is this?",
+      "back": "Induction"
      },
      {
-      "format": "sort",
-      "prompt": "Is each conclusion certain if its starting statements are true?",
-      "groups": [
-       {
-        "name": "Certain (deduction)",
-        "items": [
-         "All mammals breathe air. Whales are mammals. So whales breathe air.",
-         "The store is closed every Sunday. Today is Sunday. So it is closed."
-        ]
-       },
-       {
-        "name": "Likely (induction)",
-        "items": [
-         "Every raven seen so far is black. So all ravens are black.",
-         "The last five buses were late. So the next one will be."
-        ]
-       }
-      ]
+      "front": "How does deduction differ from induction?",
+      "back": "Deduction guarantees its conclusion if the premises are true. Induction only makes it likely."
      }
     ]
    },
@@ -871,31 +487,18 @@
     "statement": "A true belief can still fall short of knowledge if you arrived at it by a lucky guess.",
     "detail": "Philosophers call the study of knowledge epistemology. An influential account says knowledge requires a true belief and a good reason for it, though philosophers dispute whether those conditions are enough.",
     "source": "https://en.wikipedia.org/wiki/Philosophy",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Maya guesses that a coin landed heads, and it did. What is missing if her true belief is to count as knowledge?",
-      "answer": "A reason to think it landed heads",
-      "wrong": [
-       "A stronger feeling that she was right",
-       "A different way to phrase her guess",
-       "A record of when she made the guess"
-      ]
+      "front": "Maya guesses that a coin landed heads, and it did. What is missing if her true belief is to count as knowledge?",
+      "back": "A reason to think it landed heads"
      },
      {
-      "format": "choice",
-      "prompt": "Which person has the clearest basis for knowing that a bicycle is in the garage?",
-      "answer": "Someone who just saw it in the garage",
-      "wrong": [
-       "Someone who hopes it is in the garage",
-       "Someone who guessed it was in the garage",
-       "Someone who knows it is usually in the garage"
-      ]
+      "front": "Why does seeing a bicycle in the garage count as knowing it's there?",
+      "back": "You have a good reason for a true belief"
      },
      {
-      "format": "recall",
-      "prompt": "Why might guessing the right answer fall short of knowing it?",
-      "answer": "The guess can be true by luck. Knowledge ordinarily calls for some justification or evidence for believing the answer."
+      "front": "Why might guessing the right answer fall short of knowing it?",
+      "back": "The guess can be true by luck. Knowledge ordinarily calls for some justification or evidence for believing the answer."
      }
     ]
    }
@@ -911,23 +514,10 @@
     "statement": "The ocean covers about 71% of Earth’s surface.",
     "detail": "It also holds almost all of Earth’s water. Dry land makes up about 29% of the surface.",
     "source": "https://en.wikipedia.org/wiki/Earth",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "About what share of Earth’s surface is ocean?",
-      "answer": "Seven-tenths",
-      "wrong": [
-       "Three-tenths",
-       "One-half",
-       "Nine-tenths"
-      ]
-     },
-     {
-      "format": "number",
-      "prompt": "About what percentage of Earth’s surface is covered by ocean?",
-      "value": 71,
-      "tolerance": 4,
-      "unit": "%"
+      "front": "About what percentage of Earth’s surface is covered by ocean?",
+      "back": "About 71%"
      }
     ]
    },
@@ -938,23 +528,10 @@
     "statement": "Earth formed about 4.5 billion years ago.",
     "detail": "Earth and the other bodies in the Solar System formed as the Sun developed. The oldest known material in the Solar System dates to about 4.57 billion years ago.",
     "source": "https://en.wikipedia.org/wiki/Earth",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which age is closest to Earth’s?",
-      "answer": "4.5 billion years",
-      "wrong": [
-       "450 million years",
-       "45 million years",
-       "14 billion years"
-      ]
-     },
-     {
-      "format": "number",
-      "prompt": "How old is Earth, in billions of years?",
-      "value": 4.5,
-      "tolerance": 0.25,
-      "unit": "billion years"
+      "front": "How old is Earth, in billions of years?",
+      "back": "About 4.5 billion years"
      }
     ]
    },
@@ -965,31 +542,18 @@
     "statement": "Earth’s tilted axis gives the northern and southern hemispheres opposite seasons as the planet orbits the Sun.",
     "detail": "During summer, the Sun climbs higher in the sky and stays above the horizon longer. Earth actually comes closest to the Sun in early January.",
     "source": "https://en.wikipedia.org/wiki/Earth",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Why does the hemisphere tilted toward the Sun have summer?",
-      "answer": "It gets more direct sunlight and longer days",
-      "wrong": [
-       "It gets more direct sunlight and shorter days",
-       "It gets less direct sunlight and longer days",
-       "It gets less direct sunlight and shorter days"
-      ]
+      "front": "Why does the hemisphere tilted toward the Sun have summer?",
+      "back": "It gets more direct sunlight and longer days"
      },
      {
-      "format": "choice",
-      "prompt": "It’s summer in the Southern Hemisphere. What season is it in the Northern Hemisphere?",
-      "answer": "Winter",
-      "wrong": [
-       "Spring",
-       "Summer",
-       "Fall"
-      ]
+      "front": "It’s summer in the Southern Hemisphere. What season is it in the Northern Hemisphere?",
+      "back": "Winter"
      },
      {
-      "format": "recall",
-      "prompt": "Why can one hemisphere have summer while the other has winter?",
-      "answer": "Earth’s axis is tilted. When one hemisphere tilts toward the Sun and gets longer days and more direct sunlight, the other tilts away and gets shorter days and less direct sunlight."
+      "front": "Why can one hemisphere have summer while the other has winter?",
+      "back": "Earth’s axis is tilted. When one hemisphere tilts toward the Sun and gets longer days and more direct sunlight, the other tilts away and gets shorter days and less direct sunlight."
      }
     ]
    },
@@ -1000,40 +564,10 @@
     "statement": "Earth’s tectonic plates can move toward each other, pull apart, or slide past each other.",
     "detail": "The plates include the crust and the rigid top of the mantle. Their boundaries are places where earthquakes, volcanoes, and mountains can occur.",
     "source": "https://en.wikipedia.org/wiki/Earth",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which is NOT one of the main ways tectonic plates move at their boundaries?",
-      "answer": "Spinning in place",
-      "wrong": [
-       "Moving toward each other",
-       "Pulling apart",
-       "Sliding past each other"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Match each kind of plate boundary to the movement there.",
-      "groups": [
-       {
-        "name": "Convergent",
-        "items": [
-         "Plates move toward each other"
-        ]
-       },
-       {
-        "name": "Divergent",
-        "items": [
-         "Plates pull away from each other"
-        ]
-       },
-       {
-        "name": "Transform",
-        "items": [
-         "Plates slide sideways past each other"
-        ]
-       }
-      ]
+      "front": "What are the three ways tectonic plates move at their boundaries?",
+      "back": "Together (convergent), apart (divergent) and sideways past each other (transform)"
      }
     ]
    },
@@ -1044,23 +578,14 @@
     "statement": "Nitrogen makes up about 78% of Earth’s dry atmosphere.",
     "detail": "Oxygen makes up about 21%, and argon accounts for most of the remaining 1%. The amount of water vapor varies.",
     "source": "https://en.wikipedia.org/wiki/Earth",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which gas is most abundant in Earth’s atmosphere?",
-      "answer": "Nitrogen",
-      "wrong": [
-       "Oxygen",
-       "Argon",
-       "Carbon dioxide"
-      ]
+      "front": "Which gas is most abundant in Earth’s atmosphere?",
+      "back": "Nitrogen"
      },
      {
-      "format": "number",
-      "prompt": "Roughly what percentage of dry air is nitrogen?",
-      "value": 78,
-      "tolerance": 5,
-      "unit": "%"
+      "front": "Roughly what percentage of dry air is nitrogen?",
+      "back": "About 78%"
      }
     ]
    },
@@ -1071,24 +596,14 @@
     "statement": "The Moon’s gravitational pull causes tides on Earth.",
     "detail": "The same gravitational interaction keeps the Moon turning once per orbit, so it keeps nearly the same side facing Earth.",
     "source": "https://en.wikipedia.org/wiki/Earth",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which nearby body’s gravity is the main cause of tides on Earth?",
-      "answer": "The Moon",
-      "wrong": [
-       "The Sun",
-       "Venus",
-       "Jupiter"
-      ]
+      "front": "Which nearby body’s gravity is the main cause of tides on Earth?",
+      "back": "The Moon"
      },
      {
-      "format": "type",
-      "prompt": "Which object in the sky has the gravity most responsible for Earth's tides?",
-      "accepted": [
-       "The Moon",
-       "Moon"
-      ]
+      "front": "Which object in the sky has the gravity most responsible for Earth's tides?",
+      "back": "The Moon"
      }
     ]
    }
@@ -1104,26 +619,10 @@
     "statement": "Scientists can test a proposed explanation by checking a prediction it makes against observations or experiments.",
     "detail": "A prediction that fails can help narrow the search. Researchers may then revise the hypothesis or discard it.",
     "source": "https://en.wikipedia.org/wiki/Science",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What makes a prediction useful for testing a scientific explanation?",
-      "answer": "Evidence could show that the prediction is wrong",
-      "wrong": [
-       "Every possible outcome could fit the prediction",
-       "The prediction is formulated after the results are known",
-       "The prediction describes what researchers hope to see"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put the steps of a typical scientific test in order.",
-      "items": [
-       "Notice a pattern that needs explaining",
-       "Propose an explanation and make a prediction",
-       "Check the prediction against evidence",
-       "Draw a conclusion about the explanation"
-      ]
+      "front": "What makes a prediction useful for testing a scientific explanation?",
+      "back": "Evidence could show that it's wrong"
      }
     ]
    },
@@ -1134,21 +633,14 @@
     "statement": "A scientific hypothesis is a proposed explanation that can be tested, while a scientific theory explains a broader body of evidence.",
     "detail": "A hypothesis that holds up under testing may become part of a theory. One theory can connect several hypotheses and account for many observations.",
     "source": "https://en.wikipedia.org/wiki/Science",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "In science, what is a theory?",
-      "answer": "A tested explanation for many observations",
-      "wrong": [
-       "A guess that has not been tested yet",
-       "A hunch shared by most scientists",
-       "A fact that no longer needs evidence"
-      ]
+      "front": "In science, what is a theory?",
+      "back": "A tested explanation for many observations"
      },
      {
-      "format": "recall",
-      "prompt": "How does a tested scientific hypothesis fit into a theory?",
-      "answer": "If it holds up under testing, it can become part of a broader explanation that connects multiple observations or hypotheses."
+      "front": "How does a tested scientific hypothesis fit into a theory?",
+      "back": "If it holds up under testing, it can become part of a broader explanation that connects multiple observations or hypotheses."
      }
     ]
    },
@@ -1159,21 +651,14 @@
     "statement": "A correlation shows that two things vary together, while causation means a change in one produces a change in the other.",
     "detail": "An experiment can help test causation by varying a suspected cause and observing the result.",
     "source": "https://en.wikipedia.org/wiki/Science",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Plants in brighter rooms are taller, but the rooms differ in other ways. What does the observation alone show?",
-      "answer": "Light and height are associated in the sample",
-      "wrong": [
-       "Light is the only reason the plants grew taller",
-       "Taller plants make the rooms brighter",
-       "Increasing light always makes plants taller"
-      ]
+      "front": "Plants in brighter rooms are taller, but the rooms differ in other ways. What does the observation alone show?",
+      "back": "Light and height are associated in the sample"
      },
      {
-      "format": "recall",
-      "prompt": "Why might a researcher vary light while keeping other growing conditions the same?",
-      "answer": "It helps isolate the effect of light and test whether it causes the difference in plant growth."
+      "front": "Why might a researcher vary light while keeping other growing conditions the same?",
+      "back": "It helps isolate the effect of light and test whether it causes the difference in plant growth."
      }
     ]
    },
@@ -1184,36 +669,14 @@
     "statement": "Peer review scrutinizes how a study was done and interpreted, while replication tests whether a similar study yields a similar result.",
     "detail": "Independent researchers can repeat experiments after results are published. Seeing whether a result holds up helps judge how dependable it is.",
     "source": "https://en.wikipedia.org/wiki/Science",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which action checks whether a finding can be replicated?",
-      "answer": "An independent team repeats the experiment",
-      "wrong": [
-       "A reviewer reads the experiment’s methods",
-       "An editor asks for a clearer explanation",
-       "The authors describe the original results again"
-      ]
+      "front": "What does it mean to replicate a finding?",
+      "back": "An independent team repeats the study and gets the same result"
      },
      {
-      "format": "sort",
-      "prompt": "Which actions are examples of peer review or replication?",
-      "groups": [
-       {
-        "name": "Peer review",
-        "items": [
-         "A referee evaluates a paper’s methods",
-         "A referee checks whether the data support the authors’ conclusions"
-        ]
-       },
-       {
-        "name": "Replication",
-        "items": [
-         "Another lab repeats a published experiment",
-         "A new team reruns an experiment with fresh samples"
-        ]
-       }
-      ]
+      "front": "What do peer reviewers do?",
+      "back": "Check whether a paper's methods and data support its conclusions"
      }
     ]
    },
@@ -1224,36 +687,10 @@
     "statement": "Basic research aims to understand something, while applied research uses knowledge to tackle a practical problem.",
     "detail": "Basic discoveries can make new technologies possible. Applied projects often begin with a specific problem to solve.",
     "source": "https://en.wikipedia.org/wiki/Science",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which project is an example of basic research?",
-      "answer": "Investigating why a chemical reaction takes place",
-      "wrong": [
-       "Designing a filter to remove a specific contaminant",
-       "Testing how to make a motor use less energy",
-       "Finding a safer way to store a chemical product"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort these projects by their main goal.",
-      "groups": [
-       {
-        "name": "Basic research",
-        "items": [
-         "Explain why a reaction speeds up with heat",
-         "Find out how stars form"
-        ]
-       },
-       {
-        "name": "Applied research",
-        "items": [
-         "Improve a water filter",
-         "Design a more efficient electric motor"
-        ]
-       }
-      ]
+      "front": "How does basic research differ from applied research?",
+      "back": "Basic research seeks understanding. Applied research solves a practical problem."
      }
     ]
    }
@@ -1269,35 +706,14 @@
     "statement": "Cultural diffusion occurs when a practice, idea, or object spreads from one culture to another.",
     "detail": "Something can take on a different meaning in the new setting. The spread of Western restaurant chains into China illustrates how trade can bring a familiar form into a new culture.",
     "source": "https://en.wikipedia.org/wiki/Culture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which example shows cultural diffusion?",
-      "answer": "A cooking style catches on abroad after people encounter it through trade",
-      "wrong": [
-       "A traditional recipe is passed down within the family that uses it",
-       "Two isolated communities invent similar recipes independently",
-       "A community gradually stops making a dish it has long served"
-      ]
+      "front": "Yoga spreads from India to gyms across America. What is this an example of?",
+      "back": "Cultural diffusion"
      },
      {
-      "format": "choice",
-      "prompt": "Yoga spreads from India to gyms across America. What is this an example of?",
-      "answer": "Cultural diffusion",
-      "wrong": [
-       "Social stratification",
-       "Division of labor",
-       "Cultural isolation"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What is the term for the spread of a practice, idea, or object from one culture to another?",
-      "accepted": [
-       "Cultural diffusion",
-       "Diffusion",
-       "Cross-cultural diffusion"
-      ]
+      "front": "What is the term for the spread of a practice, idea, or object from one culture to another?",
+      "back": "Cultural diffusion"
      }
     ]
    },
@@ -1308,38 +724,14 @@
     "statement": "Material culture includes the objects a society makes, while nonmaterial culture includes its values, beliefs, and practices.",
     "detail": "A building can survive as physical evidence of a culture. The beliefs that once shaped what people did there may be harder to recover.",
     "source": "https://en.wikipedia.org/wiki/Culture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which would count as material culture?",
-      "answer": "The building used for a ceremony",
-      "wrong": [
-       "The beliefs behind the ceremony",
-       "The rules for attending the ceremony",
-       "The language spoken at the ceremony"
-      ]
+      "front": "Clothing, tools and buildings are what kind of culture?",
+      "back": "Material culture"
      },
      {
-      "format": "sort",
-      "prompt": "Sort each example into material or nonmaterial culture.",
-      "groups": [
-       {
-        "name": "Material",
-        "items": [
-         "Ceremonial clothing",
-         "A carved tool",
-         "A public building"
-        ]
-       },
-       {
-        "name": "Nonmaterial",
-        "items": [
-         "Beliefs about right and wrong",
-         "Rules for a ceremony",
-         "A spoken language"
-        ]
-       }
-      ]
+      "front": "Beliefs, rules and language are what kind of culture?",
+      "back": "Nonmaterial culture"
      }
     ]
    },
@@ -1350,25 +742,14 @@
     "statement": "A subculture is a group within a broader culture whose members share distinctive practices or values.",
     "detail": "People can take part in a subculture while still sharing many customs with the wider community.",
     "source": "https://en.wikipedia.org/wiki/Culture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these is best described as a subculture?",
-      "answer": "Skateboarders with their own slang and style",
-      "wrong": [
-       "Everyone who lives in one apartment building",
-       "All customers of one grocery store",
-       "People who were born in the same month"
-      ]
+      "front": "Skateboarders with their own slang and style are an example of what?",
+      "back": "A subculture"
      },
      {
-      "format": "type",
-      "prompt": "What is the term for a smaller culture with its own practices within a wider culture?",
-      "accepted": [
-       "Subculture",
-       "A subculture",
-       "Sub-culture"
-      ]
+      "front": "What is the term for a smaller culture with its own practices within a wider culture?",
+      "back": "Subculture"
      }
     ]
    },
@@ -1379,25 +760,14 @@
     "statement": "UNESCO helps coordinate international efforts to preserve cultural heritage and diversity.",
     "detail": "One international agreement protects cultural property during armed conflict. UNESCO also promotes diversity in cultural expression through a separate convention.",
     "source": "https://en.wikipedia.org/wiki/Culture",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which organization helps coordinate international efforts to protect cultural heritage?",
-      "answer": "UNESCO",
-      "wrong": [
-       "World Health Organization",
-       "World Trade Organization",
-       "International Monetary Fund"
-      ]
+      "front": "Which organization helps coordinate international efforts to protect cultural heritage?",
+      "back": "UNESCO"
      },
      {
-      "format": "type",
-      "prompt": "Which UN organization works with partners to protect cultural heritage around the world?",
-      "accepted": [
-       "UNESCO",
-       "U.N.E.S.C.O.",
-       "United Nations Educational, Scientific and Cultural Organization"
-      ]
+      "front": "Which UN organization works with partners to protect cultural heritage around the world?",
+      "back": "UNESCO"
      }
     ]
    }
@@ -1413,36 +783,10 @@
     "statement": "Social norms are shared expectations about behavior, and some are enforced through laws.",
     "detail": "Other norms work through informal expectations. What people consider acceptable can vary across groups.",
     "source": "https://en.wikipedia.org/wiki/Society",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which is an example of an informal social norm?",
-      "answer": "Wait your turn when people are lined up",
-      "wrong": [
-       "File taxes by the date set in law",
-       "Follow a court order to appear",
-       "Obtain a license the law requires"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort each expectation by whether it is a written law or an informal norm in the example.",
-      "groups": [
-       {
-        "name": "Written law",
-        "items": [
-         "File taxes by a statutory deadline",
-         "Comply with a law requiring a driving license"
-        ]
-       },
-       {
-        "name": "Informal norm",
-        "items": [
-         "Speak softly out of courtesy when others are reading",
-         "Wait your turn in a line"
-        ]
-       }
-      ]
+      "front": "Waiting your turn in line is what kind of rule?",
+      "back": "An informal social norm, not a written law"
      }
     ]
    },
@@ -1453,39 +797,18 @@
     "statement": "The division of labor lets people cooperate by taking on different kinds of work.",
     "detail": "In farming societies, food surpluses could support people in specialized roles such as craftspeople, educators, and merchants.",
     "source": "https://en.wikipedia.org/wiki/Society",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which village best illustrates the division of labor?",
-      "answer": "Some people grow food, some make tools, and some trade goods",
-      "wrong": [
-       "Each household grows food and makes all its own tools",
-       "Every household follows the same work routine each day",
-       "Everyone works on the same task for the entire season"
-      ]
+      "front": "Some villagers grow food, some make tools and some trade. What is this called?",
+      "back": "Division of labor"
      },
      {
-      "format": "choice",
-      "prompt": "What lets a craftsperson in a farming town spend much of the day making goods?",
-      "answer": "Other workers produce food the craftsperson can obtain",
-      "wrong": [
-       "All residents spend the same amount of time farming",
-       "Each household makes all the goods it consumes",
-       "Everyone in town must grow their own food"
-      ]
+      "front": "What lets a craftsperson in a farming town spend much of the day making goods?",
+      "back": "Other workers produce food the craftsperson can obtain"
      },
      {
-      "format": "type",
-      "prompt": "What is the term for splitting the work of a society among people who specialize in different tasks?",
-      "accepted": [
-       "Division of labor",
-       "Division of labour",
-       "Specialization of labor",
-       "Specialisation of labour",
-       "Labor specialization",
-       "Labour specialisation",
-       "Specialization"
-      ]
+      "front": "What is the term for splitting the work of a society among people who specialize in different tasks?",
+      "back": "Division of labor"
      }
     ]
    },
@@ -1496,25 +819,14 @@
     "statement": "Kinship includes socially recognized family ties through descent, marriage, and relationships such as adoption.",
     "detail": "In many societies, kinship helps determine how property or status passes from one person to another.",
     "source": "https://en.wikipedia.org/wiki/Society",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which of these people are kin, even without a shared ancestor?",
-      "answer": "A parent and an adopted child",
-      "wrong": [
-       "A boss and an employee",
-       "Two next-door neighbors",
-       "A teacher and a student"
-      ]
+      "front": "Can people be kin without a shared ancestor?",
+      "back": "Yes, through adoption or marriage"
      },
      {
-      "format": "type",
-      "prompt": "What is the social-science term for family relationships recognized through descent, marriage, or adoption?",
-      "accepted": [
-       "Kinship",
-       "Kinship ties",
-       "Kinship relations"
-      ]
+      "front": "What is the social-science term for family relationships recognized through descent, marriage, or adoption?",
+      "back": "Kinship"
      }
     ]
    },
@@ -1525,37 +837,10 @@
     "statement": "An industrial economy centers on mechanized production, while a post-industrial economy is dominated by services and information.",
     "detail": "Education, health care, and finance are examples of service sectors that grow in importance as the economy shifts away from manufacturing.",
     "source": "https://en.wikipedia.org/wiki/Society",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which change points toward a post-industrial economy?",
-      "answer": "Services account for a growing share of work",
-      "wrong": [
-       "Factories replace much of the farm labor",
-       "Production becomes more centered on raw materials",
-       "Machine-made goods replace handcrafted goods"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Sort these activities into goods production or services.",
-      "groups": [
-       {
-        "name": "Goods production",
-        "items": [
-         "Making finished products in a factory",
-         "Processing raw materials into manufactured goods"
-        ]
-       },
-       {
-        "name": "Services",
-        "items": [
-         "Providing health care",
-         "Teaching in a school",
-         "Providing financial services"
-        ]
-       }
-      ]
+      "front": "What marks the shift to a post-industrial economy?",
+      "back": "Services account for a growing share of work"
      }
     ]
    },
@@ -1566,37 +851,14 @@
     "statement": "Social stratification divides a society into layers with unequal wealth, status, or power.",
     "detail": "In many agrarian societies, owning land was a major source of wealth. Landowners often occupied a higher social position than the people who worked the land.",
     "source": "https://en.wikipedia.org/wiki/Society",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which pattern best shows social stratification in an agrarian society?",
-      "answer": "Landowners hold more wealth and power than tenant farmers",
-      "wrong": [
-       "Farmers in adjoining valleys grow different crops",
-       "People harvest different crops at different times of year",
-       "Herders move their animals between seasonal pastures"
-      ]
+      "front": "Landowners hold more wealth and power than tenant farmers. What is this an example of?",
+      "back": "Social stratification"
      },
      {
-      "format": "choice",
-      "prompt": "Which situation shows a social hierarchy based on power?",
-      "answer": "A ruling class has authority denied to most residents",
-      "wrong": [
-       "Two communities use different languages at home",
-       "Some households live farther from town than others",
-       "People have different roles in a shared festival"
-      ]
-     },
-     {
-      "format": "type",
-      "prompt": "What term describes the layering of a society by wealth, status, or power?",
-      "accepted": [
-       "Social stratification",
-       "Stratification",
-       "Social hierarchy",
-       "Class stratification",
-       "Socioeconomic stratification"
-      ]
+      "front": "What term describes the layering of a society by wealth, status, or power?",
+      "back": "Social stratification"
      }
     ]
    }
@@ -1612,25 +874,10 @@
     "statement": "Stone tools, controlled fire, and the wheel changed how people made things, prepared food, and carried goods.",
     "detail": "Fire made more foods available by making them easier to digest. Wheels let wagons carry heavy loads and helped potters produce vessels faster.",
     "source": "https://en.wikipedia.org/wiki/Technology",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "What did the wheel make easier for ancient societies?",
-      "answer": "Carrying heavy loads in wagons",
-      "wrong": [
-       "Smelting metal in furnaces",
-       "Preserving food by drying it",
-       "Making sharp edges on stones"
-      ]
-     },
-     {
-      "format": "order",
-      "prompt": "Put these technologies in order from earliest to most recent.",
-      "items": [
-       "Stone tools",
-       "Use of controlled fire",
-       "Wheeled carts"
-      ]
+      "front": "What did the wheel make easier for ancient societies?",
+      "back": "Carrying heavy loads in wagons"
      }
     ]
    },
@@ -1641,27 +888,14 @@
     "statement": "Movable-type printing helped printed knowledge spread more widely in Renaissance Europe.",
     "detail": "The press changed how people shared ideas many centuries before inventions such as the telephone and internet reduced other barriers to communication.",
     "source": "https://en.wikipedia.org/wiki/Technology",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which technology helped spread written knowledge in Renaissance Europe?",
-      "answer": "Movable-type printing press",
-      "wrong": [
-       "Electric telegraph",
-       "Mechanical typewriter",
-       "Photographic film"
-      ]
+      "front": "Which technology helped spread written knowledge in Renaissance Europe?",
+      "back": "Movable-type printing press"
      },
      {
-      "format": "type",
-      "prompt": "Which invention, using movable type, helped knowledge spread across Renaissance Europe?",
-      "accepted": [
-       "Printing press",
-       "The printing press",
-       "Press",
-       "Movable-type printing press",
-       "Gutenberg press"
-      ]
+      "front": "Which invention, using movable type, helped knowledge spread across Renaissance Europe?",
+      "back": "Printing press"
      }
     ]
    },
@@ -1672,25 +906,14 @@
     "statement": "The transistor helped make computers much smaller than early vacuum-tube machines.",
     "detail": "Early digital computers such as ENIAC were too bulky for widespread use. The transistor arrived in 1947 and helped spur the move toward compact digital devices.",
     "source": "https://en.wikipedia.org/wiki/Technology",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which component made it possible to shrink early digital computers substantially?",
-      "answer": "Transistor",
-      "wrong": [
-       "Vacuum tube",
-       "Optical fiber",
-       "Electric motor"
-      ]
+      "front": "Which component made it possible to shrink early digital computers substantially?",
+      "back": "Transistor"
      },
      {
-      "format": "type",
-      "prompt": "What electronic component invented in 1947 helped replace bulky vacuum tubes in computers?",
-      "accepted": [
-       "Transistor",
-       "The transistor",
-       "Transistors"
-      ]
+      "front": "What electronic component invented in 1947 helped replace bulky vacuum tubes in computers?",
+      "back": "Transistor"
      }
     ]
    },
@@ -1701,36 +924,10 @@
     "statement": "Engineering develops practical tools and systems, while science seeks explanations that can inform their design.",
     "detail": "Sometimes engineers improve a design by trial and error before scientists have a complete explanation of how it works.",
     "source": "https://en.wikipedia.org/wiki/Technology",
-    "questions": [
+    "cards": [
      {
-      "format": "choice",
-      "prompt": "Which task is primarily engineering?",
-      "answer": "Redesign a machine to meet a specified performance goal",
-      "wrong": [
-       "Study why a physical effect occurs in nature",
-       "Explain how a material behaves under pressure",
-       "Observe how a substance changes with temperature"
-      ]
-     },
-     {
-      "format": "sort",
-      "prompt": "Is the main goal of each task to explain a phenomenon or to develop a technology?",
-      "groups": [
-       {
-        "name": "Explain a phenomenon",
-        "items": [
-         "Determine why a material changes as it heats",
-         "Explain how a fluid behaves when it flows"
-        ]
-       },
-       {
-        "name": "Develop a technology",
-        "items": [
-         "Refine a motor to meet a size constraint",
-         "Revise a machine design after a part fails"
-        ]
-       }
-      ]
+      "front": "How does engineering differ from science?",
+      "back": "Science explains how things work. Engineering designs things that meet a goal."
      }
     ]
    }

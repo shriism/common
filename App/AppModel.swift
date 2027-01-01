@@ -67,15 +67,15 @@ final class AppModel {
 
     var builder: SessionBuilder { SessionBuilder(content: content, progress: progress, includeMaps: isOnline) }
 
-    func playDaily() { play("Today's round") { try $0.daily(size: Settings.roundSize, now: .now) } }
-    func playGaps() { play("Fix your gaps") { try $0.gaps() } }
-    func play(topic: String) { play(topic) { try $0.topic(topic, now: .now) } }
-    func play(subject: String) { play(subject) { try $0.subject(subject) } }
+    func playDaily() { play { try $0.daily(size: Settings.roundSize, now: .now) } }
+    func playGaps() { play { try $0.gaps() } }
+    func play(topic: String) { play { try $0.topic(topic, now: .now) } }
+    func play(subject: String) { play { try $0.subject(subject) } }
 
-    private func play(_ title: String, _ build: (SessionBuilder) throws -> [QuizCard]) {
+    private func play(_ build: (SessionBuilder) throws -> [StudyCard]) {
         attempt {
             let cards = try build(builder)
-            if !cards.isEmpty { session = Session(title: title, cards: cards, app: self) }
+            if !cards.isEmpty { session = Session(cards: cards, app: self) }
         }
     }
 
@@ -84,20 +84,16 @@ final class AppModel {
     }
 
     #if DEBUG
-    /// One question of every format, for checking the interface.
+    /// A text card, a map card and the longest card, for checking the interface.
     private func openGallery() throws {
-        var found: [String: QuizCard] = [:]
-        // Africa goes first so that the UI test always gets the same multiple-choice question.
-        let titles = ["Africa"] + (try content.topics(subject: nil).filter { $0.facts > 0 }.map(\.title))
-        for title in titles {
-            for fact in try content.facts(topic: title) {
-                for question in try content.questions(factID: fact.id) where found[question.format.name] == nil {
-                    found[question.format.name] = QuizCard(fact: fact, question: question, isNew: question.format.demand == 0)
-                }
+        var all: [StudyCard] = []
+        for topic in try content.topics(subject: nil, limit: 1000) where topic.facts > 0 {
+            for fact in try content.facts(topic: topic.title) {
+                all += try content.cards(factID: fact.id).map { StudyCard(fact: fact, card: $0, isNew: true) }
             }
         }
-        let order = ["choice", "type", "list", "order", "sort", "number", "recall", "map"]
-        session = Session(title: "Gallery", cards: order.compactMap { found[$0] }, app: self, repeatsMissed: false)
+        let long = all.max { $0.card.front.count + $0.card.back.count + $0.fact.detail.count < $1.card.front.count + $1.card.back.count + $1.fact.detail.count }
+        session = Session(cards: [all.first, all.first { $0.fact.id == "africa/nigeria" && $0.card.place != nil }, long].compactMap { $0 }, app: self)
     }
     #endif
 }
