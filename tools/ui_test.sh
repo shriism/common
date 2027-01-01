@@ -1,5 +1,5 @@
 #!/bin/bash
-# Build, run the UI tests in parallel on two simulators, and export screenshots.
+# Build, run the UI tests in parallel on three simulators, and export screenshots.
 # Usage: tools/ui_test.sh <new output folder>
 set -uo pipefail
 cd "$(dirname "$0")/.."
@@ -19,6 +19,8 @@ run() {
 }
 run "iPhone 17" testDailyRoundFromStartToSummary & first=$!
 run "iPhone 17e" testEveryAnswerFormat & second=$!
+run "iPhone Air" testTopicPages & third=$!
 wait $first; a=$?
 wait $second; b=$?
-exit $((a || b))
+wait $third; c=$?
+exit $((a || b || c))

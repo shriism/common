@@ -107,9 +107,9 @@ extension View {
             .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 20))
     }
 
-    /// Puts the large title on the same line as the toolbar buttons.
+    /// Centres the title on the same line as the back arrow and toolbar buttons.
     func screenTitle(_ title: String) -> some View {
-        navigationTitle(title).toolbarTitleDisplayMode(.inlineLarge)
+        navigationTitle(title).toolbarTitleDisplayMode(.inline)
     }
 }
 

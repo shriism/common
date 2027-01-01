@@ -52,12 +52,37 @@ final class RoundTests: XCTestCase {
         snap("progress")
         app.tabBars.buttons["Explore"].tap()
         snap("explore")
+    }
+
+    func testTopicPages() {
+        app.launchArguments = ["-temporaryProgress"]
+        app.launch()
+        XCTAssertTrue(app.tabBars.buttons["Explore"].waitForExistence(timeout: 15))
+        app.tabBars.buttons["Explore"].tap()
         app.staticTexts["Geography"].tap()
+        XCTAssertTrue(app.staticTexts["Antarctica"].waitForExistence(timeout: 5))
+        snap("subject")
         app.staticTexts["Antarctica"].tap()
         let source = app.navigationBars.descendants(matching: .any)["Wikipedia"].firstMatch
         XCTAssertTrue(source.waitForExistence(timeout: 5))
         XCTAssertTrue(source.isHittable)
+        // The title is centred on the same line as the back arrow.
+        let back = app.navigationBars.buttons.firstMatch, title = app.navigationBars.staticTexts["Antarctica"]
+        XCTAssertEqual(title.frame.midY, back.frame.midY, accuracy: 4)
+        XCTAssertEqual(title.frame.midX, app.frame.midX, accuracy: 4)
         snap("topic")
+        // A long title has to fit beside the Wikipedia button.
+        back.tap()
+        XCTAssertTrue(app.navigationBars["Geography"].waitForExistence(timeout: 5))
+        back.tap()
+        XCTAssertTrue(app.navigationBars["Explore"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.searchFields.firstMatch.waitForExistence(timeout: 5))
+        app.searchFields.firstMatch.tap()
+        app.searchFields.firstMatch.typeText("Time in the United")
+        XCTAssertTrue(app.staticTexts["Time in the United States"].waitForExistence(timeout: 5))
+        app.staticTexts["Time in the United States"].tap()
+        XCTAssertTrue(source.waitForExistence(timeout: 5))
+        snap("topic-long")
     }
 
     func testEveryAnswerFormat() {

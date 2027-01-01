@@ -25,7 +25,7 @@ struct ExploreView: View {
             .screenTitle("Explore")
             .navigationDestination(for: ContentStore.SubjectSummary.self) { SubjectView(subject: $0) }
             .navigationDestination(for: ContentStore.TopicSummary.self) { TopicView(topic: $0) }
-            .searchable(text: $search, prompt: "Search")
+            .searchable(text: $search, placement: .navigationBarDrawer(displayMode: .always), prompt: "Search")
         }
     }
 
@@ -52,8 +52,8 @@ struct SubjectView: View {
     var body: some View {
         let style = SubjectStyle.of(subject.name)
         TopicList(subject: subject.name, search: search)
-            .navigationTitle(style.short)
-            .searchable(text: $search, prompt: "Search")
+            .screenTitle(style.short)
+            .searchable(text: $search, placement: .navigationBarDrawer(displayMode: .always), prompt: "Search")
             .safeAreaInset(edge: .bottom) {
                 if subject.facts > (model.mastery[subject.name]?.met ?? 0) {
                     Button("Learn") { model.play(subject: subject.name) }
@@ -121,7 +121,7 @@ struct TopicView: View {
                 }
             }
         }
-        .navigationTitle(topic.title)
+        .screenTitle(topic.title)
         .toolbar {
             if let source = facts.first?.fact.source {
                 ToolbarItem(placement: .topBarTrailing) {

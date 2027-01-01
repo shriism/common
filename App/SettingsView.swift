@@ -38,8 +38,7 @@ struct SettingsView: View {
                     Link("CC BY-SA 4.0", destination: URL(string: "https://creativecommons.org/licenses/by-sa/4.0/")!)
                 }
             }
-            .navigationTitle("Settings")
-            .navigationBarTitleDisplayMode(.inline)
+            .screenTitle("Settings")
             .toolbar { Button("Done") { dismiss() } }
             .onChange(of: reminderOn) { Task { await updateReminder() } }
             .onChange(of: reminderMinutes) { Task { await updateReminder() } }
