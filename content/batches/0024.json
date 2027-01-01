@@ -1,0 +1,754 @@
+[
+ {
+  "topic": "Democratic Republic of the Congo",
+  "facts": [
+   {
+    "id": "democratic-republic-of-the-congo/congo-river-neighbor",
+    "title": "Across the Congo River",
+    "kind": "place",
+    "importance": 1,
+    "statement": "The Democratic Republic of the Congo faces its neighbor, the Republic of the Congo, across the Congo River near their capitals.",
+    "detail": "Their capitals, Kinshasa and Brazzaville, sit on opposite banks where the river widens into Pool Malebo.",
+    "source": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+    "cards": [
+     {
+      "front": "Which similarly named country lies across the Congo River from Kinshasa?",
+      "back": "Republic of the Congo"
+     },
+     {
+      "front": "What river separates Kinshasa from Brazzaville?",
+      "back": "Congo River"
+     }
+    ]
+   },
+   {
+    "id": "democratic-republic-of-the-congo/kinshasa",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Kinshasa is the capital and largest city of the Democratic Republic of the Congo.",
+    "detail": "The country is sometimes called Congo-Kinshasa to distinguish it from its similarly named neighbor.",
+    "source": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+    "cards": [
+     {
+      "front": "What is the capital of the Democratic Republic of the Congo?",
+      "back": "Kinshasa"
+     }
+    ]
+   },
+   {
+    "id": "democratic-republic-of-the-congo/french",
+    "title": "Official language",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "French is the official language of the Democratic Republic of the Congo and a shared language across its many language communities.",
+    "detail": "It is the country's most widely spoken language. Lingala and Congo Swahili are among its four national languages.",
+    "source": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+    "cards": [
+     {
+      "front": "What is the official language of the Democratic Republic of the Congo?",
+      "back": "French"
+     }
+    ]
+   },
+   {
+    "id": "democratic-republic-of-the-congo/belgian-rule",
+    "title": "Belgian rule",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Democratic Republic of the Congo gained independence from Belgium in 1960.",
+    "detail": "Belgium took over the territory in 1908 after international outrage over abuses in King Leopold II's Congo Free State.",
+    "source": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+    "cards": [
+     {
+      "front": "Which European country ruled the Democratic Republic of the Congo before independence?",
+      "back": "Belgium"
+     },
+     {
+      "front": "In what year did the Belgian Congo become independent?",
+      "back": "1960"
+     }
+    ]
+   },
+   {
+    "id": "democratic-republic-of-the-congo/cobalt",
+    "title": "Cobalt mining",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Democratic Republic of the Congo is the world's leading producer of cobalt ore, a source of metal for many electric car batteries.",
+    "detail": "Some of the country's biggest mines extract both copper and cobalt in the south.",
+    "source": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+    "cards": [
+     {
+      "front": "What metal for electric car batteries is the Democratic Republic of the Congo best known for mining?",
+      "back": "Cobalt"
+     },
+     {
+      "front": "Which country leads the world in cobalt ore production?",
+      "back": "Democratic Republic of the Congo"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Egypt",
+  "facts": [
+   {
+    "id": "egypt/nile-settlements",
+    "title": "Nile settlements",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Most Egyptians live along the Nile Valley and in the Nile Delta because most of the rest of the country is desert.",
+    "detail": "Egypt's deserts include part of the Sahara. A few oases dot the landscape away from the river.",
+    "source": "https://en.wikipedia.org/wiki/Egypt",
+    "cards": [
+     {
+      "front": "Along which river do most Egyptians live?",
+      "back": "The Nile"
+     },
+     {
+      "front": "Why does so much of Egypt's population live near the Nile?",
+      "back": "Most of the rest is desert."
+     }
+    ]
+   },
+   {
+    "id": "egypt/cairo",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Cairo is Egypt's capital and largest city.",
+    "detail": "Cairo became a capital under the Fatimid dynasty in the 900s.",
+    "source": "https://en.wikipedia.org/wiki/Egypt",
+    "cards": [
+     {
+      "front": "What is the capital of Egypt?",
+      "back": "Cairo"
+     }
+    ]
+   },
+   {
+    "id": "egypt/arabic",
+    "title": "Official and spoken Arabic",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Egypt uses Literary Arabic as its official language, while Egyptian Arabic is its most widely spoken variety.",
+    "detail": "Coptic, a later form of the ancient Egyptian language, is still used in the services of the Coptic Orthodox Church.",
+    "source": "https://en.wikipedia.org/wiki/Egypt",
+    "cards": [
+     {
+      "front": "Which form of Arabic is Egypt's official language?",
+      "back": "Literary Arabic"
+     },
+     {
+      "front": "What variety of Arabic do the most Egyptians speak?",
+      "back": "Egyptian Arabic"
+     }
+    ]
+   },
+   {
+    "id": "egypt/suez-nationalization",
+    "title": "Suez Crisis",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Gamal Abdel Nasser triggered the Suez Crisis in 1956 by nationalizing the Suez Canal.",
+    "detail": "Israel invaded the Sinai with support from Britain and France. Diplomatic pressure from the United States and the Soviet Union helped end the conflict.",
+    "source": "https://en.wikipedia.org/wiki/Egypt",
+    "cards": [
+     {
+      "front": "What did Egypt nationalize in 1956, triggering an international crisis?",
+      "back": "The Suez Canal"
+     },
+     {
+      "front": "Which Egyptian president nationalized the Suez Canal in 1956?",
+      "back": "Gamal Abdel Nasser"
+     }
+    ]
+   },
+   {
+    "id": "egypt/israel-peace-treaty",
+    "title": "Peace with Israel",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Under their 1979 peace treaty, Egypt recognized Israel and Israel agreed to withdraw from the Sinai Peninsula.",
+    "detail": "Israel had captured the Sinai in the 1967 Six-Day War. Egypt regained full control of the peninsula in 1982.",
+    "source": "https://en.wikipedia.org/wiki/Egypt",
+    "cards": [
+     {
+      "front": "Which country signed a peace treaty with Egypt in 1979?",
+      "back": "Israel"
+     },
+     {
+      "front": "What peninsula did Israel agree to return to Egypt under the 1979 peace treaty?",
+      "back": "The Sinai Peninsula"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ethiopia",
+  "facts": [
+   {
+    "id": "ethiopia/eritrea-border",
+    "title": "Northern border",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Ethiopia is a landlocked country in East Africa whose northern neighbor Eritrea gained independence from it in 1993.",
+    "detail": "The two countries fought a war over their border from 1998 to 2000.",
+    "source": "https://en.wikipedia.org/wiki/Ethiopia",
+    "cards": [
+     {
+      "front": "Which country is marked?",
+      "back": "Ethiopia",
+      "map": {
+       "latitude": 9.1,
+       "longitude": 40.4,
+       "radiusKm": 750
+      }
+     },
+     {
+      "front": "Which country on Ethiopia's northern border gained independence from it in 1993?",
+      "back": "Eritrea"
+     }
+    ]
+   },
+   {
+    "id": "ethiopia/addis-ababa",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Ethiopia's capital, Addis Ababa, is home to the African Union Commission.",
+    "detail": "The African Union's predecessor, the Organization of African Unity, was founded in the city in 1963.",
+    "source": "https://en.wikipedia.org/wiki/Ethiopia",
+    "cards": [
+     {
+      "front": "What is the capital of Ethiopia?",
+      "back": "Addis Ababa"
+     },
+     {
+      "front": "Which continent-wide organization has its commission based in Addis Ababa?",
+      "back": "The African Union"
+     }
+    ]
+   },
+   {
+    "id": "ethiopia/amharic",
+    "title": "Amharic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Amharic is one of Ethiopia’s most widely spoken languages, along with Oromo, and was once the language of primary school teaching.",
+    "detail": "Many areas now teach in regional languages such as Oromo, Somali, or Tigrinya.",
+    "source": "https://en.wikipedia.org/wiki/Ethiopia",
+    "cards": [
+     {
+      "front": "Which widely spoken Ethiopian language was once the standard language of primary schools?",
+      "back": "Amharic"
+     }
+    ]
+   },
+   {
+    "id": "ethiopia/adwa",
+    "title": "Battle of Adwa",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ethiopia defeated Italy at the Battle of Adwa in 1896 and kept its independence during the Scramble for Africa.",
+    "detail": "Italy invaded again under Benito Mussolini and occupied Ethiopia from 1936 until British forces helped liberate it in 1941.",
+    "source": "https://en.wikipedia.org/wiki/Ethiopia",
+    "cards": [
+     {
+      "front": "Which European power did Ethiopia defeat at the Battle of Adwa?",
+      "back": "Italy"
+     },
+     {
+      "front": "What did Ethiopia preserve by defeating Italy at Adwa in 1896?",
+      "back": "Its independence"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "France",
+  "facts": [
+   {
+    "id": "france/coasts",
+    "title": "Atlantic and Mediterranean coasts",
+    "kind": "place",
+    "importance": 1,
+    "statement": "European France has an Atlantic coast to the west and a Mediterranean coast to the southeast.",
+    "detail": "Its largest island in Europe, Corsica, lies in the Mediterranean.",
+    "source": "https://en.wikipedia.org/wiki/France",
+    "cards": [
+     {
+      "front": "Which country is marked?",
+      "back": "France",
+      "map": {
+       "latitude": 46.6,
+       "longitude": 2.5,
+       "radiusKm": 500
+      }
+     },
+     {
+      "front": "Which sea borders southeastern France?",
+      "back": "The Mediterranean"
+     }
+    ]
+   },
+   {
+    "id": "france/paris",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Paris is France's capital and largest city.",
+    "detail": "Paris is home to the Musée d’Orsay, whose collection focuses on Impressionist art.",
+    "source": "https://en.wikipedia.org/wiki/France",
+    "cards": [
+     {
+      "front": "What is the capital of France?",
+      "back": "Paris"
+     }
+    ]
+   },
+   {
+    "id": "france/french-language",
+    "title": "Official language",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "France's official language is French, a Romance language descended from Latin.",
+    "detail": "France also recognizes regional languages such as Breton and Occitan as part of its heritage.",
+    "source": "https://en.wikipedia.org/wiki/France",
+    "cards": [
+     {
+      "front": "What is France's official language?",
+      "back": "French"
+     },
+     {
+      "front": "What ancient language did French develop from?",
+      "back": "Latin"
+     }
+    ]
+   },
+   {
+    "id": "france/bastille",
+    "title": "Storming of the Bastille",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The storming of the Bastille on July 14, 1789, was a turning point in the French Revolution.",
+    "detail": "It was followed by sweeping changes, including the abolition of feudalism and a declaration of rights.",
+    "source": "https://en.wikipedia.org/wiki/France",
+    "cards": [
+     {
+      "front": "What site did revolutionaries storm on July 14, 1789?",
+      "back": "The Bastille"
+     },
+     {
+      "front": "The storming of the Bastille was a turning point in which revolution?",
+      "back": "The French Revolution"
+     }
+    ]
+   },
+   {
+    "id": "france/fifth-republic",
+    "title": "Fifth Republic",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "France's Fifth Republic was founded in 1958 under Charles de Gaulle and has both a president and a prime minister.",
+    "detail": "The previous republic collapsed during the war over Algerian independence.",
+    "source": "https://en.wikipedia.org/wiki/France",
+    "cards": [
+     {
+      "front": "Who founded France's Fifth Republic in 1958?",
+      "back": "Charles de Gaulle"
+     },
+     {
+      "front": "Which two offices lead the executive branch of France's Fifth Republic?",
+      "back": "President and prime minister"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Germany",
+  "facts": [
+   {
+    "id": "germany/seas-and-alps",
+    "title": "Seas and mountains",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Germany stretches from the North Sea and Baltic Sea in the north to the Alps in the south.",
+    "detail": "Denmark is Germany's northern land neighbor. Austria and Switzerland border Germany to the south.",
+    "source": "https://en.wikipedia.org/wiki/Germany",
+    "cards": [
+     {
+      "front": "Which country is marked?",
+      "back": "Germany",
+      "map": {
+       "latitude": 51.1,
+       "longitude": 10.4,
+       "radiusKm": 320
+      }
+     },
+     {
+      "front": "Which mountain range reaches into southern Germany?",
+      "back": "The Alps"
+     }
+    ]
+   },
+   {
+    "id": "germany/berlin",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Berlin is the capital and largest city of Germany.",
+    "detail": "Bonn served as the provisional capital of West Germany during the country's division.",
+    "source": "https://en.wikipedia.org/wiki/Germany",
+    "cards": [
+     {
+      "front": "What is the capital of Germany?",
+      "back": "Berlin"
+     }
+    ]
+   },
+   {
+    "id": "germany/german-language",
+    "title": "Official language",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "German is Germany's official language and the European Union's most common first language.",
+    "detail": "German is also one of the European Commission's three procedural languages, alongside French and English.",
+    "source": "https://en.wikipedia.org/wiki/Germany",
+    "cards": [
+     {
+      "front": "What is the official language of Germany?",
+      "back": "German"
+     },
+     {
+      "front": "What is the most widely spoken first language in the European Union?",
+      "back": "German"
+     }
+    ]
+   },
+   {
+    "id": "germany/reunification",
+    "title": "Reunification",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "East and West Germany were reunited in 1990, one year after the Berlin Wall fell.",
+    "detail": "Five reestablished eastern states joined West Germany, the Federal Republic of Germany.",
+    "source": "https://en.wikipedia.org/wiki/Germany",
+    "cards": [
+     {
+      "front": "In what year did East and West Germany reunite?",
+      "back": "1990"
+     },
+     {
+      "front": "What barrier fell the year before German reunification?",
+      "back": "The Berlin Wall"
+     }
+    ]
+   },
+   {
+    "id": "germany/automakers",
+    "title": "Automaking",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Germany is a major car manufacturer and home to Volkswagen, BMW, and Mercedes-Benz.",
+    "detail": "Cars are among the country's main exports.",
+    "source": "https://en.wikipedia.org/wiki/Germany",
+    "cards": [
+     {
+      "front": "Volkswagen, BMW, and Mercedes-Benz are based in which country?",
+      "back": "Germany"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "India",
+  "facts": [
+   {
+    "id": "india/land-neighbors",
+    "title": "Eastern land neighbors",
+    "kind": "place",
+    "importance": 1,
+    "statement": "India shares its eastern land borders with Bangladesh and Myanmar.",
+    "detail": "Pakistan lies on India's western border, while Nepal and Bhutan lie along its northern edge.",
+    "source": "https://en.wikipedia.org/wiki/India",
+    "cards": [
+     {
+      "front": "Which country is marked?",
+      "back": "India",
+      "map": {
+       "latitude": 22.7,
+       "longitude": 79.1,
+       "radiusKm": 1450
+      }
+     },
+     {
+      "front": "Which two countries share India's eastern land borders?",
+      "back": "Bangladesh and Myanmar"
+     }
+    ]
+   },
+   {
+    "id": "india/delhi-capital-territory",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "New Delhi is the capital of India and sits within Delhi, a national capital territory and one of the country’s largest urban areas.",
+    "detail": "Delhi is a union territory with its own elected legislature, an arrangement that only some union territories have.",
+    "source": "https://en.wikipedia.org/wiki/India",
+    "cards": [
+     {
+      "front": "What is the capital of India?",
+      "back": "New Delhi"
+     }
+    ]
+   },
+   {
+    "id": "india/hindi-and-english",
+    "title": "Federal government languages",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "India's federal government uses Hindi as its official language and English as an associate official language.",
+    "detail": "The constitution separately recognizes a range of regional languages, including Bengali, Tamil, and Telugu.",
+    "source": "https://en.wikipedia.org/wiki/India",
+    "cards": [
+     {
+      "front": "What language does India's constitution designate as the federal government's official language?",
+      "back": "Hindi"
+     },
+     {
+      "front": "What associate official language does India's federal government use alongside Hindi?",
+      "back": "English"
+     }
+    ]
+   },
+   {
+    "id": "india/partition",
+    "title": "Partition of British India",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1947, British rule ended and British India was partitioned into independent India and Pakistan.",
+    "detail": "India had a Hindu majority and Pakistan a Muslim majority. Partition caused mass migration and widespread loss of life.",
+    "source": "https://en.wikipedia.org/wiki/India",
+    "cards": [
+     {
+      "front": "Which country was created alongside independent India at partition in 1947?",
+      "back": "Pakistan"
+     },
+     {
+      "front": "In what year did British rule end and India and Pakistan become independent?",
+      "back": "1947"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Indonesia",
+  "facts": [
+   {
+    "id": "indonesia/island-chain",
+    "title": "Between two oceans",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Indonesia stretches across thousands of islands between the Indian and Pacific oceans.",
+    "detail": "Java, Sumatra, and Sulawesi are among its largest islands. Indonesia also includes parts of Borneo and New Guinea.",
+    "source": "https://en.wikipedia.org/wiki/Indonesia",
+    "cards": [
+     {
+      "front": "Which country is marked?",
+      "back": "Indonesia",
+      "map": {
+       "latitude": -2.0,
+       "longitude": 120.5,
+       "radiusKm": 2500
+      }
+     },
+     {
+      "front": "Between which two oceans does Indonesia's island chain lie?",
+      "back": "The Indian and Pacific oceans"
+     }
+    ]
+   },
+   {
+    "id": "indonesia/jakarta",
+    "title": "Capital on Java",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Indonesia's capital, Jakarta, is on Java, the island where most Indonesians live.",
+    "detail": "Indonesia has designated Nusantara on Borneo as its future capital.",
+    "source": "https://en.wikipedia.org/wiki/Indonesia",
+    "cards": [
+     {
+      "front": "Which city on Java is Indonesia's capital?",
+      "back": "Jakarta"
+     },
+     {
+      "front": "Which island contains Indonesia's capital and most of its population?",
+      "back": "Java"
+     }
+    ]
+   },
+   {
+    "id": "indonesia/indonesian-language",
+    "title": "National language",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Indonesia's official language, Indonesian, is a standardized form of Malay.",
+    "detail": "It serves as a shared language in a country with hundreds of local languages.",
+    "source": "https://en.wikipedia.org/wiki/Indonesia",
+    "cards": [
+     {
+      "front": "What is Indonesia's official language?",
+      "back": "Indonesian"
+     },
+     {
+      "front": "Indonesian is based on which language?",
+      "back": "Malay"
+     }
+    ]
+   },
+   {
+    "id": "indonesia/independence",
+    "title": "Independence from Dutch rule",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Indonesia declared independence in 1945, and the Netherlands recognized its sovereignty in 1949.",
+    "detail": "The declaration came just after Japan surrendered in World War II, ending its occupation of the islands. The Dutch tried to reimpose colonial rule, leading to four years of fighting and negotiations.",
+    "source": "https://en.wikipedia.org/wiki/Indonesia",
+    "cards": [
+     {
+      "front": "Which European power recognized Indonesia's independence after trying to restore its colonial rule?",
+      "back": "The Netherlands"
+     },
+     {
+      "front": "In what year did Indonesia declare independence, just after Japan surrendered in World War II?",
+      "back": "1945"
+     }
+    ]
+   },
+   {
+    "id": "indonesia/palm-oil",
+    "title": "Palm oil exports",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Indonesia is one of the world's largest producers of palm oil, a major agricultural export.",
+    "detail": "Indonesia also grows large amounts of rice, its main staple food.",
+    "source": "https://en.wikipedia.org/wiki/Indonesia",
+    "cards": [
+     {
+      "front": "What agricultural oil is one of Indonesia's major exports?",
+      "back": "Palm oil"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Iran",
+  "facts": [
+   {
+    "id": "iran/caspian-and-gulf",
+    "title": "Caspian and Persian Gulf",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Iran has a coast on the Caspian Sea to the north and the Persian Gulf to the south.",
+    "detail": "Iran shares its western land border with Iraq and has Afghanistan on its eastern border.",
+    "source": "https://en.wikipedia.org/wiki/Iran",
+    "cards": [
+     {
+      "front": "Which country is marked?",
+      "back": "Iran",
+      "map": {
+       "latitude": 32.4,
+       "longitude": 54.1,
+       "radiusKm": 800
+      }
+     },
+     {
+      "front": "Which sea borders Iran to the north?",
+      "back": "The Caspian Sea"
+     }
+    ]
+   },
+   {
+    "id": "iran/tehran",
+    "title": "Capital",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Tehran is Iran's capital and largest city.",
+    "detail": "It is also the country's main economic center.",
+    "source": "https://en.wikipedia.org/wiki/Iran",
+    "cards": [
+     {
+      "front": "What is the capital of Iran?",
+      "back": "Tehran"
+     }
+    ]
+   },
+   {
+    "id": "iran/iranian-revolution",
+    "title": "Islamic Revolution",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Iran's 1979 revolution overthrew the shah's monarchy and established an Islamic republic.",
+    "detail": "Ayatollah Ruhollah Khomeini led the revolution and became the republic's first supreme leader.",
+    "source": "https://en.wikipedia.org/wiki/Iran",
+    "cards": [
+     {
+      "front": "What form of government replaced Iran's monarchy in 1979?",
+      "back": "An Islamic republic"
+     },
+     {
+      "front": "What title did the ruler overthrown in Iran's 1979 revolution hold?",
+      "back": "Shah"
+     }
+    ]
+   },
+   {
+    "id": "iran/safavids-and-shia-islam",
+    "title": "Shia Islam",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the 1500s the Safavid dynasty made Shia Islam the official religion of Iran.",
+    "detail": "The dynasty reunited Iran under native rule and pushed for conversion from Sunni to Shia Islam.",
+    "source": "https://en.wikipedia.org/wiki/Iran",
+    "cards": [
+     {
+      "front": "Which branch of Islam did the Safavids make Iran's official religion?",
+      "back": "Shia Islam"
+     },
+     {
+      "front": "Which dynasty established Shia Islam as Iran's official religion?",
+      "back": "The Safavids"
+     }
+    ]
+   },
+   {
+    "id": "iran/iran-iraq-war",
+    "title": "War with Iraq",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Iraq invaded Iran in 1980, starting a war that lasted eight years.",
+    "detail": "The two sides fought to a stalemate and accepted a United Nations-mediated truce in 1988.",
+    "source": "https://en.wikipedia.org/wiki/Iran",
+    "cards": [
+     {
+      "front": "Which country invaded Iran in 1980?",
+      "back": "Iraq"
+     },
+     {
+      "front": "How long did the Iran–Iraq War last?",
+      "back": "Eight years"
+     }
+    ]
+   }
+  ]
+ }
+]
