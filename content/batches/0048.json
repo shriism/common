@@ -299,6 +299,10 @@
      {
       "front": "Which American art and design school founded in 1877 is known as RISD?",
       "back": "Rhode Island School of Design"
+     },
+     {
+      "front": "What does RISD, the name of a famous American art school, stand for?",
+      "back": "Rhode Island School of Design"
      }
     ]
    },
@@ -398,6 +402,10 @@
      {
       "front": "What invention made accurate drawing less essential in Western art?",
       "back": "Photography"
+     },
+     {
+      "front": "Why did drawing matter less for recording how things looked after the mid-1800s?",
+      "back": "Photography could do it"
      }
     ]
    },

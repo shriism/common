@@ -33,6 +33,10 @@
      {
       "front": "What step can a felt maker skip that usually comes before weaving cloth?",
       "back": "Spinning fibers into yarn"
+     },
+     {
+      "front": "Which fabric is made by matting loose fibers together, with no spinning or weaving?",
+      "back": "Felt"
      }
     ]
    },
@@ -815,6 +819,10 @@
      {
       "front": "Which character did Beatrix Potter turn into a registered soft toy in 1903?",
       "back": "Peter Rabbit"
+     },
+     {
+      "front": "Which children’s author registered a Peter Rabbit doll in 1903?",
+      "back": "Beatrix Potter"
      }
     ]
    },
@@ -829,6 +837,10 @@
     "cards": [
      {
       "front": "What toy did Richard James devise after seeing a spring fall during an experiment?",
+      "back": "The Slinky"
+     },
+     {
+      "front": "Which toy, a long loose steel coil, was invented by accident in 1943?",
       "back": "The Slinky"
      }
     ]

@@ -48,6 +48,10 @@
      {
       "front": "Whose work establishing the existence of molecules earned the 1926 Nobel Prize in Physics?",
       "back": "Jean Perrin"
+     },
+     {
+      "front": "Experiments on Brownian motion helped prove the existence of what?",
+      "back": "Molecules"
      }
     ]
    },
@@ -102,6 +106,10 @@
      {
       "front": "What gas known as laughing gas is used in cans of whipped cream?",
       "back": "Nitrous oxide"
+     },
+     {
+      "front": "Laughing gas is a compound of nitrogen and which other element?",
+      "back": "Oxygen"
      }
     ]
    },
