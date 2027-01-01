@@ -1,0 +1,1192 @@
+[
+ {
+  "topic": "Communism",
+  "facts": [
+   {
+    "id": "communism/classless-society",
+    "title": "Classless society",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Communism envisions a society without social classes where goods are distributed according to need.",
+    "detail": "In that vision, resources used to produce goods belong to the community.",
+    "source": "https://en.wikipedia.org/wiki/Communism",
+    "cards": [
+     {
+      "front": "In the communist ideal, what determines how goods are distributed?",
+      "back": "People's needs"
+     }
+    ]
+   },
+   {
+    "id": "communism/manifesto",
+    "title": "The Communist Manifesto",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Karl Marx and Friedrich Engels laid out their vision of communism in The Communist Manifesto in 1848.",
+    "detail": "Their ideas grew out of a European socialist movement concerned with factory workers' living conditions.",
+    "source": "https://en.wikipedia.org/wiki/Communism",
+    "cards": [
+     {
+      "front": "Who wrote The Communist Manifesto?",
+      "back": "Karl Marx and Friedrich Engels"
+     },
+     {
+      "front": "In what year did The Communist Manifesto appear?",
+      "back": "1848"
+     }
+    ]
+   },
+   {
+    "id": "communism/proletariat",
+    "title": "Workers and owners",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "In Marxist class analysis, the proletariat earns a living by working for wages, while the bourgeoisie profits from owning businesses.",
+    "detail": "Communist theories often see a revolution as the way for workers to take power.",
+    "source": "https://en.wikipedia.org/wiki/Communism",
+    "cards": [
+     {
+      "front": "What did Marxists call the class that lives by selling its labor?",
+      "back": "The proletariat"
+     }
+    ]
+   },
+   {
+    "id": "communism/first-marxist-leninist-state",
+    "title": "First Marxist–Leninist state",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Soviet Union was the first state to adopt Marxism–Leninism.",
+    "detail": "Communist governments took power elsewhere in Eastern Europe and Asia after World War II.",
+    "source": "https://en.wikipedia.org/wiki/Communism",
+    "cards": [
+     {
+      "front": "Which country was the first state based on Marxism–Leninism?",
+      "back": "The Soviet Union"
+     }
+    ]
+   },
+   {
+    "id": "communism/remaining-states",
+    "title": "Communist states today",
+    "kind": "set",
+    "importance": 1,
+    "statement": "China, Cuba, Laos, North Korea and Vietnam are still ruled by Communist governments.",
+    "detail": "All but North Korea have allowed more economic competition while keeping one-party rule.",
+    "source": "https://en.wikipedia.org/wiki/Communism",
+    "cards": [
+     {
+      "front": "Which five countries still have Communist governments?",
+      "back": "China, Cuba, Laos, North Korea and Vietnam"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Conservatism",
+  "facts": [
+   {
+    "id": "conservatism/preserving-institutions",
+    "title": "Preserving traditions",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Conservatism places a high value on preserving inherited customs and institutions.",
+    "detail": "What it seeks to preserve varies by country and period, from an established church to a monarchy.",
+    "source": "https://en.wikipedia.org/wiki/Conservatism",
+    "cards": [
+     {
+      "front": "Which political philosophy emphasizes preserving institutions such as an established church or monarchy?",
+      "back": "Conservatism"
+     }
+    ]
+   },
+   {
+    "id": "conservatism/edmund-burke",
+    "title": "Edmund Burke",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Edmund Burke, an early conservative thinker, supported the American Revolution and opposed the French Revolution.",
+    "detail": "Burke was an Anglo-Irish statesman who served as a pamphleteer for a branch of Britain's Whig Party.",
+    "source": "https://en.wikipedia.org/wiki/Conservatism",
+    "cards": [
+     {
+      "front": "Which early conservative thinker backed the American Revolution but opposed the French one?",
+      "back": "Edmund Burke"
+     }
+    ]
+   },
+   {
+    "id": "conservatism/thatcher-privatization",
+    "title": "Thatcher's privatizations",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Margaret Thatcher's Conservative government moved large parts of Britain's economy into private ownership.",
+    "detail": "The Conservatives had generally accepted the nationalization policies of the postwar Labour government until then.",
+    "source": "https://en.wikipedia.org/wiki/Conservatism",
+    "cards": [
+     {
+      "front": "Which British prime minister's Conservative government sold off state-owned assets in the 1980s?",
+      "back": "Margaret Thatcher"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Democracy",
+  "facts": [
+   {
+    "id": "democracy/classical-athens",
+    "title": "Democracy in Athens",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Athens developed an early democracy under Cleisthenes near the end of the sixth century BCE.",
+    "detail": "The word democracy comes from Greek words for the people and power.",
+    "source": "https://en.wikipedia.org/wiki/Democracy",
+    "cards": [
+     {
+      "front": "Which ancient Greek city-state developed a democracy under Cleisthenes?",
+      "back": "Athens"
+     },
+     {
+      "front": "Which ancient Greek city-state is marked?",
+      "back": "Athens",
+      "map": {
+       "latitude": 37.97,
+       "longitude": 23.73,
+       "radiusKm": 50
+      }
+     }
+    ]
+   },
+   {
+    "id": "democracy/liberal-democracy",
+    "title": "Limits on majority rule",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In a liberal democracy, constitutional protections limit what an elected majority can do.",
+    "detail": "Protections for speech and association help safeguard the rights of people in the minority.",
+    "source": "https://en.wikipedia.org/wiki/Democracy",
+    "cards": [
+     {
+      "front": "In a liberal democracy, what limits the power of an elected majority?",
+      "back": "A constitution and the courts"
+     }
+    ]
+   },
+   {
+    "id": "democracy/expanding-suffrage",
+    "title": "Expanding voting rights",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Campaigns to extend voting rights helped bring universal adult suffrage to most modern democracies.",
+    "detail": "These movements gained ground in the nineteenth and twentieth centuries. Democratic citizenship had generally been a privilege of a narrow group.",
+    "source": "https://en.wikipedia.org/wiki/Democracy",
+    "cards": [
+     {
+      "front": "What political right did campaigns for universal suffrage seek to secure for all adults?",
+      "back": "Voting rights"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Dictatorship",
+  "facts": [
+   {
+    "id": "dictatorship/inner-circle",
+    "title": "The dictator's inner circle",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A dictator commonly depends on an inner circle to carry out orders and stay in power.",
+    "detail": "Military officers, party officials or relatives in that circle can hold enough influence to threaten the ruler.",
+    "source": "https://en.wikipedia.org/wiki/Dictatorship",
+    "cards": [
+     {
+      "front": "Who can carry out a dictator's orders and also has enough influence to threaten the ruler from within?",
+      "back": "The dictator's inner circle"
+     }
+    ]
+   },
+   {
+    "id": "dictatorship/self-coup",
+    "title": "Self-coup",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A self-coup occurs when a leader already in office seizes powers to make their rule permanent.",
+    "detail": "A military coup can instead bring a new group to power by removing the existing government.",
+    "source": "https://en.wikipedia.org/wiki/Dictatorship",
+    "cards": [
+     {
+      "front": "What is it called when an elected leader seizes extra powers to make their own rule permanent?",
+      "back": "A self-coup"
+     }
+    ]
+   },
+   {
+    "id": "dictatorship/roman-emergency-office",
+    "title": "Rome's emergency office",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Roman Republic temporarily gave a dictator full executive authority in a crisis.",
+    "detail": "The consul appointed the dictator to take charge and restore order.",
+    "source": "https://en.wikipedia.org/wiki/Dictatorship",
+    "cards": [
+     {
+      "front": "What title did the Roman Republic give a temporary leader with full executive authority in a crisis?",
+      "back": "Dictator"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Diplomacy",
+  "facts": [
+   {
+    "id": "diplomacy/foreign-policy",
+    "title": "Negotiating foreign policy",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Governments use diplomacy to pursue their foreign policy goals through communication and negotiation.",
+    "detail": "Negotiations can produce a treaty, an alliance or another international agreement.",
+    "source": "https://en.wikipedia.org/wiki/Diplomacy",
+    "cards": [
+     {
+      "front": "What is the practice of negotiating with other governments to pursue foreign policy goals?",
+      "back": "Diplomacy"
+     }
+    ]
+   },
+   {
+    "id": "diplomacy/diplomatic-immunity",
+    "title": "Diplomatic immunity",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Diplomatic immunity generally protects diplomats from prosecution in the country where they serve.",
+    "detail": "A host government can still declare a diplomat unwelcome, a status known as persona non grata.",
+    "source": "https://en.wikipedia.org/wiki/Diplomacy",
+    "cards": [
+     {
+      "front": "What protection generally shields an ambassador from prosecution in the host country?",
+      "back": "Diplomatic immunity"
+     }
+    ]
+   },
+   {
+    "id": "diplomacy/diplomatic-pouch",
+    "title": "Diplomatic pouch",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A diplomatic pouch lets a mission send official documents across borders without inspection.",
+    "detail": "The pouch can be much larger than a bag. The United States has designated whole shipping containers as diplomatic pouches.",
+    "source": "https://en.wikipedia.org/wiki/Diplomacy",
+    "cards": [
+     {
+      "front": "What is the protected bag that embassies use to send official documents across borders?",
+      "back": "A diplomatic pouch"
+     }
+    ]
+   },
+   {
+    "id": "diplomacy/vienna-convention",
+    "title": "Vienna Convention",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The 1961 Vienna Convention on Diplomatic Relations sets the basic rules for how countries conduct diplomatic missions.",
+    "detail": "Most sovereign states have ratified it.",
+    "source": "https://en.wikipedia.org/wiki/Diplomacy",
+    "cards": [
+     {
+      "front": "Which 1961 treaty sets the ground rules for diplomatic missions?",
+      "back": "Vienna Convention on Diplomatic Relations"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "European Union",
+  "facts": [
+   {
+    "id": "european-union/single-market",
+    "title": "The single market",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The EU single market is designed to let people, goods, services and capital move freely between member countries.",
+    "detail": "The EU customs union laid the groundwork for the wider market.",
+    "source": "https://en.wikipedia.org/wiki/European_Union",
+    "cards": [
+     {
+      "front": "What are the four things the EU single market aims to let move freely?",
+      "back": "People, goods, services and capital"
+     }
+    ]
+   },
+   {
+    "id": "european-union/schengen",
+    "title": "Schengen Area",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The Schengen Agreement opened borders to passport-free travel among most EU countries and some countries outside the EU.",
+    "detail": "Some of the participating countries are outside the EU.",
+    "source": "https://en.wikipedia.org/wiki/European_Union",
+    "cards": [
+     {
+      "front": "What European area lets people cross borders between its member countries without passport checks?",
+      "back": "The Schengen Area"
+     }
+    ]
+   },
+   {
+    "id": "european-union/eurozone",
+    "title": "The eurozone",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The eurozone consists of the EU countries that use the euro as their currency.",
+    "detail": "EU membership also involves political cooperation, including a common foreign and security policy.",
+    "source": "https://en.wikipedia.org/wiki/European_Union",
+    "cards": [
+     {
+      "front": "What is the group of EU countries that share a currency called?",
+      "back": "The eurozone"
+     }
+    ]
+   },
+   {
+    "id": "european-union/direct-elections",
+    "title": "European Parliament elections",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "EU citizens elect members of the European Parliament directly in elections held every five years.",
+    "detail": "The parliament shares responsibility for amending and approving European Commission proposals with the Council of the European Union.",
+    "source": "https://en.wikipedia.org/wiki/European_Union",
+    "cards": [
+     {
+      "front": "Which EU institution do citizens directly elect every five years?",
+      "back": "The European Parliament"
+     }
+    ]
+   },
+   {
+    "id": "european-union/peace-prize",
+    "title": "Nobel Peace Prize",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The European Union received the Nobel Peace Prize in 2012.",
+    "detail": "The award recognized its contribution to peace and reconciliation as well as democracy and human rights in Europe.",
+    "source": "https://en.wikipedia.org/wiki/European_Union",
+    "cards": [
+     {
+      "front": "What international prize did the EU receive in 2012 for its role in European reconciliation?",
+      "back": "The Nobel Peace Prize"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Fascism",
+  "facts": [
+   {
+    "id": "fascism/dictatorship-and-nationalism",
+    "title": "Dictatorship and nationalism",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Fascism combines extreme nationalism with dictatorship and the forcible suppression of political opposition.",
+    "detail": "It puts what leaders regard as the interests of the nation or race ahead of individual interests.",
+    "source": "https://en.wikipedia.org/wiki/Fascism",
+    "cards": [
+     {
+      "front": "Which far-right ideology that arose in early 20th-century Europe combines ultranationalism and dictatorial rule?",
+      "back": "Fascism"
+     }
+    ]
+   },
+   {
+    "id": "fascism/italian-origins",
+    "title": "Origins in Italy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The first fascist movements emerged in Italy during World War I and spread to other European countries, especially Germany.",
+    "detail": "Hitler began modeling the Nazi Party on Mussolini's movement soon after the March on Rome.",
+    "source": "https://en.wikipedia.org/wiki/Fascism",
+    "cards": [
+     {
+      "front": "In which country did the first fascist movements emerge during World War I?",
+      "back": "Italy"
+     }
+    ]
+   },
+   {
+    "id": "fascism/march-on-rome",
+    "title": "March on Rome",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The March on Rome ended with King Victor Emmanuel III appointing Benito Mussolini as Italy's prime minister.",
+    "detail": "Fascist propaganda portrayed the appointment as a seizure of power by the movement.",
+    "source": "https://en.wikipedia.org/wiki/Fascism",
+    "cards": [
+     {
+      "front": "Who became Italy's prime minister after the March on Rome?",
+      "back": "Benito Mussolini"
+     }
+    ]
+   },
+   {
+    "id": "fascism/national-rebirth",
+    "title": "National rebirth",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Fascist movements make the promise of national rebirth central to their politics.",
+    "detail": "Fascists have portrayed violence and war as ways to renew the nation.",
+    "source": "https://en.wikipedia.org/wiki/Fascism",
+    "cards": [
+     {
+      "front": "In fascist ideology, what is political violence supposed to achieve for the nation?",
+      "back": "National rebirth"
+     }
+    ]
+   },
+   {
+    "id": "fascism/mussolini-party",
+    "title": "Mussolini’s party",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Benito Mussolini founded the movement that became Italy’s National Fascist Party.",
+    "detail": "He started it in Milan as the Italian Fasces of Combat.",
+    "source": "https://en.wikipedia.org/wiki/Fascism",
+    "cards": [
+     {
+      "front": "Who founded the movement that became Italy’s National Fascist Party?",
+      "back": "Benito Mussolini"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ideology",
+  "facts": [
+   {
+    "id": "ideology/blueprint-for-society",
+    "title": "Blueprint for society",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A political ideology links beliefs about who should have power with ideas about how society ought to work.",
+    "detail": "An ideology can spell out how its followers think institutions should handle issues from schools to labor law.",
+    "source": "https://en.wikipedia.org/wiki/Ideology",
+    "cards": [
+     {
+      "front": "What kind of belief system ties together views about who should govern and how society should work?",
+      "back": "A political ideology"
+     }
+    ]
+   },
+   {
+    "id": "ideology/ecological-ideas",
+    "title": "Ecology and political movements",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Deep ecology and the modern environmental movement draw on ecology to shape their political outlook.",
+    "detail": "Ecology studies the relationships among living things.",
+    "source": "https://en.wikipedia.org/wiki/Ideology",
+    "cards": [
+     {
+      "front": "Which branch of science helped shape the worldview of the modern environmental movement?",
+      "back": "Ecology"
+     }
+    ]
+   },
+   {
+    "id": "ideology/science-of-ideas",
+    "title": "Science of ideas",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Antoine Destutt de Tracy coined the term ideology for what he saw as a science of ideas.",
+    "detail": "The French thinker developed his ideas during the Enlightenment.",
+    "source": "https://en.wikipedia.org/wiki/Ideology",
+    "cards": [
+     {
+      "front": "What did the French Enlightenment thinker who coined “ideology” mean by it?",
+      "back": "A science of ideas"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Imperialism",
+  "facts": [
+   {
+    "id": "imperialism/informal-empire",
+    "title": "Informal empire",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Imperialism can extend a country's power over formally independent places through economic or diplomatic influence.",
+    "detail": "Historians John Gallagher and Ronald Robinson argued that informal influence mattered more to European leaders than formal colonial control.",
+    "source": "https://en.wikipedia.org/wiki/Imperialism",
+    "cards": [
+     {
+      "front": "What term do historians use for dominating a country through trade or diplomacy without formally ruling it?",
+      "back": "Informal empire"
+     }
+    ]
+   },
+   {
+    "id": "imperialism/pan-africanism",
+    "title": "Pan-Africanism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Pan-Africanism promoted unity among Africans in response to the divisions created by imperialism.",
+    "detail": "The movement helped bring about the end of colonial rule in Africa.",
+    "source": "https://en.wikipedia.org/wiki/Imperialism",
+    "cards": [
+     {
+      "front": "Which movement countered imperial divisions by promoting solidarity among Africans worldwide?",
+      "back": "Pan-Africanism"
+     }
+    ]
+   },
+   {
+    "id": "imperialism/age-of-imperialism",
+    "title": "Age of Imperialism",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Historians commonly date the end of the Age of Imperialism to the start of World War I.",
+    "detail": "They differ over when to start the period.",
+    "source": "https://en.wikipedia.org/wiki/Imperialism",
+    "cards": [
+     {
+      "front": "Which war’s outbreak commonly marks the end of the Age of Imperialism?",
+      "back": "World War I"
+     }
+    ]
+   },
+   {
+    "id": "imperialism/scramble-for-africa",
+    "title": "Scramble for Africa",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the late 1800s, European powers raced to claim African territory in what became known as the Scramble for Africa.",
+    "detail": "The United States and Japan also joined the competition for overseas territory in the same period.",
+    "source": "https://en.wikipedia.org/wiki/Imperialism",
+    "cards": [
+     {
+      "front": "What was the late-1800s European rush to claim African territory called?",
+      "back": "The Scramble for Africa"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "International Red Cross and Red Crescent Movement",
+  "facts": [
+   {
+    "id": "international-red-cross-and-red-crescent-movement/solferino",
+    "title": "Origins at Solferino",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The suffering Henry Dunant witnessed after the Battle of Solferino inspired him to call for volunteer groups to care for wounded soldiers.",
+    "detail": "In his book about the battle, he also called for a treaty protecting medics and field hospitals.",
+    "source": "https://en.wikipedia.org/wiki/International_Red_Cross_and_Red_Crescent_Movement",
+    "cards": [
+     {
+      "front": "Which battle moved Henry Dunant to call for volunteer groups to care for wounded soldiers?",
+      "back": "The Battle of Solferino"
+     },
+     {
+      "front": "What did Henry Dunant propose that volunteer relief groups do in wartime?",
+      "back": "Care for wounded soldiers"
+     }
+    ]
+   },
+   {
+    "id": "international-red-cross-and-red-crescent-movement/committee-and-federation",
+    "title": "Committee and Federation",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The International Committee of the Red Cross protects victims of armed conflict, while the International Federation coordinates relief after disasters and other emergencies.",
+    "detail": "The Federation organizes cooperation among national Red Cross and Red Crescent societies.",
+    "source": "https://en.wikipedia.org/wiki/International_Red_Cross_and_Red_Crescent_Movement",
+    "cards": [
+     {
+      "front": "What does the International Committee of the Red Cross specialize in?",
+      "back": "Protecting victims of armed conflict"
+     },
+     {
+      "front": "Which Red Cross and Red Crescent body coordinates international disaster relief?",
+      "back": "The International Federation (IFRC)"
+     }
+    ]
+   },
+   {
+    "id": "international-red-cross-and-red-crescent-movement/red-crystal",
+    "title": "The Red Crystal",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Red Crystal was adopted as a neutral emblem for countries uncomfortable with the symbolism of the cross or crescent.",
+    "detail": "It became an official emblem through an amendment to the Geneva Conventions in 2005.",
+    "source": "https://en.wikipedia.org/wiki/International_Red_Cross_and_Red_Crescent_Movement",
+    "cards": [
+     {
+      "front": "Which emblem did the movement adopt in 2005 as a neutral alternative to the cross and crescent?",
+      "back": "The Red Crystal"
+     }
+    ]
+   },
+   {
+    "id": "international-red-cross-and-red-crescent-movement/first-peace-prize",
+    "title": "First Nobel Peace Prize",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Henry Dunant shared the first Nobel Peace Prize with the French pacifist Frédéric Passy.",
+    "detail": "The prize was awarded in 1901.",
+    "source": "https://en.wikipedia.org/wiki/International_Red_Cross_and_Red_Crescent_Movement",
+    "cards": [
+     {
+      "front": "Which Red Cross pioneer shared the first Nobel Peace Prize with Frédéric Passy?",
+      "back": "Henry Dunant"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Liberalism",
+  "facts": [
+   {
+    "id": "liberalism/individual-freedoms",
+    "title": "Individual freedoms",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Liberalism puts individual liberty and equality before the law at the center of political life.",
+    "detail": "Freedom of speech, religion and assembly are among the protections liberals generally support.",
+    "source": "https://en.wikipedia.org/wiki/Liberalism",
+    "cards": [
+     {
+      "front": "Which political tradition puts individual liberties and equal treatment under the law at its center?",
+      "back": "Liberalism"
+     }
+    ]
+   },
+   {
+    "id": "liberalism/enlightenment",
+    "title": "Enlightenment roots",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Liberalism emerged as a distinct movement during the Enlightenment and challenged hereditary privilege.",
+    "detail": "It championed representative government and the rule of law in an era of absolute monarchs and established state religions.",
+    "source": "https://en.wikipedia.org/wiki/Liberalism",
+    "cards": [
+     {
+      "front": "During which intellectual movement did liberalism emerge as a distinct political tradition?",
+      "back": "The Enlightenment"
+     }
+    ]
+   },
+   {
+    "id": "liberalism/abolition-of-feudalism",
+    "title": "End of French feudalism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The abolition of feudalism in France in August 1789 marked a victory for liberal ideas.",
+    "detail": "The Declaration of the Rights of Man and of the Citizen followed later that month.",
+    "source": "https://en.wikipedia.org/wiki/Liberalism",
+    "cards": [
+     {
+      "front": "What system of inherited rights and privileges did revolutionary France abolish in August 1789?",
+      "back": "Feudalism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Military",
+  "facts": [
+   {
+    "id": "military/rank-hierarchy",
+    "title": "The rank hierarchy",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In a typical military chain of command, officers outrank noncommissioned officers, who outrank personnel at the lowest ranks.",
+    "detail": "Many militaries have this hierarchy even though they use different rank titles.",
+    "source": "https://en.wikipedia.org/wiki/Military",
+    "cards": [
+     {
+      "front": "Which group of military ranks does a sergeant typically belong to?",
+      "back": "Noncommissioned officers"
+     },
+     {
+      "front": "What rank group does a colonel typically belong to?",
+      "back": "Officers"
+     }
+    ]
+   },
+   {
+    "id": "military/us-draft-suspension",
+    "title": "Suspension of the draft",
+    "kind": "date",
+    "importance": 2,
+    "statement": "The United States suspended military conscription in 1973.",
+    "detail": "States can fill their ranks by recruiting volunteers or requiring people to serve.",
+    "source": "https://en.wikipedia.org/wiki/Military",
+    "cards": [
+     {
+      "front": "In what year did the United States suspend its military draft?",
+      "back": "1973"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Monarchy",
+  "facts": [
+   {
+    "id": "monarchy/constitutional-and-absolute",
+    "title": "Limits on royal power",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A constitutional monarch has limited governing power, while an absolute monarch rules as an autocrat.",
+    "detail": "Denmark and Sweden have monarchs with limited or largely ceremonial duties. Saudi Arabia has an absolute monarchy.",
+    "source": "https://en.wikipedia.org/wiki/Monarchy",
+    "cards": [
+     {
+      "front": "What type of government gives the sovereign only a limited role in Denmark and Sweden?",
+      "back": "Constitutional monarchy"
+     },
+     {
+      "front": "What form of government does Saudi Arabia have?",
+      "back": "Absolute monarchy"
+     }
+    ]
+   },
+   {
+    "id": "monarchy/queen-regnant",
+    "title": "Two kinds of queen",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A queen regnant holds the throne in her own right, while a queen consort is the spouse of a reigning king.",
+    "detail": "Hereditary monarchs typically reign for life before the title passes to a relative.",
+    "source": "https://en.wikipedia.org/wiki/Monarchy",
+    "cards": [
+     {
+      "front": "What does the title ‘queen regnant’ tell you about how a royal woman holds power?",
+      "back": "She reigns in her own right"
+     }
+    ]
+   },
+   {
+    "id": "monarchy/primogeniture",
+    "title": "First in line",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Primogeniture gives priority to the eldest child in line to inherit a throne, subject to any rules on gender.",
+    "detail": "Some historical systems restricted the line to sons and their male descendants.",
+    "source": "https://en.wikipedia.org/wiki/Monarchy",
+    "cards": [
+     {
+      "front": "What succession rule generally puts a monarch's eldest eligible child first in line?",
+      "back": "Primogeniture"
+     }
+    ]
+   },
+   {
+    "id": "monarchy/elective-monarchy",
+    "title": "Electing the monarch",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The papacy is an elective monarchy, with the College of Cardinals choosing the pope for life.",
+    "detail": "The pope serves as sovereign of Vatican City.",
+    "source": "https://en.wikipedia.org/wiki/Monarchy",
+    "cards": [
+     {
+      "front": "Who chooses the sovereign of Vatican City?",
+      "back": "The College of Cardinals"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Nation",
+  "facts": [
+   {
+    "id": "nation/imagined-communities",
+    "title": "Imagined communities",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Benedict Anderson called nations imagined communities because people feel connected to fellow members they will never meet.",
+    "detail": "A shared story of belonging can draw on ancestry, values or political principles.",
+    "source": "https://en.wikipedia.org/wiki/Nation",
+    "cards": [
+     {
+      "front": "What term did Benedict Anderson use for nations whose members feel connected despite mostly being strangers?",
+      "back": "Imagined communities"
+     }
+    ]
+   },
+   {
+    "id": "nation/modern-nations",
+    "title": "Rise of modern nations",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Most scholars of nationalism see nations as a modern development.",
+    "detail": "Some historians trace nations back to medieval times, and a smaller group sees examples in the ancient world.",
+    "source": "https://en.wikipedia.org/wiki/Nation",
+    "cards": [
+     {
+      "front": "To which broad historical era do most scholars date the rise of nations?",
+      "back": "Modern times"
+     }
+    ]
+   },
+   {
+    "id": "nation/clash-of-civilizations",
+    "title": "Clash of civilizations",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Samuel Huntington predicted that cultural and religious identities would be the main source of conflict after the Cold War.",
+    "detail": "He developed the argument in his book The Clash of Civilizations and the Remaking of World Order.",
+    "source": "https://en.wikipedia.org/wiki/Nation",
+    "cards": [
+     {
+      "front": "Who put forward the clash of civilizations thesis for the post–Cold War world?",
+      "back": "Samuel Huntington"
+     },
+     {
+      "front": "What did Huntington expect to drive conflict after the Cold War?",
+      "back": "Cultural and religious identities"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Nationalism",
+  "facts": [
+   {
+    "id": "nationalism/national-self-rule",
+    "title": "National self-rule",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Nationalism holds that a nation should govern itself in its homeland.",
+    "detail": "The French Revolution helped spread the idea that the people should rule themselves.",
+    "source": "https://en.wikipedia.org/wiki/Nationalism",
+    "cards": [
+     {
+      "front": "What political goal is at the heart of nationalism?",
+      "back": "Self-rule for the nation"
+     }
+    ]
+   },
+   {
+    "id": "nationalism/civic-and-ethnic",
+    "title": "Civic and ethnic nationalism",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Civic nationalism defines belonging through shared political rights and institutions, while ethnic nationalism centers it on a shared ethnic identity.",
+    "detail": "Scholars have questioned whether movements always fit neatly into these two categories.",
+    "source": "https://en.wikipedia.org/wiki/Nationalism",
+    "cards": [
+     {
+      "front": "Which type of nationalism bases belonging on equal political rights and allegiance to common institutions?",
+      "back": "Civic nationalism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Political party",
+  "facts": [
+   {
+    "id": "political-party/shared-label",
+    "title": "A shared electoral label",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A political party organizes candidates to run under a shared label and helps coordinate their work in government.",
+    "detail": "A party can also include a network of volunteers, voters and elected officials.",
+    "source": "https://en.wikipedia.org/wiki/Political_party",
+    "cards": [
+     {
+      "front": "What organization coordinates candidates who run for office under a shared label?",
+      "back": "A political party"
+     }
+    ]
+   },
+   {
+    "id": "political-party/big-tent",
+    "title": "Big-tent parties",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A big-tent party seeks support from voters who disagree with one another on a range of issues.",
+    "detail": "Other parties organize around a particular ideology and use it to signal what they would do in office.",
+    "source": "https://en.wikipedia.org/wiki/Political_party",
+    "cards": [
+     {
+      "front": "What is a political party that tries to bring voters with a wide range of views under one label called?",
+      "back": "A big-tent party"
+     }
+    ]
+   },
+   {
+    "id": "political-party/early-us-parties",
+    "title": "Early U.S. parties",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first U.S. party system emerged from disputes over federal power between the Federalists and Democratic-Republicans.",
+    "detail": "Modern political parties began to take shape around the end of the eighteenth century.",
+    "source": "https://en.wikipedia.org/wiki/Political_party",
+    "cards": [
+     {
+      "front": "Which two early U.S. parties grew out of disagreements over federal power in the 1790s?",
+      "back": "Federalists and Democratic-Republicans"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Political science",
+  "facts": [
+   {
+    "id": "political-science/science-and-philosophy",
+    "title": "Evidence and political ideals",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Political science mainly uses evidence to explain how politics works, while political philosophy mainly asks how it ought to work.",
+    "detail": "The two began to separate as academic disciplines in the late nineteenth century.",
+    "source": "https://en.wikipedia.org/wiki/Political_science",
+    "cards": [
+     {
+      "front": "Which field mainly asks how government ought to work and evaluates the answers through ethical reasoning?",
+      "back": "Political philosophy"
+     }
+    ]
+   },
+   {
+    "id": "political-science/behavioral-turn",
+    "title": "Studying political behavior",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The behavioral turn pushed midcentury political science toward testing explanations of how people act in politics.",
+    "detail": "Researchers made greater use of surveys and other tools for gathering and testing evidence.",
+    "source": "https://en.wikipedia.org/wiki/Political_science",
+    "cards": [
+     {
+      "front": "What did the behavioral turn in political science in the 1950s use surveys to help explain?",
+      "back": "People's political behavior"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Socialism",
+  "facts": [
+   {
+    "id": "socialism/social-ownership",
+    "title": "Social ownership",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Socialism favors social ownership of productive resources such as factories and businesses.",
+    "detail": "Ownership can take several forms, including worker cooperatives, community ownership and public ownership.",
+    "source": "https://en.wikipedia.org/wiki/Socialism",
+    "cards": [
+     {
+      "front": "In a socialist economy, who can own productive resources such as factories?",
+      "back": "Workers, communities or the public"
+     }
+    ]
+   },
+   {
+    "id": "socialism/market-socialism",
+    "title": "Market socialism",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Market socialism retains prices and markets within an economy based on social ownership.",
+    "detail": "Some versions retain the profit motive as well.",
+    "source": "https://en.wikipedia.org/wiki/Socialism",
+    "cards": [
+     {
+      "front": "Which economic model pairs collective ownership of businesses with prices set in markets?",
+      "back": "Market socialism"
+     }
+    ]
+   },
+   {
+    "id": "socialism/social-democracy",
+    "title": "Social democracy",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Postwar social democracy kept a largely capitalist market economy while expanding public regulation and social welfare.",
+    "detail": "The movement grew out of socialism and historically used government intervention to promote social justice.",
+    "source": "https://en.wikipedia.org/wiki/Socialism",
+    "cards": [
+     {
+      "front": "Which movement with socialist roots embraced a postwar capitalist mixed economy with a strong welfare state?",
+      "back": "Social democracy"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "United Nations",
+  "facts": [
+   {
+    "id": "united-nations/headquarters",
+    "title": "Headquarters in Manhattan",
+    "kind": "place",
+    "importance": 1,
+    "statement": "The United Nations has its main headquarters in Manhattan in New York City.",
+    "detail": "It has additional offices in cities including Geneva, Nairobi and Vienna.",
+    "source": "https://en.wikipedia.org/wiki/United_Nations",
+    "cards": [
+     {
+      "front": "Which city houses the main headquarters of the United Nations?",
+      "back": "New York City"
+     },
+     {
+      "front": "Which city is marked at United Nations headquarters?",
+      "back": "New York City",
+      "map": {
+       "latitude": 40.75,
+       "longitude": -73.97,
+       "radiusKm": 50
+      }
+     }
+    ]
+   },
+   {
+    "id": "united-nations/security-council-veto",
+    "title": "Security Council veto",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Any of the five permanent members of the UN Security Council can veto a resolution.",
+    "detail": "The five are China, France, Russia, the United Kingdom and the United States.",
+    "source": "https://en.wikipedia.org/wiki/United_Nations",
+    "cards": [
+     {
+      "front": "Who can veto a resolution on the UN Security Council?",
+      "back": "Any of its five permanent members"
+     },
+     {
+      "front": "Which five countries hold veto power on the UN Security Council?",
+      "back": "China, France, Russia, the UK and the US"
+     }
+    ]
+   },
+   {
+    "id": "united-nations/general-assembly",
+    "title": "One country, one vote",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Every UN member state has one vote in the General Assembly.",
+    "detail": "Most General Assembly resolutions are recommendations. Decisions on the UN budget can be binding.",
+    "source": "https://en.wikipedia.org/wiki/United_Nations",
+    "cards": [
+     {
+      "front": "Which main UN body gives every member country one vote?",
+      "back": "The General Assembly"
+     }
+    ]
+   },
+   {
+    "id": "united-nations/world-court",
+    "title": "The UN's world court",
+    "kind": "place",
+    "importance": 2,
+    "statement": "The International Court of Justice, one of the principal UN bodies, sits in The Hague.",
+    "detail": "Four of the UN's other principal bodies work from its New York headquarters.",
+    "source": "https://en.wikipedia.org/wiki/United_Nations",
+    "cards": [
+     {
+      "front": "Which city is home to the International Court of Justice?",
+      "back": "The Hague"
+     },
+     {
+      "front": "Which city is marked at the seat of the International Court of Justice?",
+      "back": "The Hague",
+      "map": {
+       "latitude": 52.09,
+       "longitude": 4.3,
+       "radiusKm": 50
+      }
+     }
+    ]
+   },
+   {
+    "id": "united-nations/peacekeeping-approval",
+    "title": "Peacekeeping approval",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Security Council approves UN peacekeeping deployments.",
+    "detail": "Peacekeepers may be sent after fighting has paused to uphold an agreement and discourage renewed fighting.",
+    "source": "https://en.wikipedia.org/wiki/United_Nations",
+    "cards": [
+     {
+      "front": "Which UN body approves the deployment of UN peacekeepers?",
+      "back": "The Security Council"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Anger",
+  "facts": [
+   {
+    "id": "anger/stress-response",
+    "title": "The body's stress response",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Anger can raise heart rate and blood pressure and increase levels of adrenaline and noradrenaline.",
+    "detail": "Some psychologists link anger with the fight-or-flight response.",
+    "source": "https://en.wikipedia.org/wiki/Anger",
+    "cards": [
+     {
+      "front": "Which two closely related stress hormones tend to rise when someone is angry?",
+      "back": "Adrenaline and noradrenaline"
+     }
+    ]
+   },
+   {
+    "id": "anger/underestimating-risk",
+    "title": "Underestimating risk",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Anger can make dangers seem smaller and risky choices seem more likely to work out.",
+    "detail": "In one study, people prompted to feel angry thought a raise was more likely than people prompted to feel afraid did.",
+    "source": "https://en.wikipedia.org/wiki/Anger",
+    "cards": [
+     {
+      "front": "Compared with fear, how can anger change our sense of how risky a choice is?",
+      "back": "It can make the choice seem safer"
+     }
+    ]
+   },
+   {
+    "id": "anger/seneca",
+    "title": "Seneca on anger",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Seneca thought anger was useless even in war and argued that discipline worked better.",
+    "detail": "He also argued against getting angry during athletic contests.",
+    "source": "https://en.wikipedia.org/wiki/Anger",
+    "cards": [
+     {
+      "front": "Which ancient thinker called anger worthless even for war and credited the Roman army's success to discipline?",
+      "back": "Seneca"
+     }
+    ]
+   }
+  ]
+ }
+]

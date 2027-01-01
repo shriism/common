@@ -20,6 +20,8 @@ The topics in a group are related. Use that: contrast neighbours, and don't writ
 - **Different angles.** Two cards for a fact must ask different things. "Who wrote X?" and "What did this author of X write?" are one question. About half of your facts should have a second card, and if there is no good second question, write one.
 - **Nothing given away.** The front must not contain the answer or make it obvious.
 - **Plain and lively.** Short fronts, everyday American English, and a detail line that is interesting enough to remember.
+- **A real detail for every fact.** The detail line adds something specific to that fact. Never reuse one, and never fill it with a general remark about the topic.
+- **No yes-or-no questions.**
 - **No truisms.** If a sensible adult could answer without knowing anything about the topic, drop it.
 - **Names and real cases.** Ask about real people, places, events and things.
 - **Short backs.** Aim for 1-8 words. Every card must test its own fact, not its detail line.
