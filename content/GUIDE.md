@@ -2,9 +2,9 @@
 
 ## Each session
 
-Codex drafts, using GPT-6.2 Sol at **medium** effort on the **Secondary** account (`codex_secondary`). Claude edits every batch and publishes it. Use the plan's included usage only, **never credits**, and never the Main account.
+Codex drafts, using GPT-6.2 Sol at **medium** effort on the **Secondary** account (`codex_secondary`), or on **Main** (`codex`) for the rest of level 3. Claude edits every batch and publishes it. Use the plan's included usage only, **never credits**.
 
-1. `tools/codex_limits.py` shows the plan usage left. Check it before each round. Stop at about 90% of either limit, or if the credit balance is not 0.
+1. `tools/codex_limits.py` shows the plan usage left. Check it before each round. On Secondary, stop at about 90% of either limit. Main (`tools/codex_limits.py ~/.codex`) has credits that Codex could spend past its limit, so use at most 80% there, counting groups still running, and stop if the credit balance drops.
 2. `tools/next_topics.py 60` shows progress and saves source text for the next topics to `.build/sources/`. Level 1 first, then 2, and so on.
 3. Delegate groups of about 10 related topics. Each follows `content/DRAFTING.md` and writes `.build/drafts/NNNN.json`.
 4. Edit each draft against its sources: wrong or unsupported facts, fronts with more than one right answer, giveaways, two cards that ask the same thing, repeats, and facts not worth knowing. `tools/show_draft.py` prints a draft compactly, `tools/find_source.py` searches the sources, and `tools/editing.py` applies edits and publishes.

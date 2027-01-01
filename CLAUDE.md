@@ -22,4 +22,4 @@ An iOS app that helps U.S. adults learn and keep general knowledge, built on Wik
 
 ## "Continue the questions"
 
-Follow `content/GUIDE.md`: Codex drafts on the Secondary account, you edit every batch. Subscription usage only, never credits or a paid API.
+Follow `content/GUIDE.md`: Codex drafts on the account named there, you edit every batch. Subscription usage only, never credits or a paid API.
