@@ -1,0 +1,867 @@
+[
+ {
+  "topic": "History of medicine",
+  "facts": [
+   {
+    "id": "history-of-medicine/circulation",
+    "title": "Blood circulation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1628, William Harvey published a correct account of how blood circulates in the body.",
+    "detail": "One influential medical reference before Harvey's time was a handbook on medicinal substances by the ancient writer Dioscorides.",
+    "source": "https://en.wikipedia.org/wiki/History_of_medicine",
+    "cards": [
+     {
+      "front": "Who published a landmark account of blood circulation in 1628?",
+      "back": "William Harvey"
+     },
+     {
+      "front": "What bodily process did William Harvey describe in his landmark 1628 work?",
+      "back": "Blood circulation"
+     }
+    ]
+   },
+   {
+    "id": "history-of-medicine/lister",
+    "title": "Lister's antisepsis",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the 1860s, British surgeon Joseph Lister introduced antisepsis to help prevent wound infections.",
+    "detail": "Research linking microbes to disease helped spur his change in practice.",
+    "source": "https://en.wikipedia.org/wiki/History_of_medicine",
+    "cards": [
+     {
+      "front": "Who introduced antisepsis to wound care in the 1860s?",
+      "back": "Joseph Lister"
+     }
+    ]
+   },
+   {
+    "id": "history-of-medicine/nightingale",
+    "title": "Nightingale's nursing school",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Florence Nightingale opened a nursing school in 1860 that became a model for professional training.",
+    "detail": "She also used statistics from the Crimean War to press for hospital reforms.",
+    "source": "https://en.wikipedia.org/wiki/History_of_medicine",
+    "cards": [
+     {
+      "front": "Who opened a model nursing school in England in 1860?",
+      "back": "Florence Nightingale"
+     }
+    ]
+   },
+   {
+    "id": "history-of-medicine/blood-groups",
+    "title": "Discovery of blood groups",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Karl Landsteiner discovered the ABO blood group system after finding that some people's blood clumped when mixed with blood from others.",
+    "detail": "Landsteiner initially distinguished three blood groups. Two other researchers later identified the AB group.",
+    "source": "https://en.wikipedia.org/wiki/History_of_medicine",
+    "cards": [
+     {
+      "front": "Who discovered the ABO blood group system?",
+      "back": "Karl Landsteiner"
+     },
+     {
+      "front": "What visible reaction helped Karl Landsteiner distinguish blood groups?",
+      "back": "Some blood samples clumped when mixed"
+     }
+    ]
+   },
+   {
+    "id": "history-of-medicine/penicillin",
+    "title": "Penicillin",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Alexander Fleming discovered penicillin, which gave doctors a new way to treat bacterial infections.",
+    "detail": "The ability to fight those infections helped make treatments such as organ transplants possible.",
+    "source": "https://en.wikipedia.org/wiki/History_of_medicine",
+    "cards": [
+     {
+      "front": "Who discovered penicillin?",
+      "back": "Alexander Fleming"
+     },
+     {
+      "front": "Which drug did Alexander Fleming discover?",
+      "back": "Penicillin"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of music",
+  "facts": [
+   {
+    "id": "history-of-music/ice-age-flutes",
+    "title": "Ice Age flutes",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Among the oldest widely accepted musical instruments are flutes made from bird bone and mammoth ivory found in caves in what is now Germany.",
+    "detail": "Some date back about 40,000 years, long before any surviving musical notation.",
+    "source": "https://en.wikipedia.org/wiki/History_of_music",
+    "cards": [
+     {
+      "front": "What instruments made from bone and ivory survive from Ice Age caves in Germany?",
+      "back": "Flutes"
+     },
+     {
+      "front": "What two materials were used to make the Ice Age flutes found in Germany's Swabian Jura?",
+      "back": "Bird bone and mammoth ivory"
+     }
+    ]
+   },
+   {
+    "id": "history-of-music/gagaku",
+    "title": "Gagaku",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Gagaku developed at Japan's imperial court and drew on Japanese, Chinese, and Korean music.",
+    "detail": "Some of its written scores survive from as early as the eighth century.",
+    "source": "https://en.wikipedia.org/wiki/History_of_music",
+    "cards": [
+     {
+      "front": "What musical tradition of Japan's imperial court drew on Japanese, Chinese, and Korean styles?",
+      "back": "Gagaku"
+     }
+    ]
+   },
+   {
+    "id": "history-of-music/gregorian-chant",
+    "title": "Gregorian chant",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Gregorian chant makes up the largest part of the Roman Catholic plainsong repertoire that survives from before 800 CE.",
+    "detail": "Much of the music was written anonymously. In the ninth century the church promoted Gregorian chant to unify local chant traditions.",
+    "source": "https://en.wikipedia.org/wiki/History_of_music",
+    "cards": [
+     {
+      "front": "What chant tradition makes up most surviving Roman Catholic plainsong from before 800 CE?",
+      "back": "Gregorian chant"
+     }
+    ]
+   },
+   {
+    "id": "history-of-music/beethoven-schubert",
+    "title": "Toward Romantic music",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ludwig van Beethoven and Franz Schubert helped lead Western music from the Classical period into the Romantic era by expanding existing musical forms.",
+    "detail": "The Romantic period placed greater emphasis on emotional expression and drew on literature and other arts.",
+    "source": "https://en.wikipedia.org/wiki/History_of_music",
+    "cards": [
+     {
+      "front": "Which composer, alongside Franz Schubert, helped move Western music from the Classical era toward Romanticism?",
+      "back": "Ludwig van Beethoven"
+     },
+     {
+      "front": "Which musical era did Beethoven and Schubert help usher in as the Classical period drew to a close?",
+      "back": "The Romantic era"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of science",
+  "facts": [
+   {
+    "id": "history-of-science/book-of-optics",
+    "title": "Book of Optics",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The 11th-century scholar Ibn al-Haytham laid out a theory of vision and the geometry of light in his Book of Optics.",
+    "detail": "A Latin translation became a major reference in Europe for centuries.",
+    "source": "https://en.wikipedia.org/wiki/History_of_science",
+    "cards": [
+     {
+      "front": "Who wrote the 11th-century Book of Optics?",
+      "back": "Ibn al-Haytham"
+     },
+     {
+      "front": "What did Ibn al-Haytham explain in his Book of Optics?",
+      "back": "Vision and the geometry of light"
+     }
+    ]
+   },
+   {
+    "id": "history-of-science/royal-society",
+    "title": "First English scientific journal",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Philosophical Transactions, associated with London's Royal Society, began in 1665 as the first scientific journal in English.",
+    "detail": "Permanent scientific societies and their journals helped new findings reach other researchers faster.",
+    "source": "https://en.wikipedia.org/wiki/History_of_science",
+    "cards": [
+     {
+      "front": "Which London scientific society is associated with the journal Philosophical Transactions?",
+      "back": "The Royal Society"
+     },
+     {
+      "front": "What was the first scientific journal published in English?",
+      "back": "Philosophical Transactions"
+     }
+    ]
+   },
+   {
+    "id": "history-of-science/maxwell",
+    "title": "Maxwell's equations",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "James Clerk Maxwell's equations brought electricity and magnetism together in one theory of electromagnetism.",
+    "detail": "The theory built on earlier work by researchers including Michael Faraday and André-Marie Ampère.",
+    "source": "https://en.wikipedia.org/wiki/History_of_science",
+    "cards": [
+     {
+      "front": "Whose equations unified electricity and magnetism into one theory?",
+      "back": "James Clerk Maxwell"
+     },
+     {
+      "front": "What two phenomena did Maxwell's equations bring together?",
+      "back": "Electricity and magnetism"
+     }
+    ]
+   },
+   {
+    "id": "history-of-science/wegener",
+    "title": "Continental drift",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1912, Alfred Wegener proposed continental drift, the idea that continents change position over geologic time.",
+    "detail": "His proposal was controversial at first, but evidence such as seafloor spreading helped win acceptance for plate tectonics decades later.",
+    "source": "https://en.wikipedia.org/wiki/History_of_science",
+    "cards": [
+     {
+      "front": "Who proposed continental drift in 1912?",
+      "back": "Alfred Wegener"
+     },
+     {
+      "front": "What did Alfred Wegener propose happens to the continents over geologic time?",
+      "back": "They move"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of technology",
+  "facts": [
+   {
+    "id": "history-of-technology/antikythera",
+    "title": "Antikythera mechanism",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Antikythera mechanism was an ancient Greek geared device that worked as a kind of analog computer for astronomy.",
+    "detail": "Its gears show the sophistication of mechanics in the Hellenistic world.",
+    "source": "https://en.wikipedia.org/wiki/History_of_technology",
+    "cards": [
+     {
+      "front": "What is the name of the ancient Greek geared computer used for astronomy?",
+      "back": "The Antikythera mechanism"
+     }
+    ]
+   },
+   {
+    "id": "history-of-technology/newcomen",
+    "title": "Newcomen steam engine",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Newcomen steam engine, introduced in 1712, helped replace horse-powered pumps used to drain mines.",
+    "detail": "Steam-powered pumping made deeper coal reserves accessible.",
+    "source": "https://en.wikipedia.org/wiki/History_of_technology",
+    "cards": [
+     {
+      "front": "Which steam engine introduced in 1712 helped replace horse-powered mine pumps?",
+      "back": "The Newcomen steam engine"
+     },
+     {
+      "front": "What job did the Newcomen steam engine do in mines?",
+      "back": "Pump out water"
+     }
+    ]
+   },
+   {
+    "id": "history-of-technology/bell",
+    "title": "Telephone patent",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Alexander Graham Bell patented his version of the telephone in 1876.",
+    "detail": "Who built the first working telephone remains disputed.",
+    "source": "https://en.wikipedia.org/wiki/History_of_technology",
+    "cards": [
+     {
+      "front": "Who received a landmark telephone patent in 1876?",
+      "back": "Alexander Graham Bell"
+     }
+    ]
+   },
+   {
+    "id": "history-of-technology/edison",
+    "title": "Edison's power network",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Thomas Edison's Edison Electric Illuminating Company helped pioneer the distribution of electric power by building and operating an early power network.",
+    "detail": "Incandescent bulbs had become practical for general use by the late 1870s, and electrification later made additional factory shifts possible.",
+    "source": "https://en.wikipedia.org/wiki/History_of_technology",
+    "cards": [
+     {
+      "front": "What infrastructure did Thomas Edison's illuminating company help introduce?",
+      "back": "An electric power network"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Military history",
+  "facts": [
+   {
+    "id": "military-history/thucydides",
+    "title": "Thucydides' war history",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Athenian historian Thucydides drew on documents and eyewitness accounts in his history of the Peloponnesian War.",
+    "detail": "Exile gave him a chance to study the war from more than one side.",
+    "source": "https://en.wikipedia.org/wiki/Military_history",
+    "cards": [
+     {
+      "front": "Who wrote a history of the Peloponnesian War based on sources including eyewitnesses?",
+      "back": "Thucydides"
+     },
+     {
+      "front": "What war did the Athenian historian Thucydides write about?",
+      "back": "The Peloponnesian War"
+     }
+    ]
+   },
+   {
+    "id": "military-history/hannibal",
+    "title": "Hannibal crosses the Alps",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Carthaginian commander Hannibal crossed the Alps to invade Italy during the Second Punic War.",
+    "detail": "He later lost to the Roman commander Scipio at Zama, a defeat that ended Carthage's position as a major power.",
+    "source": "https://en.wikipedia.org/wiki/Military_history",
+    "cards": [
+     {
+      "front": "Who led a Carthaginian army across the Alps into Italy?",
+      "back": "Hannibal"
+     },
+     {
+      "front": "What mountain range did Hannibal cross to invade Italy in the Second Punic War?",
+      "back": "The Alps"
+     }
+    ]
+   },
+   {
+    "id": "military-history/sherman",
+    "title": "Sherman's March",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Union general William Tecumseh Sherman's March to the Sea during the U.S. Civil War is an example of total warfare.",
+    "detail": "Strategic bombing of cities and factories in World War II was another example on a much larger scale.",
+    "source": "https://en.wikipedia.org/wiki/Military_history",
+    "cards": [
+     {
+      "front": "Which Union general led the Civil War campaign called the March to the Sea?",
+      "back": "William Tecumseh Sherman"
+     },
+     {
+      "front": "What broad approach to warfare did Sherman's March to the Sea exemplify?",
+      "back": "Total warfare"
+     }
+    ]
+   },
+   {
+    "id": "military-history/midway",
+    "title": "Aircraft carriers at Midway",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Battle of Midway between the United States and Japan in World War II demonstrated the importance of aircraft carriers.",
+    "detail": "Aircraft had already become important in World War I, and their roles expanded further during World War II.",
+    "source": "https://en.wikipedia.org/wiki/Military_history",
+    "cards": [
+     {
+      "front": "What type of warship proved its value at the Battle of Midway?",
+      "back": "Aircraft carriers"
+     },
+     {
+      "front": "Which country did the United States fight at the Battle of Midway?",
+      "back": "Japan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Archaeology",
+  "facts": [
+   {
+    "id": "archaeology/stratigraphy",
+    "title": "Reading layers",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In archaeological stratigraphy, layers from later occupations of an undisturbed site normally lie above layers from earlier ones.",
+    "detail": "Archaeologists borrowed the idea of reading successive layers from geology.",
+    "source": "https://en.wikipedia.org/wiki/Archaeology",
+    "cards": [
+     {
+      "front": "What archaeological method uses layers to work out the order of past occupations at a site?",
+      "back": "Stratigraphy"
+     },
+     {
+      "front": "In an undisturbed excavation, where are the older occupation layers relative to newer ones?",
+      "back": "Below them"
+     }
+    ]
+   },
+   {
+    "id": "archaeology/troy",
+    "title": "Layers of Troy",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Excavations at Hisarlik uncovered nine successive cities at the site of ancient Troy.",
+    "detail": "The settlements span the period from prehistory to the Hellenistic era.",
+    "source": "https://en.wikipedia.org/wiki/Archaeology",
+    "cards": [
+     {
+      "front": "Which ancient city stood at Hisarlik, where excavations uncovered nine levels of settlement?",
+      "back": "Troy"
+     }
+    ]
+   },
+   {
+    "id": "archaeology/tutankhamun",
+    "title": "Tutankhamun's tomb",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Archaeologist Howard Carter discovered the tomb of the Egyptian pharaoh Tutankhamun.",
+    "detail": "Carter trained under Flinders Petrie, who helped develop methods for dating layers using pottery.",
+    "source": "https://en.wikipedia.org/wiki/Archaeology",
+    "cards": [
+     {
+      "front": "Who discovered Tutankhamun's tomb?",
+      "back": "Howard Carter"
+     },
+     {
+      "front": "Which pharaoh's tomb did Howard Carter discover?",
+      "back": "Tutankhamun"
+     }
+    ]
+   },
+   {
+    "id": "archaeology/jefferson",
+    "title": "Jefferson's mound excavation",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Thomas Jefferson excavated Native American burial mounds in Virginia in 1784 and concluded that ancestors of the region's Native people could have built them.",
+    "detail": "He used trenches to investigate the mounds.",
+    "source": "https://en.wikipedia.org/wiki/Archaeology",
+    "cards": [
+     {
+      "front": "Which future U.S. president excavated Native American burial mounds in Virginia in 1784?",
+      "back": "Thomas Jefferson"
+     },
+     {
+      "front": "Who did Jefferson conclude could have built the Virginia burial mounds he studied?",
+      "back": "Ancestors of the region's Native Americans"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Age of Discovery",
+  "facts": [
+   {
+    "id": "age-of-discovery/zheng-he",
+    "title": "Zheng He's voyages",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ming admiral Zheng He led early 15th-century expeditions that reached India, Arabia, and East Africa.",
+    "detail": "The fleets combined diplomacy and trade, and the gifts they received included giraffes.",
+    "source": "https://en.wikipedia.org/wiki/Age_of_Discovery",
+    "cards": [
+     {
+      "front": "Which Ming admiral led expeditions to India, Arabia, and East Africa in the early 1400s?",
+      "back": "Zheng He"
+     },
+     {
+      "front": "Which Chinese dynasty sent out Zheng He's fleets?",
+      "back": "The Ming dynasty"
+     }
+    ]
+   },
+   {
+    "id": "age-of-discovery/dias",
+    "title": "Rounding Africa",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Portuguese navigator Bartolomeu Dias rounded southern Africa in 1488, showing ships could sail from the Atlantic into the Indian Ocean.",
+    "detail": "Dias named the cape the Cape of Storms, but Portugal's king renamed it the Cape of Good Hope.",
+    "source": "https://en.wikipedia.org/wiki/Age_of_Discovery",
+    "cards": [
+     {
+      "front": "Which Portuguese navigator rounded southern Africa in 1488?",
+      "back": "Bartolomeu Dias"
+     },
+     {
+      "front": "What ocean did Dias show ships could enter by rounding southern Africa from the Atlantic?",
+      "back": "The Indian Ocean"
+     }
+    ]
+   },
+   {
+    "id": "age-of-discovery/da-gama",
+    "title": "Sea route to India",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Vasco da Gama reached India in 1498 after sailing from Portugal around Africa.",
+    "detail": "His fleet arrived at Calicut, already an established port in the Indian Ocean trading network.",
+    "source": "https://en.wikipedia.org/wiki/Age_of_Discovery",
+    "cards": [
+     {
+      "front": "Which Portuguese navigator reached India by sailing around Africa in the 1490s?",
+      "back": "Vasco da Gama"
+     },
+     {
+      "front": "What country did Vasco da Gama reach in 1498 after rounding Africa?",
+      "back": "India"
+     }
+    ]
+   },
+   {
+    "id": "age-of-discovery/balboa",
+    "title": "Balboa reaches the Pacific",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1513, Vasco Núñez de Balboa crossed the Isthmus of Panama and became the first European to see the Pacific from the Americas.",
+    "detail": "He made the crossing with Indigenous guides and called the ocean the South Sea.",
+    "source": "https://en.wikipedia.org/wiki/Age_of_Discovery",
+    "cards": [
+     {
+      "front": "Which explorer crossed Panama in 1513 and became the first European to see the Pacific from the Americas?",
+      "back": "Vasco Núñez de Balboa"
+     },
+     {
+      "front": "What isthmus did Balboa cross to reach the Pacific?",
+      "back": "The Isthmus of Panama"
+     }
+    ]
+   },
+   {
+    "id": "age-of-discovery/circumnavigation",
+    "title": "First circumnavigation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ferdinand Magellan led the first expedition to sail around the world, and Juan Sebastián Elcano completed it by returning to Spain in 1522.",
+    "detail": "Magellan died in the Philippines. Only one of the five ships completed the voyage, with 18 of the original crew.",
+    "source": "https://en.wikipedia.org/wiki/Age_of_Discovery",
+    "cards": [
+     {
+      "front": "Who first commanded the expedition that circled the globe in 1519–1522?",
+      "back": "Ferdinand Magellan"
+     },
+     {
+      "front": "Who completed the first voyage around the world after Magellan was killed?",
+      "back": "Juan Sebastián Elcano"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Age of Enlightenment",
+  "facts": [
+   {
+    "id": "age-of-enlightenment/locke",
+    "title": "Locke's natural rights",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "John Locke argued that people have natural rights to life, liberty, and property and form governments to protect those rights.",
+    "detail": "His theory influenced both the U.S. Declaration of Independence and France's Declaration of the Rights of Man and of the Citizen.",
+    "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+    "cards": [
+     {
+      "front": "Which Enlightenment thinker argued that governments exist to protect natural rights to life, liberty, and property?",
+      "back": "John Locke"
+     },
+     {
+      "front": "What three natural rights are central to John Locke's political philosophy?",
+      "back": "Life, liberty, and property"
+     }
+    ]
+   },
+   {
+    "id": "age-of-enlightenment/encyclopedie",
+    "title": "The Encyclopédie",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Denis Diderot and Jean le Rond d'Alembert led the French Encyclopédie project, making knowledge of science, the arts, and trades available to a wider audience.",
+    "detail": "The work began appearing in 1751 and eventually ran to 35 volumes.",
+    "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+    "cards": [
+     {
+      "front": "What major Enlightenment reference work did Diderot and d'Alembert lead?",
+      "back": "The Encyclopédie"
+     },
+     {
+      "front": "What subjects did Diderot and d'Alembert's Encyclopédie survey?",
+      "back": "Science, the arts, and trades"
+     }
+    ]
+   },
+   {
+    "id": "age-of-enlightenment/beccaria",
+    "title": "Beccaria on punishment",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cesare Beccaria argued against torture and the death penalty in his Enlightenment treatise On Crimes and Punishments.",
+    "detail": "The work was translated into more than 20 languages and helped shape thinking about criminal justice.",
+    "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+    "cards": [
+     {
+      "front": "Who wrote On Crimes and Punishments, an Enlightenment critique of torture and execution?",
+      "back": "Cesare Beccaria"
+     },
+     {
+      "front": "What punishment did Beccaria oppose alongside torture in On Crimes and Punishments?",
+      "back": "The death penalty"
+     }
+    ]
+   },
+   {
+    "id": "age-of-enlightenment/kant",
+    "title": "Dare to know",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In his 1784 essay answering the question “What Is Enlightenment?”, Immanuel Kant used the motto “Dare to know.”",
+    "detail": "The Latin phrase is sapere aude. The movement prized reason and questioned established religious authority.",
+    "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+    "cards": [
+     {
+      "front": "Who used the motto “Dare to know” in his 1784 essay on the Enlightenment?",
+      "back": "Immanuel Kant"
+     }
+    ]
+   },
+   {
+    "id": "age-of-enlightenment/wollstonecraft",
+    "title": "Wollstonecraft on rights",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mary Wollstonecraft argued that women should be treated as rational beings in her 1792 work A Vindication of the Rights of Woman.",
+    "detail": "She was among England's earliest feminist philosophers.",
+    "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+    "cards": [
+     {
+      "front": "Who wrote A Vindication of the Rights of Woman in 1792?",
+      "back": "Mary Wollstonecraft"
+     },
+     {
+      "front": "In what work did Mary Wollstonecraft argue that women should be treated as rational beings?",
+      "back": "A Vindication of the Rights of Woman"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "American Revolution",
+  "facts": [
+   {
+    "id": "american-revolution/stamp-act",
+    "title": "Stamp Act",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Britain's Stamp Act of 1765 taxed printed materials in the American colonies, prompting protests over taxation without representation.",
+    "detail": "The duty covered newspapers, pamphlets, legal documents, and even decks of playing cards.",
+    "source": "https://en.wikipedia.org/wiki/American_Revolution",
+    "cards": [
+     {
+      "front": "What 1765 British law put a tax on printed materials in the American colonies?",
+      "back": "The Stamp Act"
+     },
+     {
+      "front": "Why did colonists call the Stamp Act taxation without representation?",
+      "back": "They had no representatives in Parliament"
+     }
+    ]
+   },
+   {
+    "id": "american-revolution/tea-party",
+    "title": "Boston Tea Party",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "After the Sons of Liberty dumped East India Company tea into Boston Harbor in 1773, Parliament retaliated with laws known as the Intolerable Acts.",
+    "detail": "The laws targeted Massachusetts self-government and helped build support for resistance across the colonies.",
+    "source": "https://en.wikipedia.org/wiki/American_Revolution",
+    "cards": [
+     {
+      "front": "What protest prompted Parliament to pass the Intolerable Acts?",
+      "back": "The Boston Tea Party"
+     },
+     {
+      "front": "What did colonists call the punitive laws Parliament passed after the Boston Tea Party?",
+      "back": "The Intolerable Acts"
+     }
+    ]
+   },
+   {
+    "id": "american-revolution/lexington-concord",
+    "title": "Lexington and Concord",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Battles of Lexington and Concord began the Revolutionary War in April 1775 when British troops and colonial forces clashed in Massachusetts.",
+    "detail": "Patriot militia then gathered to besiege British-held Boston.",
+    "source": "https://en.wikipedia.org/wiki/American_Revolution",
+    "cards": [
+     {
+      "front": "Which two battles opened the American Revolutionary War?",
+      "back": "Lexington and Concord"
+     },
+     {
+      "front": "In what year did the Battles of Lexington and Concord begin the Revolutionary War?",
+      "back": "1775"
+     }
+    ]
+   },
+   {
+    "id": "american-revolution/common-sense",
+    "title": "Common Sense",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Thomas Paine made the case for American independence in his widely circulated 1776 pamphlet Common Sense.",
+    "detail": "People read the pamphlet aloud in taverns, helping its argument reach a wider audience.",
+    "source": "https://en.wikipedia.org/wiki/American_Revolution",
+    "cards": [
+     {
+      "front": "Who wrote Common Sense in 1776?",
+      "back": "Thomas Paine"
+     },
+     {
+      "front": "What political cause did Thomas Paine promote in Common Sense?",
+      "back": "American independence from Britain"
+     }
+    ]
+   },
+   {
+    "id": "american-revolution/saratoga",
+    "title": "Saratoga and France",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The American victory at Saratoga helped persuade France to enter a formal military alliance with the United States in 1778.",
+    "detail": "Benjamin Franklin negotiated the alliance, and France became the first foreign country to recognize U.S. independence.",
+    "source": "https://en.wikipedia.org/wiki/American_Revolution",
+    "cards": [
+     {
+      "front": "What American victory helped bring France into the Revolutionary War as a U.S. ally?",
+      "back": "Saratoga"
+     },
+     {
+      "front": "Which country entered a formal military alliance with the United States after the American victory at Saratoga?",
+      "back": "France"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "British Empire",
+  "facts": [
+   {
+    "id": "british-empire/extent",
+    "title": "Extent at its peak",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "At its peak around 1920, the British Empire was the largest empire in history and covered about a quarter of Earth's land area.",
+    "detail": "Its holdings spanned so many time zones that people said the sun never set on the empire.",
+    "source": "https://en.wikipedia.org/wiki/British_Empire",
+    "cards": [
+     {
+      "front": "About what fraction of Earth's land did the British Empire cover at its peak?",
+      "back": "About one-quarter"
+     },
+     {
+      "front": "Around what year did the British Empire reach its greatest territorial extent?",
+      "back": "Around 1920"
+     }
+    ]
+   },
+   {
+    "id": "british-empire/plassey",
+    "title": "Plassey and Bengal",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Victory at the Battle of Plassey in 1757 gave the British East India Company control of Bengal and made it a major power in India.",
+    "detail": "The company's forces defeated the Nawab of Bengal and his French allies.",
+    "source": "https://en.wikipedia.org/wiki/British_Empire",
+    "cards": [
+     {
+      "front": "What 1757 battle gave the British East India Company control of Bengal?",
+      "back": "The Battle of Plassey"
+     },
+     {
+      "front": "Which region came under East India Company control after the Battle of Plassey?",
+      "back": "Bengal"
+     }
+    ]
+   },
+   {
+    "id": "british-empire/raj",
+    "title": "Start of the British Raj",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "After the Indian Rebellion of 1857, the British Crown took over from the East India Company, beginning the British Raj.",
+    "detail": "Under direct British rule, India was considered the empire's most valuable possession.",
+    "source": "https://en.wikipedia.org/wiki/British_Empire",
+    "cards": [
+     {
+      "front": "Who took direct control of India from the East India Company after the rebellion of 1857?",
+      "back": "The British Crown"
+     },
+     {
+      "front": "What is the period of direct British Crown rule in India called?",
+      "back": "The British Raj"
+     }
+    ]
+   },
+   {
+    "id": "british-empire/pax-britannica",
+    "title": "Pax Britannica",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Pax Britannica refers to the period of British naval and commercial dominance from 1815, after the Napoleonic Wars, to the outbreak of World War I in 1914.",
+    "detail": "Britain wielded economic influence even in countries it had never formally colonized, such as Argentina.",
+    "source": "https://en.wikipedia.org/wiki/British_Empire",
+    "cards": [
+     {
+      "front": "What term refers to Britain's era of naval and commercial dominance from 1815 to 1914?",
+      "back": "Pax Britannica"
+     }
+    ]
+   },
+   {
+    "id": "british-empire/hong-kong",
+    "title": "Hong Kong handover",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Britain handed Hong Kong over to China in 1997 as its lease on the New Territories expired.",
+    "detail": "The return of Britain's last major overseas territory became a symbol of the empire's end.",
+    "source": "https://en.wikipedia.org/wiki/British_Empire",
+    "cards": [
+     {
+      "front": "In what year did Britain hand Hong Kong over to China?",
+      "back": "1997"
+     },
+     {
+      "front": "What territory did Britain hand back to China in 1997?",
+      "back": "Hong Kong"
+     }
+    ]
+   }
+  ]
+ }
+]
