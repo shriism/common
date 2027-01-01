@@ -21,4 +21,4 @@ An iOS app that helps U.S. adults learn and keep general knowledge, built on Wik
 
 ## "Continue the questions"
 
-Follow `content/GUIDE.md`. Write them yourself in the session, at full care, without calling the paid API.
+Follow `content/GUIDE.md`: Codex drafts on the Secondary account, you edit every batch. Subscription usage only, never credits or a paid API.

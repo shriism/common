@@ -2,11 +2,13 @@
 
 ## Each session
 
-1. `tools/next_topics.py 20` shows progress and saves source text for the next 20 topics to `.build/sources/`.
-2. Read each source. Write the topics into a **new** file, `content/batches/NNNN.json`, using the next number.
-3. `tools/build_content.py` validates and compiles. Fix everything it reports.
-4. Reread every fact against its source text. Remove anything the source doesn't support.
-5. Commit and push each batch: `Add batch NNNN: 20 topics`.
+Codex drafts, using GPT-6.2 Sol at **medium** effort on the **Secondary** account (`codex_secondary`). Claude edits every batch and publishes it. Use the plan's included usage only, **never credits**, and never the Main account.
+
+1. `tools/codex_limits.py` shows the plan usage left. Check it before each round. Stop at about 90% of either limit, or if the credit balance is not 0.
+2. `tools/next_topics.py 60` shows progress and saves source text for the next topics to `.build/sources/`. Level 1 first, then 2, and so on.
+3. Delegate groups of about 10 related topics. Each follows `content/DRAFTING.md` and writes `.build/drafts/NNNN.json`.
+4. Edit each draft against its sources: wrong or unsupported facts, more than one right answer, giveaways, weak wrong answers, missing accepted answers, repeats, and facts not worth knowing.
+5. Move it to `content/batches/`, run `tools/build_content.py`, then commit and push: `Add batch NNNN: 10 topics`.
 
 Progress is worked out from the batch files, so a session can stop after any commit and the next one continues.
 

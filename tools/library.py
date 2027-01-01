@@ -1,5 +1,5 @@
 """Shared helpers for reading the topic list and question batches."""
-import csv, json, pathlib, time, urllib.error, urllib.parse, urllib.request
+import csv, json, pathlib, re, time, urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -11,11 +11,14 @@ def topics():
             rows += [{**r, "level": int(r["level"])} for r in csv.DictReader(f, delimiter="\t")]
     return sorted(rows, key=lambda r: r["level"])
 
-def batches():
-    """Yields (path, topic entry) for every written topic."""
-    for path in sorted((ROOT / "content/batches").glob("*.json")):
+def batches(*drafts):
+    """Yields (path, topic entry) for every written topic, then for any draft files."""
+    for path in [*sorted((ROOT / "content/batches").glob("*.json")), *map(pathlib.Path, drafts)]:
         for entry in json.loads(path.read_text()):
             yield path, entry
+
+def slug(title):
+    return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 
 def article(title):
     """Plain text and URL of a Wikipedia article. Paced, and waits when asked to."""

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Show progress and fetch source text for the next unwritten topics.
+"""Show progress and fetch source text for the next unwritten topics. Keeps files already fetched.
 
 Usage: tools/next_topics.py [count] [output folder]
 """
 import collections, pathlib, sys
-from library import article, batches, topics
+from library import article, batches, slug, topics
 
 count = int(sys.argv[1]) if len(sys.argv) > 1 else 0
 done = {entry["topic"] for _, entry in batches()}
@@ -28,8 +28,9 @@ queue = queue[:count]
 if queue:
     folder = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else ".build/sources")
     folder.mkdir(parents=True, exist_ok=True)
-for number, t in enumerate(queue, 1):
-    text, url = article(t["title"])
-    path = folder / f"{number:03}.txt"
-    path.write_text(f"{t['title']}\nLevel {t['level']}, {t['subject']}\n{url}\n\n{text}")
-    print(f"{path}: {t['title']} (level {t['level']}, {t['subject']})")
+for t in queue:
+    path = folder / f"{slug(t['title'])}.txt"
+    if not path.exists():
+        text, url = article(t["title"])
+        path.write_text(f"{t['title']}\nLevel {t['level']}, {t['subject']}\n{url}\n\n{text}")
+    print(f"{path}: {t['title']} (level {t['level']}, {t['subject']})", flush=True)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate content/batches and compile them into App/Resources/content.sqlite.
 
-Usage: tools/build_content.py [--check]
+Usage: tools/build_content.py [--check [draft files]]
 """
 import hashlib, json, re, sqlite3, sys
 from library import ROOT, batches, topics
@@ -46,9 +46,9 @@ def question_problems(q):
         if len(items) != len(set(items)) or not 3 <= len(items) <= 10: out.append("sort needs 3-10 unique items")
     return out
 
-def validate():
+def validate(drafts):
     known, errors, seen_topics, seen_facts, entries = {t["title"] for t in topics()}, [], set(), set(), []
-    for path, entry in batches():
+    for path, entry in batches(*drafts):
         title = entry["topic"]
         def fail(message): errors.append(f"{path.name}: {title}: {message}")
         if title not in known: fail("not in the topic list")
@@ -104,11 +104,12 @@ def compile_database(entries):
     db.commit(); db.execute("VACUUM"); db.close()
     return target
 
-entries, errors = validate()
+check = "--check" in sys.argv
+entries, errors = validate(sys.argv[2:] if check else [])
 if errors:
     sys.exit("\n".join(errors))
 facts = [f for e in entries for f in e["facts"]]
 print(f"{len(entries)} topics, {len(facts)} facts, {sum(len(f['questions']) for f in facts)} questions: all valid")
-if "--check" not in sys.argv:
+if not check:
     target = compile_database(entries)
     print(f"wrote {target.relative_to(ROOT)} ({target.stat().st_size / 1e6:.1f} MB)")
