@@ -38,7 +38,11 @@ published = Similar([f for _, e in batches() for f in e["facts"]])
 for e in entries:
     page = saved_article(e["topic"])
     source = plain(page["infobox"] + " " + page["body"])
+    details = [f["detail"] for f in e["facts"]]
+    if len(set(details)) < len(details): errors.append(f"{e['topic']}: facts share a detail line. Write one for each fact")
     for f in e["facts"]:
+        for c in f["cards"]:
+            if re.match(r"(yes|no)\b", c["back"], re.I): errors.append(f"{f['id']}: a yes-or-no card: {c['front']}")
         quotes = f.get("quotes") or []
         if not quotes: errors.append(f"{f['id']}: needs quotes")
         for q in quotes:
