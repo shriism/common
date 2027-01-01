@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate content/batches and compile them into App/Resources/content.sqlite.
 
-Usage: tools/build_content.py [--check [draft files]]
+Usage: tools/build_content.py [--check|--replace [draft files]]   (--replace: the drafts stand in for published topics)
 """
 import hashlib, json, re, sqlite3, sys
 from library import ROOT, batches, topics
@@ -23,10 +23,12 @@ def card_problems(card):
             out.append("map coordinates out of range or radius under 50 km")
     return out
 
-def validate(drafts):
+def validate(drafts, replace=False):
+    redone = {e["topic"] for d in drafts for e in json.loads(open(d).read())} if replace else set()
     known, errors, seen_topics, seen_facts, entries = {t["title"] for t in topics()}, [], set(), set(), []
     for path, entry in batches(*drafts):
         title = entry["topic"]
+        if title in redone and str(path) not in drafts: continue
         def fail(message): errors.append(f"{path.name}: {title}: {message}")
         if title not in known: fail("not in the topic list")
         if title in seen_topics: fail("written twice")
@@ -82,8 +84,9 @@ def compile_database(entries):
     db.commit(); db.execute("VACUUM"); db.close()
     return target
 
-check = "--check" in sys.argv
-entries, errors = validate(sys.argv[2:] if check else [])
+replace = "--replace" in sys.argv
+check = replace or "--check" in sys.argv
+entries, errors = validate(sys.argv[2:] if check else [], replace)
 if errors:
     sys.exit("\n".join(errors))
 facts = [f for e in entries for f in e["facts"]]

@@ -4,14 +4,18 @@
 Usage: tools/check_draft.py NNNN              errors (must be fixed) and warnings (look again)
        tools/check_draft.py NNNN --questions  write .build/groups/NNNN/questions.txt for the blind test
        tools/check_draft.py NNNN --edit       print every card, with warnings and blind-test results beside it
+
+A group number starting with D deepens published topics. Only its new facts and cards are checked, tested and marked with *.
 """
-import json, random, re, subprocess, sys
-from library import DRAFTS, GROUPS, ROOT, Similar, batches, plain, saved_article, words
+import json, random, re, subprocess, sys, tempfile
+from library import DRAFTS, GROUPS, ROOT, Similar, additions, batches, plain, saved_article, words
 
 number, mode = sys.argv[1], (sys.argv[2:] + [""])[0]
 draft, folder = DRAFTS / f"{number}.json", GROUPS / number
-entries = json.loads(draft.read_text())
-cards = [(f, c) for e in entries for f in e["facts"] for c in f["cards"]]
+deepens = number.startswith("D")
+entries = additions(number) if deepens else json.loads(draft.read_text())
+def fresh(f): return not deepens or "new" in f
+cards = [(f, c) for e in entries for f in e["facts"] for c in f["cards"] if fresh(f) or "new" in c]
 order = list(range(len(cards)))
 random.Random(number).shuffle(order)
 
@@ -41,8 +45,11 @@ for e in entries:
     details = [f["detail"] for f in e["facts"]]
     if len(set(details)) < len(details): errors.append(f"{e['topic']}: facts share a detail line. Write one for each fact")
     for f in e["facts"]:
+        for c in f["cards"] if deepens and not fresh(f) else []:
+            if "new" in c and not words(c["back"]) <= words(f["statement"] + " " + f["detail"]): note(c["front"], "answer isn't worded in the fact")
         for c in f["cards"]:
             if re.match(r"(yes|no)\b", c["back"], re.I): errors.append(f"{f['id']}: a yes-or-no card: {c['front']}")
+        if not fresh(f): continue
         quotes = f.get("quotes") or []
         if not quotes: errors.append(f"{f['id']}: needs quotes")
         for q in quotes:
@@ -79,14 +86,18 @@ if mode == "--edit":
     for e in entries:
         print(f"\n# {e['topic']}")
         for f in e["facts"]:
-            print(f"\n{f['id']} “{f['title']}” [{f['kind']} {f['importance']}] {f['statement']}\n  + {f['detail']}")
+            print(f"\n{'*' if 'new' in f else ''}{f['id']} “{f['title']}” [{f['kind']} {f['importance']}] {f['statement']}\n  + {f['detail']}")
             for text in notes.get(f["id"], []): print(f"  !! {text}")
             for c in f["cards"]:
-                print(f"  {c['front']} → {c['back']}" + (" [map]" if "map" in c else ""))
+                print(f"  {'* ' if 'new' in c else ''}{c['front']} → {c['back']}" + (" [map]" if "map" in c else ""))
                 for text in notes.get(c["front"], []): print(f"     !! {text}")
 else:
     for key, texts in notes.items(): print(f"look again: {key}: {'; '.join(texts)}")
-form = subprocess.run([sys.executable, ROOT / "tools/build_content.py", "--check", str(draft)], capture_output=True, text=True)
+if deepens:
+    draft = tempfile.NamedTemporaryFile("w", suffix=".json").name
+    clean = [{**e, "facts": [{**{k: v for k, v in f.items() if k != "new"}, "cards": [{k: v for k, v in c.items() if k != "new"} for c in f["cards"]]} for f in e["facts"]]} for e in entries]
+    with open(draft, "w") as out: json.dump(clean, out)
+form = subprocess.run([sys.executable, ROOT / "tools/build_content.py", "--replace" if deepens else "--check", str(draft)], capture_output=True, text=True)
 errors += [line for line in form.stderr.strip().split("\n") if line]
 assigned = folder / "topics.json"
 if assigned.exists():

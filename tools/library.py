@@ -20,6 +20,18 @@ def batches(*drafts):
         for entry in json.loads(path.read_text()):
             yield path, entry
 
+def additions(number):
+    """A group that deepens published topics: their entries with the draft's new facts and cards added and marked `new`."""
+    draft = {e["topic"]: e for e in json.loads((DRAFTS / f"{number}.json").read_text())}
+    entries = [e for _, e in batches() if e["topic"] in draft]
+    for e in entries:
+        facts = {f["id"]: f for f in e["facts"]}
+        for fid, cards in draft[e["topic"]].get("cards", {}).items():
+            if fid not in facts: raise SystemExit(f"{e['topic']}: no published fact {fid}")
+            facts[fid]["cards"] += [{**c, "new": True} for c in cards]
+        e["facts"] += [{**f, "new": True} for f in draft[e["topic"]].get("facts", [])]
+    return entries
+
 def slug(title):
     return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 
