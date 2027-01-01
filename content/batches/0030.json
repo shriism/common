@@ -1,0 +1,687 @@
+[
+ {
+  "topic": "Lung",
+  "facts": [
+   {
+    "id": "lung/lobes",
+    "title": "Unequal lobes",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "The right lung usually has three lobes, while the smaller left lung usually has two.",
+    "detail": "The left lung has a deeper indentation where the heart sits.",
+    "source": "https://en.wikipedia.org/wiki/Lung",
+    "cards": [
+     {
+      "front": "Which lung usually has a middle lobe?",
+      "back": "The right lung"
+     },
+     {
+      "front": "How many lobes does the left lung usually have?",
+      "back": "Two"
+     }
+    ]
+   },
+   {
+    "id": "lung/pneumothorax",
+    "title": "Collapsed lung",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In a pneumothorax, air collects between the lung and chest wall and can cause the lung to collapse.",
+    "detail": "A puncture through the chest wall can let outside air into that space.",
+    "source": "https://en.wikipedia.org/wiki/Lung",
+    "cards": [
+     {
+      "front": "Where does air collect in a pneumothorax?",
+      "back": "Between the lung and chest wall"
+     },
+     {
+      "front": "What is the medical term for a collapsed lung caused by air leaking into the chest?",
+      "back": "Pneumothorax"
+     }
+    ]
+   },
+   {
+    "id": "lung/surfactant",
+    "title": "Surfactant",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The lungs make surfactant, which reduces surface tension so the tiny air sacs can expand more easily.",
+    "detail": "Premature babies may make too little surfactant, which can lead to respiratory distress syndrome.",
+    "source": "https://en.wikipedia.org/wiki/Lung",
+    "cards": [
+     {
+      "front": "What substance helps the tiny air sacs in the lungs expand by lowering surface tension?",
+      "back": "Surfactant"
+     }
+    ]
+   },
+   {
+    "id": "lung/emphysema",
+    "title": "Emphysema",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Emphysema involves the breakdown of tissue in the lungs' tiny air sacs, often because of smoking.",
+    "detail": "Emphysema is a form of chronic obstructive pulmonary disease, or COPD.",
+    "source": "https://en.wikipedia.org/wiki/Lung",
+    "cards": [
+     {
+      "front": "What part of the lung breaks down in emphysema?",
+      "back": "The tiny air sacs (alveoli)"
+     },
+     {
+      "front": "What common cause of emphysema damages the air sacs over time?",
+      "back": "Smoking"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Muscle",
+  "facts": [
+   {
+    "id": "muscle/tendons",
+    "title": "Tendons",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Tendons usually anchor skeletal muscles to bones and transfer the pull of the muscles to the skeleton.",
+    "detail": "Even when you stand still, skeletal muscles help maintain posture.",
+    "source": "https://en.wikipedia.org/wiki/Muscle",
+    "cards": [
+     {
+      "front": "What usually attaches a skeletal muscle to a bone?",
+      "back": "A tendon"
+     }
+    ]
+   },
+   {
+    "id": "muscle/actin-and-myosin",
+    "title": "Contracting proteins",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Muscle contracts when two proteins, actin and myosin, move against one another.",
+    "detail": "Skeletal muscle fibers contain rows of repeating units that give them a striped look.",
+    "source": "https://en.wikipedia.org/wiki/Muscle",
+    "cards": [
+     {
+      "front": "Which two proteins interact to produce muscle contraction?",
+      "back": "Actin and myosin"
+     }
+    ]
+   },
+   {
+    "id": "muscle/fiber-types",
+    "title": "Slow and fast fibers",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Slow-twitch fibers sustain activity for longer periods, while the fastest muscle fibers produce quick, forceful bursts.",
+    "detail": "Slow-twitch fibers are rich in mitochondria and have a dense supply of tiny blood vessels.",
+    "source": "https://en.wikipedia.org/wiki/Muscle",
+    "cards": [
+     {
+      "front": "Which muscle fibers are better suited to sustained aerobic activity?",
+      "back": "Slow-twitch fibers"
+     },
+     {
+      "front": "What are the fastest skeletal muscle fibers best suited for?",
+      "back": "Short, forceful bursts"
+     }
+    ]
+   },
+   {
+    "id": "muscle/goosebumps",
+    "title": "Hair-raising muscles",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Tiny smooth muscles in the skin contract to make body hairs stand up.",
+    "detail": "These muscles are called arrector pili.",
+    "source": "https://en.wikipedia.org/wiki/Muscle",
+    "cards": [
+     {
+      "front": "What kind of muscle makes body hair stand up on its own?",
+      "back": "Smooth muscle"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Nervous system",
+  "facts": [
+   {
+    "id": "nervous-system/withdrawal-reflex",
+    "title": "Withdrawal reflex",
+    "kind": "process",
+    "importance": 1,
+    "statement": "When you touch a hot stove, the spinal cord can relay the signal to motor neurons that make your arm pull away automatically.",
+    "detail": "The same incoming signal also reaches pathways that lead to the brain.",
+    "source": "https://en.wikipedia.org/wiki/Nervous_system",
+    "cards": [
+     {
+      "front": "What part of the nervous system can trigger you to pull back from a hot stove immediately?",
+      "back": "The spinal cord"
+     },
+     {
+      "front": "In the reflex that pulls your hand off a hot stove, what kind of neurons carry the signal to the arm muscles?",
+      "back": "Motor neurons"
+     }
+    ]
+   },
+   {
+    "id": "nervous-system/chemical-synapses",
+    "title": "Chemical synapses",
+    "kind": "process",
+    "importance": 1,
+    "statement": "At a chemical synapse, an electrical signal arriving at a nerve ending triggers the release of neurotransmitters across a tiny gap.",
+    "detail": "Depending on the receptors on the receiving cell, the signal can make that cell more or less likely to fire.",
+    "source": "https://en.wikipedia.org/wiki/Nervous_system",
+    "cards": [
+     {
+      "front": "What crosses the gap at a chemical synapse?",
+      "back": "Neurotransmitters"
+     },
+     {
+      "front": "What triggers a neuron to release neurotransmitters at its ending?",
+      "back": "An arriving electrical signal"
+     }
+    ]
+   },
+   {
+    "id": "nervous-system/myelin",
+    "title": "Myelin",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Myelin wraps nerve fibers in a fatty insulating layer that helps signals move faster.",
+    "detail": "Much of the brain's white matter consists of these insulated fibers, and myelin gives it its color.",
+    "source": "https://en.wikipedia.org/wiki/Nervous_system",
+    "cards": [
+     {
+      "front": "What fatty coating insulates nerve fibers?",
+      "back": "Myelin"
+     },
+     {
+      "front": "How does myelin affect the speed of nerve signals?",
+      "back": "It speeds them up"
+     }
+    ]
+   },
+   {
+    "id": "nervous-system/fight-or-flight",
+    "title": "Emergency and rest",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The sympathetic nervous system mobilizes energy in an emergency, while the parasympathetic nervous system is active during rest.",
+    "detail": "Both are branches of the autonomic nervous system, which helps control internal organs and glands.",
+    "source": "https://en.wikipedia.org/wiki/Nervous_system",
+    "cards": [
+     {
+      "front": "Which branch of the autonomic nervous system mobilizes energy in an emergency?",
+      "back": "Sympathetic"
+     },
+     {
+      "front": "Which branch of the autonomic nervous system is associated with rest?",
+      "back": "Parasympathetic"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Respiratory system",
+  "facts": [
+   {
+    "id": "respiratory-system/diaphragm",
+    "title": "Drawing a breath",
+    "kind": "process",
+    "importance": 1,
+    "statement": "When you breathe in, the diaphragm contracts and flattens downward, increasing chest volume and dropping lung pressure below outside air pressure.",
+    "detail": "The downward movement pushes on the organs below it, making your belly bulge slightly.",
+    "source": "https://en.wikipedia.org/wiki/Respiratory_system",
+    "cards": [
+     {
+      "front": "What happens to the diaphragm when you breathe in?",
+      "back": "It contracts and flattens downward"
+     },
+     {
+      "front": "How does flattening the diaphragm help draw air in?",
+      "back": "It enlarges the chest and lowers pressure"
+     }
+    ]
+   },
+   {
+    "id": "respiratory-system/carbon-dioxide-drive",
+    "title": "Breathing drive",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A rise in carbon dioxide in the blood normally makes you breathe faster and deeper.",
+    "detail": "Sensors that help drive this response include some in the brainstem.",
+    "source": "https://en.wikipedia.org/wiki/Respiratory_system",
+    "cards": [
+     {
+      "front": "A rise in which blood gas normally makes you breathe faster?",
+      "back": "Carbon dioxide"
+     }
+    ]
+   },
+   {
+    "id": "respiratory-system/voice",
+    "title": "Making sound",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Airflow makes the vocal folds in the larynx vibrate to produce the sound of the human voice.",
+    "detail": "Birds make their calls using an organ called the syrinx, at the base of the windpipe.",
+    "source": "https://en.wikipedia.org/wiki/Respiratory_system",
+    "cards": [
+     {
+      "front": "What vibrates to produce the sound of the human voice?",
+      "back": "Vocal folds (vocal cords)"
+     },
+     {
+      "front": "Where in the throat are the vocal folds?",
+      "back": "The larynx (voice box)"
+     }
+    ]
+   },
+   {
+    "id": "respiratory-system/altitude",
+    "title": "Breathing at altitude",
+    "kind": "process",
+    "importance": 2,
+    "statement": "At high altitude, people breathe faster and deeper to make up for getting less oxygen per breath in thinner air.",
+    "detail": "Because the air is less dense, a liter contains fewer oxygen molecules. The fraction of oxygen in the air stays about the same.",
+    "source": "https://en.wikipedia.org/wiki/Respiratory_system",
+    "cards": [
+     {
+      "front": "Why does a breath of the same size bring in less oxygen at high altitude?",
+      "back": "The air is less dense"
+     },
+     {
+      "front": "How does breathing change to make up for thinner air at high altitude?",
+      "back": "It gets faster and deeper"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sense",
+  "facts": [
+   {
+    "id": "sense/proprioception",
+    "title": "Body position",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Proprioception is the sense of where your body parts are, even with your eyes closed.",
+    "detail": "It is one of the senses that pick up information from within the body.",
+    "source": "https://en.wikipedia.org/wiki/Sense",
+    "cards": [
+     {
+      "front": "What sense lets you tell where your fingers are with your eyes closed?",
+      "back": "Proprioception"
+     }
+    ]
+   },
+   {
+    "id": "sense/smell-and-flavor",
+    "title": "Smell and flavor",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Smell helps give food its flavor, so losing the sense of smell can make food seem bland.",
+    "detail": "Texture and temperature are also part of what you experience when you eat.",
+    "source": "https://en.wikipedia.org/wiki/Sense",
+    "cards": [
+     {
+      "front": "How might familiar food seem if you lose your sense of smell?",
+      "back": "Bland"
+     }
+    ]
+   },
+   {
+    "id": "sense/sensory-adaptation",
+    "title": "Sensory adaptation",
+    "kind": "process",
+    "importance": 2,
+    "statement": "With sensory adaptation, a sense can become less sensitive to a stimulus that stays the same.",
+    "detail": "The change can happen in the sense organ itself. The nervous system can also filter out repeated information, a process called habituation.",
+    "source": "https://en.wikipedia.org/wiki/Sense",
+    "cards": [
+     {
+      "front": "What term describes a sense organ becoming less responsive to a steady stimulus?",
+      "back": "Sensory adaptation"
+     }
+    ]
+   },
+   {
+    "id": "sense/capsaicin",
+    "title": "Pepper heat",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Capsaicin in hot peppers triggers a burning sensation by activating nerves involved in sensing potentially harmful heat.",
+    "detail": "These nerve endings are called nociceptors. They also respond to potentially damaging pressure or chemicals.",
+    "source": "https://en.wikipedia.org/wiki/Sense",
+    "cards": [
+     {
+      "front": "What compound gives hot peppers their burning sensation?",
+      "back": "Capsaicin"
+     },
+     {
+      "front": "Why can a hot pepper feel as if it is burning your mouth?",
+      "back": "Capsaicin activates heat-sensitive pain nerves"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Skeleton",
+  "facts": [
+   {
+    "id": "skeleton/molting",
+    "title": "Outgrowing a shell",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Arthropods such as crabs periodically shed their rigid outer skeleton as they grow.",
+    "detail": "A new outer skeleton forms before the animal sheds what remains of the old one.",
+    "source": "https://en.wikipedia.org/wiki/Skeleton",
+    "cards": [
+     {
+      "front": "What do crabs have to shed to keep growing?",
+      "back": "Their exoskeleton"
+     },
+     {
+      "front": "Why do crabs periodically molt?",
+      "back": "To grow"
+     }
+    ]
+   },
+   {
+    "id": "skeleton/cartilage",
+    "title": "Shark cartilage",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A shark's internal skeleton is made of cartilage, which is lighter than bone.",
+    "detail": "Rays and skates also have cartilaginous skeletons.",
+    "source": "https://en.wikipedia.org/wiki/Skeleton",
+    "cards": [
+     {
+      "front": "What material makes up a shark's skeleton?",
+      "back": "Cartilage"
+     },
+     {
+      "front": "What advantage does cartilage offer a shark compared with a bony skeleton?",
+      "back": "Lower weight"
+     }
+    ]
+   },
+   {
+    "id": "skeleton/fluid-support",
+    "title": "Support from fluid",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Earthworms have a hydrostatic skeleton in which fluid pressure supports the body and transmits the force of muscle contractions.",
+    "detail": "Muscles and connective tissue form the wall around the fluid-filled cavity.",
+    "source": "https://en.wikipedia.org/wiki/Skeleton",
+    "cards": [
+     {
+      "front": "What supports an earthworm's body in place of bones?",
+      "back": "Fluid pressure"
+     }
+    ]
+   },
+   {
+    "id": "skeleton/hyoid",
+    "title": "Hyoid bone",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The hyoid is a bone in the neck that anchors the tongue and has no joint with any other bone.",
+    "detail": "Muscles and ligaments hold it in place.",
+    "source": "https://en.wikipedia.org/wiki/Skeleton",
+    "cards": [
+     {
+      "front": "Which bone in the neck anchors the tongue?",
+      "back": "The hyoid"
+     },
+     {
+      "front": "How many other bones form a joint with the hyoid?",
+      "back": "None"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Skin",
+  "facts": [
+   {
+    "id": "skin/epidermal-barrier",
+    "title": "Outer barrier",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The epidermis helps keep water in the body and blocks disease-causing microbes from entering.",
+    "detail": "Skin cells contribute proteins and fats to a tough outer layer.",
+    "source": "https://en.wikipedia.org/wiki/Skin",
+    "cards": [
+     {
+      "front": "Which skin layer helps keep water in and microbes out?",
+      "back": "The epidermis"
+     },
+     {
+      "front": "What two jobs does the epidermis do as a barrier?",
+      "back": "Keeps water in and germs out"
+     }
+    ]
+   },
+   {
+    "id": "skin/surface-renewal",
+    "title": "Surface renewal",
+    "kind": "process",
+    "importance": 2,
+    "statement": "New skin cells form near the bottom of the epidermis, move upward, and are eventually shed from the surface.",
+    "detail": "As the cells move outward, they change shape and eventually lose their nuclei.",
+    "source": "https://en.wikipedia.org/wiki/Skin",
+    "cards": [
+     {
+      "front": "Where in the epidermis do replacement cells form?",
+      "back": "Near the bottom"
+     },
+     {
+      "front": "What eventually happens to the cells that reach the skin's surface?",
+      "back": "They are shed"
+     }
+    ]
+   },
+   {
+    "id": "skin/blood-flow-and-heat",
+    "title": "Heat loss",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Blood vessels near the skin widen to release heat and narrow to conserve it.",
+    "detail": "Sweat glands also help the body lose heat.",
+    "source": "https://en.wikipedia.org/wiki/Skin",
+    "cards": [
+     {
+      "front": "What happens to blood vessels near the skin when the body needs to release heat?",
+      "back": "They widen"
+     },
+     {
+      "front": "How does narrowing blood vessels near the skin help in the cold?",
+      "back": "It reduces heat loss"
+     }
+    ]
+   },
+   {
+    "id": "skin/dermis-blood-supply",
+    "title": "Blood supply",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The epidermis has no blood vessels, so nutrients reach its lower cells by diffusion from vessels in the dermis below.",
+    "detail": "The dermis is also home to sweat glands and hair follicles.",
+    "source": "https://en.wikipedia.org/wiki/Skin",
+    "cards": [
+     {
+      "front": "Which skin layer supplies nutrients to the epidermis from below?",
+      "back": "The dermis"
+     },
+     {
+      "front": "How do nutrients reach cells in the epidermis from nearby blood vessels?",
+      "back": "By diffusion"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Birth control",
+  "facts": [
+   {
+    "id": "birth-control/combined-pill",
+    "title": "Combined pill",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The combined birth control pill uses estrogen and progestin to suppress ovulation and thicken cervical mucus.",
+    "detail": "Taking pills inconsistently can reduce their effectiveness.",
+    "source": "https://en.wikipedia.org/wiki/Birth_control",
+    "cards": [
+     {
+      "front": "What event in the menstrual cycle does the combined pill suppress to prevent pregnancy?",
+      "back": "Ovulation"
+     },
+     {
+      "front": "What happens to cervical mucus on the combined birth control pill?",
+      "back": "It thickens"
+     }
+    ]
+   },
+   {
+    "id": "birth-control/condoms",
+    "title": "Condoms",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Condoms block sperm from entering a partner's body, and latex condoms also help reduce the spread of sexually transmitted infections.",
+    "detail": "Latex is the most common material for external condoms. Some are made from synthetic materials such as polyurethane.",
+    "source": "https://en.wikipedia.org/wiki/Birth_control",
+    "cards": [
+     {
+      "front": "How does an external condom help prevent pregnancy?",
+      "back": "It blocks sperm from entering a partner's body"
+     },
+     {
+      "front": "What can latex condoms help prevent in addition to pregnancy?",
+      "back": "Sexually transmitted infections"
+     }
+    ]
+   },
+   {
+    "id": "birth-control/iud",
+    "title": "Intrauterine devices",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "An IUD is a small device placed inside the uterus for long-lasting, reversible birth control.",
+    "detail": "Some IUDs use copper and others release a hormone. Many are shaped like a T.",
+    "source": "https://en.wikipedia.org/wiki/Birth_control",
+    "cards": [
+     {
+      "front": "Which long-acting birth control device is placed inside the uterus?",
+      "back": "An IUD"
+     }
+    ]
+   },
+   {
+    "id": "birth-control/vasectomy",
+    "title": "Vasectomy",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A vasectomy is a form of male sterilization that interrupts the tubes carrying sperm, called the vas deferens.",
+    "detail": "Surgeons can sometimes reconnect the tubes, but sterilization is intended to be permanent.",
+    "source": "https://en.wikipedia.org/wiki/Birth_control",
+    "cards": [
+     {
+      "front": "What operation interrupts the tubes that carry sperm as a form of male sterilization?",
+      "back": "Vasectomy"
+     },
+     {
+      "front": "Which tubes does a vasectomy interrupt?",
+      "back": "The vas deferens"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sanitation",
+  "facts": [
+   {
+    "id": "sanitation/fecal-oral-route",
+    "title": "Fecal–oral spread",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Sanitation interrupts fecal–oral transmission, in which germs from human waste reach someone's mouth through routes such as contaminated food or water.",
+    "detail": "Fingers and flies can carry contamination from waste to food.",
+    "source": "https://en.wikipedia.org/wiki/Sanitation",
+    "cards": [
+     {
+      "front": "What is the route of disease spread called when germs from stool are swallowed?",
+      "back": "Fecal–oral transmission"
+     }
+    ]
+   },
+   {
+    "id": "sanitation/septic-tanks",
+    "title": "Septic tanks",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A septic tank provides the first stage of wastewater treatment on the property where the waste is produced.",
+    "detail": "On-site systems can be paired with services that take collected sludge away for further treatment.",
+    "source": "https://en.wikipedia.org/wiki/Sanitation",
+    "cards": [
+     {
+      "front": "What kind of tank provides initial wastewater treatment for a property without a sewer connection?",
+      "back": "A septic tank"
+     },
+     {
+      "front": "What stage of wastewater treatment does a septic tank provide?",
+      "back": "The first stage (primary treatment)"
+     }
+    ]
+   },
+   {
+    "id": "sanitation/combined-sewers",
+    "title": "Combined sewers",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A combined sewer carries stormwater and sewage in the same pipes, which can overflow with untreated sewage during heavy rain.",
+    "detail": "Combined sewers are often found in older parts of cities.",
+    "source": "https://en.wikipedia.org/wiki/Sanitation",
+    "cards": [
+     {
+      "front": "What two kinds of water share pipes in a combined sewer?",
+      "back": "Stormwater and sewage"
+     },
+     {
+      "front": "Why can a downpour release untreated sewage in a city with combined sewers?",
+      "back": "Stormwater can overload the shared pipes"
+     }
+    ]
+   },
+   {
+    "id": "sanitation/cloaca-maxima",
+    "title": "Rome's sewers",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ancient Rome's Cloaca Maxima drained wastewater into the Tiber River.",
+    "detail": "Early Roman drains were made of stone or wood and carried wastewater away from populated areas.",
+    "source": "https://en.wikipedia.org/wiki/Sanitation",
+    "cards": [
+     {
+      "front": "What was the name of ancient Rome's sewer that emptied into the Tiber?",
+      "back": "Cloaca Maxima"
+     },
+     {
+      "front": "Which river received wastewater from Rome's Cloaca Maxima?",
+      "back": "The Tiber"
+     }
+    ]
+   }
+  ]
+ }
+]
