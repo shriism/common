@@ -1345,7 +1345,7 @@
    },
    {
     "id": "culture/subcultures",
-    "kind": "concept",
+    "kind": "fact",
     "importance": 1,
     "statement": "A subculture is a group within a broader culture whose members share distinctive practices or values.",
     "detail": "People can take part in a subculture while still sharing many customs with the wider community.",
@@ -1491,7 +1491,7 @@
    },
    {
     "id": "society/kinship",
-    "kind": "concept",
+    "kind": "fact",
     "importance": 1,
     "statement": "Kinship includes socially recognized family ties through descent, marriage, and relationships such as adoption.",
     "detail": "In many societies, kinship helps determine how property or status passes from one person to another.",
