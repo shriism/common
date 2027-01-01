@@ -151,8 +151,8 @@
     "source": "https://en.wikipedia.org/wiki/Calligraphy",
     "cards": [
      {
-      "front": "What style of lettering did Gutenberg use in his early European printing?",
-      "back": "Blackletter"
+      "front": "The Gutenberg Bible was printed in what heavy, medieval style of lettering?",
+      "back": "Blackletter, or Gothic"
      }
     ]
    },
@@ -202,6 +202,25 @@
      {
       "front": "Nasta’liq is used mainly for which South Asian language?",
       "back": "Urdu"
+     }
+    ]
+   },
+   {
+    "id": "calligraphy/four-treasures",
+    "title": "Four Treasures",
+    "kind": "set",
+    "importance": 2,
+    "statement": "In traditional East Asian calligraphy, the Four Treasures of the Study are the brush, ink, paper, and inkstone.",
+    "detail": "In Korea the same tools are also known as the Four Friends of the Study.",
+    "source": "https://en.wikipedia.org/wiki/Calligraphy",
+    "cards": [
+     {
+      "front": "What is the flat stone in a Chinese calligrapher’s kit used for?",
+      "back": "Grinding and holding ink"
+     },
+     {
+      "front": "Name two of the “Four Treasures” a traditional Chinese calligrapher needs.",
+      "back": "Any two of brush, ink, paper and inkstone"
      }
     ]
    }
@@ -460,6 +479,10 @@
      {
       "front": "Which 1927 Warner Bros. film helped popularize synchronized sound?",
       "back": "The Jazz Singer"
+     },
+     {
+      "front": "Silent movies weren’t really silent. What did audiences hear?",
+      "back": "Live music"
      }
     ]
    },
@@ -494,6 +517,21 @@
      {
       "front": "How did Muybridge capture the sequence for The Horse in Motion?",
       "back": "With a row of cameras"
+     }
+    ]
+   },
+   {
+    "id": "film/model-animation",
+    "title": "Stop-motion models",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In stop-motion animation with models, filmmakers move or reshape the model a little between exposures and photograph each stage separately.",
+    "detail": "When the frames are projected in quick succession, the changes look like continuous movement.",
+    "source": "https://en.wikipedia.org/wiki/Film",
+    "cards": [
+     {
+      "front": "Wallace and Gromit are clay models photographed one tiny move at a time. What is this technique?",
+      "back": "Stop-motion animation"
      }
     ]
    }
@@ -552,6 +590,25 @@
      {
       "front": "Which Hindu deity is typically depicted in pichwai paintings?",
       "back": "Krishna"
+     }
+    ]
+   },
+   {
+    "id": "painting/egg-tempera",
+    "title": "Egg tempera",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Egg tempera uses egg yolk to bind pigment and was a major painting medium before oil painting took its place.",
+    "detail": "Tempera paintings can last centuries. Some survive from the first centuries CE.",
+    "source": "https://en.wikipedia.org/wiki/Painting",
+    "cards": [
+     {
+      "front": "Before oil paint, European artists mixed their colors with what food?",
+      "back": "Egg yolk"
+     },
+     {
+      "front": "What kind of paint replaced egg tempera in Europe around 1500?",
+      "back": "Oil paint"
      }
     ]
    }

@@ -650,6 +650,25 @@
       "back": "When children start school"
      }
     ]
+   },
+   {
+    "id": "child/rousseau-emile",
+    "title": "Rousseau on childhood",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Jean-Jacques Rousseau presented childhood as a sheltered period before the hardships of adult life in Émile, or On Education.",
+    "detail": "Published in 1762, the work drew on earlier thinkers such as John Locke.",
+    "source": "https://en.wikipedia.org/wiki/Child",
+    "cards": [
+     {
+      "front": "Which Enlightenment thinker wrote Émile, a famous book on raising children?",
+      "back": "Jean-Jacques Rousseau"
+     },
+     {
+      "front": "How did Rousseau picture childhood?",
+      "back": "As a sheltered time before the hardships of adult life"
+     }
+    ]
    }
   ]
  },
@@ -717,6 +736,25 @@
      {
       "front": "The infant mortality rate reports deaths for every how many live births?",
       "back": "1,000"
+     }
+    ]
+   },
+   {
+    "id": "infant/fontanels",
+    "title": "Soft spots",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A newborn’s skull has soft spots called fontanels, including a diamond-shaped one at the top front of the head.",
+    "detail": "A smaller, triangular fontanel lies at the back of the head.",
+    "source": "https://en.wikipedia.org/wiki/Infant",
+    "cards": [
+     {
+      "front": "What are the soft spots in a newborn’s skull called?",
+      "back": "Fontanels"
+     },
+     {
+      "front": "Where is a baby’s largest soft spot?",
+      "back": "On the top of the head, toward the front"
      }
     ]
    }

@@ -56,13 +56,13 @@
     "title": "UN criminal tribunals",
     "kind": "fact",
     "importance": 2,
-    "statement": "After the genocides in Rwanda and Bosnia in the 1990s, the United Nations set up tribunals to try individuals for genocide.",
+    "statement": "In the 1990s, the United Nations set up tribunals that tried individuals for genocide in Rwanda and Bosnia.",
     "detail": "The tribunals also heard cases involving other international crimes.",
     "source": "https://en.wikipedia.org/wiki/Genocide",
     "cards": [
      {
-      "front": "Which two genocides of the 1990s led the UN to set up criminal tribunals?",
-      "back": "The Rwandan and Bosnian genocides"
+      "front": "UN tribunals set up in the 1990s tried people for genocide in which two countries?",
+      "back": "Rwanda and Bosnia"
      }
     ]
    }

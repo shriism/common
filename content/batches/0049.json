@@ -127,6 +127,21 @@
       "back": "The base of a side branch"
      }
     ]
+   },
+   {
+    "id": "wood/seasonal-growth-rings",
+    "title": "Seasonal growth rings",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Wood can form distinct growth rings when growing conditions change with the seasons, and these rings usually show most clearly on the cut end of a log.",
+    "detail": "Where conditions vary little by season, the rings can be faint or absent.",
+    "source": "https://en.wikipedia.org/wiki/Wood",
+    "cards": [
+     {
+      "front": "Why do many tropical trees lack clear growth rings?",
+      "back": "Their growing conditions barely change through the year"
+     }
+    ]
    }
   ]
  },
@@ -262,6 +277,25 @@
       "back": "Its specific edition"
      }
     ]
+   },
+   {
+    "id": "book/ebook-accessibility",
+    "title": "Accessible ebooks",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Screen readers turn the text of a digital book into speech, and refreshable braille displays let readers follow the text by touch.",
+    "detail": "Ebook software also lets readers enlarge most text.",
+    "source": "https://en.wikipedia.org/wiki/Book",
+    "cards": [
+     {
+      "front": "What software lets a reader listen to an ebook that has no audio recording?",
+      "back": "A screen reader"
+     },
+     {
+      "front": "How can a blind reader read an ebook by touch?",
+      "back": "With a refreshable braille display"
+     }
+    ]
    }
   ]
  },
@@ -391,6 +425,25 @@
      {
       "front": "What is the name for transferring an active call between cells?",
       "back": "A handoff"
+     }
+    ]
+   },
+   {
+    "id": "mobile-phone/japan-cellular-network",
+    "title": "First cellular network",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Japan’s Nippon Telegraph and Telephone launched the world’s first cellular network in 1979.",
+    "detail": "The first commercially available handheld mobile phone came four years later, in 1983.",
+    "source": "https://en.wikipedia.org/wiki/Mobile_phone",
+    "cards": [
+     {
+      "front": "Which country launched the first cellular phone network?",
+      "back": "Japan"
+     },
+     {
+      "front": "In which decade did the first cellular phone network open?",
+      "back": "The 1970s (1979)"
      }
     ]
    }
@@ -597,6 +650,25 @@
       "back": "Hawk-Eye"
      }
     ]
+   },
+   {
+    "id": "sport/apartheid-boycott",
+    "title": "Apartheid-era boycott",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "During apartheid, many athletes refused to compete in South Africa, with rugby union a prominent example.",
+    "detail": "Views differ on how much the sporting boycott helped bring apartheid to an end.",
+    "source": "https://en.wikipedia.org/wiki/Sport",
+    "cards": [
+     {
+      "front": "Why did many athletes refuse to play in South Africa before the 1990s?",
+      "back": "To protest apartheid"
+     },
+     {
+      "front": "Which team sport was central to the sporting boycott of apartheid South Africa?",
+      "back": "Rugby"
+     }
+    ]
    }
   ]
  },
@@ -726,6 +798,25 @@
      {
       "front": "Which city hosted swimming's debut at the modern Summer Olympics?",
       "back": "Athens"
+     }
+    ]
+   },
+   {
+    "id": "swimming/buoyancy-and-impact",
+    "title": "Buoyancy and impact",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Water supports a swimmer’s weight, making swimming lower impact than running, and saltier water makes a swimmer more buoyant.",
+    "detail": "A greater proportion of body fat can also help a swimmer float.",
+    "source": "https://en.wikipedia.org/wiki/Swimming",
+    "cards": [
+     {
+      "front": "Why is swimming easier on the joints than running?",
+      "back": "Water supports your weight"
+     },
+     {
+      "front": "Why is it easier to float in the ocean than in a lake?",
+      "back": "Salt water is more buoyant"
      }
     ]
    }
@@ -934,6 +1025,25 @@
      {
       "front": "Where are the graphics rendered when you play through a cloud gaming service?",
       "back": "On remote hardware"
+     }
+    ]
+   },
+   {
+    "id": "video-game/computer-space",
+    "title": "First arcade video game",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first commercial arcade video game, Computer Space, adapted the idea of the earlier computer game Spacewar! for a coin-operated cabinet.",
+    "detail": "Its creators, Nolan Bushnell and Ted Dabney, went on to found Atari.",
+    "source": "https://en.wikipedia.org/wiki/Video_game",
+    "cards": [
+     {
+      "front": "In which kind of place did people first pay to play video games?",
+      "back": "Arcades"
+     },
+     {
+      "front": "The creators of Computer Space, the first arcade video game, went on to found which company?",
+      "back": "Atari"
      }
     ]
    }

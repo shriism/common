@@ -155,8 +155,8 @@
     "source": "https://en.wikipedia.org/wiki/Atheism",
     "cards": [
      {
-      "front": "Which French Enlightenment thinker wrote The System of Nature?",
-      "back": "Baron d’Holbach"
+      "front": "In which century did Baron d’Holbach openly defend atheism in The System of Nature?",
+      "back": "The 1700s"
      }
     ]
    },
@@ -176,6 +176,25 @@
      {
       "front": "What approach to religious claims did writers in the New Atheism movement advocate?",
       "back": "Open criticism through reasoned argument"
+     }
+    ]
+   },
+   {
+    "id": "atheism/scope-of-atheism",
+    "title": "Disbelief and denial",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Atheism in the broad sense means lacking belief in any gods, while in a narrower sense it means holding that no gods exist.",
+    "detail": "Ancient Romans sometimes accused Christians of atheism because they did not worship the Roman gods.",
+    "source": "https://en.wikipedia.org/wiki/Atheism",
+    "cards": [
+     {
+      "front": "Why did some ancient Romans call Christians atheists?",
+      "back": "They refused to worship the Roman gods"
+     },
+     {
+      "front": "How does not believing in gods differ from the narrower sense of atheism?",
+      "back": "The narrower sense claims that no gods exist"
      }
     ]
    }

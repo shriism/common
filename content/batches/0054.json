@@ -472,6 +472,25 @@
       "back": "Where to go next"
      }
     ]
+   },
+   {
+    "id": "algorithm/recursion",
+    "title": "Recursion",
+    "kind": "process",
+    "importance": 2,
+    "statement": "A recursive algorithm calls itself until a stopping condition is met, a common way to solve the Tower of Hanoi puzzle.",
+    "detail": "The same tasks can also be solved iteratively, using repeated steps such as loops.",
+    "source": "https://en.wikipedia.org/wiki/Algorithm",
+    "cards": [
+     {
+      "front": "What is it called when a procedure solves a problem by calling itself?",
+      "back": "Recursion"
+     },
+     {
+      "front": "What must every recursive program have so that it doesn’t run forever?",
+      "back": "A stopping condition"
+     }
+    ]
    }
   ]
  },
@@ -507,7 +526,7 @@
     "source": "https://en.wikipedia.org/wiki/Discrete_mathematics",
     "cards": [
      {
-      "front": "What mathematical structure can model which devices are linked in a computer network?",
+      "front": "In math, a map of friendships drawn as dots and lines is called what?",
       "back": "A graph"
      }
     ]
@@ -528,6 +547,25 @@
      {
       "front": "What kind of contact requires two regions to have different colors under the four-color theorem?",
       "back": "A shared border"
+     }
+    ]
+   },
+   {
+    "id": "discrete-mathematics/combinatorics",
+    "title": "Counting arrangements",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Combinatorics studies how discrete objects can be combined or arranged, including counting the possible orderings of a set of objects.",
+    "detail": "Partition theory is a related area that studies ways of splitting whole numbers into parts.",
+    "source": "https://en.wikipedia.org/wiki/Discrete_mathematics",
+    "cards": [
+     {
+      "front": "How many ways can three books be lined up on a shelf?",
+      "back": "Six"
+     },
+     {
+      "front": "What is the math of counting arrangements and combinations called?",
+      "back": "Combinatorics"
      }
     ]
    }
@@ -586,6 +624,25 @@
      {
       "front": "How can a multiplication table fully specify multiplication for a fixed set of inputs?",
       "back": "It lists a product for every input pair"
+     }
+    ]
+   },
+   {
+    "id": "function-mathematics/inverse-functions",
+    "title": "Inverse functions",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "An inverse function recovers an original input from an output that uniquely identifies it, as the exponential function does for the natural logarithm.",
+    "detail": "The exponential function takes any real input and always gives a positive result.",
+    "source": "https://en.wikipedia.org/wiki/Function_(mathematics)",
+    "cards": [
+     {
+      "front": "If a function adds 3, what does its inverse do?",
+      "back": "Subtracts 3"
+     },
+     {
+      "front": "Which kind of function undoes a logarithm?",
+      "back": "An exponential function"
      }
     ]
    }

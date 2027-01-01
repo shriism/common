@@ -189,6 +189,25 @@
       "back": "Men generally live fewer years"
      }
     ]
+   },
+   {
+    "id": "man/mars-symbol",
+    "title": "The Mars symbol",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Carl Linnaeus adopted the astronomical symbol for Mars, ♂, to represent the male sex in 1751.",
+    "detail": "The design is sometimes interpreted as the Roman god Mars’s shield and spear.",
+    "source": "https://en.wikipedia.org/wiki/Man",
+    "cards": [
+     {
+      "front": "The male symbol ♂ is also the symbol for which planet?",
+      "back": "Mars"
+     },
+     {
+      "front": "The symbol ♂ is often said to show what gear of the Roman god Mars?",
+      "back": "A shield and a spear"
+     }
+    ]
    }
   ]
  },
@@ -309,6 +328,21 @@
       "back": "The FBI"
      }
     ]
+   },
+   {
+    "id": "sexual-intercourse/estrus",
+    "title": "Mating and estrus",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Most nonhuman mammals mate during the female’s most fertile phase, called estrus.",
+    "detail": "Bonobos, chimpanzees, and dolphins are among the mammals that also have sex outside this phase.",
+    "source": "https://en.wikipedia.org/wiki/Sexual_intercourse",
+    "cards": [
+     {
+      "front": "Most female mammals mate only when they are fertile. What is an animal in this phase said to be in?",
+      "back": "Estrus, or heat"
+     }
+    ]
    }
   ]
  },
@@ -346,6 +380,10 @@
      {
       "front": "What term describes experiencing little or no sexual attraction to other people?",
       "back": "Asexuality"
+     },
+     {
+      "front": "Many asexual people still fall in love. What kind of attraction do they feel?",
+      "back": "Romantic attraction"
      }
     ]
    },
@@ -365,6 +403,21 @@
      {
       "front": "What are the two ends of the continuum used in the Kinsey scale?",
       "back": "Exclusively heterosexual and exclusively homosexual"
+     }
+    ]
+   },
+   {
+    "id": "sexual-orientation/bisexual-attraction",
+    "title": "Bisexual attraction",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Bisexuality can involve attraction to more than one sex, with a stronger attraction to one than to another.",
+    "detail": "Researchers distinguish attraction from the identity labels people use to describe themselves.",
+    "source": "https://en.wikipedia.org/wiki/Sexual_orientation",
+    "cards": [
+     {
+      "front": "What is the orientation of someone attracted to both men and women?",
+      "back": "Bisexual"
      }
     ]
    }
@@ -496,6 +549,21 @@
      {
       "front": "A friend in the U.S. is in emotional crisis. What does calling or texting 988 connect them to?",
       "back": "The Suicide & Crisis Lifeline"
+     }
+    ]
+   },
+   {
+    "id": "suicide/papageno-effect",
+    "title": "The Papageno effect",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The proposed Papageno effect, named for a character in Mozart’s The Magic Flute, is the idea that stories about coping with a suicidal crisis may help protect people at risk.",
+    "detail": "In the opera, friends help Papageno through his crisis.",
+    "source": "https://en.wikipedia.org/wiki/Suicide",
+    "cards": [
+     {
+      "front": "News about suicide can put people at risk. What kind of story may help protect them?",
+      "back": "One about someone who coped and recovered"
      }
     ]
    }

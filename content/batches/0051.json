@@ -253,6 +253,25 @@
       "back": "Babur"
      }
     ]
+   },
+   {
+    "id": "timur/ming-expedition",
+    "title": "Final expedition",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Timur set out against Ming China late in his reign but fell ill and died before reaching its border.",
+    "detail": "After Timur’s death, his grandson Khalil Sultan freed detained Ming envoys.",
+    "source": "https://en.wikipedia.org/wiki/Timur",
+    "cards": [
+     {
+      "front": "Which country was the conqueror Timur marching to invade when he died?",
+      "back": "China"
+     },
+     {
+      "front": "How did Timur’s plan to invade China end?",
+      "back": "He fell ill and died on the way"
+     }
+    ]
    }
   ]
  },
