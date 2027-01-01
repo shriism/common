@@ -1,0 +1,666 @@
+[
+ {
+  "topic": "Molecule",
+  "facts": [
+   {
+    "id": "molecule/salt-crystal",
+    "title": "Salt crystals",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A grain of table salt is a continuous lattice of sodium and chloride ions.",
+    "detail": "The formula NaCl describes a repeating one-to-one ratio in the crystal.",
+    "source": "https://en.wikipedia.org/wiki/Molecule",
+    "cards": [
+     {
+      "front": "How are the ions arranged inside a grain of table salt?",
+      "back": "In a repeating lattice"
+     }
+    ]
+   },
+   {
+    "id": "molecule/isomers",
+    "title": "Same formula, different structure",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Ethanol, also called ethyl alcohol, and dimethyl ether are isomers with the same molecular formula and different arrangements of atoms.",
+    "detail": "That difference in structure can give molecules with the same formula very different properties.",
+    "source": "https://en.wikipedia.org/wiki/Molecule",
+    "cards": [
+     {
+      "front": "Ethanol and dimethyl ether have the same molecular formula but different structures. What are such molecules called?",
+      "back": "Isomers"
+     },
+     {
+      "front": "Why can ethanol and dimethyl ether have different properties despite sharing a formula?",
+      "back": "Their atoms are arranged differently"
+     }
+    ]
+   },
+   {
+    "id": "molecule/perrin",
+    "title": "Perrin's evidence",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Jean Perrin won the 1926 Nobel Prize in Physics for work that helped establish that molecules exist.",
+    "detail": "He used several methods, including experiments on Brownian motion.",
+    "source": "https://en.wikipedia.org/wiki/Molecule",
+    "cards": [
+     {
+      "front": "Whose work establishing the existence of molecules earned the 1926 Nobel Prize in Physics?",
+      "back": "Jean Perrin"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Nitrogen",
+  "facts": [
+   {
+    "id": "nitrogen/food-packaging",
+    "title": "Food packaging",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Food packagers use nitrogen to slow the reactions with oxygen that can make foods go rancid.",
+    "detail": "Packagers can use nitrogen by itself or mix it with carbon dioxide.",
+    "source": "https://en.wikipedia.org/wiki/Nitrogen",
+    "cards": [
+     {
+      "front": "Which gas is commonly used in food packaging to displace oxygen and slow rancidity?",
+      "back": "Nitrogen"
+     },
+     {
+      "front": "Why are some food packages filled with nitrogen?",
+      "back": "To slow spoilage caused by oxygen"
+     }
+    ]
+   },
+   {
+    "id": "nitrogen/whipped-cream",
+    "title": "Whipped cream propellant",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Nitrous oxide, also called laughing gas, dispenses and aerates canned whipped cream.",
+    "detail": "Its formula is N₂O, and it has also been used as an anesthetic.",
+    "source": "https://en.wikipedia.org/wiki/Nitrogen",
+    "cards": [
+     {
+      "front": "What gas known as laughing gas is used in cans of whipped cream?",
+      "back": "Nitrous oxide"
+     }
+    ]
+   },
+   {
+    "id": "nitrogen/stout-bubbles",
+    "title": "Bubbles in stout",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Nitrogen gives some stouts a smoother texture by producing smaller bubbles than carbon dioxide does.",
+    "detail": "Some cans of nitrogen-charged stout contain a pressure-sensitive capsule called a widget.",
+    "source": "https://en.wikipedia.org/wiki/Nitrogen",
+    "cards": [
+     {
+      "front": "Which gas is used to give some stouts their fine bubbles and smooth texture?",
+      "back": "Nitrogen"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Organic chemistry",
+  "facts": [
+   {
+    "id": "organic-chemistry/wohler-urea",
+    "title": "Urea in the lab",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1828, Friedrich Wöhler made urea from inorganic starting materials, showing that an organic compound could be made without a living organism.",
+    "detail": "Urea occurs in urine, which made it an especially telling example for chemists who thought that living things supplied a special vital force.",
+    "source": "https://en.wikipedia.org/wiki/Organic_chemistry",
+    "cards": [
+     {
+      "front": "What compound found in urine did Friedrich Wöhler make in the lab from inorganic salts?",
+      "back": "Urea"
+     },
+     {
+      "front": "What assumption about organic compounds did Wöhler's synthesis of urea challenge?",
+      "back": "That only living organisms could make them"
+     }
+    ]
+   },
+   {
+    "id": "organic-chemistry/perkin-mauve",
+    "title": "Perkin's mauve",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "William Henry Perkin accidentally made the purple dye now known as Perkin's mauve while trying to synthesize quinine in 1856.",
+    "detail": "The dye's commercial success drew attention to organic chemistry.",
+    "source": "https://en.wikipedia.org/wiki/Organic_chemistry",
+    "cards": [
+     {
+      "front": "What was William Henry Perkin trying to make when he discovered his purple dye?",
+      "back": "Quinine"
+     }
+    ]
+   },
+   {
+    "id": "organic-chemistry/bayer-aspirin",
+    "title": "Making aspirin",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Germany's Bayer began manufacturing acetylsalicylic acid, better known as aspirin, in the late 1800s.",
+    "detail": "The production of aspirin helped mark the start of the pharmaceutical industry.",
+    "source": "https://en.wikipedia.org/wiki/Organic_chemistry",
+    "cards": [
+     {
+      "front": "What is the common name for acetylsalicylic acid, which Bayer began making in the late 1800s?",
+      "back": "Aspirin"
+     },
+     {
+      "front": "Which German company began manufacturing aspirin in the late 1800s?",
+      "back": "Bayer"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Oxygen",
+  "facts": [
+   {
+    "id": "oxygen/apollo-fire",
+    "title": "Apollo 1 fire",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The pure oxygen in the Apollo 1 capsule helped a fire spread rapidly during a ground test in 1967.",
+    "detail": "The test took place on the launch pad, and the fire killed the crew.",
+    "source": "https://en.wikipedia.org/wiki/Oxygen",
+    "cards": [
+     {
+      "front": "What gas filled the Apollo 1 capsule and helped its fire spread so quickly?",
+      "back": "Pure oxygen"
+     },
+     {
+      "front": "Which Apollo mission lost its crew in a fire during a ground test?",
+      "back": "Apollo 1"
+     }
+    ]
+   },
+   {
+    "id": "oxygen/steelmaking",
+    "title": "Steelmaking",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In steelmaking, blowing oxygen into molten iron removes excess carbon.",
+    "detail": "The added oxygen combines with the excess carbon, which leaves as carbon dioxide.",
+    "source": "https://en.wikipedia.org/wiki/Oxygen",
+    "cards": [
+     {
+      "front": "Why do steelmakers blow oxygen into molten iron?",
+      "back": "To remove excess carbon"
+     }
+    ]
+   },
+   {
+    "id": "oxygen/ground-level-ozone",
+    "title": "Ozone in smog",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Near the ground, ozone is a form of oxygen that acts as an air pollutant and can damage lung tissue.",
+    "detail": "It can form as a byproduct of vehicle exhaust.",
+    "source": "https://en.wikipedia.org/wiki/Oxygen",
+    "cards": [
+     {
+      "front": "What form of oxygen found in smog can damage lung tissue?",
+      "back": "Ozone"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Periodic table",
+  "facts": [
+   {
+    "id": "periodic-table/gallium-prediction",
+    "title": "Predicting gallium",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Dmitri Mendeleev predicted the properties of a missing element he called eka-aluminum before gallium was discovered.",
+    "detail": "A French chemist found gallium in the mineral sphalerite in 1875.",
+    "source": "https://en.wikipedia.org/wiki/Periodic_table",
+    "cards": [
+     {
+      "front": "Which element's discovery confirmed Mendeleev's prediction of eka-aluminum?",
+      "back": "Gallium"
+     },
+     {
+      "front": "Which chemist predicted the properties of gallium and called it eka-aluminum?",
+      "back": "Dmitri Mendeleev"
+     }
+    ]
+   },
+   {
+    "id": "periodic-table/moseley-x-rays",
+    "title": "Moseley's X-rays",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Henry Moseley's X-ray experiments showed that nuclear charge explains the order of elements on the periodic table.",
+    "detail": "His work explained why tellurium comes before iodine even though tellurium has the higher average atomic mass.",
+    "source": "https://en.wikipedia.org/wiki/Periodic_table",
+    "cards": [
+     {
+      "front": "Which physicist used X-rays to show that nuclear charge explains the periodic table's order?",
+      "back": "Henry Moseley"
+     }
+    ]
+   },
+   {
+    "id": "periodic-table/technetium",
+    "title": "First lab-made element",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Technetium was the first element discovered by making it artificially, in 1937.",
+    "detail": "Scientists later learned that it also occurs naturally in tiny amounts.",
+    "source": "https://en.wikipedia.org/wiki/Periodic_table",
+    "cards": [
+     {
+      "front": "Which element was the first discovered by making it artificially?",
+      "back": "Technetium"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Physical chemistry",
+  "facts": [
+   {
+    "id": "physical-chemistry/engine-heat",
+    "title": "Limits on engine efficiency",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Thermodynamics sets a limit on how much energy from fuel an internal combustion engine can turn into useful work.",
+    "detail": "Engineers can use this limit to judge whether an engine design is feasible.",
+    "source": "https://en.wikipedia.org/wiki/Physical_chemistry",
+    "cards": [
+     {
+      "front": "What branch of physics sets the upper limit on how efficiently a gasoline engine can turn fuel energy into work?",
+      "back": "Thermodynamics"
+     }
+    ]
+   },
+   {
+    "id": "physical-chemistry/gibbs-equilibrium",
+    "title": "Gibbs and equilibrium",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Josiah Willard Gibbs set out ideas that became central to chemical thermodynamics in an 1876 paper on equilibrium.",
+    "detail": "One concept from the paper, Gibbs energy, still bears his name.",
+    "source": "https://en.wikipedia.org/wiki/Physical_chemistry",
+    "cards": [
+     {
+      "front": "Which scientist laid foundations for chemical thermodynamics in the 1876 paper On the Equilibrium of Heterogeneous Substances?",
+      "back": "Josiah Willard Gibbs"
+     }
+    ]
+   },
+   {
+    "id": "physical-chemistry/kinetics",
+    "title": "Reaction speed",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "When designing a chemical reactor, engineers use thermodynamics to judge whether a reaction can occur on its own and kinetics to predict its speed.",
+    "detail": "A reaction can be thermodynamically possible and still proceed slowly if it faces a high energy barrier.",
+    "source": "https://en.wikipedia.org/wiki/Physical_chemistry",
+    "cards": [
+     {
+      "front": "Which branch of chemistry predicts how fast a reaction will run in a chemical reactor?",
+      "back": "Chemical kinetics"
+     },
+     {
+      "front": "When an engineer asks whether a reaction can proceed on its own, which field answers that question?",
+      "back": "Chemical thermodynamics"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Constitution",
+  "facts": [
+   {
+    "id": "constitution/british-sources",
+    "title": "Britain's constitutional sources",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The United Kingdom draws its constitution from several sources, including Acts of Parliament, court decisions and conventions.",
+    "detail": "An example of a convention is the practice of holding general elections on Thursdays.",
+    "source": "https://en.wikipedia.org/wiki/Constitution",
+    "cards": [
+     {
+      "front": "Where are the UK's constitutional rules found?",
+      "back": "In statutes, court decisions and conventions"
+     },
+     {
+      "front": "What term describes the UK's constitution, whose rules come from many sources?",
+      "back": "Uncodified"
+     }
+    ]
+   },
+   {
+    "id": "constitution/senate-entrenchment",
+    "title": "Equal Senate representation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The U.S. Constitution protects a state's equal representation in the Senate from being taken away without that state's consent.",
+    "detail": "This is an example of an entrenched clause, which puts special limits on amendments.",
+    "source": "https://en.wikipedia.org/wiki/Constitution",
+    "cards": [
+     {
+      "front": "What feature of the U.S. Senate has special protection against constitutional amendment?",
+      "back": "Equal representation for the states"
+     }
+    ]
+   },
+   {
+    "id": "constitution/canada-act",
+    "title": "Canada Act 1982",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Canada Act 1982 ended the British Parliament's power to amend Canada's constitution.",
+    "detail": "Canada's constitutional changes in 1982 also added the Canadian Charter of Rights and Freedoms.",
+    "source": "https://en.wikipedia.org/wiki/Constitution",
+    "cards": [
+     {
+      "front": "What British law ended Westminster's power to amend Canada's constitution?",
+      "back": "The Canada Act 1982"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Crime",
+  "facts": [
+   {
+    "id": "crime/white-collar",
+    "title": "White-collar crime",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "White-collar crime is financially motivated crime such as embezzlement or insider trading that typically involves no direct violence.",
+    "detail": "The label also covers frauds such as Ponzi schemes.",
+    "source": "https://en.wikipedia.org/wiki/Crime",
+    "cards": [
+     {
+      "front": "What category of crime includes insider trading for financial gain?",
+      "back": "White-collar crime"
+     }
+    ]
+   },
+   {
+    "id": "crime/victim-surveys",
+    "title": "Crime that goes unreported",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Victimization surveys help estimate crime that never shows up in police reports.",
+    "detail": "The gap between official counts and survey estimates is generally smaller for more serious crimes.",
+    "source": "https://en.wikipedia.org/wiki/Crime",
+    "cards": [
+     {
+      "front": "What kind of survey helps count crimes that victims never reported to police?",
+      "back": "A victimization survey"
+     },
+     {
+      "front": "Why do researchers survey victims when police already publish crime counts?",
+      "back": "Some crimes are never reported to police"
+     }
+    ]
+   },
+   {
+    "id": "crime/henry-traveling-judges",
+    "title": "Henry II's traveling judges",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "England's Henry II sent judges around the country to decide criminal cases using precedents from earlier rulings.",
+    "detail": "This helped English common law develop in the 1100s.",
+    "source": "https://en.wikipedia.org/wiki/Crime",
+    "cards": [
+     {
+      "front": "Which English king sent traveling judges to try criminal cases using precedent?",
+      "back": "Henry II"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Homicide",
+  "facts": [
+   {
+    "id": "homicide/felony-murder",
+    "title": "Felony murder",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Under the felony murder rule in some U.S. jurisdictions, a person who commits certain felonies can be guilty of murder for a death resulting from the crime even without intending to kill.",
+    "detail": "The person who dies may be a victim or a bystander.",
+    "source": "https://en.wikipedia.org/wiki/Homicide",
+    "cards": [
+     {
+      "front": "What rule can make a death resulting from certain felonies murder even without an intent to kill?",
+      "back": "The felony murder rule"
+     }
+    ]
+   },
+   {
+    "id": "homicide/involuntary-manslaughter",
+    "title": "Involuntary manslaughter",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Involuntary manslaughter can apply when recklessness or criminal negligence causes an unintended death.",
+    "detail": "The underlying action can be deliberate, as when someone deliberately shoves another person and the fall proves fatal.",
+    "source": "https://en.wikipedia.org/wiki/Homicide",
+    "cards": [
+     {
+      "front": "What kind of manslaughter can be charged when criminal negligence causes an unintended death?",
+      "back": "Involuntary manslaughter"
+     },
+     {
+      "front": "How can manslaughter be involuntary even when the defendant acted deliberately?",
+      "back": "The death was unintended"
+     }
+    ]
+   },
+   {
+    "id": "homicide/extrajudicial-killing",
+    "title": "Extrajudicial killings",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Accounts of state violence use the term extrajudicial killing for a killing by state actors carried out without judicial proceedings.",
+    "detail": "The term is often applied to the killing of individuals or small groups.",
+    "source": "https://en.wikipedia.org/wiki/Homicide",
+    "cards": [
+     {
+      "front": "What term describes a killing carried out by state actors outside any judicial proceedings?",
+      "back": "Extrajudicial killing"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Justice",
+  "facts": [
+   {
+    "id": "justice/rawls-veil",
+    "title": "Veil of ignorance",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "John Rawls proposed choosing society's rules behind a veil of ignorance, without knowing what position you would occupy in that society.",
+    "detail": "In A Theory of Justice, he argued that leaving your own wealth, talents and social status unknown would keep you from tailoring the rules to yourself.",
+    "source": "https://en.wikipedia.org/wiki/Justice",
+    "cards": [
+     {
+      "front": "Which philosopher used the veil of ignorance to think about fair rules for society?",
+      "back": "John Rawls"
+     },
+     {
+      "front": "Behind Rawls's veil of ignorance, what do you have to set aside when choosing society's rules?",
+      "back": "Knowledge of your own place in society"
+     }
+    ]
+   },
+   {
+    "id": "justice/restorative",
+    "title": "Repairing harm",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Restorative justice aims to repair the harm done to victims and encourages offenders to take responsibility.",
+    "detail": "It can bring victims and offenders into dialogue about what happened.",
+    "source": "https://en.wikipedia.org/wiki/Justice",
+    "cards": [
+     {
+      "front": "What approach to justice brings victims and offenders together to address the harm done?",
+      "back": "Restorative justice"
+     },
+     {
+      "front": "What is the main goal of restorative justice for victims?",
+      "back": "Repairing the harm they suffered"
+     }
+    ]
+   },
+   {
+    "id": "justice/speedy-trial",
+    "title": "Speedy trial",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Sixth Amendment protects the right to a speedy criminal trial in the United States.",
+    "detail": "The federal Speedy Trial Act of 1974 also protects this right.",
+    "source": "https://en.wikipedia.org/wiki/Justice",
+    "cards": [
+     {
+      "front": "Which amendment to the U.S. Constitution guarantees a speedy criminal trial?",
+      "back": "The Sixth Amendment"
+     },
+     {
+      "front": "What trial right does the Sixth Amendment give a defendant facing a long delay?",
+      "back": "The right to a speedy trial"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Police",
+  "facts": [
+   {
+    "id": "police/miranda",
+    "title": "Miranda warnings",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Miranda v. Arizona required safeguards against self-incrimination when police question people in custody, leading to the use of Miranda warnings.",
+    "detail": "The ruling protects a privilege guaranteed by the Fifth Amendment.",
+    "source": "https://en.wikipedia.org/wiki/Police",
+    "cards": [
+     {
+      "front": "What Supreme Court case led police to give warnings before custodial questioning?",
+      "back": "Miranda v. Arizona"
+     },
+     {
+      "front": "What constitutional privilege are Miranda warnings meant to protect?",
+      "back": "The privilege against self-incrimination"
+     }
+    ]
+   },
+   {
+    "id": "police/terry",
+    "title": "Scope of a frisk",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Terry v. Ohio limited a protective frisk during an investigative stop to checking for weapons.",
+    "detail": "The Court distinguished an investigative stop from an arrest.",
+    "source": "https://en.wikipedia.org/wiki/Police",
+    "cards": [
+     {
+      "front": "What Supreme Court case limited a protective frisk during an investigative stop to a search for weapons?",
+      "back": "Terry v. Ohio"
+     },
+     {
+      "front": "What may officers look for in a protective frisk under Terry v. Ohio?",
+      "back": "Weapons"
+     }
+    ]
+   },
+   {
+    "id": "police/metropolitan-police",
+    "title": "London's Metropolitan Police",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "British Home Secretary Robert Peel helped establish London's paid, civilian Metropolitan Police in 1829.",
+    "detail": "The force became a model for police departments in many countries, including the United States.",
+    "source": "https://en.wikipedia.org/wiki/Police",
+    "cards": [
+     {
+      "front": "Which British home secretary helped establish London's Metropolitan Police?",
+      "back": "Robert Peel"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Property",
+  "facts": [
+   {
+    "id": "property/takings-clause",
+    "title": "Compensation for takings",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Fifth Amendment's Takings Clause requires just compensation when the government takes private property for public use.",
+    "detail": "The protection applies to state governments through the Fourteenth Amendment.",
+    "source": "https://en.wikipedia.org/wiki/Property",
+    "cards": [
+     {
+      "front": "What does the U.S. Constitution require the government to provide when it takes private property for public use?",
+      "back": "Just compensation"
+     },
+     {
+      "front": "What clause requires compensation when the government takes private property for public use?",
+      "back": "The Takings Clause"
+     }
+    ]
+   },
+   {
+    "id": "property/mineral-rights",
+    "title": "Separate mineral rights",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The right to extract minerals from land can be owned separately from the land itself.",
+    "detail": "Development rights and air rights can also be held separately from ownership of the underlying land.",
+    "source": "https://en.wikipedia.org/wiki/Property",
+    "cards": [
+     {
+      "front": "What kind of property rights can entitle someone to extract minerals from land they do not own?",
+      "back": "Mineral rights"
+     }
+    ]
+   },
+   {
+    "id": "property/public-domain",
+    "title": "Into the public domain",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "When the copyright on a work expires, the work enters the public domain and can be used by anyone.",
+    "detail": "Multiple people can use a work in the public domain at the same time.",
+    "source": "https://en.wikipedia.org/wiki/Property",
+    "cards": [
+     {
+      "front": "What is the term for the body of works that anyone can use once their copyrights expire?",
+      "back": "The public domain"
+     }
+    ]
+   }
+  ]
+ }
+]
