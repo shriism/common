@@ -1,0 +1,580 @@
+[
+ {
+  "topic": "Maya civilization",
+  "facts": [
+   {
+    "id": "maya-civilization/tikal-and-calakmul",
+    "title": "Tikal and Calakmul",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Tikal and Calakmul were rival Maya city-states that competed for power through networks of allies and vassals.",
+    "detail": "Smaller cities gained prestige and peaceful relations with other members by joining one of the networks.",
+    "source": "https://en.wikipedia.org/wiki/Maya_civilization",
+    "cards": [
+     {
+      "front": "Which Classic Maya city was Tikal's great rival in the Petén Basin?",
+      "back": "Calakmul"
+     },
+     {
+      "front": "How did Tikal and Calakmul extend their power beyond their own cities?",
+      "back": "They built networks of allies and vassals"
+     }
+    ]
+   },
+   {
+    "id": "maya-civilization/copan-stairway",
+    "title": "Copán's stairway",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The longest surviving Maya hieroglyphic text is carved into a stone stairway at Copán.",
+    "detail": "The inscription contains about 2,200 glyphs. The ruins of Copán are in present-day Honduras.",
+    "source": "https://en.wikipedia.org/wiki/Maya_civilization",
+    "cards": [
+     {
+      "front": "At which Maya city is the longest surviving Maya hieroglyphic text?",
+      "back": "Copán"
+     },
+     {
+      "front": "What architectural feature at Copán bears the longest surviving Maya hieroglyphic text?",
+      "back": "A stone stairway"
+     }
+    ]
+   },
+   {
+    "id": "maya-civilization/caracol-observatory",
+    "title": "Caracol observatory",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Maya built the Caracol at Chichen Itza with windows aligned to track Venus.",
+    "detail": "The circular building had several levels and narrow windows whose sight lines matched the extremes of Venus's path.",
+    "source": "https://en.wikipedia.org/wiki/Maya_civilization",
+    "cards": [
+     {
+      "front": "Which planet did the Maya track through windows in the Caracol at Chichen Itza?",
+      "back": "Venus"
+     },
+     {
+      "front": "What building at Chichen Itza has windows aligned with the path of Venus?",
+      "back": "The Caracol"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mesoamerica",
+  "facts": [
+   {
+    "id": "mesoamerica/zapotec-monte-alban",
+    "title": "Monte Albán",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Monte Albán in Oaxaca was the capital of the Zapotec state.",
+    "detail": "It overtook the older settlement of San José Mogote and went on to flourish in the Classic period.",
+    "source": "https://en.wikipedia.org/wiki/Mesoamerica",
+    "cards": [
+     {
+      "front": "Which people ruled from Monte Albán in Oaxaca?",
+      "back": "The Zapotec"
+     },
+     {
+      "front": "What was the major Zapotec capital in Oaxaca during the Classic period?",
+      "back": "Monte Albán"
+     }
+    ]
+   },
+   {
+    "id": "mesoamerica/ritual-ballgame",
+    "title": "Ritual ballgame",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Players in the best-known version of the Mesoamerican ballgame struck a solid rubber ball with their hips.",
+    "detail": "More than a thousand courts have been found across Mesoamerica. The game could be played for fun or as part of a ritual.",
+    "source": "https://en.wikipedia.org/wiki/Mesoamerica",
+    "cards": [
+     {
+      "front": "In the best-known version of the Mesoamerican ballgame, what part of the body struck the ball?",
+      "back": "The hips"
+     },
+     {
+      "front": "What was the ball in the ancient Mesoamerican ballgame made of?",
+      "back": "Solid rubber"
+     }
+    ]
+   },
+   {
+    "id": "mesoamerica/purepecha-resistance",
+    "title": "Purépecha resistance",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Purépecha state resisted Aztec rule from its capital at Tzintzuntzan in western Mexico.",
+    "detail": "The Purépecha, also called the Tarascans, lived in what are now the states of Michoacán and Guerrero.",
+    "source": "https://en.wikipedia.org/wiki/Mesoamerica",
+    "cards": [
+     {
+      "front": "Which Mesoamerican people resisted Aztec rule from their capital at Tzintzuntzan?",
+      "back": "The Purépecha, or Tarascans"
+     },
+     {
+      "front": "What was the capital of the Purépecha state that resisted Aztec rule?",
+      "back": "Tzintzuntzan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mesopotamia",
+  "facts": [
+   {
+    "id": "mesopotamia/two-rivers",
+    "title": "Between two rivers",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Mesopotamia was centered on the Tigris and Euphrates rivers in what is now largely Iraq.",
+    "detail": "The two rivers join in the south before emptying into the Persian Gulf.",
+    "source": "https://en.wikipedia.org/wiki/Mesopotamia",
+    "cards": [
+     {
+      "front": "Which two rivers define the historical region of Mesopotamia?",
+      "back": "The Tigris and Euphrates"
+     },
+     {
+      "front": "Which ancient region of West Asia is marked here?",
+      "back": "Mesopotamia",
+      "map": {
+       "latitude": 33.1,
+       "longitude": 44.1,
+       "radiusKm": 500
+      }
+     }
+    ]
+   },
+   {
+    "id": "mesopotamia/sargon-of-akkad",
+    "title": "Sargon of Akkad",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sargon of Akkad founded the Akkadian Empire around 2350 BCE, conquering the city-states of Sumer as he expanded it.",
+    "detail": "His campaigns reached as far west as cities in what is now Syria.",
+    "source": "https://en.wikipedia.org/wiki/Mesopotamia",
+    "cards": [
+     {
+      "front": "Who founded the Akkadian Empire around 2350 BCE?",
+      "back": "Sargon of Akkad"
+     },
+     {
+      "front": "Which southern Mesopotamian civilization's cities did Sargon of Akkad conquer?",
+      "back": "Sumer"
+     }
+    ]
+   },
+   {
+    "id": "mesopotamia/ishtar-gate",
+    "title": "Ishtar Gate",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Ishtar Gate was a monumental entrance to Babylon decorated with animals in colored brick.",
+    "detail": "Brick was easy to obtain locally. Most Mesopotamian cities had to bring in building stone from farther away.",
+    "source": "https://en.wikipedia.org/wiki/Mesopotamia",
+    "cards": [
+     {
+      "front": "Which Babylonian gate was decorated with animals in colored brick?",
+      "back": "The Ishtar Gate"
+     },
+     {
+      "front": "What figures decorate the colored brickwork of Babylon's Ishtar Gate?",
+      "back": "Animals"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Phoenicia",
+  "facts": [
+   {
+    "id": "phoenicia/lebanese-coastal-cities",
+    "title": "Coastal city-states",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Phoenician homeland was organized into independent coastal city-states such as Tyre, Sidon, and Byblos, all in modern Lebanon.",
+    "detail": "These cities shared a language and culture, and their relative power shifted over time.",
+    "source": "https://en.wikipedia.org/wiki/Phoenicia",
+    "cards": [
+     {
+      "front": "Which modern country contains the Phoenician cities of Tyre, Sidon, and Byblos?",
+      "back": "Lebanon"
+     },
+     {
+      "front": "How were major Phoenician cities such as Sidon and Byblos governed in relation to one another?",
+      "back": "They were independent city-states"
+     }
+    ]
+   },
+   {
+    "id": "phoenicia/tyrian-purple",
+    "title": "Tyrian purple",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Phoenician producers used murex sea snails to make the prized dye known as Tyrian purple.",
+    "detail": "Extracting the dye took so much work that purple-dyed fabrics were expensive and became status symbols in places such as Rome.",
+    "source": "https://en.wikipedia.org/wiki/Phoenicia",
+    "cards": [
+     {
+      "front": "What kind of animal supplied the dye for Phoenician Tyrian purple?",
+      "back": "A sea snail called murex"
+     },
+     {
+      "front": "What prized dye did Phoenician producers obtain from murex snails?",
+      "back": "Tyrian purple"
+     }
+    ]
+   },
+   {
+    "id": "phoenicia/cedar-trade",
+    "title": "Cedar exports",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Phoenicians sold logs from their native cedar forests to ancient Egypt.",
+    "detail": "Egypt lacked comparable local cedar supplies, and the timber fetched high prices.",
+    "source": "https://en.wikipedia.org/wiki/Phoenicia",
+    "cards": [
+     {
+      "front": "What native timber did the Phoenicians sell to ancient Egypt?",
+      "back": "Cedar"
+     },
+     {
+      "front": "Which ancient civilization to the south bought Phoenician cedar because it lacked comparable local supplies?",
+      "back": "Egypt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pre-Columbian era",
+  "facts": [
+   {
+    "id": "pre-columbian-era/cahokia",
+    "title": "Cahokia",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cahokia, in present-day Illinois, was the largest urban center of the pre-Columbian Mississippian cultures.",
+    "detail": "Its major ceremonial platform, Monks Mound, is the largest surviving earthen structure from the precontact Americas.",
+    "source": "https://en.wikipedia.org/wiki/Pre-Columbian_era",
+    "cards": [
+     {
+      "front": "What was the largest city of the pre-Columbian Mississippian cultures?",
+      "back": "Cahokia"
+     },
+     {
+      "front": "In which present-day state was the Mississippian city of Cahokia?",
+      "back": "Illinois"
+     }
+    ]
+   },
+   {
+    "id": "pre-columbian-era/mesa-verde-cliff-palace",
+    "title": "Cliff Palace",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Ancestral Puebloans built Cliff Palace at Mesa Verde in what is now Colorado.",
+    "detail": "They also built the Great Houses of Chaco Canyon in what is now New Mexico.",
+    "source": "https://en.wikipedia.org/wiki/Pre-Columbian_era",
+    "cards": [
+     {
+      "front": "Who built Cliff Palace at Mesa Verde?",
+      "back": "The Ancestral Puebloans"
+     },
+     {
+      "front": "At which site in Colorado did the Ancestral Puebloans build Cliff Palace?",
+      "back": "Mesa Verde"
+     }
+    ]
+   },
+   {
+    "id": "pre-columbian-era/taino-and-columbus",
+    "title": "Taíno and Columbus",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Taíno of the Caribbean were the first Indigenous people Columbus encountered on his 1492 voyage.",
+    "detail": "Taíno communities were organized into numerous chiefdoms across the Caribbean islands.",
+    "source": "https://en.wikipedia.org/wiki/Pre-Columbian_era",
+    "cards": [
+     {
+      "front": "Which Indigenous people did Columbus first encounter on his 1492 voyage?",
+      "back": "The Taíno"
+     },
+     {
+      "front": "In which region did Columbus first encounter the Taíno in 1492?",
+      "back": "The Caribbean"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Silk Road",
+  "facts": [
+   {
+    "id": "silk-road/taklamakan-and-kashgar",
+    "title": "Routes around the Taklamakan",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Silk Road routes ran along both sides of the Taklamakan Desert and met again at Kashgar.",
+    "detail": "Merchants often traded in stages, with goods changing hands several times before reaching their destination.",
+    "source": "https://en.wikipedia.org/wiki/Silk_Road",
+    "cards": [
+     {
+      "front": "Which desert did Silk Road branches skirt before rejoining at Kashgar?",
+      "back": "The Taklamakan Desert"
+     },
+     {
+      "front": "At which city did the Silk Road branches around the Taklamakan Desert meet again?",
+      "back": "Kashgar"
+     }
+    ]
+   },
+   {
+    "id": "silk-road/sogdian-caravans",
+    "title": "Sogdian caravans",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Sogdian merchants were major players in the Silk Road caravan trade across Central Asia from late antiquity through the eighth century.",
+    "detail": "Many of the traders came from families of mixed Sogdian and Turkic background.",
+    "source": "https://en.wikipedia.org/wiki/Silk_Road",
+    "cards": [
+     {
+      "front": "Which people were leading caravan traders in Central Asia from late antiquity through the eighth century?",
+      "back": "The Sogdians"
+     },
+     {
+      "front": "What role did the Sogdians play on the Silk Road?",
+      "back": "They were leading Central Asian caravan merchants"
+     }
+    ]
+   },
+   {
+    "id": "silk-road/marco-polo",
+    "title": "Marco Polo's travels",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Venetian traveler Marco Polo reached China along the Silk Road in the late 1200s and became widely known for his account of the journey.",
+    "detail": "European missionaries had already made journeys east, but his account found a wide readership.",
+    "source": "https://en.wikipedia.org/wiki/Silk_Road",
+    "cards": [
+     {
+      "front": "Which Venetian became famous for his account of traveling to China along the Silk Road?",
+      "back": "Marco Polo"
+     },
+     {
+      "front": "What was the eastern destination of Marco Polo's famous journey along the Silk Road?",
+      "back": "China"
+     }
+    ]
+   },
+   {
+    "id": "silk-road/buddhism-to-china",
+    "title": "Buddhism reaches China",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Merchants traveling the Silk Road helped bring Buddhism, including the Mahayana tradition, to China.",
+    "detail": "Merchants supported monasteries along the routes, and monasteries offered travelers a place to stay.",
+    "source": "https://en.wikipedia.org/wiki/Silk_Road",
+    "cards": [
+     {
+      "front": "Which religion reached China with the help of merchants on the Silk Road?",
+      "back": "Buddhism"
+     },
+     {
+      "front": "Besides monks and missionaries, which travelers helped carry Buddhism along the Silk Road?",
+      "back": "Merchants"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sumer",
+  "facts": [
+   {
+    "id": "sumer/gilgamesh-of-uruk",
+    "title": "Gilgamesh of Uruk",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Gilgamesh, the hero of the ancient Mesopotamian epic that bears his name, was said to be a king of Uruk.",
+    "detail": "In the story, Gilgamesh goes on adventures with a companion named Enkidu.",
+    "source": "https://en.wikipedia.org/wiki/Sumer",
+    "cards": [
+     {
+      "front": "The hero of which Mesopotamian epic was said to rule Uruk?",
+      "back": "The Epic of Gilgamesh"
+     },
+     {
+      "front": "Which Sumerian city was Gilgamesh said to rule?",
+      "back": "Uruk"
+     }
+    ]
+   },
+   {
+    "id": "sumer/ziggurats",
+    "title": "Ziggurats",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Sumerians raised temples on stepped platforms called ziggurats.",
+    "detail": "The platforms rose in layers of terraces. Granaries and storehouses were often located near the temples.",
+    "source": "https://en.wikipedia.org/wiki/Sumer",
+    "cards": [
+     {
+      "front": "What were the stepped platforms that raised Sumerian temples called?",
+      "back": "Ziggurats"
+     },
+     {
+      "front": "What stood at the top of a Sumerian ziggurat?",
+      "back": "A temple"
+     }
+    ]
+   },
+   {
+    "id": "sumer/base-sixty",
+    "title": "Base 60",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Sumerians used a base-60 number system that also became standard in Babylonia.",
+    "detail": "Sumerian clay tablets preserve multiplication tables and exercises in division and geometry.",
+    "source": "https://en.wikipedia.org/wiki/Sumer",
+    "cards": [
+     {
+      "front": "What number was the basis of the system shared by ancient Sumer and Babylonia?",
+      "back": "60"
+     },
+     {
+      "front": "Which later Mesopotamian civilization used the same base-60 system as Sumer?",
+      "back": "Babylonia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of agriculture",
+  "facts": [
+   {
+    "id": "history-of-agriculture/tull-seed-drill",
+    "title": "Jethro Tull's seed drill",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Jethro Tull's seed drill mechanized planting at a consistent depth and spacing in the early 1700s.",
+    "detail": "Other tasks were later mechanized too, including threshing with Andrew Meikle's machine in the late 1700s.",
+    "source": "https://en.wikipedia.org/wiki/History_of_agriculture",
+    "cards": [
+     {
+      "front": "Which early 1700s planting machine is associated with Jethro Tull?",
+      "back": "The seed drill"
+     },
+     {
+      "front": "What two aspects of seed placement did Jethro Tull's drill regulate?",
+      "back": "Depth and spacing"
+     }
+    ]
+   },
+   {
+    "id": "history-of-agriculture/farmall-tractor",
+    "title": "Farmall tractor",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "International Harvester's Farmall tractor helped replace horses on farms after its introduction in the 1920s.",
+    "detail": "Other powered machines, including self-propelled combines, later increased the speed and scale of farm work.",
+    "source": "https://en.wikipedia.org/wiki/History_of_agriculture",
+    "cards": [
+     {
+      "front": "What was International Harvester's tractor that helped replace horses in the 1920s?",
+      "back": "The Farmall"
+     }
+    ]
+   },
+   {
+    "id": "history-of-agriculture/green-revolution",
+    "title": "Green Revolution",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Green Revolution, led by Norman Borlaug, increased twentieth-century crop production by spreading high-yield grain varieties alongside irrigation and other farming improvements.",
+    "detail": "Rice, wheat, and corn were among the staple crops whose yields increased as the new varieties spread.",
+    "source": "https://en.wikipedia.org/wiki/History_of_agriculture",
+    "cards": [
+     {
+      "front": "Who led the Green Revolution in twentieth-century agriculture?",
+      "back": "Norman Borlaug"
+     },
+     {
+      "front": "What kind of seed helped boost grain production during the Green Revolution?",
+      "back": "High-yield varieties of staple grains"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of architecture",
+  "facts": [
+   {
+    "id": "history-of-architecture/pantheon-oculus",
+    "title": "Pantheon dome",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Pantheon in Rome has the largest surviving ancient Roman dome, with a round opening called an oculus at its center.",
+    "detail": "The Pantheon later drew Renaissance architects to Rome to study and sketch its design.",
+    "source": "https://en.wikipedia.org/wiki/History_of_architecture",
+    "cards": [
+     {
+      "front": "Which building has the largest surviving ancient Roman dome?",
+      "back": "The Pantheon"
+     },
+     {
+      "front": "What is the round opening at the center of the Pantheon's dome called?",
+      "back": "An oculus"
+     }
+    ]
+   },
+   {
+    "id": "history-of-architecture/lalibela-churches",
+    "title": "Lalibela's churches",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "At Lalibela in Ethiopia, builders carved eleven churches out of the local volcanic rock.",
+    "detail": "The stone is a red volcanic rock called tuff. The churches carry on a tradition of carving religious buildings directly into rock.",
+    "source": "https://en.wikipedia.org/wiki/History_of_architecture",
+    "cards": [
+     {
+      "front": "Which Ethiopian town is famous for eleven churches carved from volcanic rock?",
+      "back": "Lalibela"
+     },
+     {
+      "front": "How were the churches of Lalibela formed?",
+      "back": "They were carved directly out of rock"
+     }
+    ]
+   },
+   {
+    "id": "history-of-architecture/crystal-palace",
+    "title": "Crystal Palace",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "London's glass-and-iron Crystal Palace was built to house the Great Exhibition of 1851.",
+    "detail": "The building resembled a greenhouse and showed how industrial materials could be used on a huge scale.",
+    "source": "https://en.wikipedia.org/wiki/History_of_architecture",
+    "cards": [
+     {
+      "front": "Which London building housed the Great Exhibition of 1851?",
+      "back": "The Crystal Palace"
+     },
+     {
+      "front": "What two materials gave the Crystal Palace its greenhouse-like appearance?",
+      "back": "Glass and iron"
+     }
+    ]
+   }
+  ]
+ }
+]
