@@ -494,6 +494,40 @@
       "back": "More than half"
      }
     ]
+   },
+   {
+    "id": "city/industrial-urbanization",
+    "title": "Industrial urbanization",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The agricultural and industrial revolutions accelerated urban growth, and England went from about one sixth urban to nearly three quarters during the 1800s.",
+    "detail": "Cities grew through migration from the countryside as well as population growth within cities.",
+    "source": "https://en.wikipedia.org/wiki/City",
+    "cards": [
+     {
+      "front": "As factories spread in the 1800s, which country went from mostly rural to nearly three quarters urban?",
+      "back": "England"
+     }
+    ]
+   },
+   {
+    "id": "city/urban-heat",
+    "title": "Urban heat islands",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Dense development can create urban heat islands, an effect that parks and other urban green spaces can help reduce.",
+    "detail": "In cities with sharply different temperatures from one neighborhood to another, less vegetated neighborhoods can bear more of the heat.",
+    "source": "https://en.wikipedia.org/wiki/City",
+    "cards": [
+     {
+      "front": "What is the term for the higher temperatures that can develop in built-up urban areas?",
+      "back": "Urban heat island effect"
+     },
+     {
+      "front": "What kind of public space can help lessen the urban heat island effect?",
+      "back": "Parks and other green spaces"
+     }
+    ]
    }
   ]
  },
@@ -614,6 +648,10 @@
      {
       "front": "What phrase describes Hong Kong's arrangement of having separate governing and economic systems within China?",
       "back": "One country, two systems"
+     },
+     {
+      "front": "What is Hong Kong’s regional constitution called?",
+      "back": "The Basic Law"
      }
     ]
    },
@@ -629,6 +667,21 @@
      {
       "front": "What is the predominant spoken language in Hong Kong?",
       "back": "Cantonese"
+     }
+    ]
+   },
+   {
+    "id": "hong-kong/asian-tigers",
+    "title": "Four Asian Tigers",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Hong Kong is one of the Four Asian Tigers, along with Singapore, South Korea and Taiwan.",
+    "detail": "Hong Kong’s economy is centered on services, including its role as an international financial center.",
+    "source": "https://en.wikipedia.org/wiki/Hong_Kong",
+    "cards": [
+     {
+      "front": "Hong Kong, Singapore, South Korea and Taiwan grew rich so quickly that they got what nickname?",
+      "back": "The Four Asian Tigers"
      }
     ]
    }
@@ -776,6 +829,25 @@
       "back": "Nusantara"
      }
     ]
+   },
+   {
+    "id": "jakarta/betawi",
+    "title": "The Betawi people",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Betawi, widely regarded as Jakarta's Indigenous people, emerged from the mix of communities in the city during the Dutch colonial period.",
+    "detail": "Betawi culture reflects influences ranging from Chinese and Indian to Arab and European.",
+    "source": "https://en.wikipedia.org/wiki/Jakarta",
+    "cards": [
+     {
+      "front": "Which people are widely regarded as Indigenous to Jakarta?",
+      "back": "The Betawi"
+     },
+     {
+      "front": "Jakarta’s Betawi people formed from a mix of communities while which European country ruled the city?",
+      "back": "The Netherlands"
+     }
+    ]
    }
   ]
  },
@@ -907,6 +979,40 @@
      {
       "front": "The name Lagos comes from the Portuguese word for what?",
       "back": "Lakes"
+     },
+     {
+      "front": "What is the Yoruba name for Lagos?",
+      "back": "Èkó"
+     }
+    ]
+   },
+   {
+    "id": "lagos/island-business-district",
+    "title": "Island business district",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Lagos Island is home to a central business district where many of Nigeria's banks and major companies are headquartered.",
+    "detail": "The city’s main financial and commercial activity is concentrated in this district.",
+    "source": "https://en.wikipedia.org/wiki/Lagos",
+    "cards": [
+     {
+      "front": "Which city is Nigeria’s center of banking and business, though no longer its capital?",
+      "back": "Lagos"
+     }
+    ]
+   },
+   {
+    "id": "lagos/film-hub",
+    "title": "Nollywood film hub",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Lagos is a center of West African filmmaking, with a film industry in the Surulere district.",
+    "detail": "Nollywood has drawn visitors to Lagos who want to see the Nigeria they know from its films.",
+    "source": "https://en.wikipedia.org/wiki/Lagos",
+    "cards": [
+     {
+      "front": "What is the nickname of Nigeria’s film industry, which has a hub in Lagos?",
+      "back": "Nollywood"
      }
     ]
    }
@@ -1076,6 +1182,25 @@
       "back": "Mecca"
      }
     ]
+   },
+   {
+    "id": "mecca/umrah",
+    "title": "The lesser pilgrimage",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Umrah is the optional pilgrimage to Mecca that Muslims can make at any time of year.",
+    "detail": "It is often called the lesser pilgrimage.",
+    "source": "https://en.wikipedia.org/wiki/Mecca",
+    "cards": [
+     {
+      "front": "What is the optional Muslim pilgrimage to Mecca called?",
+      "back": "Umrah"
+     },
+     {
+      "front": "When can Muslims make the pilgrimage known as Umrah?",
+      "back": "Any time of year"
+     }
+    ]
    }
   ]
  },
@@ -1150,6 +1275,25 @@
       "back": "Teotihuacan"
      }
     ]
+   },
+   {
+    "id": "mexico-city/zocalo",
+    "title": "The Zócalo",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mexico City’s main square, the Zócalo, stands on the site of an Aztec ceremonial center.",
+    "detail": "The city’s street grid was laid out from this square, and the Metropolitan Cathedral and the ruins of the Templo Mayor sit nearby.",
+    "source": "https://en.wikipedia.org/wiki/Mexico_City",
+    "cards": [
+     {
+      "front": "What is the usual name of Mexico City’s main square?",
+      "back": "The Zócalo"
+     },
+     {
+      "front": "Before the Spanish laid out the street grid around the Zócalo, what stood on the site of the square?",
+      "back": "An Aztec ceremonial center"
+     }
+    ]
    }
   ]
  },
@@ -1211,6 +1355,25 @@
      {
       "front": "Which Moscow cathedral is famous for its onion domes?",
       "back": "Saint Basil's Cathedral"
+     }
+    ]
+   },
+   {
+    "id": "moscow/capital-return",
+    "title": "The capital returns",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The Russian capital returned to Moscow in 1918 after more than two centuries in Saint Petersburg.",
+    "detail": "Peter the Great had moved the capital to his newly founded city in 1712.",
+    "source": "https://en.wikipedia.org/wiki/Moscow",
+    "cards": [
+     {
+      "front": "In what year, shortly after the Russian Revolution, did the capital move back to Moscow?",
+      "back": "1918"
+     },
+     {
+      "front": "Which city was Russia’s capital for two centuries before Moscow took the role back in 1918?",
+      "back": "Saint Petersburg (then called Petrograd)"
      }
     ]
    }

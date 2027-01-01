@@ -91,6 +91,10 @@
      {
       "front": "In Isaiah Berlin’s two kinds of liberty, which one means being your own master?",
       "back": "Positive liberty"
+     },
+     {
+      "front": "Which philosopher described two kinds of liberty, negative and positive, in a 1958 lecture?",
+      "back": "Isaiah Berlin"
      }
     ]
    },
@@ -121,6 +125,21 @@
      {
       "front": "According to John Stuart Mill, what is the only good reason to restrict someone’s freedom?",
       "back": "To prevent harm to others"
+     }
+    ]
+   },
+   {
+    "id": "liberty/non-domination",
+    "title": "Freedom as non-domination",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In Philip Pettit’s republican account of liberty, freedom means living without dependence on someone else’s arbitrary power.",
+    "detail": "On this view, someone can lack freedom even if a person with power over them leaves them alone.",
+    "source": "https://en.wikipedia.org/wiki/Liberty",
+    "cards": [
+     {
+      "front": "Some philosophers say a slave whose master never interferes is still not free. Why?",
+      "back": "The master still has power over them"
      }
     ]
    }
@@ -237,6 +256,10 @@
      {
       "front": "About how much per day was the World Bank’s extreme poverty line in 2015?",
       "back": "About two dollars"
+     },
+     {
+      "front": "Why does the World Bank adjust its poverty line from country to country?",
+      "back": "The same money buys more in some places than in others"
      }
     ]
    },
@@ -267,6 +290,25 @@
      {
       "front": "What term describes the feedback loop in which the effects of being poor help perpetuate it?",
       "back": "Cycle of poverty"
+     }
+    ]
+   },
+   {
+    "id": "poverty/microloans",
+    "title": "Microloans",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Microloans offer small amounts of credit to borrowers who often lack collateral or a verifiable credit history.",
+    "detail": "Grameen Bank helped popularize this approach to lending.",
+    "source": "https://en.wikipedia.org/wiki/Poverty",
+    "cards": [
+     {
+      "front": "What are very small loans to people who often lack collateral or a credit history called?",
+      "back": "Microloans"
+     },
+     {
+      "front": "Which bank helped make microloans popular?",
+      "back": "Grameen Bank"
      }
     ]
    }
@@ -314,13 +356,32 @@
     "title": "Searches and seizures",
     "kind": "fact",
     "importance": 1,
-    "statement": "The Fourth Amendment protects against unreasonable searches and seizures, and the Supreme Court applied it to cell phone records in Carpenter’s case.",
-    "detail": "The Court found that the FBI’s warrantless search violated the amendment even though the records were held by third parties.",
+    "statement": "The Fourth Amendment protects against unreasonable searches and seizures, and the Supreme Court has applied it to cell phone records.",
+    "detail": "In Carpenter v. United States, the Court found that the FBI needed a warrant even though phone companies held the records.",
     "source": "https://en.wikipedia.org/wiki/Privacy",
     "cards": [
      {
       "front": "Which U.S. constitutional amendment protects against unreasonable searches and seizures?",
       "back": "Fourth Amendment"
+     },
+     {
+      "front": "In Carpenter v. United States, the FBI was faulted for getting cell phone records without what?",
+      "back": "A warrant"
+     }
+    ]
+   },
+   {
+    "id": "privacy/contextual-integrity",
+    "title": "Contextual integrity",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The theory of contextual integrity holds that privacy depends on whether information is shared in ways appropriate to the social setting.",
+    "detail": "Philosopher Helen Nissenbaum developed this account, which judges sharing by the norms of the particular setting.",
+    "source": "https://en.wikipedia.org/wiki/Privacy",
+    "cards": [
+     {
+      "front": "Telling your doctor about an illness is fine, but the doctor telling your boss is not. What does this suggest privacy depends on?",
+      "back": "The setting in which information is shared"
      }
     ]
    }
@@ -356,6 +417,44 @@
      {
       "front": "What were the laws that enforced racial segregation in the U.S. after slavery called?",
       "back": "Jim Crow laws"
+     },
+     {
+      "front": "Which federal law outlawed the racial segregation enforced by Jim Crow laws?",
+      "back": "The Civil Rights Act of 1964"
+     }
+    ]
+   },
+   {
+    "id": "racism/institutional-racism",
+    "title": "Institutional racism",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Institutional racism is racial discrimination by organizations such as governments, businesses or schools, a term often credited to Stokely Carmichael.",
+    "detail": "It can affect many people because large organizations have influence over so many lives.",
+    "source": "https://en.wikipedia.org/wiki/Racism",
+    "cards": [
+     {
+      "front": "What is racial discrimination by governments, companies or schools called?",
+      "back": "Institutional (or systemic) racism"
+     },
+     {
+      "front": "Which civil rights activist is often credited with the term “institutional racism”?",
+      "back": "Stokely Carmichael"
+     }
+    ]
+   },
+   {
+    "id": "racism/de-facto-segregation",
+    "title": "Segregation in practice",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "De facto racial segregation is separation that persists in practice without a law requiring it.",
+    "detail": "It can show up in areas such as housing, where access to loans and other resources may be unequal.",
+    "source": "https://en.wikipedia.org/wiki/Racism",
+    "cards": [
+     {
+      "front": "What term describes racial segregation that exists in practice without a law requiring it?",
+      "back": "De facto segregation"
      }
     ]
    }
@@ -391,6 +490,10 @@
      {
       "front": "What term describes the difference between what men and women typically earn?",
       "back": "Gender pay gap"
+     },
+     {
+      "front": "In 2009, U.S. women working full time earned about what fraction of men’s pay?",
+      "back": "About three quarters"
      }
     ]
    },
@@ -399,17 +502,32 @@
     "title": "Women's suffrage",
     "kind": "fact",
     "importance": 1,
-    "statement": "In 1893, New Zealand became the first country to grant women the right to vote.",
+    "statement": "In 1893, New Zealand became the first self-governing country to grant women the right to vote in parliamentary elections.",
     "detail": "Switzerland granted women the vote in federal elections in 1971.",
     "source": "https://en.wikipedia.org/wiki/Sexism",
     "cards": [
      {
-      "front": "Which country first granted women the right to vote?",
+      "front": "Which country was first to let women vote in parliamentary elections?",
       "back": "New Zealand"
      },
      {
       "front": "In what year did New Zealand grant women the vote?",
       "back": "1893"
+     }
+    ]
+   },
+   {
+    "id": "sexism/objectification",
+    "title": "Objectification",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Objectification is treating a person as a thing, and Norway and Denmark have laws against sexual objectification in advertising.",
+    "detail": "The feminist writer Joy Goh-Mah argues that treating someone this way denies them agency.",
+    "source": "https://en.wikipedia.org/wiki/Sexism",
+    "cards": [
+     {
+      "front": "What is it called when a person is treated as a thing, as in some advertising?",
+      "back": "Objectification"
      }
     ]
    }
@@ -430,6 +548,10 @@
      {
       "front": "In what year did Britain pass the Slavery Abolition Act?",
       "back": "1833"
+     },
+     {
+      "front": "What did Britain abolish in 1807, before it outlawed slavery in much of its empire?",
+      "back": "The slave trade"
      }
     ]
    },
@@ -470,6 +592,21 @@
       "back": "Forced labor"
      }
     ]
+   },
+   {
+    "id": "slavery/debt-bondage",
+    "title": "Debt bondage",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Debt bondage forces people to work to repay a debt and can pass the obligation on to their children.",
+    "detail": "The amount of work and how long it is supposed to last may be left unspecified.",
+    "source": "https://en.wikipedia.org/wiki/Slavery",
+    "cards": [
+     {
+      "front": "What form of forced labor binds a person to work off a debt?",
+      "back": "Debt bondage"
+     }
+    ]
    }
   ]
  },
@@ -492,6 +629,10 @@
      {
       "front": "Which principle looks at the results groups actually attain?",
       "back": "Equality of outcome"
+     },
+     {
+      "front": "Is giving every child the same access to good schools aimed at equal opportunity or equal outcome?",
+      "back": "Equal opportunity"
      }
     ]
    },
@@ -507,6 +648,36 @@
      {
       "front": "What principle says a person's religion or ethnicity should leave their legal standing unchanged?",
       "back": "Equality before the law"
+     }
+    ]
+   },
+   {
+    "id": "social-equality/meiji-reforms",
+    "title": "Equality in Meiji Japan",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Japan's Meiji reforms abolished feudal hierarchies and introduced legal equality among citizens.",
+    "detail": "The reforms were part of Japan's modernization from the late 19th century into the early 20th.",
+    "source": "https://en.wikipedia.org/wiki/Social_equality",
+    "cards": [
+     {
+      "front": "Which reforms ended Japan’s feudal ranks and made its citizens equal before the law?",
+      "back": "The Meiji reforms"
+     }
+    ]
+   },
+   {
+    "id": "social-equality/sen-and-rawls",
+    "title": "Resources and capabilities",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "John Rawls assessed equality in terms of primary goods, while Amartya Sen focused on what people are actually able to do.",
+    "detail": "Rawls counted opportunities and respect among those goods, along with liberty and wealth.",
+    "source": "https://en.wikipedia.org/wiki/Social_equality",
+    "cards": [
+     {
+      "front": "Which economist judged equality by what people are actually able to do, not by what they have?",
+      "back": "Amartya Sen"
      }
     ]
    }
@@ -546,6 +717,40 @@
      {
       "front": "Whose nonviolent methods did Martin Luther King Jr. adopt?",
       "back": "Mahatma Gandhi’s"
+     },
+     {
+      "front": "Which U.S. civil rights leader adopted Gandhi’s nonviolent methods?",
+      "back": "Martin Luther King Jr."
+     }
+    ]
+   },
+   {
+    "id": "violence/intimate-partners",
+    "title": "Intimate partner violence",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Intimate partner violence includes emotional abuse as well as physical or sexual violence by a current or former partner.",
+    "detail": "It can affect people of any sex, though women and girls are affected disproportionately.",
+    "source": "https://en.wikipedia.org/wiki/Violence",
+    "cards": [
+     {
+      "front": "Besides physical and sexual violence, what form of abuse is included in intimate partner violence?",
+      "back": "Emotional abuse"
+     }
+    ]
+   },
+   {
+    "id": "violence/elder-maltreatment",
+    "title": "Elder maltreatment",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Elder maltreatment is harm to an older person within a relationship of trust, and it can include neglect.",
+    "detail": "Its consequences can include lasting psychological harm as well as physical injury.",
+    "source": "https://en.wikipedia.org/wiki/Violence",
+    "cards": [
+     {
+      "front": "Elder abuse includes harmful acts and what failure by someone trusted to give care?",
+      "back": "Neglect"
      }
     ]
    }
@@ -604,6 +809,21 @@
      {
       "front": "What kind of benefit is available to a whole segment of the population regardless of income?",
       "back": "Universal benefit"
+     }
+    ]
+   },
+   {
+    "id": "welfare-spending/tanf",
+    "title": "U.S. welfare reform",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Temporary Assistance for Needy Families, or TANF, succeeded Aid to Families with Dependent Children after U.S. welfare reform in 1996.",
+    "detail": "The earlier program began during the Great Depression and helped widowed mothers support their families.",
+    "source": "https://en.wikipedia.org/wiki/Welfare_spending",
+    "cards": [
+     {
+      "front": "Which federal program replaced Aid to Families with Dependent Children after U.S. welfare reform in the 1990s?",
+      "back": "Temporary Assistance for Needy Families (TANF)"
      }
     ]
    }
@@ -675,6 +895,21 @@
       "back": "Participant observation"
      }
     ]
+   },
+   {
+    "id": "anthropology/forensic",
+    "title": "Forensic anthropology",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Forensic anthropologists apply their knowledge of human remains to legal cases, including helping identify people whose remains are otherwise unrecognizable.",
+    "detail": "They often work with remains that are already in an advanced state of decomposition.",
+    "source": "https://en.wikipedia.org/wiki/Anthropology",
+    "cards": [
+     {
+      "front": "Which branch of anthropology helps identify human remains in legal investigations?",
+      "back": "Forensic anthropology"
+     }
+    ]
    }
   ]
  },
@@ -712,6 +947,40 @@
      {
       "front": "What do we call a group that forms its ties mainly over the internet?",
       "back": "An online community"
+     }
+    ]
+   },
+   {
+    "id": "community/intentional",
+    "title": "Intentional communities",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "An intentional community is a group that chooses to live together for a shared social or spiritual purpose, as in a monastery or an ecovillage.",
+    "detail": "Housing cooperatives can also take this form.",
+    "source": "https://en.wikipedia.org/wiki/Community",
+    "cards": [
+     {
+      "front": "What is a group that chooses to live together for a shared purpose, as in a monastery or ecovillage?",
+      "back": "An intentional community"
+     }
+    ]
+   },
+   {
+    "id": "community/organizing",
+    "title": "Community organizing",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Community organizing brings residents together to hold elected officials accountable and gain direct representation in decision-making.",
+    "detail": "Organizers may use petitions, boycotts or sit-ins when negotiations fail.",
+    "source": "https://en.wikipedia.org/wiki/Community",
+    "cards": [
+     {
+      "front": "What is the practice of bringing residents together for collective action on local issues?",
+      "back": "Community organizing"
+     },
+     {
+      "front": "What tactic pressures a business by getting people to stop buying from it?",
+      "back": "A boycott"
      }
     ]
    }
@@ -777,6 +1046,25 @@
      {
       "front": "What festive season of parades comes just before Lent?",
       "back": "Carnival"
+     },
+     {
+      "front": "Mardi Gras falls at the end of which festive season?",
+      "back": "Carnival"
+     }
+    ]
+   },
+   {
+    "id": "festival/sed",
+    "title": "The Sed festival",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "In ancient Egypt, the Sed festival marked a pharaoh's 30th year in power and usually recurred every three years after that.",
+    "detail": "The interval was four years in at least one case.",
+    "source": "https://en.wikipedia.org/wiki/Festival",
+    "cards": [
+     {
+      "front": "Ancient Egypt’s Sed festival marked how many years of a pharaoh’s rule?",
+      "back": "30"
      }
     ]
    }
@@ -917,6 +1205,25 @@
       "back": "Entropy"
      }
     ]
+   },
+   {
+    "id": "information/source-and-channel-coding",
+    "title": "Compression and error correction",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Information theory distinguishes source coding, used to compress data in ZIP files, from channel coding, used to detect or correct errors in transmission over links such as DSL.",
+    "detail": "Information theory also helped make missions like Voyager possible.",
+    "source": "https://en.wikipedia.org/wiki/Information",
+    "cards": [
+     {
+      "front": "What does a ZIP file do to data?",
+      "back": "Compresses it, so it takes less space"
+     },
+     {
+      "front": "Why can data cross a noisy line and still arrive intact?",
+      "back": "Added coding detects and corrects errors"
+     }
+    ]
    }
   ]
  },
@@ -986,6 +1293,21 @@
       "back": "Volcanic eruptions"
      }
     ]
+   },
+   {
+    "id": "oral-tradition/dating-ruler-lists",
+    "title": "Dating oral histories",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Historians use lists of successive rulers to date events in African oral traditions, sometimes by estimating the average length of a generation.",
+    "detail": "A dated written source can anchor the chronology if it mentions one of the same rulers or events.",
+    "source": "https://en.wikipedia.org/wiki/Oral_tradition",
+    "cards": [
+     {
+      "front": "How can historians put dates on events in Africa’s spoken histories?",
+      "back": "By using lists of successive rulers"
+     }
+    ]
    }
   ]
  },
@@ -1034,6 +1356,29 @@
      {
       "front": "What Japanese term for cuteness is associated with Hello Kitty and Pokémon?",
       "back": "Kawaii"
+     },
+     {
+      "front": "What does the Japanese word kawaii mean?",
+      "back": "Cute"
+     }
+    ]
+   },
+   {
+    "id": "popular-culture/pop-art",
+    "title": "Pop art",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Pop art emerged in the 1950s and brought familiar images and references from popular culture into fine art.",
+    "detail": "Richard Hamilton and Eduardo Paolozzi were among the artists associated with the movement.",
+    "source": "https://en.wikipedia.org/wiki/Popular_culture",
+    "cards": [
+     {
+      "front": "Which art movement brought familiar imagery from everyday culture into fine art?",
+      "back": "Pop art"
+     },
+     {
+      "front": "In what decade did Pop art first emerge?",
+      "back": "The 1950s"
      }
     ]
    }
@@ -1094,6 +1439,21 @@
       "back": "Balance of power"
      }
     ]
+   },
+   {
+    "id": "power-political-science/expert-power",
+    "title": "Expert power",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Expert power comes from skills or knowledge that other people depend on, and it usually applies only in the person's area of expertise.",
+    "detail": "People tend to take advice from someone they trust to understand the problem and judge possible solutions.",
+    "source": "https://en.wikipedia.org/wiki/Power_(political_science)",
+    "cards": [
+     {
+      "front": "What kind of power does a specialist have when coworkers defer to their judgment because of their training?",
+      "back": "Expert power"
+     }
+    ]
    }
   ]
  },
@@ -1150,6 +1510,10 @@
      {
       "front": "What term describes movement between social classes?",
       "back": "Social mobility"
+     },
+     {
+      "front": "What metaphor describes the protection that can keep people from wealthy families from moving down the class ladder?",
+      "back": "Glass floor"
      }
     ]
    }
