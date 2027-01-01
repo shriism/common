@@ -1,0 +1,899 @@
+[
+ {
+  "topic": "Outer space",
+  "facts": [
+   {
+    "id": "outer-space/near-vacuum",
+    "title": "Near vacuum",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The thin gas between galaxies typically contains fewer than one hydrogen nucleus per cubic meter.",
+    "detail": "Much of this gas is plasma, in which electrons are separated from atomic nuclei.",
+    "source": "https://en.wikipedia.org/wiki/Outer_space",
+    "cards": [
+     {
+      "front": "Roughly how many hydrogen nuclei are there in a typical cubic meter of gas between galaxies?",
+      "back": "Fewer than one"
+     }
+    ]
+   },
+   {
+    "id": "outer-space/first-human-orbit",
+    "title": "First human spaceflight",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Soviet cosmonaut Yuri Gagarin became the first person in space when he orbited Earth aboard Vostok 1 in 1961.",
+    "detail": "The flight came four years after the launch of the uncrewed Soviet satellite Sputnik 1.",
+    "source": "https://en.wikipedia.org/wiki/Outer_space",
+    "cards": [
+     {
+      "front": "Who became the first person in space in 1961?",
+      "back": "Yuri Gagarin"
+     },
+     {
+      "front": "What was the name of the spacecraft that carried Yuri Gagarin into orbit?",
+      "back": "Vostok 1"
+     }
+    ]
+   },
+   {
+    "id": "outer-space/apollo-8",
+    "title": "First crewed lunar orbit",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Apollo 8 carried the first humans beyond low Earth orbit when it orbited the Moon in 1968.",
+    "detail": "Frank Borman, Jim Lovell and William Anders traveled about 234,000 miles from Earth on the mission.",
+    "source": "https://en.wikipedia.org/wiki/Outer_space",
+    "cards": [
+     {
+      "front": "Which Apollo mission first carried a crew into orbit around the Moon?",
+      "back": "Apollo 8"
+     }
+    ]
+   },
+   {
+    "id": "outer-space/weightlessness",
+    "title": "Bones and muscles",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Spending months in weightlessness can make astronauts lose muscle and bone mass.",
+    "detail": "Regular exercise can help limit both effects.",
+    "source": "https://en.wikipedia.org/wiki/Outer_space",
+    "cards": [
+     {
+      "front": "What two kinds of tissue can shrink or weaken during long periods of weightlessness?",
+      "back": "Muscle and bone"
+     }
+    ]
+   },
+   {
+    "id": "outer-space/outer-space-treaty",
+    "title": "Territorial claims in space",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The 1967 Outer Space Treaty bars nations from claiming sovereignty over the Moon and other celestial bodies.",
+    "detail": "The treaty also establishes that all nations are free to explore outer space.",
+    "source": "https://en.wikipedia.org/wiki/Outer_space",
+    "cards": [
+     {
+      "front": "Which 1967 treaty bars countries from claiming sovereignty over the Moon?",
+      "back": "Outer Space Treaty"
+     },
+     {
+      "front": "What does the Outer Space Treaty say about national claims to territory on the Moon?",
+      "back": "It bars them"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Physical cosmology",
+  "facts": [
+   {
+    "id": "physical-cosmology/einstein-static-model",
+    "title": "Einstein’s static model",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Einstein introduced the cosmological constant into his equations of gravity to model a universe that stayed the same size.",
+    "detail": "The new term could counteract the pull of matter across the universe, but the resulting static model was unstable.",
+    "source": "https://en.wikipedia.org/wiki/Physical_cosmology",
+    "cards": [
+     {
+      "front": "What did Einstein add to his equations of gravity to make a static universe possible?",
+      "back": "The cosmological constant"
+     }
+    ]
+   },
+   {
+    "id": "physical-cosmology/lemaitre",
+    "title": "Lemaître’s early model",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Belgian physicist and priest Georges Lemaître proposed an early version of the Big Bang theory in which the universe began from a primeval atom.",
+    "detail": "His proposal drew on evidence that distant galaxies were moving away.",
+    "source": "https://en.wikipedia.org/wiki/Physical_cosmology",
+    "cards": [
+     {
+      "front": "Which Belgian physicist and priest proposed that the universe began from a primeval atom?",
+      "back": "Georges Lemaître"
+     }
+    ]
+   },
+   {
+    "id": "physical-cosmology/background-discovery",
+    "title": "Microwave background discovery",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Arno Penzias and Robert Wilson discovered the cosmic microwave background in 1965, providing strong evidence for the Big Bang.",
+    "detail": "Support had previously been split between the Big Bang and the steady-state model, in which new matter forms as galaxies move apart.",
+    "source": "https://en.wikipedia.org/wiki/Physical_cosmology",
+    "cards": [
+     {
+      "front": "Who discovered the cosmic microwave background in 1965?",
+      "back": "Arno Penzias and Robert Wilson"
+     },
+     {
+      "front": "Which theory gained strong support when the cosmic microwave background was discovered?",
+      "back": "The Big Bang theory"
+     }
+    ]
+   },
+   {
+    "id": "physical-cosmology/cosmic-inflation",
+    "title": "Cosmic inflation",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Cosmic inflation is the proposed burst of extremely rapid expansion in the very early universe.",
+    "detail": "Such a burst could help explain why the universe looks so uniform on large scales.",
+    "source": "https://en.wikipedia.org/wiki/Physical_cosmology",
+    "cards": [
+     {
+      "front": "What do cosmologists call the proposed burst of extremely rapid expansion in the very early universe?",
+      "back": "Cosmic inflation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Saturn",
+  "facts": [
+   {
+    "id": "saturn/icy-rings",
+    "title": "Icy rings",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Saturn’s rings are made mostly of ice particles.",
+    "detail": "Rock fragments and dust make up a smaller share of the material.",
+    "source": "https://en.wikipedia.org/wiki/Saturn",
+    "cards": [
+     {
+      "front": "What makes up most of the material in Saturn’s rings?",
+      "back": "Ice particles"
+     }
+    ]
+   },
+   {
+    "id": "saturn/density",
+    "title": "Less dense than water",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Saturn is the only planet less dense than water on average, with a density about 30% lower.",
+    "detail": "The planet consists mainly of hydrogen and helium.",
+    "source": "https://en.wikipedia.org/wiki/Saturn",
+    "cards": [
+     {
+      "front": "Which planet has an average density lower than water’s?",
+      "back": "Saturn"
+     },
+     {
+      "front": "About how much less dense than water is Saturn on average?",
+      "back": "About 30%"
+     }
+    ]
+   },
+   {
+    "id": "saturn/polar-hexagon",
+    "title": "North pole hexagon",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A persistent six-sided cloud pattern circles Saturn’s north pole.",
+    "detail": "Voyager images first revealed the pattern. Each side is longer than Earth’s diameter.",
+    "source": "https://en.wikipedia.org/wiki/Saturn",
+    "cards": [
+     {
+      "front": "What shape is the long-lived cloud pattern around Saturn’s north pole?",
+      "back": "A hexagon"
+     }
+    ]
+   },
+   {
+    "id": "saturn/huygens-landing",
+    "title": "Huygens landing",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Huygens probe, carried to Saturn by Cassini, landed on Titan in 2005.",
+    "detail": "Cassini used radar to image Titan’s large lakes and their shorelines during a flyby.",
+    "source": "https://en.wikipedia.org/wiki/Saturn",
+    "cards": [
+     {
+      "front": "Which probe landed on Saturn’s moon Titan in 2005?",
+      "back": "Huygens"
+     },
+     {
+      "front": "Which spacecraft carried the Huygens lander to the Saturn system?",
+      "back": "Cassini"
+     }
+    ]
+   },
+   {
+    "id": "saturn/enceladus-geysers",
+    "title": "Enceladus geysers",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Saturn’s moon Enceladus shoots jets of ice particles into space from vents near its south pole.",
+    "detail": "Cassini found evidence that much of the ice in the jets comes from liquid salt water.",
+    "source": "https://en.wikipedia.org/wiki/Saturn",
+    "cards": [
+     {
+      "front": "Which Saturn moon shoots jets of icy material from vents near its south pole?",
+      "back": "Enceladus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Star",
+  "facts": [
+   {
+    "id": "star/birth",
+    "title": "Birth in a cloud",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Stars begin to form when gravity pulls part of a cloud of gas and dust inward.",
+    "detail": "The material heats up as it contracts, and a young object called a protostar forms at the center.",
+    "source": "https://en.wikipedia.org/wiki/Star",
+    "cards": [
+     {
+      "front": "What happens to part of a gas cloud when a star starts forming in it?",
+      "back": "It collapses under its own gravity"
+     }
+    ]
+   },
+   {
+    "id": "star/mass-and-lifetime",
+    "title": "Mass and lifetime",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Very massive stars live shorter lives than lightweight stars because they use up their fuel faster.",
+    "detail": "The heaviest stars may shine for only a few million years, while small red dwarfs can last far longer than the current age of the universe.",
+    "source": "https://en.wikipedia.org/wiki/Star",
+    "cards": [
+     {
+      "front": "Why do very massive stars have shorter lifetimes than small stars?",
+      "back": "They use up their fuel faster"
+     },
+     {
+      "front": "Which typically lives longer, a very massive star or a small red dwarf?",
+      "back": "A small red dwarf"
+     }
+    ]
+   },
+   {
+    "id": "star/proxima-centauri",
+    "title": "Nearest neighbor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Proxima Centauri is the closest star to Earth after the Sun, at about 4.2 light-years away.",
+    "detail": "At the Space Shuttle’s orbital speed, reaching it would take about 150,000 years.",
+    "source": "https://en.wikipedia.org/wiki/Star",
+    "cards": [
+     {
+      "front": "What is the closest star to Earth after the Sun?",
+      "back": "Proxima Centauri"
+     },
+     {
+      "front": "About how far away is Proxima Centauri in light-years?",
+      "back": "About 4.2 light-years"
+     }
+    ]
+   },
+   {
+    "id": "star/color-and-temperature",
+    "title": "Color and temperature",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The color of a star gives astronomers a clue to its surface temperature.",
+    "detail": "The core is hotter than the layers that give the star its visible color.",
+    "source": "https://en.wikipedia.org/wiki/Star",
+    "cards": [
+     {
+      "front": "What property of a star’s surface can astronomers estimate from its color?",
+      "back": "Its temperature"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Supernova",
+  "facts": [
+   {
+    "id": "supernova/peak-brightness",
+    "title": "Galaxy-scale brightness",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "At its peak, a supernova can shine as brightly in visible light as an entire galaxy.",
+    "detail": "The explosion can fade over just weeks or months.",
+    "source": "https://en.wikipedia.org/wiki/Supernova",
+    "cards": [
+     {
+      "front": "What much larger astronomical object can a single supernova rival in brightness at its peak?",
+      "back": "An entire galaxy"
+     }
+    ]
+   },
+   {
+    "id": "supernova/type-ia",
+    "title": "Runaway fusion",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A Type Ia supernova occurs when runaway nuclear fusion tears apart a white dwarf.",
+    "detail": "One possible trigger is material falling onto the white dwarf from a companion star.",
+    "source": "https://en.wikipedia.org/wiki/Supernova",
+    "cards": [
+     {
+      "front": "What kind of stellar remnant explodes in a Type Ia supernova?",
+      "back": "A white dwarf"
+     },
+     {
+      "front": "What runaway process tears apart a white dwarf in a Type Ia supernova?",
+      "back": "Nuclear fusion"
+     }
+    ]
+   },
+   {
+    "id": "supernova/crab-nebula",
+    "title": "Crab Nebula",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Crab Nebula is the remnant of a supernova recorded by Chinese astronomers in 1054.",
+    "detail": "The explosion left a cloud of expanding debris, the hallmark of a supernova remnant.",
+    "source": "https://en.wikipedia.org/wiki/Supernova",
+    "cards": [
+     {
+      "front": "Which nebula was left by the supernova Chinese astronomers recorded in 1054?",
+      "back": "The Crab Nebula"
+     },
+     {
+      "front": "In what year did Chinese astronomers record the supernova that left the Crab Nebula?",
+      "back": "1054"
+     }
+    ]
+   },
+   {
+    "id": "supernova/sn-1987a",
+    "title": "Neutrinos from SN 1987A",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Detectors picked up neutrinos from SN 1987A, a supernova in the Large Magellanic Cloud.",
+    "detail": "The Large Magellanic Cloud is a satellite galaxy of the Milky Way, and the star that exploded was a blue supergiant.",
+    "source": "https://en.wikipedia.org/wiki/Supernova",
+    "cards": [
+     {
+      "front": "What particles from SN 1987A were detected in addition to the light from the explosion?",
+      "back": "Neutrinos"
+     },
+     {
+      "front": "In which nearby galaxy did the supernova SN 1987A occur?",
+      "back": "The Large Magellanic Cloud"
+     }
+    ]
+   },
+   {
+    "id": "supernova/standard-candles",
+    "title": "Measuring galaxy distances",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Astronomers estimate how far away a galaxy is by comparing the apparent peak brightness of a Type Ia supernova with its expected peak brightness.",
+    "detail": "Normal Type Ia supernovae have similar intrinsic peak brightnesses, which makes them useful as distance markers called standard candles.",
+    "source": "https://en.wikipedia.org/wiki/Supernova",
+    "cards": [
+     {
+      "front": "What kind of supernova is widely used as a standard candle for measuring distances to galaxies?",
+      "back": "Type Ia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Uranus",
+  "facts": [
+   {
+    "id": "uranus/herschel",
+    "title": "Discovery by telescope",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1781, William Herschel discovered Uranus, the first planet identified with the aid of a telescope.",
+    "detail": "Herschel initially reported it as a comet. Its nearly circular orbit helped convince astronomers that it was a planet.",
+    "source": "https://en.wikipedia.org/wiki/Uranus",
+    "cards": [
+     {
+      "front": "Who discovered Uranus in 1781?",
+      "back": "William Herschel"
+     },
+     {
+      "front": "Which planet was the first to be identified with the aid of a telescope?",
+      "back": "Uranus"
+     }
+    ]
+   },
+   {
+    "id": "uranus/sideways-seasons",
+    "title": "Decades of daylight",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Uranus spins nearly on its side, so each pole gets about 42 years of daylight followed by about 42 years of darkness.",
+    "detail": "One trip around the Sun takes Uranus about 84 Earth years.",
+    "source": "https://en.wikipedia.org/wiki/Uranus",
+    "cards": [
+     {
+      "front": "Why can a pole of Uranus stay sunlit for decades at a time?",
+      "back": "The planet spins nearly on its side"
+     },
+     {
+      "front": "Roughly how many Earth years of continuous daylight does a pole of Uranus get at a time?",
+      "back": "About 42 years"
+     }
+    ]
+   },
+   {
+    "id": "uranus/voyager-2",
+    "title": "Voyager 2 flyby",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Voyager 2 became the first spacecraft to visit Uranus when it flew past the planet in 1986.",
+    "detail": "It examined Uranus’s five largest moons and discovered ten new ones before heading on to Neptune.",
+    "source": "https://en.wikipedia.org/wiki/Uranus",
+    "cards": [
+     {
+      "front": "Which spacecraft first flew by Uranus?",
+      "back": "Voyager 2"
+     },
+     {
+      "front": "In what year did Voyager 2 fly by Uranus?",
+      "back": "1986"
+     }
+    ]
+   },
+   {
+    "id": "uranus/rings-discovery",
+    "title": "A flickering star",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Astronomers discovered Uranus’s rings in 1977 when a background star repeatedly blinked out before and after passing behind the planet.",
+    "detail": "They had been watching the star to learn about Uranus’s atmosphere.",
+    "source": "https://en.wikipedia.org/wiki/Uranus",
+    "cards": [
+     {
+      "front": "What briefly blocked a background star several times before and after Uranus passed in front of it in 1977?",
+      "back": "Uranus’s rings"
+     }
+    ]
+   },
+   {
+    "id": "uranus/literary-moons",
+    "title": "Moons from literature",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Uranus’s moons are named after characters from the works of William Shakespeare and Alexander Pope.",
+    "detail": "The names of the five largest moons are Miranda, Ariel, Umbriel, Titania and Oberon.",
+    "source": "https://en.wikipedia.org/wiki/Uranus",
+    "cards": [
+     {
+      "front": "Which two writers supplied the characters for the names of Uranus’s moons?",
+      "back": "William Shakespeare and Alexander Pope"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Venus",
+  "facts": [
+   {
+    "id": "venus/surface-pressure",
+    "title": "Crushing surface pressure",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Atmospheric pressure on the surface of Venus is about 90 times Earth’s sea-level pressure.",
+    "detail": "That is similar to the pressure about 3,000 feet under Earth’s oceans.",
+    "source": "https://en.wikipedia.org/wiki/Venus",
+    "cards": [
+     {
+      "front": "How does the surface pressure on Venus compare with Earth’s sea-level pressure?",
+      "back": "About 90 times as high"
+     }
+    ]
+   },
+   {
+    "id": "venus/backward-spin",
+    "title": "Sunrise in the west",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Venus spins in the opposite direction from its orbit, so the Sun rises in the west on Venus.",
+    "detail": "The planet’s cloud cover would hide the rising Sun from anyone standing on the surface.",
+    "source": "https://en.wikipedia.org/wiki/Venus",
+    "cards": [
+     {
+      "front": "On Venus, from which compass direction does the Sun rise?",
+      "back": "West"
+     },
+     {
+      "front": "Why does the Sun rise in the west on Venus?",
+      "back": "Venus spins opposite to its orbital direction"
+     }
+    ]
+   },
+   {
+    "id": "venus/venera-7",
+    "title": "First planetary landing",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Soviet probe Venera 7 became the first spacecraft to land intact and send data back from another planet when it reached Venus in 1970.",
+    "detail": "An earlier Soviet spacecraft, Venera 3, crashed into Venus without sending data back.",
+    "source": "https://en.wikipedia.org/wiki/Venus",
+    "cards": [
+     {
+      "front": "Which probe made the first successful landing on another planet and returned data from the surface?",
+      "back": "Venera 7"
+     }
+    ]
+   },
+   {
+    "id": "venus/morning-and-evening-star",
+    "title": "Morning and evening star",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The bright object known as the morning star before sunrise and the evening star after sunset is the planet Venus.",
+    "detail": "Venus is the brightest natural object in Earth’s sky after the Sun and Moon.",
+    "source": "https://en.wikipedia.org/wiki/Venus",
+    "cards": [
+     {
+      "front": "Which planet is known as both the morning star and the evening star?",
+      "back": "Venus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Gold",
+  "facts": [
+   {
+    "id": "gold/cosmic-origin",
+    "title": "Neutron star mergers",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Collisions between neutron stars can make gold.",
+    "detail": "In these collisions, some atomic nuclei build up into heavier elements by quickly capturing neutrons.",
+    "source": "https://en.wikipedia.org/wiki/Gold",
+    "cards": [
+     {
+      "front": "What kind of stellar remnants can make gold when two of them collide?",
+      "back": "Neutron stars"
+     }
+    ]
+   },
+   {
+    "id": "gold/placer-deposits",
+    "title": "Gold in stream beds",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Placer gold deposits form when erosion frees gold from rock and water carries it into places such as stream beds.",
+    "detail": "The gold can collect there as flakes, grains or larger nuggets.",
+    "source": "https://en.wikipedia.org/wiki/Gold",
+    "cards": [
+     {
+      "front": "What are deposits of gold washed out of rock and concentrated in stream beds called?",
+      "back": "Placer deposits"
+     },
+     {
+      "front": "How does gold get from solid rock into a placer deposit?",
+      "back": "Erosion frees it and water carries it"
+     }
+    ]
+   },
+   {
+    "id": "gold/connectors",
+    "title": "Electrical contacts",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Gold coats some electrical connectors because it conducts electricity and resists corrosion.",
+    "detail": "A thin layer of gold is used on the contacts of some audio, video and USB connectors.",
+    "source": "https://en.wikipedia.org/wiki/Gold",
+    "cards": [
+     {
+      "front": "Why is gold useful as a coating on electrical contacts?",
+      "back": "It conducts electricity and resists corrosion"
+     }
+    ]
+   },
+   {
+    "id": "gold/johannesburg",
+    "title": "Witwatersrand Gold Rush",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Witwatersrand Gold Rush led to the founding of Johannesburg in South Africa.",
+    "detail": "The rush followed the discovery of some of the largest natural gold deposits ever found.",
+    "source": "https://en.wikipedia.org/wiki/Gold",
+    "cards": [
+     {
+      "front": "Which South African city grew out of the Witwatersrand Gold Rush?",
+      "back": "Johannesburg"
+     }
+    ]
+   },
+   {
+    "id": "gold/dollar-convertibility",
+    "title": "End of dollar convertibility",
+    "kind": "date",
+    "importance": 2,
+    "statement": "The United States stopped redeeming dollars for gold in 1971, helping end the international gold-based monetary system.",
+    "detail": "Under the postwar Bretton Woods system, currencies had been linked by fixed exchange rates.",
+    "source": "https://en.wikipedia.org/wiki/Gold",
+    "cards": [
+     {
+      "front": "In what year did the United States stop redeeming dollars for gold?",
+      "back": "1971"
+     },
+     {
+      "front": "What could the U.S. dollar no longer be redeemed for after the 1971 Nixon shock?",
+      "back": "Gold"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Iron",
+  "facts": [
+   {
+    "id": "iron/earth-core",
+    "title": "Iron at Earth’s center",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Iron is Earth’s most abundant element by mass because so much of it makes up the planet’s core.",
+    "detail": "In the crust alone, iron ranks fourth by mass, behind oxygen, silicon and aluminum.",
+    "source": "https://en.wikipedia.org/wiki/Iron",
+    "cards": [
+     {
+      "front": "What is Earth’s most abundant element by mass when the whole planet is included?",
+      "back": "Iron"
+     },
+     {
+      "front": "Where is most of Earth’s iron concentrated?",
+      "back": "In the core"
+     }
+    ]
+   },
+   {
+    "id": "iron/ores",
+    "title": "Common ores",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Hematite and magnetite are two of the principal ores used to obtain iron.",
+    "detail": "Both minerals are iron oxides.",
+    "source": "https://en.wikipedia.org/wiki/Iron",
+    "cards": [
+     {
+      "front": "Which two iron oxide ores are commonly fed into blast furnaces to make iron?",
+      "back": "Hematite and magnetite"
+     }
+    ]
+   },
+   {
+    "id": "iron/rust",
+    "title": "Rust flakes",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Iron rust forms when iron reacts with oxygen and water, and the rust flakes away to expose fresh metal.",
+    "detail": "Rust takes up more space than the iron it formed from.",
+    "source": "https://en.wikipedia.org/wiki/Iron",
+    "cards": [
+     {
+      "front": "What two substances does iron react with to form ordinary rust?",
+      "back": "Oxygen and water"
+     },
+     {
+      "front": "Why does a layer of rust fail to protect the underlying iron?",
+      "back": "It flakes off and exposes fresh iron"
+     }
+    ]
+   },
+   {
+    "id": "iron/bessemer",
+    "title": "Bessemer steelmaking",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Henry Bessemer made steel cheaper to produce by developing a process that blows air through molten pig iron.",
+    "detail": "The air helps remove some of the carbon and other impurities.",
+    "source": "https://en.wikipedia.org/wiki/Iron",
+    "cards": [
+     {
+      "front": "Who developed the steelmaking process that blows air through molten pig iron?",
+      "back": "Henry Bessemer"
+     }
+    ]
+   },
+   {
+    "id": "iron/oxygen-in-blood",
+    "title": "Iron in hemoglobin",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Iron in hemoglobin binds the oxygen that red blood cells carry from the lungs to the body.",
+    "detail": "Most of the iron in an adult’s body is in hemoglobin.",
+    "source": "https://en.wikipedia.org/wiki/Iron",
+    "cards": [
+     {
+      "front": "Which metal in hemoglobin binds oxygen?",
+      "back": "Iron"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Copper",
+  "facts": [
+   {
+    "id": "copper/native-copper",
+    "title": "Metal straight from the ground",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Copper was used very early because it can be found in nature as metal that people can work directly.",
+    "detail": "A pendant made from native copper found in what is now northern Iraq dates to roughly 9,000 BCE.",
+    "source": "https://en.wikipedia.org/wiki/Copper",
+    "cards": [
+     {
+      "front": "Why could early metalworkers shape native copper without smelting it first?",
+      "back": "It already occurs as usable metal"
+     }
+    ]
+   },
+   {
+    "id": "copper/otzi-ax",
+    "title": "Ötzi’s ax",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ötzi the Iceman carried an ax with a blade made of nearly pure copper.",
+    "detail": "He lived around 3300 BCE, and his body was found in the Alps.",
+    "source": "https://en.wikipedia.org/wiki/Copper",
+    "cards": [
+     {
+      "front": "What metal was the blade of Ötzi the Iceman’s ax made from?",
+      "back": "Copper"
+     },
+     {
+      "front": "Which ancient person found in the Alps carried an ax with a nearly pure copper blade?",
+      "back": "Ötzi the Iceman"
+     }
+    ]
+   },
+   {
+    "id": "copper/electrical-wiring",
+    "title": "Electrical wiring",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Copper is widely used for electrical wire because it conducts electricity well and can be drawn into wire.",
+    "detail": "Aluminum is often used for overhead power lines.",
+    "source": "https://en.wikipedia.org/wiki/Copper",
+    "cards": [
+     {
+      "front": "Which metal is most widely used for electrical wiring in buildings?",
+      "back": "Copper"
+     },
+     {
+      "front": "What electrical property makes copper a good choice for wiring?",
+      "back": "High electrical conductivity"
+     }
+    ]
+   },
+   {
+    "id": "copper/green-patina",
+    "title": "Green copper patina",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The Statue of Liberty gets its green color from the patina that formed as its copper exterior weathered.",
+    "detail": "Old copper roofs can develop the same green coating.",
+    "source": "https://en.wikipedia.org/wiki/Copper",
+    "cards": [
+     {
+      "front": "What is the green layer on the Statue of Liberty’s copper exterior called?",
+      "back": "A patina"
+     },
+     {
+      "front": "Which metal weathered to give the Statue of Liberty its green color?",
+      "back": "Copper"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Hydrogen",
+  "facts": [
+   {
+    "id": "hydrogen/cavendish",
+    "title": "Water from burning gas",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Henry Cavendish identified hydrogen as a distinct gas and found that it produces water when burned.",
+    "detail": "The name hydrogen comes from Greek roots meaning “water-former.”",
+    "source": "https://en.wikipedia.org/wiki/Hydrogen",
+    "cards": [
+     {
+      "front": "Who identified hydrogen as a distinct gas and found that burning it produces water?",
+      "back": "Henry Cavendish"
+     },
+     {
+      "front": "What substance did Cavendish find was produced when hydrogen burned?",
+      "back": "Water"
+     }
+    ]
+   },
+   {
+    "id": "hydrogen/natural-gas",
+    "title": "Steam reforming",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Most industrial hydrogen is made by reacting methane from natural gas with hot steam.",
+    "detail": "This method, called steam methane reforming, releases carbon dioxide.",
+    "source": "https://en.wikipedia.org/wiki/Hydrogen",
+    "cards": [
+     {
+      "front": "Which fossil fuel is the usual starting material for industrial hydrogen production?",
+      "back": "Natural gas"
+     },
+     {
+      "front": "How is hydrogen produced in the main industrial method that uses natural gas?",
+      "back": "By reacting methane with hot steam"
+     }
+    ]
+   },
+   {
+    "id": "hydrogen/green-hydrogen",
+    "title": "Green hydrogen",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Green hydrogen is made by using renewable electricity to split water.",
+    "detail": "The process of splitting water with electricity is called electrolysis.",
+    "source": "https://en.wikipedia.org/wiki/Hydrogen",
+    "cards": [
+     {
+      "front": "How is green hydrogen made?",
+      "back": "By splitting water with renewable electricity"
+     }
+    ]
+   },
+   {
+    "id": "hydrogen/fuel-cells",
+    "title": "Fuel cells",
+    "kind": "process",
+    "importance": 2,
+    "statement": "A hydrogen fuel cell generates electricity and gives off water vapor at the point of use.",
+    "detail": "Hydrogen can also be burned for heat, which can produce nitrogen oxides in the hot exhaust.",
+    "source": "https://en.wikipedia.org/wiki/Hydrogen",
+    "cards": [
+     {
+      "front": "What does a hydrogen fuel cell give off at the point of use?",
+      "back": "Water vapor"
+     }
+    ]
+   }
+  ]
+ }
+]
