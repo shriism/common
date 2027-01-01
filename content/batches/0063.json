@@ -1,0 +1,1194 @@
+[
+ {
+  "topic": "Earthquake",
+  "facts": [
+   {
+    "id": "earthquake/fault-slip",
+    "title": "Sudden fault slip",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Most earthquakes occur when a locked fault slips suddenly and releases stored energy.",
+    "detail": "Stress builds while the fault is locked and the plates keep moving relative to each other.",
+    "source": "https://en.wikipedia.org/wiki/Earthquake",
+    "cards": [
+     {
+      "front": "What sudden movement releases the energy in most earthquakes?",
+      "back": "Slip along a fault"
+     },
+     {
+      "front": "What builds up around a locked fault before it slips?",
+      "back": "Stress"
+     }
+    ]
+   },
+   {
+    "id": "earthquake/epicenter",
+    "title": "Focus and epicenter",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An earthquake starts at its focus, and its epicenter is the point at the surface directly above it.",
+    "detail": "The focus is also called the hypocenter.",
+    "source": "https://en.wikipedia.org/wiki/Earthquake",
+    "cards": [
+     {
+      "front": "What is the surface point directly above where an earthquake starts called?",
+      "back": "Epicenter"
+     },
+     {
+      "front": "What is the underground starting point of an earthquake called?",
+      "back": "Focus"
+     }
+    ]
+   },
+   {
+    "id": "earthquake/magnitude-energy",
+    "title": "Magnitude and energy",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Each increase of one earthquake magnitude unit corresponds to about 32 times as much energy released.",
+    "detail": "A magnitude 7.0 quake releases about a thousand times the energy of a magnitude 5.0 quake.",
+    "source": "https://en.wikipedia.org/wiki/Earthquake",
+    "cards": [
+     {
+      "front": "About how many times as much energy does a magnitude 6 quake release as a magnitude 5 quake?",
+      "back": "32 times"
+     }
+    ]
+   },
+   {
+    "id": "earthquake/seabed-tsunami",
+    "title": "Seabed displacement",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A large offshore earthquake can trigger a tsunami by displacing the seabed.",
+    "detail": "On land, earthquakes can also set off landslides.",
+    "source": "https://en.wikipedia.org/wiki/Earthquake",
+    "cards": [
+     {
+      "front": "How can an offshore earthquake trigger a tsunami?",
+      "back": "By shifting the seabed"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Erosion",
+  "facts": [
+   {
+    "id": "erosion/agents",
+    "title": "Water, wind and ice",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Water, wind and moving ice can all erode Earth's surface.",
+    "detail": "Rain can start the process one drop at a time, by knocking soil particles loose where it hits.",
+    "source": "https://en.wikipedia.org/wiki/Erosion",
+    "cards": [
+     {
+      "front": "Besides wind and flowing water, what moving material can scrape and wear away bedrock?",
+      "back": "Glacial ice"
+     }
+    ]
+   },
+   {
+    "id": "erosion/farming",
+    "title": "Erosion on farms",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Intensive farming can accelerate soil erosion, especially when heavy rain hits ground left bare.",
+    "detail": "Losing the nutrient-rich surface layer can reduce crop productivity.",
+    "source": "https://en.wikipedia.org/wiki/Erosion",
+    "cards": [
+     {
+      "front": "What protective cover can farming remove, leaving soil more exposed to erosion by rain?",
+      "back": "Vegetation"
+     }
+    ]
+   },
+   {
+    "id": "erosion/grand-canyon",
+    "title": "The Grand Canyon",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Colorado River carved the Grand Canyon in Arizona.",
+    "detail": "The canyon is 277 miles long and more than a mile deep at its deepest.",
+    "source": "https://en.wikipedia.org/wiki/Grand_Canyon",
+    "cards": [
+     {
+      "front": "Which river carved the Grand Canyon?",
+      "back": "The Colorado River"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Flood",
+  "facts": [
+   {
+    "id": "flood/flash-flood",
+    "title": "Flash floods",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Flash floods develop quickly, and an intense thunderstorm or sudden release of impounded water can set them off.",
+    "detail": "Even a normally dry channel can carry a flash flood.",
+    "source": "https://en.wikipedia.org/wiki/Flood",
+    "cards": [
+     {
+      "front": "What kind of flood can surge through a normally dry channel soon after an intense thunderstorm?",
+      "back": "A flash flood"
+     }
+    ]
+   },
+   {
+    "id": "flood/floodplains",
+    "title": "River floodplains",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Rivers can inundate their floodplains when the flow exceeds what the channel can carry.",
+    "detail": "People have long settled along rivers because the land is often flat and fertile.",
+    "source": "https://en.wikipedia.org/wiki/Flood",
+    "cards": [
+     {
+      "front": "What are the low areas beside rivers that can go underwater when the channel overflows called?",
+      "back": "Floodplains"
+     }
+    ]
+   },
+   {
+    "id": "flood/levees",
+    "title": "Levees",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Levees help contain water, but a flood can occur if the water overtops or breaks them.",
+    "detail": "Flooding can also happen when rain collects on already saturated ground.",
+    "source": "https://en.wikipedia.org/wiki/Flood",
+    "cards": [
+     {
+      "front": "What raised banks are built along rivers to hold back floods?",
+      "back": "Levees"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "History of Earth",
+  "facts": [
+   {
+    "id": "history-of-earth/moon-impact",
+    "title": "The Moon's origin",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The leading explanation for the Moon's origin is a collision between early Earth and a large body called Theia.",
+    "detail": "The impactor is thought to have been about the size of Mars.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Earth",
+    "cards": [
+     {
+      "front": "What event is thought to have formed the Moon?",
+      "back": "A giant impact on early Earth"
+     },
+     {
+      "front": "What name is given to the proposed body that struck early Earth and helped form the Moon?",
+      "back": "Theia"
+     }
+    ]
+   },
+   {
+    "id": "history-of-earth/oxygen-rise",
+    "title": "Rise of oxygen",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Photosynthetic organisms enriched Earth's atmosphere with oxygen, and the rising oxygen probably killed off much early life.",
+    "detail": "Some surviving organisms evolved ways to use oxygen to get more energy from food.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Earth",
+    "cards": [
+     {
+      "front": "What biological process added oxygen to Earth's early atmosphere?",
+      "back": "Photosynthesis"
+     },
+     {
+      "front": "Which gas accumulated in the early atmosphere and became toxic to much of the life already there?",
+      "back": "Oxygen"
+     }
+    ]
+   },
+   {
+    "id": "history-of-earth/pangaea",
+    "title": "Pangaea",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Continents came together in the late Paleozoic to form the supercontinent Pangaea.",
+    "detail": "It later split into Laurasia and Gondwana.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Earth",
+    "cards": [
+     {
+      "front": "What supercontinent formed in the late Paleozoic?",
+      "back": "Pangaea"
+     }
+    ]
+   },
+   {
+    "id": "history-of-earth/impact-darkness",
+    "title": "Darkness after Chicxulub",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Debris and vapor from the Chicxulub impact blocked sunlight and inhibited photosynthesis.",
+    "detail": "Non-avian dinosaurs were among the casualties of the mass extinction that followed.",
+    "source": "https://en.wikipedia.org/wiki/History_of_Earth",
+    "cards": [
+     {
+      "front": "What biological process was disrupted when the Chicxulub impact blocked sunlight?",
+      "back": "Photosynthesis"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Internal structure of Earth",
+  "facts": [
+   {
+    "id": "internal-structure-of-earth/layers",
+    "title": "Layers from surface inward",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Earth's main layers from the surface inward are the crust, mantle, outer core and inner core.",
+    "detail": "The mantle is the thickest layer, extending to about 1,800 miles below the surface.",
+    "source": "https://en.wikipedia.org/wiki/Internal_structure_of_Earth",
+    "cards": [
+     {
+      "front": "What are Earth's four main layers, from the surface to the center?",
+      "back": "Crust, mantle, outer core, inner core"
+     },
+     {
+      "front": "Which layer lies between Earth's crust and core?",
+      "back": "Mantle"
+     }
+    ]
+   },
+   {
+    "id": "internal-structure-of-earth/magnetic-field",
+    "title": "The core's magnetic field",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Flow in Earth's outer core generates the planet's magnetic field.",
+    "detail": "The solid mantle flows too, but only over very long timescales.",
+    "source": "https://en.wikipedia.org/wiki/Internal_structure_of_Earth",
+    "cards": [
+     {
+      "front": "What moving layer generates Earth's magnetic field?",
+      "back": "The outer core"
+     }
+    ]
+   },
+   {
+    "id": "internal-structure-of-earth/seismic-waves",
+    "title": "Seismic clues",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Scientists infer Earth's internal layering from how earthquake waves travel, bend and reflect.",
+    "detail": "Changing wave speed at a boundary bends the waves, much as a prism bends light.",
+    "source": "https://en.wikipedia.org/wiki/Internal_structure_of_Earth",
+    "cards": [
+     {
+      "front": "What signals from earthquakes let scientists detect layers deep inside Earth?",
+      "back": "Seismic waves"
+     },
+     {
+      "front": "Why do seismic waves bend as they cross from one layer of Earth into another?",
+      "back": "Their speed changes"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Lightning",
+  "facts": [
+   {
+    "id": "lightning/discharge",
+    "title": "Electrical discharge",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Lightning is an electrical discharge between charged regions in the atmosphere or between the atmosphere and the ground.",
+    "detail": "The discharge can partly or completely neutralize the charged regions.",
+    "source": "https://en.wikipedia.org/wiki/Lightning",
+    "cards": [
+     {
+      "front": "What kind of event produces a lightning flash?",
+      "back": "An electrical discharge"
+     }
+    ]
+   },
+   {
+    "id": "lightning/thunder",
+    "title": "Thunder's shock wave",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Thunder comes from a shock wave created when lightning rapidly heats the surrounding air.",
+    "detail": "The air around the flash can reach about 54,000 °F.",
+    "source": "https://en.wikipedia.org/wiki/Lightning",
+    "cards": [
+     {
+      "front": "What causes thunder?",
+      "back": "Lightning rapidly heating the air"
+     }
+    ]
+   },
+   {
+    "id": "lightning/distance",
+    "title": "Timing a flash",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "A gap of about five seconds between lightning and thunder puts the strike roughly one mile away.",
+    "detail": "For a very close strike, the flash and clap come almost together.",
+    "source": "https://en.wikipedia.org/wiki/Lightning",
+    "cards": [
+     {
+      "front": "Roughly how far away is lightning if thunder follows the flash five seconds later?",
+      "back": "One mile"
+     }
+    ]
+   },
+   {
+    "id": "lightning/rod",
+    "title": "Lightning rods",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A lightning rod helps protect a building by conducting the electrical discharge to the ground.",
+    "detail": "A surge protection device can also help protect the building's electrical equipment from lightning-induced surges.",
+    "source": "https://en.wikipedia.org/wiki/Lightning",
+    "cards": [
+     {
+      "front": "Where does a lightning rod safely channel the electrical discharge?",
+      "back": "Into the ground"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mineral",
+  "facts": [
+   {
+    "id": "mineral/mineral-rock",
+    "title": "Minerals and rocks",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A mineral has a characteristic composition and crystal structure, while a rock can contain several different minerals.",
+    "detail": "A rock can also consist of just one mineral type.",
+    "source": "https://en.wikipedia.org/wiki/Mineral",
+    "cards": [
+     {
+      "front": "What two properties characterize a mineral species?",
+      "back": "Chemical composition and crystal structure"
+     }
+    ]
+   },
+   {
+    "id": "mineral/granite-minerals",
+    "title": "Quartz and feldspar",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Quartz and feldspars are major rock-forming minerals that occur together in granite.",
+    "detail": "Granite contains two feldspar groups, alkali feldspar and plagioclase feldspar.",
+    "source": "https://en.wikipedia.org/wiki/Mineral",
+    "cards": [
+     {
+      "front": "What familiar rock is defined in part by its proportions of quartz and two kinds of feldspar?",
+      "back": "Granite"
+     }
+    ]
+   },
+   {
+    "id": "mineral/mohs",
+    "title": "Mohs hardness",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The Mohs scale ranks minerals by scratch resistance, with talc at the soft end and diamond at the hard end.",
+    "detail": "A mineral of higher rank can scratch those below it.",
+    "source": "https://en.wikipedia.org/wiki/Mineral",
+    "cards": [
+     {
+      "front": "What does the Mohs scale measure in minerals?",
+      "back": "Hardness, or resistance to scratching"
+     },
+     {
+      "front": "Which minerals are the softest and the hardest on the Mohs scale?",
+      "back": "Talc is the softest and diamond the hardest"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Natural disaster",
+  "facts": [
+   {
+    "id": "natural-disaster/exposure",
+    "title": "Hazard and exposure",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A natural hazard becomes a disaster when it seriously harms an exposed, vulnerable community.",
+    "detail": "The extent of damage can depend on preparedness and the strength of local buildings and roads.",
+    "source": "https://en.wikipedia.org/wiki/Natural_disaster",
+    "cards": [
+     {
+      "front": "When does a natural hazard become a natural disaster?",
+      "back": "When it seriously harms a community"
+     }
+    ]
+   },
+   {
+    "id": "natural-disaster/bhola",
+    "title": "The Bhola cyclone",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Bhola cyclone of 1970 was an exceptionally deadly tropical cyclone.",
+    "detail": "The Great Hurricane of 1780 was a separate disaster in the Atlantic that devastated several Caribbean islands.",
+    "source": "https://en.wikipedia.org/wiki/Natural_disaster",
+    "cards": [
+     {
+      "front": "What was the name of the exceptionally deadly tropical cyclone of 1970?",
+      "back": "Bhola"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Natural resource",
+  "facts": [
+   {
+    "id": "natural-resource/renewable",
+    "title": "Renewable resources",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Renewable resources such as sunlight and wind are naturally available or replenished on timescales that allow continued use.",
+    "detail": "Some renewable resources can still be depleted if people use them faster than they recover.",
+    "source": "https://en.wikipedia.org/wiki/Natural_resource",
+    "cards": [
+     {
+      "front": "How are sunlight and wind classified by whether nature can keep supplying them?",
+      "back": "Renewable resources"
+     }
+    ]
+   },
+   {
+    "id": "natural-resource/resource-curse",
+    "title": "Resource curse",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The resource curse describes how an extraction boom can contribute to inequality and underdevelopment despite bringing in wealth.",
+    "detail": "Inflation that hurts other industries is one way a boom can do harm.",
+    "source": "https://en.wikipedia.org/wiki/Natural_resource",
+    "cards": [
+     {
+      "front": "What term describes the pattern in which a boom in resource extraction contributes to inequality and underdevelopment?",
+      "back": "The resource curse"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Plate tectonics",
+  "facts": [
+   {
+    "id": "plate-tectonics/slab-pull",
+    "title": "Slab pull",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Slab pull is the force exerted as the weight of a cold, dense plate pulls it down into the mantle.",
+    "detail": "It is widely thought to be the strongest force driving tectonic plates.",
+    "source": "https://en.wikipedia.org/wiki/Plate_tectonics",
+    "cards": [
+     {
+      "front": "What force on a tectonic plate comes from its cold, dense edge sinking into the mantle?",
+      "back": "Slab pull"
+     }
+    ]
+   },
+   {
+    "id": "plate-tectonics/mountains",
+    "title": "Continental collision",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The Himalayas formed as colliding continental plates compressed and lifted the crust.",
+    "detail": "The Alps also formed at a boundary where continental masses converged.",
+    "source": "https://en.wikipedia.org/wiki/Plate_tectonics",
+    "cards": [
+     {
+      "front": "What kind of tectonic collision built the Himalayas?",
+      "back": "Continent against continent"
+     }
+    ]
+   },
+   {
+    "id": "plate-tectonics/mid-ocean-ridges",
+    "title": "Seafloor spreading",
+    "kind": "process",
+    "importance": 1,
+    "statement": "At the Mid-Atlantic Ridge, the seafloor spreads as plates move away from each other.",
+    "detail": "The plates separate at about the rate fingernails grow.",
+    "source": "https://en.wikipedia.org/wiki/Plate_tectonics",
+    "cards": [
+     {
+      "front": "What process is widening the ocean basin at the Mid-Atlantic Ridge?",
+      "back": "Seafloor spreading"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Rain",
+  "facts": [
+   {
+    "id": "rain/droplet-growth",
+    "title": "Cloud droplets merge",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Rain can form when cloud droplets collide and merge until the drops are large enough to fall.",
+    "detail": "This is known as the warm rain process because it most often takes place in parts of clouds above freezing.",
+    "source": "https://en.wikipedia.org/wiki/Rain",
+    "cards": [
+     {
+      "front": "How do tiny droplets grow into raindrops in the warm rain process?",
+      "back": "They collide and merge"
+     }
+    ]
+   },
+   {
+    "id": "rain/acid-rain",
+    "title": "Acid rain",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Acid rain forms when sulfur and nitrogen oxides contaminate rainwater.",
+    "detail": "Other pollutants can also get into rainwater and harm aquatic life.",
+    "source": "https://en.wikipedia.org/wiki/Rain",
+    "cards": [
+     {
+      "front": "What two families of oxides can contaminate rainwater and produce acid rain?",
+      "back": "Sulfur oxides and nitrogen oxides"
+     }
+    ]
+   },
+   {
+    "id": "rain/rain-shadow",
+    "title": "Rain shadow",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A rain shadow forms on the downwind side of mountains after rising air sheds moisture on the windward side.",
+    "detail": "The air generally warms as it descends on the drier side.",
+    "source": "https://en.wikipedia.org/wiki/Rain",
+    "cards": [
+     {
+      "front": "Why is air drier by the time it descends behind a mountain range?",
+      "back": "It lost moisture as it rose"
+     },
+     {
+      "front": "What is the dry zone downwind of a mountain range called?",
+      "back": "A rain shadow"
+     }
+    ]
+   },
+   {
+    "id": "rain/cherrapunji",
+    "title": "Cherrapunji's rainfall",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cherrapunji, India, received about 905 inches of rain in 1861 alone.",
+    "detail": "The town lies on the southern slopes of the eastern Himalayas and averages about 450 inches of rain per year.",
+    "source": "https://en.wikipedia.org/wiki/Rain",
+    "cards": [
+     {
+      "front": "Which town in India is famous as one of the wettest places on Earth?",
+      "back": "Cherrapunji"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Rock (geology)",
+  "facts": [
+   {
+    "id": "rock-geology/igneous-examples",
+    "title": "Granite and basalt",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Granite is an intrusive igneous rock, while basalt is an extrusive igneous rock.",
+    "detail": "Intrusive rocks crystallize within Earth's crust as magma cools slowly.",
+    "source": "https://en.wikipedia.org/wiki/Rock_(geology)",
+    "cards": [
+     {
+      "front": "What kind of igneous rock is granite, which crystallizes below the surface?",
+      "back": "Intrusive"
+     },
+     {
+      "front": "What kind of igneous rock is basalt, which forms from material that reaches the surface?",
+      "back": "Extrusive"
+     }
+    ]
+   },
+   {
+    "id": "rock-geology/marble",
+    "title": "Marble",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Marble is a metamorphic rock that lacks foliation.",
+    "detail": "Slate is an example of a foliated metamorphic rock.",
+    "source": "https://en.wikipedia.org/wiki/Rock_(geology)",
+    "cards": [
+     {
+      "front": "Which of the three main rock classes includes marble?",
+      "back": "Metamorphic"
+     }
+    ]
+   },
+   {
+    "id": "rock-geology/rock-cycle",
+    "title": "The rock cycle",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The rock cycle describes how rocks can change from one type into another over time.",
+    "detail": "For example, sandstone can be metamorphosed into quartzite.",
+    "source": "https://en.wikipedia.org/wiki/Rock_(geology)",
+    "cards": [
+     {
+      "front": "What model describes how rocks change from one type to another over time?",
+      "back": "The rock cycle"
+     },
+     {
+      "front": "What sedimentary rock can metamorphose into quartzite?",
+      "back": "Sandstone"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Season",
+  "facts": [
+   {
+    "id": "season/earth-sun-distance",
+    "title": "Closest in January",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Earth's distance from the Sun does not explain the seasons, since Earth is closest to the Sun in January, during Northern Hemisphere winter.",
+    "detail": "Earth is farthest from the Sun in July.",
+    "source": "https://en.wikipedia.org/wiki/Season",
+    "cards": [
+     {
+      "front": "In what month is Earth closest to the Sun, even though it's winter in the Northern Hemisphere?",
+      "back": "January"
+     }
+    ]
+   },
+   {
+    "id": "season/solstices",
+    "title": "Solstices",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "At the June and December solstices, the Sun is directly overhead at the Tropic of Cancer and the Tropic of Capricorn, respectively.",
+    "detail": "The December solstice marks the start of astronomical winter in the Northern Hemisphere.",
+    "source": "https://en.wikipedia.org/wiki/Season",
+    "cards": [
+     {
+      "front": "At what annual events is the midday Sun directly overhead at one of the two tropics?",
+      "back": "The solstices"
+     },
+     {
+      "front": "Which solstice brings the overhead Sun to the Tropic of Capricorn?",
+      "back": "The December solstice"
+     }
+    ]
+   },
+   {
+    "id": "season/equinoxes",
+    "title": "Equinoxes",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "At the two equinoxes each year, the Sun is directly overhead at the equator.",
+    "detail": "Around the March equinox, daylight is increasing in the Northern Hemisphere and decreasing in the Southern Hemisphere.",
+    "source": "https://en.wikipedia.org/wiki/Season",
+    "cards": [
+     {
+      "front": "What events occur when the Sun crosses directly over Earth's equator?",
+      "back": "Equinoxes"
+     },
+     {
+      "front": "At what latitude is the midday Sun overhead on an equinox?",
+      "back": "The equator"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Snow",
+  "facts": [
+   {
+    "id": "snow/crystal-shape",
+    "title": "Six-sided crystals",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Snow crystals have a basic six-sided pattern.",
+    "detail": "Snow crystals can take forms such as plates, needles and columns.",
+    "source": "https://en.wikipedia.org/wiki/Snow",
+    "cards": [
+     {
+      "front": "How many sides does a typical snow crystal's basic shape have?",
+      "back": "Six"
+     }
+    ]
+   },
+   {
+    "id": "snow/formation",
+    "title": "Growth in clouds",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Snow forms when ice crystals grow while suspended in the atmosphere, usually in clouds, and then fall.",
+    "detail": "The crystals can grow to millimeter size before falling.",
+    "source": "https://en.wikipedia.org/wiki/Snow",
+    "cards": [
+     {
+      "front": "What grows inside clouds and falls to the ground as snow?",
+      "back": "Ice crystals"
+     }
+    ]
+   },
+   {
+    "id": "snow/avalanches",
+    "title": "Avalanches",
+    "kind": "process",
+    "importance": 1,
+    "statement": "An avalanche is a rapid flow of snow downhill that can start when a slab of snow breaks away.",
+    "detail": "A slab can fail when the forces on the snow exceed its strength.",
+    "source": "https://en.wikipedia.org/wiki/Snow",
+    "cards": [
+     {
+      "front": "What is a rapid flow of snow down a slope called?",
+      "back": "An avalanche"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Soil",
+  "facts": [
+   {
+    "id": "soil/ingredients",
+    "title": "What soil contains",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Soil contains minerals, organic matter, water, gases and living organisms.",
+    "detail": "Pores hold gases and water, while minerals and organic matter make up the solid framework.",
+    "source": "https://en.wikipedia.org/wiki/Soil",
+    "cards": [
+     {
+      "front": "What two substances can occupy spaces between soil particles?",
+      "back": "Air and water"
+     }
+    ]
+   },
+   {
+    "id": "soil/humus",
+    "title": "Humus in topsoil",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Soil microbes help store carbon in the topsoil by forming stable humus.",
+    "detail": "Humus is dead organic matter that can also hold plant nutrients.",
+    "source": "https://en.wikipedia.org/wiki/Soil",
+    "cards": [
+     {
+      "front": "What stable organic material do soil microbes form that helps store carbon in topsoil?",
+      "back": "Humus"
+     }
+    ]
+   },
+   {
+    "id": "soil/dust-bowl",
+    "title": "The Dust Bowl",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Dust Bowl was a period of severe wind erosion on the American and Canadian prairies in the 1930s.",
+    "detail": "Farmers had converted native shortgrass prairie to cropland and cattle ranches.",
+    "source": "https://en.wikipedia.org/wiki/Soil",
+    "cards": [
+     {
+      "front": "What process stripped soil from the prairies during the Dust Bowl?",
+      "back": "Wind erosion"
+     },
+     {
+      "front": "Which decade saw the Dust Bowl?",
+      "back": "The 1930s"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Storm",
+  "facts": [
+   {
+    "id": "storm/cyclone-names",
+    "title": "Tropical cyclone names",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Hurricanes and typhoons are the same kind of storm, a tropical cyclone, named differently depending on where they occur.",
+    "detail": "These storms draw energy from heat released as rising moist air condenses.",
+    "source": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+    "cards": [
+     {
+      "front": "What common type of storm goes by the names hurricane and typhoon?",
+      "back": "Tropical cyclone"
+     },
+     {
+      "front": "What is the main difference between a hurricane and a typhoon?",
+      "back": "Where they occur"
+     }
+    ]
+   },
+   {
+    "id": "storm/tornado",
+    "title": "Tornadoes",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A tornado is a violent rotating storm over land that often appears as a dark funnel.",
+    "detail": "Tornadoes often occur in association with thunderstorms and wall clouds.",
+    "source": "https://en.wikipedia.org/wiki/Storm",
+    "cards": [
+     {
+      "front": "What violent rotating storm over land often appears as a dark funnel?",
+      "back": "A tornado"
+     }
+    ]
+   },
+   {
+    "id": "storm/storm-surge",
+    "title": "Coastal storm surge",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Storm surge and large wind-driven waves can cause coastal flooding during a storm.",
+    "detail": "The same coastal storms can wear away the shoreline.",
+    "source": "https://en.wikipedia.org/wiki/Storm",
+    "cards": [
+     {
+      "front": "Besides large wind waves, what rise in coastal water can flood the shore during a storm?",
+      "back": "Storm surge"
+     }
+    ]
+   },
+   {
+    "id": "storm/eye",
+    "title": "The eye",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The eye is the mostly calm center of a tropical cyclone, surrounded by the violent eyewall.",
+    "detail": "People are sometimes caught outside when the eye passes and the winds return.",
+    "source": "https://en.wikipedia.org/wiki/Eye_(cyclone)",
+    "cards": [
+     {
+      "front": "What is the calm center of a hurricane called?",
+      "back": "The eye"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Volcano",
+  "facts": [
+   {
+    "id": "volcano/magma-lava",
+    "title": "Magma and lava",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Molten rock below the surface is magma, and it is called lava when it erupts onto the surface.",
+    "detail": "Volcanic vents can also release ash and gases.",
+    "source": "https://en.wikipedia.org/wiki/Volcano",
+    "cards": [
+     {
+      "front": "What is magma called after it flows out of a volcano?",
+      "back": "Lava"
+     },
+     {
+      "front": "What is molten rock called while it is still in a chamber below a volcano?",
+      "back": "Magma"
+     }
+    ]
+   },
+   {
+    "id": "volcano/ring-of-fire",
+    "title": "Pacific Ring of Fire",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Pacific Ring of Fire has many volcanoes associated with converging tectonic plates.",
+    "detail": "Eruptions at converging plate boundaries tend to be more violent than those at spreading boundaries.",
+    "source": "https://en.wikipedia.org/wiki/Volcano",
+    "cards": [
+     {
+      "front": "What belt around the Pacific is known for volcanoes associated with converging plates?",
+      "back": "The Ring of Fire"
+     }
+    ]
+   },
+   {
+    "id": "volcano/volcano-shapes",
+    "title": "Shield and composite shapes",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Shield volcanoes are broad, while stratovolcanoes are typically tall cones built from alternating layers of lava and volcanic debris.",
+    "detail": "The runny lava of shield volcanoes can travel a long way from the vent.",
+    "source": "https://en.wikipedia.org/wiki/Volcano",
+    "cards": [
+     {
+      "front": "What kind of volcano has a broad profile built by runny lava?",
+      "back": "A shield volcano"
+     },
+     {
+      "front": "What kind of volcano forms a tall cone with alternating layers of lava and volcanic debris?",
+      "back": "A stratovolcano"
+     }
+    ]
+   },
+   {
+    "id": "volcano/plinian-eruptions",
+    "title": "Plinian eruptions",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Plinian eruptions are named after Pliny the Younger, who documented the eruption of Vesuvius in 79 CE.",
+    "detail": "These eruptions send up huge columns that can collapse into destructive flows of volcanic material.",
+    "source": "https://en.wikipedia.org/wiki/Volcano",
+    "cards": [
+     {
+      "front": "Whose account of the eruption of Vesuvius in 79 CE inspired the term for eruptions with huge, sustained columns?",
+      "back": "Pliny the Younger"
+     }
+    ]
+   },
+   {
+    "id": "volcano/hawaii-hotspot",
+    "title": "The Hawaiian hotspot",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The Hawaiian Islands are thought to have formed as a tectonic plate moved over a volcanic hotspot.",
+    "detail": "New volcanoes form above the source as older ones move away and become inactive.",
+    "source": "https://en.wikipedia.org/wiki/Volcano",
+    "cards": [
+     {
+      "front": "What explains why Hawaii has a chain of volcanoes away from a plate boundary?",
+      "back": "A plate moved over a hotspot"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Weather",
+  "facts": [
+   {
+    "id": "weather/drivers",
+    "title": "Uneven solar heating",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Variation in the Sun's angle helps create the local temperature, moisture and pressure differences that drive weather.",
+    "detail": "The angle varies with latitude, and the contrast between tropical and polar air helps drive circulation on a global scale.",
+    "source": "https://en.wikipedia.org/wiki/Weather",
+    "cards": [
+     {
+      "front": "What changes with latitude and can lead to differences in temperature, moisture and air pressure?",
+      "back": "The angle of sunlight"
+     }
+    ]
+   },
+   {
+    "id": "weather/forecast",
+    "title": "Limits of forecasts",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Weather forecasts become less reliable farther into the future because small changes in the atmosphere can grow into large effects.",
+    "detail": "Errors in measuring the atmosphere's starting conditions also limit forecast accuracy.",
+    "source": "https://en.wikipedia.org/wiki/Weather",
+    "cards": [
+     {
+      "front": "Why do small errors in the starting conditions make long-range weather forecasts unreliable?",
+      "back": "The errors grow over time"
+     }
+    ]
+   },
+   {
+    "id": "weather/fronts",
+    "title": "Cold fronts",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A weather front is a boundary between air masses, and a cold front can bring bands of thunderstorms.",
+    "detail": "Cold fronts move faster than warm fronts because their dense air lifts and pushes the warmer air.",
+    "source": "https://en.wikipedia.org/wiki/Weather_front",
+    "cards": [
+     {
+      "front": "What is the boundary between two different air masses called?",
+      "back": "A front"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Wind",
+  "facts": [
+   {
+    "id": "wind/pressure-flow",
+    "title": "Air follows pressure",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Differences in atmospheric pressure drive wind from higher to lower pressure.",
+    "detail": "When the pressure force and the Coriolis effect balance each other, the resulting wind is called geostrophic.",
+    "source": "https://en.wikipedia.org/wiki/Wind",
+    "cards": [
+     {
+      "front": "In which direction does an air pressure difference drive wind?",
+      "back": "From higher to lower pressure"
+     }
+    ]
+   },
+   {
+    "id": "wind/coriolis",
+    "title": "Coriolis deflection",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Earth's rotation deflects winds through the Coriolis effect.",
+    "detail": "The effect does not deflect horizontal winds at the equator.",
+    "source": "https://en.wikipedia.org/wiki/Wind",
+    "cards": [
+     {
+      "front": "What effect makes winds curve because Earth rotates?",
+      "back": "The Coriolis effect"
+     },
+     {
+      "front": "Where on Earth does the Coriolis effect leave horizontal winds undeflected?",
+      "back": "The equator"
+     }
+    ]
+   },
+   {
+    "id": "wind/prevailing-winds",
+    "title": "Trades and westerlies",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Trade winds blow mainly from the east in the tropics, while westerlies blow mainly from the west in the middle latitudes.",
+    "detail": "The trades typically come from the northeast north of the equator and from the southeast south of it.",
+    "source": "https://en.wikipedia.org/wiki/Wind",
+    "cards": [
+     {
+      "front": "What are the prevailing easterly winds of the tropics called?",
+      "back": "Trade winds"
+     },
+     {
+      "front": "Which way do the prevailing midlatitude westerlies blow?",
+      "back": "West to east"
+     }
+    ]
+   },
+   {
+    "id": "wind/beaufort",
+    "title": "Beaufort scale",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Beaufort scale originally described wind speed by what observers could see at sea.",
+    "detail": "The original version had thirteen levels, numbered from zero to twelve.",
+    "source": "https://en.wikipedia.org/wiki/Wind",
+    "cards": [
+     {
+      "front": "Which scale originally rated wind strength from visible sea conditions?",
+      "back": "The Beaufort scale"
+     }
+    ]
+   },
+   {
+    "id": "wind/jet-stream",
+    "title": "The jet stream",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The jet stream is a current of strong winds high in the atmosphere linked to temperature contrasts across Earth's surface.",
+    "detail": "Meteorologists use lines of equal wind speed on upper-air charts to help locate it.",
+    "source": "https://en.wikipedia.org/wiki/Wind",
+    "cards": [
+     {
+      "front": "What upper-air wind current can be located using bands of high wind speed on weather charts?",
+      "back": "The jet stream"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Semiconductor",
+  "facts": [
+   {
+    "id": "semiconductor/conductivity",
+    "title": "Intermediate conductivity",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A semiconductor conducts electricity better than an insulator and less readily than a conductor.",
+    "detail": "Unlike metals, semiconductors can become more conductive as their temperature increases.",
+    "source": "https://en.wikipedia.org/wiki/Semiconductor",
+    "cards": [
+     {
+      "front": "What class of materials has electrical conductivity between that of conductors and insulators?",
+      "back": "Semiconductors"
+     }
+    ]
+   },
+   {
+    "id": "semiconductor/silicon",
+    "title": "Silicon in electronics",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Silicon is a semiconductor used to make most electronic circuits.",
+    "detail": "Gallium arsenide is another semiconductor used in devices including laser diodes and solar cells.",
+    "source": "https://en.wikipedia.org/wiki/Semiconductor",
+    "cards": [
+     {
+      "front": "What element is the main semiconductor material used to make electronic circuits?",
+      "back": "Silicon"
+     }
+    ]
+   },
+   {
+    "id": "semiconductor/junctions",
+    "title": "Semiconductor junctions",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A semiconductor junction can form where two areas of a crystal have different doping levels.",
+    "detail": "The behavior of charge carriers at junctions makes devices such as diodes and transistors possible.",
+    "source": "https://en.wikipedia.org/wiki/Semiconductor",
+    "cards": [
+     {
+      "front": "What forms at the boundary between differently doped regions of a semiconductor crystal?",
+      "back": "A semiconductor junction"
+     }
+    ]
+   },
+   {
+    "id": "semiconductor/devices",
+    "title": "Switching and amplification",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Semiconductor devices can act as switches or amplifiers because their electrical properties can be altered.",
+    "detail": "An electric field or light can change those properties.",
+    "source": "https://en.wikipedia.org/wiki/Semiconductor",
+    "cards": [
+     {
+      "front": "What two jobs can semiconductor devices do to control or boost electrical signals?",
+      "back": "Switching and amplification"
+     }
+    ]
+   }
+  ]
+ }
+]
