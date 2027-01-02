@@ -1,0 +1,1199 @@
+[
+ {
+  "topic": "Velocity",
+  "facts": [
+   {
+    "id": "velocity/turning",
+    "title": "Speed with a direction",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Velocity is speed in a given direction, so an object that turns at a steady speed is still changing its velocity.",
+    "detail": "Constant velocity requires a straight path at steady speed.",
+    "source": "https://en.wikipedia.org/wiki/Velocity",
+    "cards": [
+     {
+      "front": "A car rounds a bend at a steady speed. Why is its velocity still changing?",
+      "back": "Its direction is changing"
+     },
+     {
+      "front": "What does velocity tell you that speed doesn’t?",
+      "back": "Direction"
+     }
+    ]
+   },
+   {
+    "id": "velocity/escape-speed",
+    "title": "Escape speed",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Escape velocity is the minimum speed a freely moving object needs to break away from a planet or other massive body.",
+    "detail": "From Earth’s surface, it is about 7 miles a second.",
+    "source": "https://en.wikipedia.org/wiki/Velocity",
+    "cards": [
+     {
+      "front": "How fast must something go to break free of a planet’s gravity? What is that speed called?",
+      "back": "Escape velocity"
+     },
+     {
+      "front": "About how fast is Earth’s escape velocity?",
+      "back": "25,000 miles an hour (7 miles a second)"
+     }
+    ]
+   },
+   {
+    "id": "velocity/average-velocity",
+    "title": "Average velocity",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Average velocity is net change in position divided by elapsed time, so it is zero for a round trip back to the start.",
+    "detail": "Average speed can still be positive because it tracks distance traveled.",
+    "source": "https://en.wikipedia.org/wiki/Velocity",
+    "cards": [
+     {
+      "front": "You run one lap and end where you started. What is your average velocity?",
+      "back": "Zero"
+     }
+    ]
+   },
+   {
+    "id": "velocity/relative-motion",
+    "title": "Relative motion",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Two objects moving in the same direction at the same speed have zero velocity relative to each other.",
+    "detail": "In one dimension, when objects move in opposite directions, their speeds add to give the magnitude of their relative velocity.",
+    "source": "https://en.wikipedia.org/wiki/Velocity",
+    "cards": [
+     {
+      "front": "Two trains move side by side at the same speed. How fast does one seem to move from the other?",
+      "back": "It seems to stand still"
+     },
+     {
+      "front": "Two cars approach each other, each at 50 miles an hour. How fast is the gap closing?",
+      "back": "100 miles an hour"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Wave",
+  "facts": [
+   {
+    "id": "wave/energy-transfer",
+    "title": "Energy transfer",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A mechanical wave can carry energy a long way while the material it travels through moves only locally.",
+    "detail": "Sound, for example, travels through a medium as local shifts in pressure and particle motion.",
+    "source": "https://en.wikipedia.org/wiki/Wave",
+    "cards": [
+     {
+      "front": "An ocean wave crosses the sea, but the water mostly stays put. What is traveling?",
+      "back": "Energy"
+     }
+    ]
+   },
+   {
+    "id": "wave/oscillation-direction",
+    "title": "Direction of oscillation",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A transverse wave oscillates perpendicular to its path, while a longitudinal wave oscillates along its path.",
+    "detail": "Sound in air is longitudinal, and plane electromagnetic waves are transverse.",
+    "source": "https://en.wikipedia.org/wiki/Wave",
+    "cards": [
+     {
+      "front": "In what direction does a transverse wave vibrate relative to the direction it travels?",
+      "back": "At right angles to it"
+     }
+    ]
+   },
+   {
+    "id": "wave/spacing-and-rate",
+    "title": "Wavelength and frequency",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Wavelength measures the distance over which a wave repeats, while frequency measures how often it repeats at a fixed point.",
+    "detail": "At the same travel speed, a wave with more closely spaced crests passes them more frequently.",
+    "source": "https://en.wikipedia.org/wiki/Wave",
+    "cards": [
+     {
+      "front": "What is the distance from one wave crest to the next called?",
+      "back": "Wavelength"
+     },
+     {
+      "front": "What do we call the number of waves that pass each second?",
+      "back": "Frequency"
+     }
+    ]
+   },
+   {
+    "id": "wave/doppler-shift",
+    "title": "Doppler shift",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The Doppler effect is a shift in the frequency an observer measures when the source and observer move relative to each other.",
+    "detail": "Austrian physicist Christian Doppler described the phenomenon in 1842.",
+    "source": "https://en.wikipedia.org/wiki/Wave",
+    "cards": [
+     {
+      "front": "Why does a siren’s pitch drop as an ambulance passes you?",
+      "back": "The Doppler effect"
+     }
+    ]
+   },
+   {
+    "id": "wave/standing-pattern",
+    "title": "Standing waves",
+    "kind": "concept",
+    "importance": 3,
+    "statement": "Two matching periodic waves traveling in opposite directions can form a standing wave with fixed points that barely move or stay still.",
+    "detail": "The air pressure inside a recorder playing a pure note typically forms this kind of wave.",
+    "source": "https://en.wikipedia.org/wiki/Wave",
+    "cards": [
+     {
+      "front": "A plucked guitar string seems to vibrate in place. What kind of wave is that?",
+      "back": "A standing wave"
+     }
+    ]
+   },
+   {
+    "id": "wave/vacuum",
+    "title": "Waves through empty space",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Light can travel through empty space, but sound needs a material such as air or water.",
+    "detail": "Light is an electromagnetic wave. Sound is a mechanical wave.",
+    "source": "https://en.wikipedia.org/wiki/Wave",
+    "cards": [
+     {
+      "front": "Why can light cross empty space when sound can’t?",
+      "back": "Sound needs a material to travel through"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Weak interaction",
+  "facts": [
+   {
+    "id": "weak-interaction/quark-flavor",
+    "title": "Quark changes",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The weak force is the only fundamental interaction that can turn one type of quark into another.",
+    "detail": "Physicists call the different types of quark flavors.",
+    "source": "https://en.wikipedia.org/wiki/Weak_interaction",
+    "cards": [
+     {
+      "front": "Which force can turn one kind of quark into another?",
+      "back": "The weak force"
+     }
+    ]
+   },
+   {
+    "id": "weak-interaction/beta-minus",
+    "title": "Beta-minus decay",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In beta-minus decay, the weak interaction turns a neutron into a proton and releases an electron and an electron antineutrino.",
+    "detail": "Inside the neutron, a down quark changes into an up quark.",
+    "source": "https://en.wikipedia.org/wiki/Weak_interaction",
+    "cards": [
+     {
+      "front": "In the most common beta decay, a neutron turns into what?",
+      "back": "A proton"
+     },
+     {
+      "front": "Which force causes the kind of radioactivity called beta decay?",
+      "back": "The weak force"
+     }
+    ]
+   },
+   {
+    "id": "weak-interaction/stellar-fusion",
+    "title": "Fusion in stars",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The weak interaction helps stars fuse hydrogen into helium by allowing a proton to turn into a neutron.",
+    "detail": "That neutron can join another proton to make deuterium.",
+    "source": "https://en.wikipedia.org/wiki/Weak_interaction",
+    "cards": [
+     {
+      "front": "How does the weak force help the Sun shine?",
+      "back": "It lets protons become neutrons, so hydrogen can fuse"
+     }
+    ]
+   },
+   {
+    "id": "weak-interaction/short-range",
+    "title": "Short range",
+    "kind": "quantity",
+    "importance": 3,
+    "statement": "The weak force acts only over distances smaller than a proton, so we never feel it directly.",
+    "detail": "Its force carriers are much heavier than a proton or neutron, consistent with that short range.",
+    "source": "https://en.wikipedia.org/wiki/Weak_interaction",
+    "cards": [
+     {
+      "front": "We never notice the weak force in daily life. Why not?",
+      "back": "It only works inside the atom’s nucleus"
+     }
+    ]
+   },
+   {
+    "id": "weak-interaction/mirror-symmetry",
+    "title": "Mirror symmetry",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Chien-Shiung Wu led the 1957 experiment showing that the weak force does not treat left and right alike.",
+    "detail": "Physicists had previously expected mirror symmetry to hold for all the fundamental forces.",
+    "source": "https://en.wikipedia.org/wiki/Weak_interaction",
+    "cards": [
+     {
+      "front": "Which Chinese American physicist proved in 1957 that nature can tell left from right?",
+      "back": "Chien-Shiung Wu"
+     }
+    ]
+   },
+   {
+    "id": "weak-interaction/four-forces",
+    "title": "Four forces",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The weak force is one of the four fundamental forces, with gravity, electromagnetism and the strong force.",
+    "detail": "All known interactions in nature come down to these four.",
+    "source": "https://en.wikipedia.org/wiki/Weak_interaction",
+    "cards": [
+     {
+      "front": "Gravity, electromagnetism and the strong force are three of nature’s four forces. What is the fourth?",
+      "back": "The weak force"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Year",
+  "facts": [
+   {
+    "id": "year/earth-orbit",
+    "title": "Earth’s orbit",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "An Earth year is based on the time Earth takes to orbit the Sun.",
+    "detail": "The idea extends to other planets, so a Martian year lasts nearly two Earth years.",
+    "source": "https://en.wikipedia.org/wiki/Year",
+    "cards": [
+     {
+      "front": "What does Earth complete in one year?",
+      "back": "One trip around the Sun"
+     },
+     {
+      "front": "About how long is a year on Mars?",
+      "back": "Nearly two Earth years"
+     }
+    ]
+   },
+   {
+    "id": "year/tropical-length",
+    "title": "Not quite 365 days",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "A tropical year lasts about 365.24 days.",
+    "detail": "A year measured relative to the stars is about 20 minutes longer.",
+    "source": "https://en.wikipedia.org/wiki/Year",
+    "cards": [
+     {
+      "front": "Why do we need leap years?",
+      "back": "A year is about 365¼ days long"
+     }
+    ]
+   },
+   {
+    "id": "year/calendar-correction",
+    "title": "Leap-year frequency",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "The Gregorian calendar includes fewer leap years than the Julian calendar did, bringing its average year closer to the tropical year.",
+    "detail": "It skips the leap day in century years unless they divide evenly by 400.",
+    "source": "https://en.wikipedia.org/wiki/Year",
+    "cards": [
+     {
+      "front": "The Julian calendar drifted off the seasons. What did it have too many of?",
+      "back": "Leap years"
+     },
+     {
+      "front": "What is the name of the calendar most of the world uses today?",
+      "back": "The Gregorian"
+     },
+     {
+      "front": "2000 was a leap year, but 1900 wasn’t. Which century years are leap years?",
+      "back": "Those that divide by 400"
+     }
+    ]
+   },
+   {
+    "id": "year/lunar-year",
+    "title": "Lunar year",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "A lunar year of twelve lunar months lasts about 354 days.",
+    "detail": "The Islamic calendar uses this shorter year, so its holidays move earlier each year.",
+    "source": "https://en.wikipedia.org/wiki/Year",
+    "cards": [
+     {
+      "front": "Why does Ramadan come about 11 days earlier each year?",
+      "back": "The Islamic calendar follows the Moon"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "International System of Units",
+  "facts": [
+   {
+    "id": "international-system-of-units/base-units",
+    "title": "Base units",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The modern metric system has seven base units, including the meter for length, kilogram for mass, and second for time.",
+    "detail": "The other four are the ampere, kelvin, mole, and candela.",
+    "source": "https://en.wikipedia.org/wiki/International_System_of_Units",
+    "cards": [
+     {
+      "front": "What are the metric units of length, mass and time?",
+      "back": "Meter, kilogram and second"
+     },
+     {
+      "front": "The ampere, kelvin and mole are units in which system?",
+      "back": "The metric system (SI)"
+     }
+    ]
+   },
+   {
+    "id": "international-system-of-units/derived-units",
+    "title": "Derived units",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "SI derived units are built out of base units, as meters per second for speed combines the meter and second.",
+    "detail": "Some derived units have names and symbols of their own.",
+    "source": "https://en.wikipedia.org/wiki/International_System_of_Units",
+    "cards": [
+     {
+      "front": "The newton and the watt are built from simpler units. What are such units called?",
+      "back": "Derived units"
+     }
+    ]
+   },
+   {
+    "id": "international-system-of-units/prefixes",
+    "title": "Metric prefixes",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Metric prefixes scale a unit by powers of ten, so kilo- means a thousand times the unit and milli- means a thousandth.",
+    "detail": "Metric prefixes are used singly, so a millionth of a meter is a micrometer.",
+    "source": "https://en.wikipedia.org/wiki/International_System_of_Units",
+    "cards": [
+     {
+      "front": "What does “kilo-” mean in kilometer and kilogram?",
+      "back": "One thousand"
+     },
+     {
+      "front": "How many millimeters are in a meter?",
+      "back": "1,000"
+     }
+    ]
+   },
+   {
+    "id": "international-system-of-units/customary-use",
+    "title": "Customary units alongside SI",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The United States, Canada, and the United Kingdom all give SI official status while still using customary units to varying degrees.",
+    "detail": "Even the international yard and pound are defined using SI.",
+    "source": "https://en.wikipedia.org/wiki/International_System_of_Units",
+    "cards": [
+     {
+      "front": "Even the inch and the pound are officially defined using what system?",
+      "back": "The metric system"
+     }
+    ]
+   },
+   {
+    "id": "international-system-of-units/kilogram",
+    "title": "A new kilogram",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Until 2019, a kilogram was defined as the mass of a metal cylinder kept near Paris. It is now defined by constants of nature.",
+    "detail": "The old cylinder’s mass had drifted slightly compared with its copies.",
+    "source": "https://en.wikipedia.org/wiki/International_System_of_Units",
+    "cards": [
+     {
+      "front": "Until 2019, the kilogram was defined by what, kept near Paris?",
+      "back": "A metal cylinder"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Measurement",
+  "facts": [
+   {
+    "id": "measurement/standards",
+    "title": "Shared standards",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Measurement compares an unknown quantity to a standard quantity of the same kind.",
+    "detail": "Early measurement laws aimed to prevent fraud in trade.",
+    "source": "https://en.wikipedia.org/wiki/Measurement",
+    "cards": [
+     {
+      "front": "What is a unit of measurement, such as a foot or a pound?",
+      "back": "An agreed amount to compare things with"
+     },
+     {
+      "front": "Why did ancient rulers set official weights and measures?",
+      "back": "To stop cheating in trade"
+     }
+    ]
+   },
+   {
+    "id": "measurement/light-standard",
+    "title": "A meter defined by light",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The meter was redefined in 1983 in terms of the speed of light.",
+    "detail": "A definition based on a physical constant avoids relying on an object that could deteriorate or be destroyed.",
+    "source": "https://en.wikipedia.org/wiki/Measurement",
+    "cards": [
+     {
+      "front": "Since 1983, the meter has been defined by the speed of what?",
+      "back": "Light"
+     }
+    ]
+   },
+   {
+    "id": "measurement/uk-road-distance",
+    "title": "British road distances",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Road signs in Britain still give distances in miles or yards even though the country officially switched to SI.",
+    "detail": "The imperial and U.S. customary systems have some units with the same names and different values, including the gallon.",
+    "source": "https://en.wikipedia.org/wiki/Measurement",
+    "cards": [
+     {
+      "front": "Britain is mostly metric, but its road signs still use what?",
+      "back": "Miles"
+     }
+    ]
+   },
+   {
+    "id": "measurement/uncertainty",
+    "title": "Measurement uncertainty",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Measurement uncertainty reflects potential error and indicates how much confidence to place in a measured value.",
+    "detail": "Repeating a measurement systematically is one way to evaluate error.",
+    "source": "https://en.wikipedia.org/wiki/Measurement",
+    "cards": [
+     {
+      "front": "A poll reports “plus or minus 3 points.” What does that tell you?",
+      "back": "How uncertain the result is"
+     }
+    ]
+   },
+   {
+    "id": "measurement/accuracy-precision",
+    "title": "Accurate or precise",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Accuracy is how close measurements are to the true value. Precision is how close they are to one another.",
+    "detail": "A scale that is always five pounds off is precise but not accurate.",
+    "source": "https://en.wikipedia.org/wiki/Accuracy_and_precision",
+    "cards": [
+     {
+      "front": "A scale always reads exactly five pounds too heavy. It’s precise, but what isn’t it?",
+      "back": "Accurate"
+     },
+     {
+      "front": "What is the difference between accuracy and precision?",
+      "back": "Accurate means close to the truth. Precise means consistent"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Nature",
+  "facts": [
+   {
+    "id": "nature/natural-world",
+    "title": "The natural world",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The natural world includes both living things and physical processes such as weather and geological change.",
+    "detail": "In the broad sense, humans are part of nature too.",
+    "source": "https://en.wikipedia.org/wiki/Nature",
+    "cards": [
+     {
+      "front": "Besides living things, what does nature include?",
+      "back": "The physical world, such as weather and rocks"
+     }
+    ]
+   },
+   {
+    "id": "nature/urban-wilderness",
+    "title": "Wilderness near cities",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Wilderness is land little changed by human activity and can occur even within cities.",
+    "detail": "Undeveloped land along a city river is one example.",
+    "source": "https://en.wikipedia.org/wiki/Nature",
+    "cards": [
+     {
+      "front": "What do we call land that people have barely changed?",
+      "back": "Wilderness"
+     }
+    ]
+   },
+   {
+    "id": "nature/habitat-protection",
+    "title": "Protecting wild habitat",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Protected parks and wilderness areas help keep species alive by providing wild habitat.",
+    "detail": "Some of those habitats would be hard or impossible to recreate in zoos or laboratories.",
+    "source": "https://en.wikipedia.org/wiki/Nature",
+    "cards": [
+     {
+      "front": "What is the best way to protect most wild species?",
+      "back": "Protect the places they live"
+     }
+    ]
+   },
+   {
+    "id": "nature/human-made-mass",
+    "title": "Mass of human-made materials",
+    "kind": "quantity",
+    "importance": 3,
+    "statement": "A 2020 study found that human-made materials outweighed all living biomass on Earth.",
+    "detail": "Plastic alone outweighed all land and marine animals combined.",
+    "source": "https://en.wikipedia.org/wiki/Nature",
+    "cards": [
+     {
+      "front": "By 2020, human-made things had come to outweigh what?",
+      "back": "All living things on Earth"
+     },
+     {
+      "front": "What human-made material alone outweighs all the animals on Earth?",
+      "back": "Plastic"
+     }
+    ]
+   },
+   {
+    "id": "nature/national-parks",
+    "title": "The first national park",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Yellowstone, set aside by the United States in 1872, is widely considered the world’s first national park.",
+    "detail": "President Ulysses S. Grant signed the law that created it.",
+    "source": "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
+    "cards": [
+     {
+      "front": "What is widely considered the world’s first national park?",
+      "back": "Yellowstone"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Research",
+  "facts": [
+   {
+    "id": "research/journal-originality",
+    "title": "Originality in journals",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Academic journals use peer review in part to judge how original submitted research is.",
+    "detail": "Original research can include a fresh interpretation of earlier results.",
+    "source": "https://en.wikipedia.org/wiki/Research",
+    "cards": [
+     {
+      "front": "Before a journal prints a study, other experts check it. What is this called?",
+      "back": "Peer review"
+     }
+    ]
+   },
+   {
+    "id": "research/repeating-studies",
+    "title": "Replication crisis",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Widespread failures to repeat published scientific results are known as the replication crisis.",
+    "detail": "Researchers can repeat a whole study or just the part needed to check a method or instrument.",
+    "source": "https://en.wikipedia.org/wiki/Research",
+    "cards": [
+     {
+      "front": "What is the “replication crisis” in science?",
+      "back": "Many published results can’t be repeated"
+     },
+     {
+      "front": "Why do scientists repeat each other’s studies?",
+      "back": "To check that the results hold up"
+     }
+    ]
+   },
+   {
+    "id": "research/meta-research",
+    "title": "Research on research",
+    "kind": "concept",
+    "importance": 3,
+    "statement": "Meta-research uses research methods to study how research itself is done.",
+    "detail": "It looks for bias, flaws in methods, and other sources of error or waste.",
+    "source": "https://en.wikipedia.org/wiki/Research",
+    "cards": [
+     {
+      "front": "Metascience looks for bias and errors in what?",
+      "back": "Scientific research itself"
+     }
+    ]
+   },
+   {
+    "id": "research/ethics-code",
+    "title": "Nuremberg Code",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The 1947 Nuremberg Code set rules for experiments on people after Nazi doctors abused prisoners.",
+    "detail": "Its first rule is that people must freely agree to take part.",
+    "source": "https://en.wikipedia.org/wiki/Research",
+    "cards": [
+     {
+      "front": "The Nuremberg Code of 1947 set rules for experiments on whom?",
+      "back": "People"
+     }
+    ]
+   },
+   {
+    "id": "research/basic-applied",
+    "title": "Basic and applied research",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Basic research aims to understand the world. Applied research aims to solve a practical problem.",
+    "detail": "Basic research often finds practical uses later on.",
+    "source": "https://en.wikipedia.org/wiki/Research",
+    "cards": [
+     {
+      "front": "What is the goal of basic research, as opposed to applied research?",
+      "back": "To understand, not to solve a practical problem"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Scientific method",
+  "facts": [
+   {
+    "id": "scientific-method/revising-hypotheses",
+    "title": "Revising hypotheses",
+    "kind": "process",
+    "importance": 1,
+    "statement": "When testing turns up results that contradict a hypothesis’s predictions, scientists may revise or discard the hypothesis.",
+    "detail": "Even when predictions hold up, the hypothesis can still be tested further.",
+    "source": "https://en.wikipedia.org/wiki/Scientific_method",
+    "cards": [
+     {
+      "front": "What should a scientist do when test results contradict a hypothesis?",
+      "back": "Revise it or drop it"
+     },
+     {
+      "front": "In science, what is a testable explanation called before it is tested?",
+      "back": "A hypothesis"
+     }
+    ]
+   },
+   {
+    "id": "scientific-method/control-comparison",
+    "title": "Experimental controls",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "An experimental control provides a comparison that helps isolate the effect of changing a condition.",
+    "detail": "Controlled experiments go back at least as far as Alhazen and al-Battani.",
+    "source": "https://en.wikipedia.org/wiki/Scientific_method",
+    "cards": [
+     {
+      "front": "In a drug trial, why does one group not get the drug?",
+      "back": "To give a fair comparison"
+     },
+     {
+      "front": "What is the comparison group in an experiment called?",
+      "back": "The control group"
+     }
+    ]
+   },
+   {
+    "id": "scientific-method/falsifiability",
+    "title": "Falsifiability",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A scientific hypothesis is falsifiable if some possible observation or result could contradict it.",
+    "detail": "Karl Popper used this criterion to draw a line between scientific theories and fields such as astrology.",
+    "source": "https://en.wikipedia.org/wiki/Scientific_method",
+    "cards": [
+     {
+      "front": "Karl Popper said a scientific idea must be falsifiable. What does that mean?",
+      "back": "It must be possible to prove it wrong"
+     }
+    ]
+   },
+   {
+    "id": "scientific-method/bacon-experiment",
+    "title": "Francis Bacon and experiment",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Francis Bacon promoted experiments and helped advance empiricism during the Scientific Revolution.",
+    "detail": "The same period saw René Descartes articulate a rationalist approach.",
+    "source": "https://en.wikipedia.org/wiki/Scientific_method",
+    "cards": [
+     {
+      "front": "Which English thinker of the 1600s championed learning by experiment?",
+      "back": "Francis Bacon"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Desert",
+  "facts": [
+   {
+    "id": "desert/low-precipitation",
+    "title": "Low precipitation",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A desert is defined by scarce precipitation and typically gets less than 10 inches a year.",
+    "detail": "In cold regions that precipitation can fall as snow.",
+    "source": "https://en.wikipedia.org/wiki/Desert",
+    "cards": [
+     {
+      "front": "What makes a place a desert, if not heat?",
+      "back": "Very little rain or snow"
+     },
+     {
+      "front": "A desert usually gets less than how much rain in a year?",
+      "back": "10 inches"
+     }
+    ]
+   },
+   {
+    "id": "desert/antarctic-desert",
+    "title": "Antarctica’s polar desert",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Antarctica is the world’s largest desert. It is cold, but very little snow falls there.",
+    "detail": "The Sahara is the largest hot desert.",
+    "source": "https://en.wikipedia.org/wiki/Desert",
+    "cards": [
+     {
+      "front": "What is the largest desert in the world, hot or cold?",
+      "back": "Antarctica"
+     }
+    ]
+   },
+   {
+    "id": "desert/sahara-trade",
+    "title": "Saharan caravan trade",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Camel caravans historically carried goods such as salt, gold, and ivory across the Sahara.",
+    "detail": "The desert also lies above the Nubian Sandstone Aquifer System, a vast reserve of ancient groundwater.",
+    "source": "https://en.wikipedia.org/wiki/Desert",
+    "cards": [
+     {
+      "front": "Camel caravans crossed the Sahara with gold and what everyday mineral?",
+      "back": "Salt"
+     }
+    ]
+   },
+   {
+    "id": "desert/nighttime-cooling",
+    "title": "Nighttime cooling",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Hot deserts can cool sharply at night as the ground radiates heat into space under clear skies.",
+    "detail": "Temperatures in some hot deserts can fall below freezing on winter nights.",
+    "source": "https://en.wikipedia.org/wiki/Desert",
+    "cards": [
+     {
+      "front": "Why do deserts get so cold at night?",
+      "back": "Clear, dry skies let the heat escape"
+     }
+    ]
+   },
+   {
+    "id": "desert/land-share",
+    "title": "A third of the land",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Deserts cover about a third of Earth’s land.",
+    "detail": "Many are stony plains or salt flats rather than sand dunes.",
+    "source": "https://en.wikipedia.org/wiki/Desert",
+    "cards": [
+     {
+      "front": "About how much of Earth’s land is desert?",
+      "back": "A third"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Forest",
+  "facts": [
+   {
+    "id": "forest/land-share",
+    "title": "Share of land",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Forests cover about 31 percent of the world’s land, according to the 2025 global assessment.",
+    "detail": "Forests are Earth's most extensive land ecosystems.",
+    "source": "https://en.wikipedia.org/wiki/Forest",
+    "cards": [
+     {
+      "front": "About how much of Earth’s land is covered by forest?",
+      "back": "A third"
+     }
+    ]
+   },
+   {
+    "id": "forest/climate-zones",
+    "title": "Forest climate zones",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Tropical forests grow around the equator, temperate forests in the middle latitudes, and boreal forests in subarctic climates.",
+    "detail": "The tropics contain both moist and dry forests.",
+    "source": "https://en.wikipedia.org/wiki/Forest",
+    "cards": [
+     {
+      "front": "What are the cold northern forests of Canada and Russia called?",
+      "back": "Boreal forests, or taiga"
+     }
+    ]
+   },
+   {
+    "id": "forest/carbon-storage",
+    "title": "Carbon storage",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Forests act as carbon sinks, with nearly half of their stored carbon held in the soil.",
+    "detail": "Living vegetation holds a roughly comparable share, while litter and deadwood hold much less.",
+    "source": "https://en.wikipedia.org/wiki/Forest",
+    "cards": [
+     {
+      "front": "Why are forests called carbon sinks?",
+      "back": "They soak up more carbon than they give off"
+     }
+    ]
+   },
+   {
+    "id": "forest/land-clearing",
+    "title": "Drivers of deforestation",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "People clear forests for timber and to make room for farming, with beef, soy, and palm oil among the major drivers in the tropics.",
+    "detail": "Cutting and burning are two ways people clear the trees.",
+    "source": "https://en.wikipedia.org/wiki/Forest",
+    "cards": [
+     {
+      "front": "What is most tropical forest cleared for?",
+      "back": "Farming, especially cattle, soy and palm oil"
+     }
+    ]
+   },
+   {
+    "id": "forest/amazon-rainfall",
+    "title": "Amazon rainfall",
+    "kind": "process",
+    "importance": 3,
+    "statement": "Trees in the Amazon release moisture from their leaves that helps start the wet season early.",
+    "detail": "Forest loss and warming could disrupt this cycle and push some forest toward savanna.",
+    "source": "https://en.wikipedia.org/wiki/Forest",
+    "cards": [
+     {
+      "front": "How do the Amazon’s trees help make their own rain?",
+      "back": "Their leaves release water into the air"
+     }
+    ]
+   },
+   {
+    "id": "forest/most-forest",
+    "title": "Where the forests are",
+    "kind": "set",
+    "importance": 2,
+    "statement": "More than half of the world’s forest is in five countries: Russia, Brazil, Canada, the United States and China.",
+    "detail": "Russia has the most.",
+    "source": "https://en.wikipedia.org/wiki/Forest",
+    "cards": [
+     {
+      "front": "Which country has the most forest?",
+      "back": "Russia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Grassland",
+  "facts": [
+   {
+    "id": "grassland/temperate-regions",
+    "title": "Prairies, pampas, and steppes",
+    "kind": "set",
+    "importance": 2,
+    "statement": "North American prairies, the South American Pampas, and European steppes are all temperate grasslands.",
+    "detail": "The Pampas span parts of Argentina, Brazil, and Uruguay.",
+    "source": "https://en.wikipedia.org/wiki/Grassland",
+    "cards": [
+     {
+      "front": "What are North America’s grasslands called?",
+      "back": "Prairies"
+     },
+     {
+      "front": "What are the grasslands of Argentina, home of the gaucho, called?",
+      "back": "The Pampas"
+     },
+     {
+      "front": "What are the vast grasslands of Eurasia called?",
+      "back": "The steppe"
+     }
+    ]
+   },
+   {
+    "id": "grassland/savanna",
+    "title": "Savanna trees",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A savanna is a tropical or subtropical grassland with scattered trees.",
+    "detail": "Some of the world's largest grassland expanses are in African savannas.",
+    "source": "https://en.wikipedia.org/wiki/Grassland",
+    "cards": [
+     {
+      "front": "What is a tropical grassland with scattered trees, as in East Africa, called?",
+      "back": "A savanna"
+     }
+    ]
+   },
+   {
+    "id": "grassland/grazing",
+    "title": "Grazing keeps land open",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Grazing by wild animals and livestock can keep grassland open by discouraging tree and shrub seedlings.",
+    "detail": "Nomadic herders’ cattle, sheep, and goats help maintain African savannas alongside wild grazers.",
+    "source": "https://en.wikipedia.org/wiki/Grassland",
+    "cards": [
+     {
+      "front": "How do grazing animals keep a grassland from turning into forest?",
+      "back": "They eat the young trees"
+     }
+    ]
+   },
+   {
+    "id": "grassland/cropland",
+    "title": "Conversion to cropland",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Plowing grasslands for crops such as corn and wheat replaces native grassland habitat.",
+    "detail": "Little original North American prairie has escaped changes such as plowing and reseeding.",
+    "source": "https://en.wikipedia.org/wiki/Grassland",
+    "cards": [
+     {
+      "front": "What happened to most of North America’s prairie?",
+      "back": "It was plowed up for farms"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Island",
+  "facts": [
+   {
+    "id": "island/origins",
+    "title": "Continental and volcanic origins",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A continental island was once part of a continent, while a volcanic oceanic island grows from eruptions and has never been part of one.",
+    "detail": "New Zealand is the exposed remnant of a mostly submerged mass of continent-like crust called Zealandia.",
+    "source": "https://en.wikipedia.org/wiki/Island",
+    "cards": [
+     {
+      "front": "How did Hawaii’s islands form?",
+      "back": "From volcanoes on the seafloor"
+     },
+     {
+      "front": "Some islands, like Great Britain, were once joined to what?",
+      "back": "A continent"
+     }
+    ]
+   },
+   {
+    "id": "island/atoll",
+    "title": "Coral atolls",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "An atoll is a coral island or ring of islands around a lagoon that can form as a volcanic island sinks beneath the sea.",
+    "detail": "Shallow water can collect sediment that helps build these reefs and islands.",
+    "source": "https://en.wikipedia.org/wiki/Island",
+    "cards": [
+     {
+      "front": "What is a ring of coral around a lagoon called?",
+      "back": "An atoll"
+     },
+     {
+      "front": "What once stood in the middle of most coral atolls?",
+      "back": "A volcano"
+     }
+    ]
+   },
+   {
+    "id": "island/island-endemism",
+    "title": "Species found nowhere else",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Oceanic islands often have species that live nowhere else because populations evolve in isolation across a barrier of seawater.",
+    "detail": "Even with so many unique species, islands generally have fewer species in total than mainlands.",
+    "source": "https://en.wikipedia.org/wiki/Island",
+    "cards": [
+     {
+      "front": "Why do remote islands have so many species found nowhere else?",
+      "back": "They evolved cut off by the sea"
+     }
+    ]
+   },
+   {
+    "id": "island/rafting",
+    "title": "Rafting across the sea",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "In 1995 iguanas reached Anguilla by riding uprooted trees across the sea.",
+    "detail": "The group drifted about 300 kilometers to an island that had no iguanas before.",
+    "source": "https://en.wikipedia.org/wiki/Island",
+    "cards": [
+     {
+      "front": "In 1995, iguanas reached a new Caribbean island with no human help. How?",
+      "back": "They floated there on fallen trees"
+     }
+    ]
+   },
+   {
+    "id": "island/greenland",
+    "title": "The largest island",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Greenland is the world’s largest island.",
+    "detail": "Australia is bigger, but it is counted as a continent.",
+    "source": "https://en.wikipedia.org/wiki/Greenland",
+    "cards": [
+     {
+      "front": "What is the world’s largest island?",
+      "back": "Greenland"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mountain",
+  "facts": [
+   {
+    "id": "mountain/folding",
+    "title": "Fold mountains",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Fold mountains form where tectonic plates collide and compress the crust, thickening it and forcing rock upward.",
+    "detail": "The Jura and Balkan Mountains are examples.",
+    "source": "https://en.wikipedia.org/wiki/Mountain",
+    "cards": [
+     {
+      "front": "Many great mountain ranges form when what collide?",
+      "back": "Tectonic plates"
+     }
+    ]
+   },
+   {
+    "id": "mountain/everest",
+    "title": "Highest above sea level",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Mount Everest is Earth’s highest mountain above sea level at roughly 29,000 feet.",
+    "detail": "It stands in the Himalayas.",
+    "source": "https://en.wikipedia.org/wiki/Mountain",
+    "cards": [
+     {
+      "front": "What is Earth’s highest mountain above sea level?",
+      "back": "Mount Everest"
+     },
+     {
+      "front": "About how high is Mount Everest?",
+      "back": "29,000 feet"
+     }
+    ]
+   },
+   {
+    "id": "mountain/death-zone",
+    "title": "The death zone",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The summits of Everest and K2 are in the death zone, where too little oxygen is available to sustain human life for long.",
+    "detail": "The term applies at elevations above about 26,000 feet.",
+    "source": "https://en.wikipedia.org/wiki/Mountain",
+    "cards": [
+     {
+      "front": "Why do climbers call the area above about 26,000 feet the “death zone”?",
+      "back": "There isn’t enough oxygen to survive for long"
+     }
+    ]
+   },
+   {
+    "id": "mountain/tree-line",
+    "title": "Tree line",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The tree line is the upper elevation limit for tree growth on a mountain.",
+    "detail": "Cold-tolerant needleleaf forests can grow just below it, while terrain above it may resemble tundra.",
+    "source": "https://en.wikipedia.org/wiki/Mountain",
+    "cards": [
+     {
+      "front": "What do we call the height on a mountain above which trees can’t grow?",
+      "back": "The tree line"
+     }
+    ]
+   },
+   {
+    "id": "mountain/above-the-seafloor",
+    "title": "Height from the seafloor",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hawaii’s Mauna Kea rises farther from its base on the seafloor to its summit than Everest rises above sea level.",
+    "detail": "Mountain heights are usually measured from sea level.",
+    "source": "https://en.wikipedia.org/wiki/Mountain",
+    "cards": [
+     {
+      "front": "Measured from its base on the seafloor, which Hawaiian volcano is often called the tallest mountain on Earth?",
+      "back": "Mauna Kea"
+     },
+     {
+      "front": "Most of Mauna Kea, in Hawaii, is hidden. Where?",
+      "back": "Under the sea"
+     }
+    ]
+   }
+  ]
+ }
+]
