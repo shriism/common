@@ -1,0 +1,1485 @@
+[
+ {
+  "topic": "Muhammad",
+  "facts": [
+   {
+    "id": "muhammad/founder",
+    "title": "Founding Islam",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Muhammad founded Islam and is regarded by Muslims as God's final prophet.",
+    "detail": "Muslims also honor earlier prophets, including Abraham, Moses and Jesus.",
+    "source": "https://en.wikipedia.org/wiki/Muhammad",
+    "cards": [
+     {
+      "front": "Who founded Islam?",
+      "back": "Muhammad"
+     },
+     {
+      "front": "Muslims see Muhammad as the last in a line of prophets. Name one who came before him.",
+      "back": "Abraham, Moses or Jesus"
+     }
+    ]
+   },
+   {
+    "id": "muhammad/hijra",
+    "title": "The Hijra",
+    "kind": "date",
+    "importance": 1,
+    "statement": "In 622, Muhammad and his followers left Mecca for Medina in a migration called the Hijra.",
+    "detail": "The Islamic calendar counts its years from this migration.",
+    "source": "https://en.wikipedia.org/wiki/Muhammad",
+    "cards": [
+     {
+      "front": "To which city did Muhammad and his followers migrate during the Hijra?",
+      "back": "Medina"
+     },
+     {
+      "front": "The Islamic calendar starts with what event in 622?",
+      "back": "Muhammad’s move from Mecca to Medina (the Hijra)"
+     }
+    ]
+   },
+   {
+    "id": "muhammad/return-to-mecca",
+    "title": "Return to Mecca",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "About eight years after leaving Mecca, Muhammad returned at the head of an army and took the city.",
+    "detail": "The city fell with little resistance.",
+    "source": "https://en.wikipedia.org/wiki/Muhammad",
+    "cards": [
+     {
+      "front": "About eight years after leaving, Muhammad returned with an army to take which city?",
+      "back": "Mecca"
+     }
+    ]
+   },
+   {
+    "id": "muhammad/tomb",
+    "title": "The Prophet’s Mosque",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Muhammad's tomb is inside the Prophet's Mosque in Medina.",
+    "detail": "The mosque was enlarged under the Umayyad caliph al-Walid I to take in the burial site.",
+    "source": "https://en.wikipedia.org/wiki/Muhammad",
+    "cards": [
+     {
+      "front": "In what city is Muhammad's tomb?",
+      "back": "Medina"
+     }
+    ]
+   },
+   {
+    "id": "muhammad/hira",
+    "title": "The cave of Hira",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Muhammad said he received his first revelation in the cave of Hira, where he used to go to pray.",
+    "detail": "The revelations he reported receiving over the rest of his life form the verses of the Quran.",
+    "source": "https://en.wikipedia.org/wiki/Muhammad",
+    "cards": [
+     {
+      "front": "Where was Muhammad when he said he received his first revelation?",
+      "back": "In a cave near Mecca (Hira)"
+     },
+     {
+      "front": "The revelations Muhammad reported over his life became which book?",
+      "back": "The Quran"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "The Buddha",
+  "facts": [
+   {
+    "id": "the-buddha/renunciation",
+    "title": "Leaving royal life",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Buddhist tradition, Siddhartha Gautama was born into a royal family and left home to live as a wandering ascetic.",
+    "detail": "In a traditional telling, a sheltered Gautama was shaken by the suffering he saw when he ventured outside the palace.",
+    "source": "https://en.wikipedia.org/wiki/The_Buddha",
+    "cards": [
+     {
+      "front": "By tradition, what was the Buddha before he left home to seek the truth?",
+      "back": "A prince"
+     },
+     {
+      "front": "In the traditional story, what shocked the young Buddha when he left his palace?",
+      "back": "Seeing suffering, such as sickness and death"
+     }
+    ]
+   },
+   {
+    "id": "the-buddha/bodhi-tree",
+    "title": "The Bodhi tree",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "According to Buddhist tradition, the Buddha attained enlightenment beneath the Bodhi tree at Bodh Gaya in India.",
+    "detail": "Texts in the Pali Canon say he stayed beneath the tree for seven days afterward.",
+    "source": "https://en.wikipedia.org/wiki/The_Buddha",
+    "cards": [
+     {
+      "front": "Under what tree is the Buddha said to have attained enlightenment?",
+      "back": "The Bodhi tree"
+     },
+     {
+      "front": "What did the Buddha reach while sitting under the Bodhi tree?",
+      "back": "Enlightenment"
+     }
+    ]
+   },
+   {
+    "id": "the-buddha/middle-way",
+    "title": "The first sermon",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Buddhist tradition places the Buddha’s first sermon at Deer Park in Sarnath, where he taught the Eightfold Path.",
+    "detail": "He presented the path as a way to reach freedom from suffering while avoiding the extremes of indulgence and harsh self-denial.",
+    "source": "https://en.wikipedia.org/wiki/The_Buddha",
+    "cards": [
+     {
+      "front": "What eight-part path did the Buddha teach as the way out of suffering?",
+      "back": "The Noble Eightfold Path"
+     }
+    ]
+   },
+   {
+    "id": "the-buddha/monastic-community",
+    "title": "The sangha",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "As he traveled and taught, the Buddha built a community of monks known as the sangha.",
+    "detail": "Scholars generally accept that he founded a monastic order even though much of his traditional biography is difficult to verify.",
+    "source": "https://en.wikipedia.org/wiki/The_Buddha",
+    "cards": [
+     {
+      "front": "What kind of community did the Buddha found, known as the sangha?",
+      "back": "A community of monks"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Albert Einstein",
+  "facts": [
+   {
+    "id": "albert-einstein/mass-energy",
+    "title": "The origin of E = mc²",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Einstein’s special theory of relativity led him to connect mass with energy through the formula E = mc².",
+    "detail": "Mass–energy equivalence was one of his findings in the four papers he published in his breakthrough year of 1905.",
+    "source": "https://en.wikipedia.org/wiki/Albert_Einstein",
+    "cards": [
+     {
+      "front": "In E = mc², what do E, m and c stand for?",
+      "back": "Energy, mass and the speed of light"
+     },
+     {
+      "front": "In which year did Einstein publish four papers that changed physics?",
+      "back": "1905"
+     }
+    ]
+   },
+   {
+    "id": "albert-einstein/eclipse-test",
+    "title": "The eclipse test",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Observations during the 1919 solar eclipse supported Einstein's prediction that gravity bends light.",
+    "detail": "Arthur Eddington's findings drew newspaper coverage around the world.",
+    "source": "https://en.wikipedia.org/wiki/Albert_Einstein",
+    "cards": [
+     {
+      "front": "During a 1919 eclipse, astronomers saw starlight bend near the Sun. Whose theory did this support?",
+      "back": "Albert Einstein’s"
+     },
+     {
+      "front": "What kind of event in 1919 made Einstein world famous by proving him right?",
+      "back": "A solar eclipse"
+     }
+    ]
+   },
+   {
+    "id": "albert-einstein/nobel-prize",
+    "title": "The Nobel Prize",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Nobel committee singled out Einstein's discovery of the law of the photoelectric effect in awarding him the 1921 Nobel Prize in Physics.",
+    "detail": "The committee carried the award over, so Einstein received the 1921 prize in 1922.",
+    "source": "https://en.wikipedia.org/wiki/Albert_Einstein",
+    "cards": [
+     {
+      "front": "Einstein’s Nobel Prize wasn’t for relativity. What was it for?",
+      "back": "Explaining the photoelectric effect"
+     }
+    ]
+   },
+   {
+    "id": "albert-einstein/roosevelt-letter",
+    "title": "Letter to Roosevelt",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1939, Einstein endorsed a letter urging Franklin D. Roosevelt to pursue nuclear research amid fears that Germany was working on nuclear weapons.",
+    "detail": "Physicists Leó Szilárd and Eugene Wigner had visited Einstein that July to discuss the possibility of atomic bombs.",
+    "source": "https://en.wikipedia.org/wiki/Albert_Einstein",
+    "cards": [
+     {
+      "front": "Which U.S. president received the letter Einstein endorsed about possible German nuclear weapons?",
+      "back": "Franklin D. Roosevelt"
+     },
+     {
+      "front": "What did Einstein warn President Roosevelt about in 1939?",
+      "back": "That Germany might build an atomic bomb"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Antoine Lavoisier",
+  "facts": [
+   {
+    "id": "antoine-lavoisier/modern-chemistry",
+    "title": "Chemistry by measurement",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Antoine Lavoisier helped lay the foundations of modern chemistry by making measurement central to experiments.",
+    "detail": "He made the routine use of a chemical balance part of laboratory practice.",
+    "source": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+    "cards": [
+     {
+      "front": "Which French chemist helped turn chemistry into a science based on precise measurements?",
+      "back": "Antoine Lavoisier"
+     },
+     {
+      "front": "What simple lab instrument did Lavoisier make essential to chemistry?",
+      "back": "The balance, for weighing"
+     }
+    ]
+   },
+   {
+    "id": "antoine-lavoisier/combustion",
+    "title": "Oxygen in combustion",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Lavoisier identified oxygen as the component of air that combines with substances as they burn.",
+    "detail": "In one experiment, a sample of phosphorus weighed more after it burned.",
+    "source": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+    "cards": [
+     {
+      "front": "What did Lavoisier show a burning substance combines with?",
+      "back": "Oxygen from the air"
+     }
+    ]
+   },
+   {
+    "id": "antoine-lavoisier/mass",
+    "title": "Conservation of mass",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Lavoisier's measurements confirmed that matter can change form in a closed system without changing its total mass.",
+    "detail": "That principle is the basis for balancing chemical equations.",
+    "source": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+    "cards": [
+     {
+      "front": "In a closed vessel, what does Lavoisier's law say stays the same during a chemical reaction?",
+      "back": "Total mass"
+     },
+     {
+      "front": "A log burns to a little ash. Where did the rest of its mass go?",
+      "back": "Into gases. No mass is lost"
+     }
+    ]
+   },
+   {
+    "id": "antoine-lavoisier/execution",
+    "title": "Execution in the Revolution",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Lavoisier was guillotined during the French Revolution despite appeals based on his scientific work.",
+    "detail": "The French government cleared him a year and a half later.",
+    "source": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+    "cards": [
+     {
+      "front": "Which great chemist was guillotined during the French Revolution?",
+      "back": "Antoine Lavoisier"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Avicenna",
+  "facts": [
+   {
+    "id": "avicenna/persian-physician",
+    "title": "Physician and philosopher",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Avicenna, also called Ibn Sina, was a Persian physician and philosopher of the Islamic Golden Age.",
+    "detail": "He served at the courts of several Iranian rulers.",
+    "source": "https://en.wikipedia.org/wiki/Avicenna",
+    "cards": [
+     {
+      "front": "Which Persian doctor of the Islamic Golden Age is also called Ibn Sina?",
+      "back": "Avicenna"
+     },
+     {
+      "front": "Avicenna was famous in two fields. One was medicine. What was the other?",
+      "back": "Philosophy"
+     }
+    ]
+   },
+   {
+    "id": "avicenna/canon",
+    "title": "The Canon of Medicine",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Avicenna's Canon of Medicine served as a medical textbook in Europe for centuries.",
+    "detail": "It spans five books, with one devoted to medicinal substances and their properties.",
+    "source": "https://en.wikipedia.org/wiki/Avicenna",
+    "cards": [
+     {
+      "front": "Whose Canon of Medicine was used to train European doctors for centuries?",
+      "back": "Avicenna’s"
+     },
+     {
+      "front": "Avicenna’s most famous book, used in Europe for centuries, was about what?",
+      "back": "Medicine"
+     }
+    ]
+   },
+   {
+    "id": "avicenna/healing",
+    "title": "The Book of Healing",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Despite its title, Avicenna's Book of Healing is an encyclopedia of philosophy and science.",
+    "detail": "It became one of his two best-known works, alongside his medical encyclopedia.",
+    "source": "https://en.wikipedia.org/wiki/Avicenna",
+    "cards": [
+     {
+      "front": "Avicenna’s Book of Healing isn’t about medicine. What is it about?",
+      "back": "Philosophy and science"
+     }
+    ]
+   },
+   {
+    "id": "avicenna/language",
+    "title": "Languages of scholarship",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Avicenna wrote most of his science and philosophy in Arabic, with some major works in Persian.",
+    "detail": "His poetry used both languages.",
+    "source": "https://en.wikipedia.org/wiki/Avicenna",
+    "cards": [
+     {
+      "front": "Avicenna was Persian, but in which language did he write most of his books?",
+      "back": "Arabic"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Charles Darwin",
+  "facts": [
+   {
+    "id": "charles-darwin/beagle",
+    "title": "Voyage of the Beagle",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Darwin visited the Galápagos Islands on a five-year voyage aboard HMS Beagle.",
+    "detail": "He noticed that the islands’ mockingbirds resembled birds from Chile, even though they varied from one island to the next.",
+    "source": "https://en.wikipedia.org/wiki/Charles_Darwin",
+    "cards": [
+     {
+      "front": "What ship did Darwin sail aboard on his five-year voyage in the 1830s?",
+      "back": "HMS Beagle"
+     },
+     {
+      "front": "On which islands did Darwin notice that birds differed from island to island?",
+      "back": "The Galápagos"
+     }
+    ]
+   },
+   {
+    "id": "charles-darwin/origin",
+    "title": "On the Origin of Species",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Darwin presented his evidence for evolution by natural selection in On the Origin of Species in 1859.",
+    "detail": "Before it appeared, Darwin and Alfred Russel Wallace presented their ideas together to the Linnean Society of London.",
+    "source": "https://en.wikipedia.org/wiki/Charles_Darwin",
+    "cards": [
+     {
+      "front": "In which book did Darwin lay out his evidence for evolution by natural selection?",
+      "back": "On the Origin of Species"
+     },
+     {
+      "front": "Which naturalist came up with natural selection at about the same time as Darwin?",
+      "back": "Alfred Russel Wallace"
+     }
+    ]
+   },
+   {
+    "id": "charles-darwin/human-evolution",
+    "title": "The Descent of Man",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Darwin addressed human evolution in The Descent of Man.",
+    "detail": "Sexual selection appears in the book's full title and is another of its main subjects.",
+    "source": "https://en.wikipedia.org/wiki/Charles_Darwin",
+    "cards": [
+     {
+      "front": "What was Darwin’s book The Descent of Man about?",
+      "back": "Human evolution"
+     }
+    ]
+   },
+   {
+    "id": "charles-darwin/atolls",
+    "title": "Formation of atolls",
+    "kind": "concept",
+    "importance": 3,
+    "statement": "Darwin proposed that coral atolls form when reefs grow around sinking islands.",
+    "detail": "His first scientific book was about coral reefs.",
+    "source": "https://en.wikipedia.org/wiki/Charles_Darwin",
+    "cards": [
+     {
+      "front": "Darwin worked out how ring-shaped coral islands form. How?",
+      "back": "Coral keeps growing as the island in the middle sinks"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Dmitri Mendeleev",
+  "facts": [
+   {
+    "id": "dmitri-mendeleev/table",
+    "title": "The 1869 periodic table",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Dmitri Mendeleev presented his periodic table to the Russian Chemical Society in 1869.",
+    "detail": "He saw the recurring patterns while preparing a chemistry textbook for his students.",
+    "source": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+    "cards": [
+     {
+      "front": "Who published the famous 1869 periodic table?",
+      "back": "Dmitri Mendeleev"
+     },
+     {
+      "front": "In which country was the periodic table’s creator, Dmitri Mendeleev, working?",
+      "back": "Russia"
+     }
+    ]
+   },
+   {
+    "id": "dmitri-mendeleev/missing-elements",
+    "title": "Gaps in the table",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mendeleev left places in his periodic table for unknown elements and predicted the properties of some, including germanium.",
+    "detail": "He expected an element similar to silicon with an atomic weight between 65 and 75.",
+    "source": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+    "cards": [
+     {
+      "front": "Why did Mendeleev leave gaps in his periodic table?",
+      "back": "For elements yet to be discovered"
+     },
+     {
+      "front": "What convinced people that Mendeleev’s periodic table was right?",
+      "back": "New elements turned up that matched his predictions"
+     }
+    ]
+   },
+   {
+    "id": "dmitri-mendeleev/mendelevium",
+    "title": "Element 101",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Mendelevium, element 101, is named for Dmitri Mendeleev.",
+    "detail": "It is a synthetic, radioactive metal.",
+    "source": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+    "cards": [
+     {
+      "front": "Element 101 is named for the creator of the periodic table. What is it called?",
+      "back": "Mendelevium"
+     }
+    ]
+   },
+   {
+    "id": "dmitri-mendeleev/measurement",
+    "title": "Weights and measures",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Mendeleev led Russia's Bureau of Weights and Measures and helped standardize measurements.",
+    "detail": "He set up an inspection system and introduced the metric system to Russia.",
+    "source": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+    "cards": [
+     {
+      "front": "Mendeleev brought which system of measurement to Russia?",
+      "back": "The metric system"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Florence Nightingale",
+  "facts": [
+   {
+    "id": "florence-nightingale/scutari",
+    "title": "Hospital at Scutari",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "During the Crimean War, Nightingale and her nurses cared for wounded British soldiers at Scutari, across the Bosporus from historic Constantinople.",
+    "detail": "On arrival they found that medicine was scarce and infections were widespread.",
+    "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+    "cards": [
+     {
+      "front": "During which war did Florence Nightingale become famous?",
+      "back": "The Crimean War"
+     },
+     {
+      "front": "Which country’s wounded soldiers did Florence Nightingale care for?",
+      "back": "Britain’s"
+     }
+    ]
+   },
+   {
+    "id": "florence-nightingale/sanitation",
+    "title": "Sanitation at Scutari",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "At the Crimean War hospital where Nightingale worked, deaths fell sharply after Britain's Sanitary Commission cleared sewers and improved ventilation.",
+    "detail": "Illnesses such as typhus and cholera killed far more soldiers than battle wounds did.",
+    "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+    "cards": [
+     {
+      "front": "What killed most soldiers in Florence Nightingale’s war hospital?",
+      "back": "Disease, more than wounds"
+     },
+     {
+      "front": "Deaths at Nightingale’s war hospital fell sharply after what was done?",
+      "back": "Sewers were cleared and fresh air let in"
+     }
+    ]
+   },
+   {
+    "id": "florence-nightingale/rose",
+    "title": "The rose diagram",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Nightingale used a circular chart called a polar area diagram to show how causes of death in a military hospital varied with the season.",
+    "detail": "The chart is also called the Nightingale rose diagram.",
+    "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+    "cards": [
+     {
+      "front": "Besides nursing, Florence Nightingale was a pioneer in using what to persuade officials?",
+      "back": "Statistics, shown in charts"
+     }
+    ]
+   },
+   {
+    "id": "florence-nightingale/notes",
+    "title": "Notes on Nursing",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Nightingale's Notes on Nursing first appeared in London in 1859.",
+    "detail": "In the subtitle she promises to explain what nursing is and what it is not.",
+    "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+    "cards": [
+     {
+      "front": "Who wrote Notes on Nursing, a classic guide from 1859?",
+      "back": "Florence Nightingale"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Galileo Galilei",
+  "facts": [
+   {
+    "id": "galileo-galilei/jupiter",
+    "title": "Jupiter’s four moons",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Galileo discovered the four largest moons of Jupiter with a telescope he had improved.",
+    "detail": "Using them as a clock at sea proved impractical, but observations of the moons helped with land surveys.",
+    "source": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+    "cards": [
+     {
+      "front": "What did Galileo discover circling Jupiter?",
+      "back": "Four large moons"
+     },
+     {
+      "front": "Galileo’s discoveries came from pointing which new invention at the sky?",
+      "back": "The telescope"
+     }
+    ]
+   },
+   {
+    "id": "galileo-galilei/venus",
+    "title": "Venus and Ptolemy",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Galileo’s observation of both crescent and full phases of Venus undermined the Ptolemaic model.",
+    "detail": "In that model, placing Venus entirely on the far side of the Sun would allow only gibbous and full phases.",
+    "source": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+    "cards": [
+     {
+      "front": "Galileo saw Venus go through phases like the Moon. What does Venus circle, then?",
+      "back": "The Sun, not Earth"
+     }
+    ]
+   },
+   {
+    "id": "galileo-galilei/trial",
+    "title": "Trial by the Inquisition",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Roman Inquisition tried Galileo and forced him to take back his defense of the view that Earth moves around the Sun.",
+    "detail": "He spent the rest of his life under house arrest.",
+    "source": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+    "cards": [
+     {
+      "front": "What idea got Galileo put on trial by the Church?",
+      "back": "That Earth moves around the Sun"
+     },
+     {
+      "front": "How did Galileo spend his last years?",
+      "back": "Under house arrest"
+     }
+    ]
+   },
+   {
+    "id": "galileo-galilei/moon",
+    "title": "An uneven Moon",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Galileo explained the uneven appearance of the Moon through his telescope by pointing to mountains and craters on its surface.",
+    "detail": "He drew surface maps and estimated how high the mountains were.",
+    "source": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+    "cards": [
+     {
+      "front": "People thought the Moon was a smooth ball. What did Galileo see on it?",
+      "back": "Mountains and craters"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Hippocrates",
+  "facts": [
+   {
+    "id": "hippocrates/father",
+    "title": "Father of Medicine",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The ancient Greek physician Hippocrates is traditionally called the Father of Medicine for contributions that include clinical observation and assessing how illnesses are likely to progress.",
+    "detail": "His work often became hard to distinguish from the work of those who followed his approach.",
+    "source": "https://en.wikipedia.org/wiki/Hippocrates",
+    "cards": [
+     {
+      "front": "Which ancient Greek physician is traditionally called the Father of Medicine?",
+      "back": "Hippocrates"
+     },
+     {
+      "front": "From which ancient civilization was the doctor Hippocrates?",
+      "back": "Greece"
+     }
+    ]
+   },
+   {
+    "id": "hippocrates/oath",
+    "title": "The Hippocratic Oath",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Hippocratic Oath is a pledge of medical ethics traditionally attributed to Hippocrates.",
+    "detail": "Medical graduates often take adapted versions of the ancient oath.",
+    "source": "https://en.wikipedia.org/wiki/Hippocrates",
+    "cards": [
+     {
+      "front": "New doctors often take a pledge named for which ancient Greek?",
+      "back": "Hippocrates"
+     },
+     {
+      "front": "What is the Hippocratic Oath about?",
+      "back": "How doctors should behave ethically"
+     }
+    ]
+   },
+   {
+    "id": "hippocrates/causes",
+    "title": "Natural causes of disease",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Hippocrates taught that disease comes from natural causes such as diet and surroundings, rather than divine punishment.",
+    "detail": "This approach even applied to the condition an ancient medical work called the Sacred Disease.",
+    "source": "https://en.wikipedia.org/wiki/Hippocrates",
+    "cards": [
+     {
+      "front": "Many ancient Greeks thought disease was a punishment from the gods. What did Hippocrates teach?",
+      "back": "That it has natural causes"
+     }
+    ]
+   },
+   {
+    "id": "hippocrates/corpus",
+    "title": "The Hippocratic Corpus",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Hippocratic Corpus collects about seventy ancient medical works associated with Hippocrates.",
+    "detail": "The works vary enough in style, subjects and apparent dates that they could not all have been written by one person.",
+    "source": "https://en.wikipedia.org/wiki/Hippocrates",
+    "cards": [
+     {
+      "front": "Why do scholars think Hippocrates didn’t write all the works linked to him?",
+      "back": "Their styles and dates vary too much"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Isaac Newton",
+  "facts": [
+   {
+    "id": "isaac-newton/principia",
+    "title": "Explaining comet orbits",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The law of gravitation Newton presented in the Principia could explain the paths of comets as well as planetary orbits.",
+    "detail": "Newton showed that the same principles also govern motion on Earth.",
+    "source": "https://en.wikipedia.org/wiki/Isaac_Newton",
+    "cards": [
+     {
+      "front": "Newton showed that one force guides falling objects, planets and comets. Which?",
+      "back": "Gravity"
+     }
+    ]
+   },
+   {
+    "id": "isaac-newton/opticks",
+    "title": "Opticks",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Newton collected his work on light, including experiments with prisms and color, in Opticks.",
+    "detail": "He also developed arrangements of multiple prisms that later found uses in tunable lasers.",
+    "source": "https://en.wikipedia.org/wiki/Isaac_Newton",
+    "cards": [
+     {
+      "front": "Newton’s book Opticks is about what?",
+      "back": "Light and color"
+     },
+     {
+      "front": "What glass object did Newton use to study color?",
+      "back": "A prism"
+     }
+    ]
+   },
+   {
+    "id": "isaac-newton/fluxions",
+    "title": "Newton’s fluxions",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Newton worked out how to find tangents and curvature of a continuous curve using his method of fluxions.",
+    "detail": "He went on to use calculus in his analysis of orbits in the Principia.",
+    "source": "https://en.wikipedia.org/wiki/Isaac_Newton",
+    "cards": [
+     {
+      "front": "Newton called it “fluxions.” What do we call this branch of math?",
+      "back": "Calculus"
+     }
+    ]
+   },
+   {
+    "id": "isaac-newton/mint",
+    "title": "The Royal Mint",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Newton served as both warden and master of Britain's Royal Mint, where he worked to improve the country's coinage.",
+    "detail": "He oversaw prosecutions for counterfeiting and worked to improve minting technology.",
+    "source": "https://en.wikipedia.org/wiki/Isaac_Newton",
+    "cards": [
+     {
+      "front": "What government job did Isaac Newton hold late in life?",
+      "back": "Head of the Royal Mint"
+     },
+     {
+      "front": "As head of the Royal Mint, Isaac Newton hunted down what criminals?",
+      "back": "Counterfeiters"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "James Clerk Maxwell",
+  "facts": [
+   {
+    "id": "james-clerk-maxwell/radio",
+    "title": "Prediction of radio waves",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Maxwell's theory connecting electricity, magnetism and light led him to predict radio waves.",
+    "detail": "He found that electromagnetic fields could travel in waves at the same speed as light.",
+    "source": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
+    "cards": [
+     {
+      "front": "What did Maxwell’s equations predict years before anyone could send them?",
+      "back": "Radio waves"
+     },
+     {
+      "front": "Maxwell showed that light is a wave made of which two kinds of field?",
+      "back": "Electric and magnetic"
+     }
+    ]
+   },
+   {
+    "id": "james-clerk-maxwell/tartan",
+    "title": "The tartan ribbon",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "For the first demonstration of color photography in 1861, Maxwell presented a picture of a tartan ribbon photographed by Thomas Sutton.",
+    "detail": "Sutton also took a fourth exposure through a yellow filter, which Maxwell said was unused.",
+    "source": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
+    "cards": [
+     {
+      "front": "In 1861, a picture of a tartan ribbon was the first of what kind of photograph?",
+      "back": "A color photograph"
+     },
+     {
+      "front": "Who presented the first color photograph, in 1861?",
+      "back": "James Clerk Maxwell"
+     }
+    ]
+   },
+   {
+    "id": "james-clerk-maxwell/saturn",
+    "title": "Saturn’s rings",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Maxwell correctly argued that Saturn's rings consist of many small particles.",
+    "detail": "His work on the rings earned the Adams Prize before he developed his theory of electromagnetic fields.",
+    "source": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
+    "cards": [
+     {
+      "front": "Maxwell proved that Saturn’s rings can’t be solid. What are they made of?",
+      "back": "Countless small particles"
+     }
+    ]
+   },
+   {
+    "id": "james-clerk-maxwell/gas-speeds",
+    "title": "Speeds of gas molecules",
+    "kind": "concept",
+    "importance": 3,
+    "statement": "Maxwell helped develop a statistical description of how speeds vary among molecules in a gas.",
+    "detail": "The resulting distribution bears both his name and Ludwig Boltzmann's.",
+    "source": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
+    "cards": [
+     {
+      "front": "Maxwell worked out how what varies among the molecules in a gas?",
+      "back": "Their speed"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Johannes Gutenberg",
+  "facts": [
+   {
+    "id": "johannes-gutenberg/press",
+    "title": "The movable-type press",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Gutenberg had a press running in Europe by 1450 that made printing much faster with movable type.",
+    "detail": "Movable type was already used in East Asia. Gutenberg’s press made printing faster and helped books circulate on a much larger scale in Europe.",
+    "source": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+    "cards": [
+     {
+      "front": "About when did Gutenberg’s printing press start running?",
+      "back": "1450"
+     },
+     {
+      "front": "Before Gutenberg’s press, how were most European books made?",
+      "back": "Copied by hand"
+     },
+     {
+      "front": "Which country was Johannes Gutenberg from?",
+      "back": "Germany"
+     }
+    ]
+   },
+   {
+    "id": "johannes-gutenberg/bible",
+    "title": "The Gutenberg Bible",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Gutenberg completed his 42-line Bible in 1455.",
+    "detail": "About 180 copies were printed, most on paper and the rest on vellum.",
+    "source": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+    "cards": [
+     {
+      "front": "What was the first major book Gutenberg printed?",
+      "back": "The Bible"
+     }
+    ]
+   },
+   {
+    "id": "johannes-gutenberg/metal-type",
+    "title": "Making metal type",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Gutenberg is traditionally credited with casting movable type in a hand mold from an alloy of lead, tin and antimony.",
+    "detail": "The mixture melted at a relatively low temperature and produced durable pieces of type.",
+    "source": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+    "cards": [
+     {
+      "front": "What did Gutenberg make his reusable letters from?",
+      "back": "Metal (a lead alloy)"
+     }
+    ]
+   },
+   {
+    "id": "johannes-gutenberg/printing-centre",
+    "title": "Printing spreads to Venice",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "After Gutenberg's breakthrough, Venice became a European printing center where publishers made classical Greek and Latin texts widely available.",
+    "detail": "A geography book printed with movable type reached Christopher Columbus, whose father bought it.",
+    "source": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+    "cards": [
+     {
+      "front": "Which Italian city became a capital of book printing soon after Gutenberg?",
+      "back": "Venice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Louis Pasteur",
+  "facts": [
+   {
+    "id": "louis-pasteur/germ-theory",
+    "title": "Germ theory",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Pasteur helped establish germ theory by showing that killing or stopping germs can prevent disease.",
+    "detail": "At the time, germ theory was still a minor idea in medicine.",
+    "source": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+    "cards": [
+     {
+      "front": "What did Pasteur help prove causes many diseases?",
+      "back": "Germs"
+     }
+    ]
+   },
+   {
+    "id": "louis-pasteur/milk",
+    "title": "Pasteurizing milk",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Pasteurization is the process Pasteur developed to heat liquids such as milk and kill most bacteria and molds present.",
+    "detail": "Pasteur's research traced spoilage in milk, beer and wine to the growth of microbes.",
+    "source": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+    "cards": [
+     {
+      "front": "What is done to milk to pasteurize it?",
+      "back": "It is heated to kill germs"
+     },
+     {
+      "front": "Which household word comes from the name of Louis Pasteur?",
+      "back": "Pasteurized"
+     }
+    ]
+   },
+   {
+    "id": "louis-pasteur/rabies",
+    "title": "The rabies vaccine",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Pasteur's rabies vaccine was used successfully in 1885 on Joseph Meister, a boy bitten by a rabid dog.",
+    "detail": "Pasteur found Meister in good health when he examined him three months later.",
+    "source": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+    "cards": [
+     {
+      "front": "In 1885, Pasteur saved a boy bitten by a mad dog with a vaccine for what?",
+      "back": "Rabies"
+     },
+     {
+      "front": "What kind of treatment did Pasteur develop against rabies?",
+      "back": "A vaccine"
+     }
+    ]
+   },
+   {
+    "id": "louis-pasteur/flasks",
+    "title": "The flask experiment",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Pasteur challenged spontaneous generation by showing that microbes grew in sterilized open flasks but failed to grow in sterilized sealed ones.",
+    "detail": "The French Academy of Sciences awarded him a prize for the experiment.",
+    "source": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+    "cards": [
+     {
+      "front": "People once thought germs could appear from nothing. Who disproved it with sealed flasks of broth?",
+      "back": "Louis Pasteur"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Marie Curie",
+  "facts": [
+   {
+    "id": "marie-curie/radioactivity",
+    "title": "Naming radioactivity",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Marie Curie coined the term radioactivity while pioneering the study of the phenomenon with Pierre Curie.",
+    "detail": "They built on a phenomenon discovered by Henri Becquerel.",
+    "source": "https://en.wikipedia.org/wiki/Marie_Curie",
+    "cards": [
+     {
+      "front": "Marie Curie coined which word for the energy given off by uranium?",
+      "back": "Radioactivity"
+     }
+    ]
+   },
+   {
+    "id": "marie-curie/elements",
+    "title": "Naming polonium",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Polonium takes its name from Poland, the country where Marie Curie was born.",
+    "detail": "Marie and Pierre Curie named their second discovery, radium, after the Latin word for ray.",
+    "source": "https://en.wikipedia.org/wiki/Marie_Curie",
+    "cards": [
+     {
+      "front": "Marie Curie named an element after her home country. Which country?",
+      "back": "Poland (polonium)"
+     },
+     {
+      "front": "Besides polonium, which element did Marie and Pierre Curie discover?",
+      "back": "Radium"
+     }
+    ]
+   },
+   {
+    "id": "marie-curie/nobel",
+    "title": "Nobels in two sciences",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Marie Curie won Nobel Prizes in both physics and chemistry, becoming the first person to win a Nobel Prize twice.",
+    "detail": "Her physics prize recognized research on radioactivity, while the chemistry prize recognized her work with radium and polonium.",
+    "source": "https://en.wikipedia.org/wiki/Marie_Curie",
+    "cards": [
+     {
+      "front": "Marie Curie won Nobel Prizes in two sciences. One was physics. What was the other?",
+      "back": "Chemistry"
+     },
+     {
+      "front": "Who was the first person to win a Nobel Prize twice?",
+      "back": "Marie Curie"
+     }
+    ]
+   },
+   {
+    "id": "marie-curie/mobile-x-rays",
+    "title": "Mobile X-rays",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "During World War I, Marie Curie developed mobile X-ray units for field hospitals.",
+    "detail": "The units earned the nickname Little Curies.",
+    "source": "https://en.wikipedia.org/wiki/Marie_Curie",
+    "cards": [
+     {
+      "front": "What did Marie Curie drive to the front lines in World War I to help wounded soldiers?",
+      "back": "Mobile X-ray units"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Michael Faraday",
+  "facts": [
+   {
+    "id": "michael-faraday/induction",
+    "title": "Induction and generators",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Faraday used his discoveries about electromagnetic induction to build an electric dynamo, a forerunner of modern generators.",
+    "detail": "In one experiment he generated a current in a loop of wire by moving a magnet through it.",
+    "source": "https://en.wikipedia.org/wiki/Michael_Faraday",
+    "cards": [
+     {
+      "front": "What happens when you move a magnet through a coil of wire, as Faraday found?",
+      "back": "An electric current flows"
+     },
+     {
+      "front": "Power plants rely on an idea from Michael Faraday. Which machine uses it?",
+      "back": "The electric generator"
+     }
+    ]
+   },
+   {
+    "id": "michael-faraday/bookbinding",
+    "title": "The bookbinder’s apprentice",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "With little formal schooling, Faraday educated himself while working as a bookbinder's apprentice.",
+    "detail": "Jane Marcet's Conversations on Chemistry was one of the books that inspired him.",
+    "source": "https://en.wikipedia.org/wiki/Michael_Faraday",
+    "cards": [
+     {
+      "front": "Michael Faraday had little schooling. How did he teach himself science?",
+      "back": "By reading books he was binding as an apprentice"
+     },
+     {
+      "front": "Which great scientist started out as a bookbinder’s apprentice?",
+      "back": "Michael Faraday"
+     }
+    ]
+   },
+   {
+    "id": "michael-faraday/benzene",
+    "title": "Discovery of benzene",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Faraday discovered the compound benzene and called it bicarburet of hydrogen.",
+    "detail": "He also found ways to turn gases such as chlorine into liquid.",
+    "source": "https://en.wikipedia.org/wiki/Michael_Faraday",
+    "cards": [
+     {
+      "front": "Besides his work on electricity, Faraday discovered which chemical, found in gasoline?",
+      "back": "Benzene"
+     }
+    ]
+   },
+   {
+    "id": "michael-faraday/farad",
+    "title": "The farad",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The farad, the standard unit of electrical capacitance, is named after Michael Faraday.",
+    "detail": "His experiments showed that magnetism could also affect light.",
+    "source": "https://en.wikipedia.org/wiki/Michael_Faraday",
+    "cards": [
+     {
+      "front": "The farad, a unit in electronics, honors which scientist?",
+      "back": "Michael Faraday"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Nicolaus Copernicus",
+  "facts": [
+   {
+    "id": "nicolaus-copernicus/revolutions",
+    "title": "On the Revolutions",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Copernicus's book setting out his Sun-centered model, On the Revolutions of the Celestial Spheres, appeared in 1543, the year he died.",
+    "detail": "An ancient Greek astronomer, Aristarchus of Samos, proposed a similar model many centuries earlier.",
+    "source": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+    "cards": [
+     {
+      "front": "What did Copernicus put at the center instead of Earth?",
+      "back": "The Sun"
+     },
+     {
+      "front": "When did Copernicus’s book about the Sun-centered system come out?",
+      "back": "1543, the year he died"
+     },
+     {
+      "front": "Which ancient Greek put the Sun at the center long before Copernicus?",
+      "back": "Aristarchus"
+     }
+    ]
+   },
+   {
+    "id": "nicolaus-copernicus/law",
+    "title": "Doctorate in church law",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Copernicus earned a doctorate in canon law.",
+    "detail": "He also served as a canon in the cathedral chapter of Warmia.",
+    "source": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+    "cards": [
+     {
+      "front": "Astronomy wasn’t Copernicus’s day job. Whom did he work for?",
+      "back": "The Catholic Church"
+     },
+     {
+      "front": "From which country was Copernicus?",
+      "back": "Poland"
+     }
+    ]
+   },
+   {
+    "id": "nicolaus-copernicus/money",
+    "title": "Writing on money",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Copernicus formulated a principle about money later called Gresham's law.",
+    "detail": "The law says bad money drives out good: people spend cheaper coins and hoard the better ones.",
+    "source": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+    "cards": [
+     {
+      "front": "“Bad money drives out good.” Which astronomer spotted this rule decades before Gresham?",
+      "back": "Copernicus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Shen Kuo",
+  "facts": [
+   {
+    "id": "shen-kuo/song",
+    "title": "Serving the Song court",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Shen Kuo was a versatile scholar and official of China's Northern Song dynasty.",
+    "detail": "His government posts included finance minister and head of the court's Bureau of Astronomy.",
+    "source": "https://en.wikipedia.org/wiki/Shen_Kuo",
+    "cards": [
+     {
+      "front": "Shen Kuo, a brilliant scientist and official of the 1000s, was from which country?",
+      "back": "China"
+     }
+    ]
+   },
+   {
+    "id": "shen-kuo/compass",
+    "title": "Experiments with the compass",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the Dream Pool Essays, Shen Kuo described the magnetic needle compass and showed that it could point away from true north.",
+    "detail": "He investigated the difference with suspended magnetic needles.",
+    "source": "https://en.wikipedia.org/wiki/Shen_Kuo",
+    "cards": [
+     {
+      "front": "Around 1088, China’s Shen Kuo was first to describe which navigation tool’s needle?",
+      "back": "The magnetic compass"
+     },
+     {
+      "front": "Shen Kuo noticed that a compass needle doesn’t point exactly where?",
+      "back": "True north"
+     }
+    ]
+   },
+   {
+    "id": "shen-kuo/bamboo",
+    "title": "Fossil bamboo",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Shen Kuo took petrified bamboo from a dry northern area as evidence that its climate had changed.",
+    "detail": "He also used marine fossils found inland to develop a theory of how land forms.",
+    "source": "https://en.wikipedia.org/wiki/Shen_Kuo",
+    "cards": [
+     {
+      "front": "Shen Kuo found fossil bamboo where it was too dry for bamboo to grow. What did he conclude?",
+      "back": "The climate had changed"
+     },
+     {
+      "front": "What did Shen Kuo realize when he found sea shells far inland?",
+      "back": "The land had once been under the sea"
+     }
+    ]
+   },
+   {
+    "id": "shen-kuo/type",
+    "title": "Recording movable type",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Shen Kuo recorded Bi Sheng's invention of ceramic movable type, preserving knowledge of early Chinese printing.",
+    "detail": "Shen noted that setting the type was laborious for a small print run.",
+    "source": "https://en.wikipedia.org/wiki/Shen_Kuo",
+    "cards": [
+     {
+      "front": "We know about China’s first movable type because which scholar wrote it down?",
+      "back": "Shen Kuo"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Thomas Edison",
+  "facts": [
+   {
+    "id": "thomas-edison/phonograph",
+    "title": "The phonograph",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Edison's first phonograph recorded sound on tinfoil wrapped around a grooved cylinder.",
+    "detail": "The sound was rough and the recording could be played only a few times.",
+    "source": "https://en.wikipedia.org/wiki/Thomas_Edison",
+    "cards": [
+     {
+      "front": "What could Edison’s phonograph do that no machine had done before?",
+      "back": "Record sound and play it back"
+     }
+    ]
+   },
+   {
+    "id": "thomas-edison/light-bulb",
+    "title": "A practical light bulb",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Edison made incandescent light bulbs more practical for commercial use by developing a long-lasting carbonized bamboo filament with his team.",
+    "detail": "An earlier attempt using carbonized cardboard burned out too quickly.",
+    "source": "https://en.wikipedia.org/wiki/Thomas_Edison",
+    "cards": [
+     {
+      "front": "Edison’s long-lasting light bulbs glowed thanks to a thin strip of what plant?",
+      "back": "Bamboo"
+     },
+     {
+      "front": "What part of the light bulb did Edison’s team struggle to make last?",
+      "back": "The filament"
+     }
+    ]
+   },
+   {
+    "id": "thomas-edison/menlo-park",
+    "title": "The Menlo Park laboratory",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Edison established the first industrial research laboratory in Menlo Park, New Jersey, in 1876.",
+    "detail": "He financed it by selling his quadruplex telegraph.",
+    "source": "https://en.wikipedia.org/wiki/Thomas_Edison",
+    "cards": [
+     {
+      "front": "Edison was called the Wizard of where, the site of his New Jersey lab?",
+      "back": "Menlo Park"
+     }
+    ]
+   },
+   {
+    "id": "thomas-edison/kinetograph",
+    "title": "The Kinetograph",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Edison worked on the mechanism of the Kinetograph movie camera while William Kennedy Laurie Dickson led the work on its optics and film.",
+    "detail": "Edison was granted a patent for the camera in 1897.",
+    "source": "https://en.wikipedia.org/wiki/Thomas_Edison",
+    "cards": [
+     {
+      "front": "Besides the phonograph and light bulb, Edison’s lab helped invent which machine for entertainment?",
+      "back": "The movie camera"
+     }
+    ]
+   },
+   {
+    "id": "thomas-edison/power-range",
+    "title": "Limits of direct current",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Edison's low-voltage direct-current stations could deliver electricity only about a mile, giving their alternating-current rivals a way to reach customers they could not serve.",
+    "detail": "Transformers let alternating-current systems transmit power over longer distances and lower the voltage near customers.",
+    "source": "https://en.wikipedia.org/wiki/Thomas_Edison",
+    "cards": [
+     {
+      "front": "What limitation kept Edison's direct-current plants from serving scattered customers?",
+      "back": "They had a range of about a mile"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Dante Alighieri",
+  "facts": [
+   {
+    "id": "dante-alighieri/guides",
+    "title": "Guides through the afterlife",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Dante’s Divine Comedy, the Roman poet Virgil and later Beatrice guide Dante on a journey from Inferno through Purgatorio to Paradiso.",
+    "detail": "Beatrice also appears in The New Life, an earlier work by Dante.",
+    "source": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+    "cards": [
+     {
+      "front": "Which Roman poet guides Dante in the Divine Comedy?",
+      "back": "Virgil"
+     },
+     {
+      "front": "Who wrote the Inferno, a journey through Hell?",
+      "back": "Dante"
+     },
+     {
+      "front": "The Divine Comedy has three parts: Hell, Purgatory and what?",
+      "back": "Paradise (Paradiso)"
+     }
+    ]
+   },
+   {
+    "id": "dante-alighieri/tuscan",
+    "title": "Writing in Tuscan",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Dante wrote works such as the Divine Comedy in his native Tuscan at a time when Latin dominated scholarly and literary writing.",
+    "detail": "He also wrote a scholarly defense of writing in the language people spoke.",
+    "source": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+    "cards": [
+     {
+      "front": "Serious writers of his day used Latin. What did Dante use for the Divine Comedy?",
+      "back": "Everyday Italian (his native Tuscan)"
+     }
+    ]
+   },
+   {
+    "id": "dante-alighieri/exile",
+    "title": "Exile from Florence",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Dante was sentenced to exile from Florence after the Black Guelphs took power there.",
+    "detail": "He spent his final days in Ravenna as a guest of its prince.",
+    "source": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+    "cards": [
+     {
+      "front": "From which city was Dante banished for life?",
+      "back": "Florence"
+     }
+    ]
+   },
+   {
+    "id": "dante-alighieri/rhyme",
+    "title": "Interlocking rhyme",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Dante is credited with pioneering terza rima, a pattern of interlocking rhymes in three-line stanzas.",
+    "detail": "Among the English writers he influenced were Geoffrey Chaucer and John Milton.",
+    "source": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+    "cards": [
+     {
+      "front": "What is the name of the interlocking three-line rhyme scheme Dante pioneered?",
+      "back": "Terza rima"
+     }
+    ]
+   }
+  ]
+ }
+]
