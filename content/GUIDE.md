@@ -2,7 +2,7 @@
 
 ## Each session
 
-Codex works on the **Secondary** account first (`codex_secondary`, limits: `tools/codex_limits.py`) up to **90%** of either limit, then on **Main** (`codex`, limits: `tools/codex_limits.py ~/.codex`) up to **80%**, as of 2027-01-01. GPT-6.2 Sol at **medium** effort drafts and runs the blind test, the same writer as the first batches. In a trial, GPT-6.1 Terra missed essentials and padded its cards, and Sol at low effort wrote thinner topics. Claude edits every batch and publishes it. Use the plan's included usage only, **never credits**.
+Codex works only on the **Secondary** account (`codex_secondary`, limits: `tools/codex_limits.py`), up to **90%** of either limit. **Never use the primary account** (`codex`, `~/.codex`). When Secondary runs out, stop until it resets. GPT-6.2 Sol at **medium** effort drafts and runs the blind test, the same writer as the first batches. In a trial, GPT-6.1 Terra missed essentials and padded its cards, and Sol at low effort wrote thinner topics. Claude edits every batch and publishes it. Use the plan's included usage only, **never credits**.
 
 Once per computer, save every topic's article: `tools/fetch_articles.py` (20-60 minutes, 1.2 GB kept). Articles date from May 2026, so check anything that may have changed since.
 
