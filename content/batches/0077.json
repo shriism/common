@@ -1,0 +1,1606 @@
+[
+ {
+  "topic": "Internal combustion engine",
+  "facts": [
+   {
+    "id": "internal-combustion-engine/ignition",
+    "title": "Spark and compression",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A conventional gasoline engine ignites its fuel with a spark plug, while a diesel engine relies on air heated by compression.",
+    "detail": "A fuel injector sprays diesel fuel into the hot cylinder shortly before peak compression.",
+    "source": "https://en.wikipedia.org/wiki/Internal_combustion_engine",
+    "cards": [
+     {
+      "front": "What lights the fuel in a gasoline engine?",
+      "back": "A spark plug"
+     },
+     {
+      "front": "Diesel engines have no spark plugs. What lights the fuel?",
+      "back": "Air heated by being squeezed"
+     }
+    ]
+   },
+   {
+    "id": "internal-combustion-engine/exhaust",
+    "title": "Incomplete combustion",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "An engine can give off carbon monoxide in its exhaust when fuel burns incompletely.",
+    "detail": "Benzene is another hazardous pollutant these engines can release.",
+    "source": "https://en.wikipedia.org/wiki/Internal_combustion_engine",
+    "cards": [
+     {
+      "front": "Why is it deadly to run a car in a closed garage?",
+      "back": "The exhaust contains carbon monoxide"
+     }
+    ]
+   },
+   {
+    "id": "internal-combustion-engine/starter",
+    "title": "Electric starter",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Charles Kettering developed the electric starter for automobiles.",
+    "detail": "Before electric starters, drivers started combustion-engine cars with hand cranks.",
+    "source": "https://en.wikipedia.org/wiki/Internal_combustion_engine",
+    "cards": [
+     {
+      "front": "How did drivers start their cars before the electric starter?",
+      "back": "By turning a hand crank"
+     }
+    ]
+   },
+   {
+    "id": "internal-combustion-engine/inside",
+    "title": "Burning fuel inside",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "An internal combustion engine burns fuel inside its cylinders, and the expanding gas pushes the pistons. A steam engine burns its fuel outside, under a boiler.",
+    "detail": "It is the usual kind of engine in gasoline and diesel cars.",
+    "source": "https://en.wikipedia.org/wiki/Internal_combustion_engine",
+    "cards": [
+     {
+      "front": "Why is a car engine called an “internal” combustion engine?",
+      "back": "The fuel burns inside the engine itself"
+     },
+     {
+      "front": "What does burning fuel push to drive a car engine?",
+      "back": "Pistons"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Lever",
+  "facts": [
+   {
+    "id": "lever/fulcrum",
+    "title": "The pivot",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The fulcrum is the fixed point a lever turns around.",
+    "detail": "The other two elements are the load and the effort applied to move it.",
+    "source": "https://en.wikipedia.org/wiki/Lever",
+    "cards": [
+     {
+      "front": "What is the point a lever turns on called?",
+      "back": "The fulcrum"
+     }
+    ]
+   },
+   {
+    "id": "lever/archimedes",
+    "title": "Moving the world",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Archimedes is credited with saying he could move the world given a long enough lever and a place to set it.",
+    "detail": "The saying inspired the expression “an Archimedean lever,” which can mean a way to achieve something that seemed out of reach.",
+    "source": "https://en.wikipedia.org/wiki/Lever",
+    "cards": [
+     {
+      "front": "Who said he could move the world with a long enough lever?",
+      "back": "Archimedes"
+     }
+    ]
+   },
+   {
+    "id": "lever/first-class",
+    "title": "First-class lever",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In a first-class lever, such as a seesaw, the fulcrum sits between the effort and the load.",
+    "detail": "A balance scale and a pair of scissors use this arrangement too.",
+    "source": "https://en.wikipedia.org/wiki/Lever",
+    "cards": [
+     {
+      "front": "On a seesaw, where is the fulcrum?",
+      "back": "In the middle"
+     }
+    ]
+   },
+   {
+    "id": "lever/second-class",
+    "title": "Second-class lever",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A wheelbarrow is a second-class lever with its cargo between the wheel and the handles.",
+    "detail": "A nutcracker uses the same layout, with the nut between the hinge and the force applied to the handles.",
+    "source": "https://en.wikipedia.org/wiki/Lever",
+    "cards": [
+     {
+      "front": "What simple machine are wheelbarrows and nutcrackers examples of?",
+      "back": "The lever"
+     }
+    ]
+   },
+   {
+    "id": "lever/third-class",
+    "title": "Third-class lever",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In a third-class lever, such as tweezers, the effort is applied between the pivot and the load.",
+    "detail": "A fishing rod is another example of the same arrangement.",
+    "source": "https://en.wikipedia.org/wiki/Lever",
+    "cards": [
+     {
+      "front": "With tweezers, where do you push?",
+      "back": "Between the joined end and the tips"
+     }
+    ]
+   },
+   {
+    "id": "lever/trade-off",
+    "title": "A longer handle",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The farther from the fulcrum you push, the less force you need, but the farther you have to move the lever.",
+    "detail": "That is why it is easier to open a door by pushing far from its hinges.",
+    "source": "https://en.wikipedia.org/wiki/Lever",
+    "cards": [
+     {
+      "front": "Why does a longer crowbar make a job easier?",
+      "back": "Pushing farther from the fulcrum takes less force"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Robot",
+  "facts": [
+   {
+    "id": "robot/czech-play",
+    "title": "A word from theater",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The word “robot” reached the public through Karel Čapek’s 1920 Czech play R.U.R.",
+    "detail": "It comes from robota, meaning forced labor. Čapek credited his brother Josef with the idea.",
+    "source": "https://en.wikipedia.org/wiki/Robot",
+    "cards": [
+     {
+      "front": "The word “robot” comes from a 1920 play in what language?",
+      "back": "Czech"
+     },
+     {
+      "front": "“Robot” comes from a Czech word for what?",
+      "back": "Forced labor"
+     }
+    ]
+   },
+   {
+    "id": "robot/factory-arms",
+    "title": "On the factory floor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Industrial robot arms can do jobs such as welding and cutting.",
+    "detail": "At General Motors, an early programmable robot called Unimate lifted hot metal pieces from die-casting machines.",
+    "source": "https://en.wikipedia.org/wiki/Robot",
+    "cards": [
+     {
+      "front": "The first factory robots handled hot metal for which carmaker?",
+      "back": "General Motors"
+     },
+     {
+      "front": "Name a job robots often do in car factories.",
+      "back": "Welding, cutting or painting"
+     }
+    ]
+   },
+   {
+    "id": "robot/asimov",
+    "title": "Three fictional laws",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Science fiction writer Isaac Asimov created the Three Laws of Robotics, which put human safety ahead of obeying orders.",
+    "detail": "He introduced all three laws in the 1942 short story “Runaround.”",
+    "source": "https://en.wikipedia.org/wiki/Robot",
+    "cards": [
+     {
+      "front": "Which science fiction writer came up with the Three Laws of Robotics?",
+      "back": "Isaac Asimov"
+     },
+     {
+      "front": "What is the first of Asimov’s Three Laws of Robotics?",
+      "back": "A robot may not harm a human"
+     }
+    ]
+   },
+   {
+    "id": "robot/uncanny-valley",
+    "title": "Almost human",
+    "kind": "concept",
+    "importance": 3,
+    "statement": "The uncanny valley describes the unease people can feel at the sight of a robot that looks too human.",
+    "detail": "Science fiction uses this reaction as a recurring theme.",
+    "source": "https://en.wikipedia.org/wiki/Robot",
+    "cards": [
+     {
+      "front": "Robots that look almost human can feel creepy. What is this effect called?",
+      "back": "The uncanny valley"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Simple machine",
+  "facts": [
+   {
+    "id": "simple-machine/force-distance",
+    "title": "Force for distance",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A simple machine can move a load with less effort by spreading that effort over a greater distance.",
+    "detail": "With friction ignored, the work put into the machine equals the work it does on the load.",
+    "source": "https://en.wikipedia.org/wiki/Simple_machine",
+    "cards": [
+     {
+      "front": "A ramp makes lifting easier. What do you pay for using less force?",
+      "back": "You have to push farther"
+     }
+    ]
+   },
+   {
+    "id": "simple-machine/fixed-pulley",
+    "title": "A change in direction",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A stationary pulley can change the direction of a pull without increasing its force.",
+    "detail": "Most simple machines instead multiply the force applied to them.",
+    "source": "https://en.wikipedia.org/wiki/Simple_machine",
+    "cards": [
+     {
+      "front": "How does a single pulley on a flagpole help you?",
+      "back": "It lets you pull down to lift up"
+     }
+    ]
+   },
+   {
+    "id": "simple-machine/vise",
+    "title": "Inside a bench vise",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A bench vise combines a lever handle with a screw, making it a compound machine.",
+    "detail": "A gear train is another example, with several wheels and axles working in series.",
+    "source": "https://en.wikipedia.org/wiki/Simple_machine",
+    "cards": [
+     {
+      "front": "A screw is really which other simple machine, wrapped around a rod?",
+      "back": "An inclined plane, or ramp"
+     }
+    ]
+   },
+   {
+    "id": "simple-machine/friction",
+    "title": "Work lost as heat",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Friction in a simple machine turns some of its input energy into heat.",
+    "detail": "Mechanical efficiency measures the share of input power that comes out as useful power.",
+    "source": "https://en.wikipedia.org/wiki/Simple_machine",
+    "cards": [
+     {
+      "front": "What robs a real machine of some of the energy you put in?",
+      "back": "Friction"
+     }
+    ]
+   },
+   {
+    "id": "simple-machine/six",
+    "title": "The classic six",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The six classic simple machines are the lever, wheel and axle, pulley, inclined plane, wedge and screw.",
+    "detail": "Many complicated machines are combinations of these.",
+    "source": "https://en.wikipedia.org/wiki/Simple_machine",
+    "cards": [
+     {
+      "front": "Name as many of the six simple machines as you can.",
+      "back": "Lever, wheel and axle, pulley, inclined plane, wedge and screw"
+     },
+     {
+      "front": "An ax blade is an example of which simple machine?",
+      "back": "A wedge"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Steam engine",
+  "facts": [
+   {
+    "id": "steam-engine/piston",
+    "title": "From pressure to motion",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In a piston steam engine, steam pressure pushes a piston back and forth inside a cylinder.",
+    "detail": "A connecting rod and crank can turn that back-and-forth motion into rotation.",
+    "source": "https://en.wikipedia.org/wiki/Steam_engine",
+    "cards": [
+     {
+      "front": "What does the work in a steam engine?",
+      "back": "Steam pressure pushing a piston"
+     }
+    ]
+   },
+   {
+    "id": "steam-engine/atmospheric",
+    "title": "Newcomen and Watt",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Thomas Newcomen built the first practical steam engine with a piston in 1712. James Watt later made it far more efficient.",
+    "detail": "Watt’s engines went on to power factories as well as pumps.",
+    "source": "https://en.wikipedia.org/wiki/Steam_engine",
+    "cards": [
+     {
+      "front": "Who greatly improved the steam engine, helping to launch the Industrial Revolution?",
+      "back": "James Watt"
+     },
+     {
+      "front": "Which unit of power is named after an improver of the steam engine?",
+      "back": "The watt"
+     }
+    ]
+   },
+   {
+    "id": "steam-engine/early-mine-pump",
+    "title": "Draining flooded mines",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "One of the earliest uses of steam power was to pump water out of flooded mines.",
+    "detail": "Spanish inventor Jerónimo de Ayanz y Beaumont patented a steam-powered mine pump in 1606.",
+    "source": "https://en.wikipedia.org/wiki/Steam_engine",
+    "cards": [
+     {
+      "front": "What were the first steam engines used for?",
+      "back": "Pumping water out of mines"
+     }
+    ]
+   },
+   {
+    "id": "steam-engine/transport",
+    "title": "Trains and ships",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In the 1800s, steam engines began to power trains and ships, making travel much faster.",
+    "detail": "Diesel and electric engines later took their place.",
+    "source": "https://en.wikipedia.org/wiki/Steam_engine",
+    "cards": [
+     {
+      "front": "In the 1800s, steam power transformed which two kinds of transport?",
+      "back": "Trains and ships"
+     }
+    ]
+   },
+   {
+    "id": "steam-engine/turbines",
+    "title": "Steam today",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Most of the world’s electricity still comes from steam, which spins turbines in power plants.",
+    "detail": "The heat can come from coal, gas or nuclear fuel.",
+    "source": "https://en.wikipedia.org/wiki/Steam_engine",
+    "cards": [
+     {
+      "front": "Steam still makes much of our electricity. What does it spin?",
+      "back": "Turbines"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Wheel",
+  "facts": [
+   {
+    "id": "wheel/early-pottery",
+    "title": "Early potter’s wheels",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Potters were using wheels in what is now western Ukraine by the middle of the fifth millennium BCE.",
+    "detail": "That find predates the earliest evidence of a potter’s wheel in Mesopotamia.",
+    "source": "https://en.wikipedia.org/wiki/Wheel",
+    "cards": [
+     {
+      "front": "Some of the first wheels weren’t for moving things. What craft used them?",
+      "back": "Pottery"
+     }
+    ]
+   },
+   {
+    "id": "wheel/sumerian-wagons",
+    "title": "Wagons on clay",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Clay tablets from ancient Mesopotamia show wheeled wagons around 3500 BCE.",
+    "detail": "The images come from Uruk, a city of the Sumerian civilization.",
+    "source": "https://en.wikipedia.org/wiki/Wheel",
+    "cards": [
+     {
+      "front": "About how old are the earliest wheeled vehicles?",
+      "back": "5,500 years"
+     },
+     {
+      "front": "In which ancient region do clay tablets show wheeled wagons around 3500 BCE?",
+      "back": "Mesopotamia"
+     }
+    ]
+   },
+   {
+    "id": "wheel/axle",
+    "title": "From sliding to rolling",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A wheel turns on an axle bearing, letting a load roll instead of sliding along the ground.",
+    "detail": "In a simple bearing, the axle passes through a round hole.",
+    "source": "https://en.wikipedia.org/wiki/Wheel",
+    "cards": [
+     {
+      "front": "What is the rod a wheel turns on called?",
+      "back": "An axle"
+     },
+     {
+      "front": "Why is it easier to roll a load than to drag it?",
+      "back": "There is less friction"
+     }
+    ]
+   },
+   {
+    "id": "wheel/american-toys",
+    "title": "Wheels before European contact",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Wheeled transportation did not develop in the Americas before European contact, although small wheeled items existed.",
+    "detail": "Archaeologists in Mexico have found wheeled artifacts interpreted as children’s toys.",
+    "source": "https://en.wikipedia.org/wiki/Wheel",
+    "cards": [
+     {
+      "front": "Ancient people in Mexico knew about wheels. What did they put them on?",
+      "back": "Small figures that may have been toys"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Aircraft",
+  "facts": [
+   {
+    "id": "aircraft/wright-flight",
+    "title": "First powered flight",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1903, the Wright brothers made the first controlled, powered flight in a crewed heavier-than-air aircraft.",
+    "detail": "Their success followed experiments with wing design and flight control.",
+    "source": "https://en.wikipedia.org/wiki/Aircraft",
+    "cards": [
+     {
+      "front": "Who made the first powered airplane flight, in 1903?",
+      "back": "The Wright brothers"
+     },
+     {
+      "front": "In which state did the Wright brothers first fly, near Kitty Hawk?",
+      "back": "North Carolina"
+     }
+    ]
+   },
+   {
+    "id": "aircraft/airfoil",
+    "title": "Lift against gravity",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The upward force that supports a conventional airplane in flight is lift generated by its wings.",
+    "detail": "Some aircraft can also counter gravity using thrust directed downward.",
+    "source": "https://en.wikipedia.org/wiki/Aircraft",
+    "cards": [
+     {
+      "front": "What is the upward force on an airplane’s wings called?",
+      "back": "Lift"
+     }
+    ]
+   },
+   {
+    "id": "aircraft/rotor",
+    "title": "Spinning wings",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A helicopter gets lift from wings that spin around a mast, forming a rotor.",
+    "detail": "Helicopters can take off and land vertically.",
+    "source": "https://en.wikipedia.org/wiki/Aircraft",
+    "cards": [
+     {
+      "front": "What does a helicopter have instead of fixed wings?",
+      "back": "Spinning blades, called a rotor"
+     }
+    ]
+   },
+   {
+    "id": "aircraft/balloon",
+    "title": "Buoyancy in air",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A hot-air balloon floats because the heated air it contains is less dense than the surrounding air.",
+    "detail": "Lighter-than-air craft can also use gases such as helium or hydrogen.",
+    "source": "https://en.wikipedia.org/wiki/Aircraft",
+    "cards": [
+     {
+      "front": "Why does a hot-air balloon rise?",
+      "back": "Hot air is lighter than the cool air around it"
+     }
+    ]
+   },
+   {
+    "id": "aircraft/jet",
+    "title": "Jet propulsion",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Jet engines can propel aircraft faster than engines that drive propellers.",
+    "detail": "At around 40,000 feet and above, jet engines can also operate more efficiently than propeller engines.",
+    "source": "https://en.wikipedia.org/wiki/Aircraft",
+    "cards": [
+     {
+      "front": "What kind of engine lets airliners fly faster and higher than propeller planes?",
+      "back": "The jet engine"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Bicycle",
+  "facts": [
+   {
+    "id": "bicycle/penny-farthing",
+    "title": "High front wheel",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The penny-farthing had a large front wheel beneath a high seat.",
+    "detail": "The high seat made the bicycle difficult to mount and dismount.",
+    "source": "https://en.wikipedia.org/wiki/Bicycle",
+    "cards": [
+     {
+      "front": "Which old bicycle had a huge front wheel and a tiny back one?",
+      "back": "The penny-farthing"
+     },
+     {
+      "front": "Why was the penny-farthing dangerous?",
+      "back": "The rider sat very high up"
+     }
+    ]
+   },
+   {
+    "id": "bicycle/safety",
+    "title": "The safety design",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The safety bicycle used a chain to drive the rear wheel, allowing a lower seat than on a high-wheel bicycle.",
+    "detail": "Modern upright bicycles still follow much the same basic design as the earliest chain-driven safety models.",
+    "source": "https://en.wikipedia.org/wiki/Bicycle",
+    "cards": [
+     {
+      "front": "What did the “safety bicycle” use to drive the back wheel?",
+      "back": "A chain"
+     },
+     {
+      "front": "Why was the chain-driven bicycle of the 1880s called the “safety” bicycle?",
+      "back": "The rider sat closer to the ground"
+     }
+    ]
+   },
+   {
+    "id": "bicycle/freedom",
+    "title": "Freedom on two wheels",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Nineteenth-century suffragists hailed the bicycle as a means of increasing women’s independence.",
+    "detail": "Susan B. Anthony praised its role in women’s emancipation in an 1896 interview.",
+    "source": "https://en.wikipedia.org/wiki/Bicycle",
+    "cards": [
+     {
+      "front": "Susan B. Anthony praised what machine for giving women freedom?",
+      "back": "The bicycle"
+     }
+    ]
+   },
+   {
+    "id": "bicycle/worldwide",
+    "title": "A billion bikes",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "By the early 21st century, there were more than a billion bicycles worldwide.",
+    "detail": "In many regions, bicycles are a principal way to get around.",
+    "source": "https://en.wikipedia.org/wiki/Bicycle",
+    "cards": [
+     {
+      "front": "About how many bicycles are there in the world?",
+      "back": "More than a billion"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Bridge",
+  "facts": [
+   {
+    "id": "bridge/beam",
+    "title": "Horizontal beams",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A beam bridge spans an obstacle on one or more horizontal beams.",
+    "detail": "Railways commonly use this design.",
+    "source": "https://en.wikipedia.org/wiki/Bridge",
+    "cards": [
+     {
+      "front": "What is the simplest kind of bridge, like a log across a stream?",
+      "back": "A beam bridge"
+     }
+    ]
+   },
+   {
+    "id": "bridge/arch",
+    "title": "A load on an arch",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "An arch bridge carries its load through a curved support that is under compression.",
+    "detail": "The ends need strong supports to keep the arch from spreading outward.",
+    "source": "https://en.wikipedia.org/wiki/Bridge",
+    "cards": [
+     {
+      "front": "What kind of bridge, used by the Romans, carries weight through a curve?",
+      "back": "An arch bridge"
+     }
+    ]
+   },
+   {
+    "id": "bridge/suspension",
+    "title": "Landmarks on cables",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The Golden Gate Bridge and the Brooklyn Bridge are both suspension bridges, a design that uses cables to support the deck.",
+    "detail": "Suspension and cable-stayed designs make the longest spans possible.",
+    "source": "https://en.wikipedia.org/wiki/Bridge",
+    "cards": [
+     {
+      "front": "What type of bridge is the Golden Gate Bridge?",
+      "back": "A suspension bridge"
+     },
+     {
+      "front": "What holds up the deck of a suspension bridge?",
+      "back": "Cables hung from towers"
+     },
+     {
+      "front": "The Brooklyn Bridge links Brooklyn with which other part of New York City?",
+      "back": "Manhattan"
+     }
+    ]
+   },
+   {
+    "id": "bridge/tacoma",
+    "title": "Tacoma Narrows collapse",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Tacoma Narrows Bridge collapsed in 1940 after wind set it fluttering.",
+    "detail": "The wind was much slower than the maximum speed the bridge was designed to withstand.",
+    "source": "https://en.wikipedia.org/wiki/Bridge",
+    "cards": [
+     {
+      "front": "Why did the Tacoma Narrows Bridge twist and collapse in 1940?",
+      "back": "Wind set it shaking"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Canal",
+  "facts": [
+   {
+    "id": "canal/locks",
+    "title": "Changing water levels",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A canal lock raises or lowers a boat by changing the water level inside a chamber.",
+    "detail": "A series of locks can take boats up or down a hill in steps.",
+    "source": "https://en.wikipedia.org/wiki/Canal",
+    "cards": [
+     {
+      "front": "How do boats climb a hill on a canal?",
+      "back": "Through locks"
+     },
+     {
+      "front": "What changes inside a canal lock to lift a boat?",
+      "back": "The water level"
+     }
+    ]
+   },
+   {
+    "id": "canal/suez",
+    "title": "A sea-level crossing",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Suez Canal is a sea-level shipping route with no locks.",
+    "detail": "How deep a ship sits in the water generally determines whether it can use the canal.",
+    "source": "https://en.wikipedia.org/wiki/Canal",
+    "cards": [
+     {
+      "front": "The Suez Canal has no locks. Why not?",
+      "back": "The seas at both ends are at about the same level"
+     }
+    ]
+   },
+   {
+    "id": "canal/panama",
+    "title": "Across the divide",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Opened in 1914, the Panama Canal carries ships across a drainage divide.",
+    "detail": "Larger locks opened in 2016, allowing larger ships to pass.",
+    "source": "https://en.wikipedia.org/wiki/Canal",
+    "cards": [
+     {
+      "front": "Which canal, opened in 1914, links the Atlantic and the Pacific?",
+      "back": "The Panama Canal"
+     }
+    ]
+   },
+   {
+    "id": "canal/erie",
+    "title": "From Hudson to Erie",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "New York’s Erie Canal, opened in 1825, linked the Hudson River at Albany to Lake Erie at Buffalo.",
+    "detail": "The Hudson already led to the Atlantic, so the canal completed a navigable route between the ocean and the Great Lakes.",
+    "source": "https://en.wikipedia.org/wiki/Canal",
+    "cards": [
+     {
+      "front": "Which city sits at the Lake Erie end of the Erie Canal?",
+      "back": "Buffalo"
+     }
+    ]
+   },
+   {
+    "id": "canal/grand-canal",
+    "title": "Beijing to Hangzhou",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "China’s Grand Canal runs from Beijing to Hangzhou.",
+    "detail": "It covers 1,115 miles.",
+    "source": "https://en.wikipedia.org/wiki/Canal",
+    "cards": [
+     {
+      "front": "The Grand Canal, more than 1,000 miles long, is in which country?",
+      "back": "China"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Car",
+  "facts": [
+   {
+    "id": "car/benz",
+    "title": "Benz Patent-Motorwagen",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Carl Benz patented the Benz Patent-Motorwagen in 1886, marking the arrival of a practical, marketable automobile.",
+    "detail": "Earlier self-propelled road vehicles included a steam-powered design by Nicolas-Joseph Cugnot.",
+    "source": "https://en.wikipedia.org/wiki/Car",
+    "cards": [
+     {
+      "front": "Who patented the first practical car in 1886?",
+      "back": "Carl Benz"
+     },
+     {
+      "front": "In which country was the car with a gasoline engine born?",
+      "back": "Germany"
+     }
+    ]
+   },
+   {
+    "id": "car/ford-line",
+    "title": "Ford’s moving line",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Henry Ford introduced the first moving assembly line for cars in 1913.",
+    "detail": "By 1914, a Ford assembly-line worker could buy a Model T with four months of pay.",
+    "source": "https://en.wikipedia.org/wiki/Car",
+    "cards": [
+     {
+      "front": "What did Henry Ford introduce in 1913 to build cars faster?",
+      "back": "The moving assembly line"
+     },
+     {
+      "front": "Which Ford car was the first that ordinary people could afford?",
+      "back": "The Model T"
+     }
+    ]
+   },
+   {
+    "id": "car/early-electric",
+    "title": "Electric cars return",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Electric cars date back to the 1800s, but they became widespread only in the 2020s.",
+    "detail": "Gasoline cars pushed them aside in the early 1900s.",
+    "source": "https://en.wikipedia.org/wiki/Car",
+    "cards": [
+     {
+      "front": "When were the first electric cars built?",
+      "back": "In the 1800s"
+     }
+    ]
+   },
+   {
+    "id": "car/seat-belt",
+    "title": "Seat belts",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Volvo introduced the modern three-point seat belt in 1959 and let other carmakers use the design for free.",
+    "detail": "Its inventor, Nils Bohlin, had worked on ejection seats for planes.",
+    "source": "https://en.wikipedia.org/wiki/Seat_belt",
+    "cards": [
+     {
+      "front": "What safety device did Volvo introduce in 1959 and share with other carmakers?",
+      "back": "The three-point seat belt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Road",
+  "facts": [
+   {
+    "id": "road/roman-network",
+    "title": "Roman military roads",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Romans built straight stone roads across Europe and North Africa to support military campaigns.",
+    "detail": "At the empire’s peak, 29 major roads led out from Rome.",
+    "source": "https://en.wikipedia.org/wiki/Road",
+    "cards": [
+     {
+      "front": "Why did the Romans build so many straight stone roads?",
+      "back": "To move their armies"
+     }
+    ]
+   },
+   {
+    "id": "road/asphalt",
+    "title": "Asphalt",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Most paved roads today are covered with asphalt, a sticky black petroleum product mixed with crushed stone.",
+    "detail": "Crews can renew a worn road by adding a thin new layer on top.",
+    "source": "https://en.wikipedia.org/wiki/Road",
+    "cards": [
+     {
+      "front": "What black material covers most modern paved roads?",
+      "back": "Asphalt"
+     }
+    ]
+   },
+   {
+    "id": "road/traffic-side",
+    "title": "Roundabout direction",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Traffic moves counterclockwise around roundabouts in countries that drive on the right and clockwise in countries that drive on the left.",
+    "detail": "On a two-way road where traffic keeps right, the nearest approaching lane comes from a pedestrian’s left.",
+    "source": "https://en.wikipedia.org/wiki/Road",
+    "cards": [
+     {
+      "front": "In which direction does traffic circle a roundabout in the United States?",
+      "back": "Counterclockwise"
+     },
+     {
+      "front": "Name a country where people drive on the left.",
+      "back": "The United Kingdom, Japan, India or Australia, among others"
+     }
+    ]
+   },
+   {
+    "id": "road/darien",
+    "title": "Darién Gap",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Pan-American Highway has a single break, at the Darién Gap.",
+    "detail": "The gap keeps the road networks of North America and South America from joining up.",
+    "source": "https://en.wikipedia.org/wiki/Road",
+    "cards": [
+     {
+      "front": "The Pan-American Highway runs from Alaska to Argentina, except for one gap. Where?",
+      "back": "The Darién Gap, between Panama and Colombia"
+     }
+    ]
+   },
+   {
+    "id": "road/interstate",
+    "title": "Interstate highways",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "President Dwight Eisenhower signed the 1956 law that launched the Interstate Highway System.",
+    "detail": "He had seen the value of Germany’s autobahns during World War II.",
+    "source": "https://en.wikipedia.org/wiki/Interstate_Highway_System",
+    "cards": [
+     {
+      "front": "Which president launched the Interstate Highway System in 1956?",
+      "back": "Dwight Eisenhower"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ship",
+  "facts": [
+   {
+    "id": "ship/buoyancy",
+    "title": "Why steel floats",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A steel ship floats because its hull displaces enough water for buoyancy to balance its weight.",
+    "detail": "When the ship sits lower, its hull displaces more water.",
+    "source": "https://en.wikipedia.org/wiki/Ship",
+    "cards": [
+     {
+      "front": "Steel sinks, so why does a steel ship float?",
+      "back": "Its hull pushes aside enough water to hold it up"
+     }
+    ]
+   },
+   {
+    "id": "ship/propulsion",
+    "title": "Sails, steam and diesel",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Commercial shipping shifted from sail to steam power and later largely to diesel engines.",
+    "detail": "As steam engines became more fuel efficient, steamships became more competitive with sailing ships.",
+    "source": "https://en.wikipedia.org/wiki/Ship",
+    "cards": [
+     {
+      "front": "What replaced sails on ships in the 1800s?",
+      "back": "Steam engines"
+     },
+     {
+      "front": "What kind of engine powers most large ships today?",
+      "back": "Diesel"
+     }
+    ]
+   },
+   {
+    "id": "ship/containers",
+    "title": "The rise of container ships",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The rise of container ships from the 1960s led to larger ships and dedicated container routes.",
+    "detail": "The change also reduced the role of traditional general cargo vessels.",
+    "source": "https://en.wikipedia.org/wiki/Ship",
+    "cards": [
+     {
+      "front": "How did the rise of container shipping affect ship size?",
+      "back": "Ships became larger"
+     }
+    ]
+   },
+   {
+    "id": "ship/hulls",
+    "title": "Two hulls, three hulls",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A catamaran has two hulls, while a trimaran has three.",
+    "detail": "Multiple hulls usually sit parallel to each other and are joined by rigid arms.",
+    "source": "https://en.wikipedia.org/wiki/Ship",
+    "cards": [
+     {
+      "front": "How many hulls does a trimaran have?",
+      "back": "Three"
+     }
+    ]
+   },
+   {
+    "id": "ship/ocean-liners",
+    "title": "Ocean liners",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Ocean liners carry people from one destination to another, while cruise ships are designed for pleasure voyages.",
+    "detail": "Ocean liners declined as air travel expanded in the late 20th century.",
+    "source": "https://en.wikipedia.org/wiki/Ship",
+    "cards": [
+     {
+      "front": "What ended the age of the great ocean liners?",
+      "back": "Air travel"
+     }
+    ]
+   },
+   {
+    "id": "ship/titanic",
+    "title": "The Titanic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Titanic sank on its first voyage in April 1912 after hitting an iceberg. About 1,500 people died.",
+    "detail": "It didn’t carry enough lifeboats for everyone aboard.",
+    "source": "https://en.wikipedia.org/wiki/Titanic",
+    "cards": [
+     {
+      "front": "What sank the Titanic in 1912?",
+      "back": "An iceberg"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Train",
+  "facts": [
+   {
+    "id": "train/trevithick",
+    "title": "The first steam train",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A locomotive built by Richard Trevithick powered the first steam train in 1804.",
+    "detail": "In 1825, George Stephenson hauled more than 400 passengers on the Stockton and Darlington Railway.",
+    "source": "https://en.wikipedia.org/wiki/Train",
+    "cards": [
+     {
+      "front": "What powered the first trains with engines, in the early 1800s?",
+      "back": "Steam"
+     }
+    ]
+   },
+   {
+    "id": "train/american-west",
+    "title": "A railroad across America",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first U.S. transcontinental railroad, finished in 1869, linked the East with California and brought new settlers west.",
+    "detail": "Its two halves met at Promontory Summit in Utah.",
+    "source": "https://en.wikipedia.org/wiki/Train",
+    "cards": [
+     {
+      "front": "What linked the eastern United States with California by rail in 1869?",
+      "back": "The transcontinental railroad"
+     },
+     {
+      "front": "In which state did the two halves of the first transcontinental railroad meet?",
+      "back": "Utah"
+     }
+    ]
+   },
+   {
+    "id": "train/high-speed-era",
+    "title": "The start of high-speed rail",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The world’s first high-speed rail service opened in 1964.",
+    "detail": "It was the Japanese Shinkansen. In the following decades, high-speed rail spread through much of Europe and East Asia.",
+    "source": "https://en.wikipedia.org/wiki/Train",
+    "cards": [
+     {
+      "front": "Which country opened the first high-speed railway, in 1964?",
+      "back": "Japan"
+     },
+     {
+      "front": "What is Japan’s high-speed bullet train called?",
+      "back": "The Shinkansen"
+     }
+    ]
+   },
+   {
+    "id": "train/maglev",
+    "title": "Floating above the track",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A maglev train uses magnetic levitation to float above a guideway.",
+    "detail": "High-speed maglev trains can travel faster than the fastest trains that run on conventional tracks.",
+    "source": "https://en.wikipedia.org/wiki/Train",
+    "cards": [
+     {
+      "front": "What holds a maglev train above its track?",
+      "back": "Magnets"
+     }
+    ]
+   },
+   {
+    "id": "train/air-brakes",
+    "title": "Braking the whole train",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "George Westinghouse’s automatic air brake uses compressed air to apply brakes across a train at the same time.",
+    "detail": "Earlier brakemen turned hand-operated brake wheels on individual cars.",
+    "source": "https://en.wikipedia.org/wiki/Train",
+    "cards": [
+     {
+      "front": "What did George Westinghouse invent that made trains much safer?",
+      "back": "The air brake"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Vehicle",
+  "facts": [
+   {
+    "id": "vehicle/oldest-canoe",
+    "title": "A canoe from a bog",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Among the oldest excavated vehicles is the Pesse canoe, a logboat found in a Dutch bog.",
+    "detail": "Carbon dating puts it at roughly 9,500 to 10,000 years old.",
+    "source": "https://en.wikipedia.org/wiki/Vehicle",
+    "cards": [
+     {
+      "front": "What is the oldest kind of vehicle ever found?",
+      "back": "A boat"
+     },
+     {
+      "front": "The oldest boat ever found, a 10,000-year-old canoe, came from a bog in which country?",
+      "back": "The Netherlands"
+     }
+    ]
+   },
+   {
+    "id": "vehicle/ground-types",
+    "title": "Land vehicles",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Land vehicles can use wheels, tracks, rails or skis where they meet the ground.",
+    "detail": "Trams and monorails are examples of vehicles that run on rails.",
+    "source": "https://en.wikipedia.org/wiki/Vehicle",
+    "cards": [
+     {
+      "front": "What do tanks and bulldozers have instead of wheels?",
+      "back": "Tracks"
+     }
+    ]
+   },
+   {
+    "id": "vehicle/wheeled-majority",
+    "title": "The most common design",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Wheels are by far the most common way vehicles move.",
+    "detail": "Wheeled vehicles usually steer by turning either their front or rear wheels.",
+    "source": "https://en.wikipedia.org/wiki/Vehicle",
+    "cards": [
+     {
+      "front": "What do most vehicles move on?",
+      "back": "Wheels"
+     },
+     {
+      "front": "When a car turns, which wheels usually steer it?",
+      "back": "The front ones"
+     }
+    ]
+   },
+   {
+    "id": "vehicle/outside-power",
+    "title": "Energy from outside",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Some vehicles take their energy from outside, such as an electric streetcar drawing power from overhead lines.",
+    "detail": "Sailboats and solar-powered cars are other examples of vehicles that can draw on external energy.",
+    "source": "https://en.wikipedia.org/wiki/Vehicle",
+    "cards": [
+     {
+      "front": "Where does a streetcar get its power?",
+      "back": "From overhead electric lines"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pottery",
+  "facts": [
+   {
+    "id": "pottery/firing",
+    "title": "From clay to ceramic",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Pottery is shaped from clay and hardened by firing it at high temperatures.",
+    "detail": "Clay can be fired in a bonfire or pit as well as in a kiln.",
+    "source": "https://en.wikipedia.org/wiki/Pottery",
+    "cards": [
+     {
+      "front": "What turns soft clay into hard pottery?",
+      "back": "Baking it at high heat (firing)"
+     },
+     {
+      "front": "What is the special oven for pottery called?",
+      "back": "A kiln"
+     }
+    ]
+   },
+   {
+    "id": "pottery/wares",
+    "title": "Three traditional wares",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The three traditional types of pottery are earthenware, stoneware and porcelain.",
+    "detail": "Any of the three can be glazed or left unglazed.",
+    "source": "https://en.wikipedia.org/wiki/Pottery",
+    "cards": [
+     {
+      "front": "Earthenware and stoneware are two types of pottery. What is the third, the finest?",
+      "back": "Porcelain"
+     }
+    ]
+   },
+   {
+    "id": "pottery/porosity",
+    "title": "Porous and nonporous",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Unglazed earthenware is porous, while stoneware resists water passing through it.",
+    "detail": "Glazing made it possible to produce impermeable pottery vessels.",
+    "source": "https://en.wikipedia.org/wiki/Pottery",
+    "cards": [
+     {
+      "front": "Why is pottery often given a shiny glaze?",
+      "back": "To make it waterproof"
+     }
+    ]
+   },
+   {
+    "id": "pottery/jiangxi",
+    "title": "Early pots in China",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The earliest known pottery vessels were found in Jiangxi, China, and date to about 18,000 BCE.",
+    "detail": "An even older ceramic find, from what is now the Czech Republic, is a human figurine.",
+    "source": "https://en.wikipedia.org/wiki/Pottery",
+    "cards": [
+     {
+      "front": "The oldest known pots, about 20,000 years old, come from which country?",
+      "back": "China"
+     }
+    ]
+   },
+   {
+    "id": "pottery/sherds",
+    "title": "Dating a site",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Archaeologists use pottery fragments to help date sites, including those from cultures that left no writing.",
+    "detail": "Fired pottery fragments often survive long after objects made from organic materials decay.",
+    "source": "https://en.wikipedia.org/wiki/Pottery",
+    "cards": [
+     {
+      "front": "Why do archaeologists love broken pots?",
+      "back": "They last for ages and help date a site"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Armour",
+  "facts": [
+   {
+    "id": "armour/mail-plate",
+    "title": "Mail and plate",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Mail is made of interlocking rings, while the full plate harness of a later medieval knight used steel plates.",
+    "detail": "Even after plate became common, mail continued to protect difficult-to-cover joints such as elbows and armpits.",
+    "source": "https://en.wikipedia.org/wiki/Armour",
+    "cards": [
+     {
+      "front": "What medieval armor was made of linked metal rings?",
+      "back": "Mail, or chain mail"
+     },
+     {
+      "front": "Why did knights in plate armor still wear some mail?",
+      "back": "To cover joints like the armpits"
+     }
+    ]
+   },
+   {
+    "id": "armour/firearms",
+    "title": "Plate in the gunpowder age",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Early firearms prompted armor makers to keep developing plate armor, but musket fire could still pierce it.",
+    "detail": "From the mid-1500s onward, foot soldiers gradually shed pieces of plate to save weight.",
+    "source": "https://en.wikipedia.org/wiki/Armour",
+    "cards": [
+     {
+      "front": "What made knights’ armor useless in the end?",
+      "back": "Guns"
+     }
+    ]
+   },
+   {
+    "id": "armour/kevlar",
+    "title": "Fabric in ballistic vests",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Ballistic vests can use Kevlar fabric together with ceramic or metal plates.",
+    "detail": "Police officers, security guards and some military personnel wear these vests.",
+    "source": "https://en.wikipedia.org/wiki/Armour",
+    "cards": [
+     {
+      "front": "What strong fiber is used in bulletproof vests?",
+      "back": "Kevlar"
+     }
+    ]
+   },
+   {
+    "id": "armour/tanks",
+    "title": "The first tanks",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first tanks were produced during World War I.",
+    "detail": "In military usage, “armor” came to refer to tank and mechanized infantry forces as well as protective plating.",
+    "source": "https://en.wikipedia.org/wiki/Armour",
+    "cards": [
+     {
+      "front": "In which war did tanks first appear?",
+      "back": "World War I"
+     },
+     {
+      "front": "Why does an army call its tank units “armor”?",
+      "back": "Tanks are covered in protective steel"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Firearm",
+  "facts": [
+   {
+    "id": "firearm/song-china",
+    "title": "Early firearms in China",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The first firearms originated in Song dynasty China in the 10th century.",
+    "detail": "An early type, the fire lance, used gunpowder.",
+    "source": "https://en.wikipedia.org/wiki/Firearm",
+    "cards": [
+     {
+      "front": "Firearms were invented in which country?",
+      "back": "China"
+     },
+     {
+      "front": "What Chinese invention made guns possible?",
+      "back": "Gunpowder"
+     }
+    ]
+   },
+   {
+    "id": "firearm/rifling",
+    "title": "Spin from grooves",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Rifling consists of spiral grooves inside a barrel that give a bullet a stabilizing spin.",
+    "detail": "Rifles developed from earlier long guns such as muskets.",
+    "source": "https://en.wikipedia.org/wiki/Firearm",
+    "cards": [
+     {
+      "front": "What does a rifle’s barrel have that gives the rifle its name?",
+      "back": "Spiral grooves inside"
+     },
+     {
+      "front": "Why are bullets made to spin?",
+      "back": "So they fly straighter"
+     }
+    ]
+   },
+   {
+    "id": "firearm/musket",
+    "title": "The smoothbore musket",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Early muskets were usually smoothbore long guns.",
+    "detail": "They fired round shot and remained in use into the 19th century.",
+    "source": "https://en.wikipedia.org/wiki/Firearm",
+    "cards": [
+     {
+      "front": "What gun did most foot soldiers carry in the American Revolution?",
+      "back": "The musket"
+     }
+    ]
+   },
+   {
+    "id": "firearm/automatic",
+    "title": "From muskets to machine guns",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "The machine gun marked a shift from the smoothbore musket era toward weapons designed for sustained automatic fire.",
+    "detail": "The Maxim gun is one example of a machine gun.",
+    "source": "https://en.wikipedia.org/wiki/Firearm",
+    "cards": [
+     {
+      "front": "What makes a gun a machine gun?",
+      "back": "It keeps firing while the trigger is held"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Knife",
+  "facts": [
+   {
+    "id": "knife/oldowan",
+    "title": "An early cutting tool",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Oldowan tool tradition includes knives from at least 2.5 million years ago.",
+    "detail": "These finds place knives among humanity’s earliest tools.",
+    "source": "https://en.wikipedia.org/wiki/Knife",
+    "cards": [
+     {
+      "front": "About how long ago did human ancestors make the first stone knives?",
+      "back": "2.5 million years"
+     }
+    ]
+   },
+   {
+    "id": "knife/stone",
+    "title": "Early blade materials",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Early knives could be made from stones such as flint and obsidian.",
+    "detail": "Later blade materials included copper, bronze, iron and steel.",
+    "source": "https://en.wikipedia.org/wiki/Knife",
+    "cards": [
+     {
+      "front": "What volcanic glass makes an extremely sharp blade?",
+      "back": "Obsidian"
+     },
+     {
+      "front": "Before metal, what were knives made of?",
+      "back": "Stone, such as flint"
+     }
+    ]
+   },
+   {
+    "id": "knife/steel",
+    "title": "Blade steel tradeoffs",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Carbon steel knife blades can take a keener edge than stainless steel blades, but are more prone to rust.",
+    "detail": "Carbon steel holds its edge well and is easy to sharpen, though it rusts more readily.",
+    "source": "https://en.wikipedia.org/wiki/Knife",
+    "cards": [
+     {
+      "front": "Carbon steel knives are easy to sharpen. What is their drawback compared with stainless steel?",
+      "back": "They rust"
+     },
+     {
+      "front": "What does stainless steel resist that ordinary steel doesn’t?",
+      "back": "Rust"
+     }
+    ]
+   },
+   {
+    "id": "knife/cutlery",
+    "title": "At the place setting",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Butter knives and steak knives are types of table knives used at a place setting.",
+    "detail": "Chef’s knives and paring knives are designed for preparing food in the kitchen.",
+    "source": "https://en.wikipedia.org/wiki/Knife",
+    "cards": [
+     {
+      "front": "What is the small knife for peeling and trimming vegetables called?",
+      "back": "A paring knife"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Weapon",
+  "facts": [
+   {
+    "id": "weapon/spears",
+    "title": "The Schöningen finds",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Schöningen spears are wooden weapons more than 300,000 years old.",
+    "detail": "Eight spears were recovered.",
+    "source": "https://en.wikipedia.org/wiki/Weapon",
+    "cards": [
+     {
+      "front": "The oldest known wooden weapons are more than 300,000 years old. What are they?",
+      "back": "Spears"
+     }
+    ]
+   },
+   {
+    "id": "weapon/swords",
+    "title": "Bronze Age swords",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Metalworking in the Bronze Age made swords possible.",
+    "detail": "Copper tools preceded Bronze Age swords in the development of these metal implements.",
+    "source": "https://en.wikipedia.org/wiki/Weapon",
+    "cards": [
+     {
+      "front": "Which weapon only became possible once people could work metal?",
+      "back": "The sword"
+     }
+    ]
+   },
+   {
+    "id": "weapon/bows",
+    "title": "Before firearms",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Early foot soldiers used spears at close range and bows at a distance.",
+    "detail": "As armies standardized soldiers’ equipment, infantry moved toward pikes.",
+    "source": "https://en.wikipedia.org/wiki/Weapon",
+    "cards": [
+     {
+      "front": "Before guns, what weapon let soldiers strike from far away?",
+      "back": "The bow"
+     }
+    ]
+   },
+   {
+    "id": "weapon/mass-destruction",
+    "title": "Industrial warfare",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "World War I marked the arrival of weapons of mass destruction such as chemical weapons.",
+    "detail": "New weapons were developed quickly as industrial warfare expanded.",
+    "source": "https://en.wikipedia.org/wiki/Weapon",
+    "cards": [
+     {
+      "front": "In which war was poison gas first used on a large scale?",
+      "back": "World War I"
+     },
+     {
+      "front": "Nuclear, chemical and biological weapons are together called what?",
+      "back": "Weapons of mass destruction"
+     }
+    ]
+   },
+   {
+    "id": "weapon/arms-control",
+    "title": "Limits by treaty",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Arms control uses agreements to restrict weapons development, production, stockpiling, spread or use.",
+    "detail": "International limits can cover small arms as well as weapons of mass destruction.",
+    "source": "https://en.wikipedia.org/wiki/Weapon",
+    "cards": [
+     {
+      "front": "What do we call treaties that limit weapons?",
+      "back": "Arms control"
+     }
+    ]
+   }
+  ]
+ }
+]
