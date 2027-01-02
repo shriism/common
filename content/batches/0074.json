@@ -1,0 +1,1560 @@
+[
+ {
+  "topic": "Singapore",
+  "facts": [
+   {
+    "id": "singapore/first-prime-minister",
+    "title": "First prime minister",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Lee Kuan Yew was Singapore's first prime minister.",
+    "detail": "Yusof bin Ishak became the first president.",
+    "source": "https://en.wikipedia.org/wiki/Singapore",
+    "cards": [
+     {
+      "front": "Who was the first prime minister of independent Singapore?",
+      "back": "Lee Kuan Yew"
+     }
+    ]
+   },
+   {
+    "id": "singapore/shipping-hub",
+    "title": "Shipping hub",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Singapore is a major shipping hub at the southern tip of the Malay Peninsula.",
+    "detail": "In 1819 Stamford Raffles set up a British trading post there.",
+    "source": "https://en.wikipedia.org/wiki/Singapore",
+    "cards": [
+     {
+      "front": "Which tiny country at the tip of the Malay Peninsula has one of the world’s busiest ports?",
+      "back": "Singapore"
+     },
+     {
+      "front": "Which Southeast Asian shipping hub is marked?",
+      "back": "Singapore",
+      "map": {
+       "latitude": 1.283,
+       "longitude": 103.833,
+       "radiusKm": 50
+      }
+     }
+    ]
+   },
+   {
+    "id": "singapore/official-languages",
+    "title": "Four official languages",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Singapore has four official languages: English, Malay, Mandarin and Tamil.",
+    "detail": "English is the common language and is the sole language used in many public services.",
+    "source": "https://en.wikipedia.org/wiki/Singapore",
+    "cards": [
+     {
+      "front": "Singapore’s official languages are Malay, Mandarin, Tamil and which fourth, used by nearly everyone?",
+      "back": "English"
+     }
+    ]
+   },
+   {
+    "id": "singapore/johor-crossings",
+    "title": "Crossings to Johor",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Two links connect Singapore by land to the Malaysian state of Johor.",
+    "detail": "The Johor–Singapore Causeway is to the north and the Tuas Second Link to the west.",
+    "source": "https://en.wikipedia.org/wiki/Singapore",
+    "cards": [
+     {
+      "front": "Which country can you drive into directly from Singapore?",
+      "back": "Malaysia"
+     }
+    ]
+   },
+   {
+    "id": "singapore/independence",
+    "title": "Independence",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Singapore became an independent country in 1965 when it separated from Malaysia.",
+    "detail": "It had been part of Malaysia for only two years.",
+    "source": "https://en.wikipedia.org/wiki/Singapore",
+    "cards": [
+     {
+      "front": "Which country did Singapore split from to become independent in 1965?",
+      "back": "Malaysia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "São Paulo",
+  "facts": [
+   {
+    "id": "sao-paulo/largest-city",
+    "title": "Brazil's largest city",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "São Paulo is Brazil's most populous city.",
+    "detail": "Its population had overtaken Rio de Janeiro's by 1960.",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo",
+    "cards": [
+     {
+      "front": "Which city did São Paulo pass to become Brazil’s largest?",
+      "back": "Rio de Janeiro"
+     },
+     {
+      "front": "Brazil’s largest city is neither Rio de Janeiro nor the capital. What is it?",
+      "back": "São Paulo"
+     }
+    ]
+   },
+   {
+    "id": "sao-paulo/coffee-wealth",
+    "title": "Coffee and industry",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Coffee built São Paulo's wealth, and coffee growers later invested in industry when exports suffered.",
+    "detail": "The world wars and the Great Depression disrupted sales to the United States and Europe.",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo",
+    "cards": [
+     {
+      "front": "Which crop built São Paulo's wealth in the 1800s?",
+      "back": "Coffee"
+     },
+     {
+      "front": "When coffee exports fell, São Paulo’s coffee barons put their money into what?",
+      "back": "Factories and industry"
+     }
+    ]
+   },
+   {
+    "id": "sao-paulo/immigrant-labor",
+    "title": "Coffee workers",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "After slavery ended in Brazil, São Paulo province drew Italian, Japanese and Portuguese immigrants to work on coffee plantations.",
+    "detail": "An immigrant hostel in Brás helped arrivals from the port of Santos find plantation jobs.",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo",
+    "cards": [
+     {
+      "front": "After slavery ended, immigrants from Italy, Portugal and which Asian country came to work on São Paulo’s coffee farms?",
+      "back": "Japan"
+     }
+    ]
+   },
+   {
+    "id": "sao-paulo/japanese-community",
+    "title": "Japanese diaspora",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "São Paulo became home to a major Japanese diaspora as industrialization turned it into an economic hub.",
+    "detail": "The city also became a major center for Italian and Arab communities.",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo",
+    "cards": [
+     {
+      "front": "Which Brazilian city has one of the largest Japanese communities outside Japan?",
+      "back": "São Paulo"
+     }
+    ]
+   },
+   {
+    "id": "sao-paulo/jesuit-foundation",
+    "title": "Jesuit founders",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Jesuit priests founded São Paulo in 1554.",
+    "detail": "The city is named for Paul the Apostle.",
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo",
+    "cards": [
+     {
+      "front": "Which religious order founded São Paulo?",
+      "back": "The Jesuits"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Tokyo",
+  "facts": [
+   {
+    "id": "tokyo/capital-move",
+    "title": "Move from Kyoto",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Following the Meiji Restoration of 1868, Japan’s imperial capital moved from Kyoto to present-day Tokyo.",
+    "detail": "Tokyo's new name meant “Eastern Capital.”",
+    "source": "https://en.wikipedia.org/wiki/Tokyo",
+    "cards": [
+     {
+      "front": "What was Japan’s imperial capital before Tokyo?",
+      "back": "Kyoto"
+     }
+    ]
+   },
+   {
+    "id": "tokyo/destruction-and-rebuilding",
+    "title": "Earthquake and bombing",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Tokyo suffered major destruction in the Great Kantō earthquake of 1923 and again in Allied bombing during World War II.",
+    "detail": "Rebuilding took off in the late 1940s and helped drive Japan's economic recovery.",
+    "source": "https://en.wikipedia.org/wiki/Tokyo",
+    "cards": [
+     {
+      "front": "Tokyo was leveled twice in the 20th century, by wartime bombing and by what in 1923?",
+      "back": "The Great Kantō earthquake"
+     }
+    ]
+   },
+   {
+    "id": "tokyo/first-asian-olympics",
+    "title": "First Asian Summer Olympics",
+    "kind": "date",
+    "importance": 2,
+    "statement": "Tokyo became the first Asian city to host the Summer Olympics in 1964.",
+    "detail": "The city hosted the Summer Games again in 2021.",
+    "source": "https://en.wikipedia.org/wiki/Tokyo",
+    "cards": [
+     {
+      "front": "Which city hosted Asia's first Summer Olympics?",
+      "back": "Tokyo"
+     },
+     {
+      "front": "In what year did Tokyo first host the Summer Olympics?",
+      "back": "1964"
+     }
+    ]
+   },
+   {
+    "id": "tokyo/edo",
+    "title": "Formerly Edo",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Tokyo was once a fishing village called Edo, which grew into one of the world’s largest cities by the mid-1700s.",
+    "detail": "It became the seat of the Tokugawa shoguns in 1603, and its population later passed one million.",
+    "source": "https://en.wikipedia.org/wiki/Tokyo",
+    "cards": [
+     {
+      "front": "What was Tokyo called until 1868?",
+      "back": "Edo"
+     },
+     {
+      "front": "What kind of place was Tokyo before the shoguns made it their seat of power?",
+      "back": "A small fishing village"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Town",
+  "facts": [
+   {
+    "id": "town/settlement-size",
+    "title": "Settlement size",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A town is typically larger than a village and smaller than a city.",
+    "detail": "Towns often serve their surrounding areas as centers for trade, schooling and other services.",
+    "source": "https://en.wikipedia.org/wiki/Town",
+    "cards": [
+     {
+      "front": "What kind of settlement generally falls between a village and a city in size?",
+      "back": "A town"
+     },
+     {
+      "front": "Put these in order from smallest to largest: town, village, city.",
+      "back": "Village, town, city"
+     }
+    ]
+   },
+   {
+    "id": "town/british-market-towns",
+    "title": "British market towns",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In England and Wales, a settlement traditionally became a market town through a charter allowing it to hold a market or fair.",
+    "detail": "Market towns served as economic centers for the villages around them.",
+    "source": "https://en.wikipedia.org/wiki/Town",
+    "cards": [
+     {
+      "front": "In medieval England, a town needed a royal charter to hold what?",
+      "back": "A market"
+     },
+     {
+      "front": "Who came to shop and trade in an old English market town?",
+      "back": "People from the villages around it"
+     }
+    ]
+   },
+   {
+    "id": "town/legal-variation",
+    "title": "Different legal rules",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "What counts as a town depends on the country, with some distinctions based on population and others on municipal status.",
+    "detail": "In the United States, the word is often used loosely for incorporated municipalities.",
+    "source": "https://en.wikipedia.org/wiki/Town",
+    "cards": [
+     {
+      "front": "What is the legal difference between a town and a city?",
+      "back": "It depends on the country"
+     }
+    ]
+   },
+   {
+    "id": "town/catalhoyuk",
+    "title": "Neolithic town",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Çatalhöyük was an early settled town, or proto-city, dating back to around 7100 BCE.",
+    "detail": "The archaeological site is a World Heritage Site.",
+    "source": "https://en.wikipedia.org/wiki/Town",
+    "cards": [
+     {
+      "front": "One of the world’s first towns, Çatalhöyük, is about how old?",
+      "back": "About 9,000 years"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Urbanization",
+  "facts": [
+   {
+    "id": "urbanization/population-shift",
+    "title": "Rural to urban",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Urbanization is the shift of a population from the countryside toward towns and cities.",
+    "detail": "The urban share can rise even when rural areas still contain more people.",
+    "source": "https://en.wikipedia.org/wiki/Urbanization",
+    "cards": [
+     {
+      "front": "What is the long-term shift of people from the countryside to cities called?",
+      "back": "Urbanization"
+     }
+    ]
+   },
+   {
+    "id": "urbanization/job-opportunities",
+    "title": "Jobs and education",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Better access to the job market can draw people from rural areas to cities.",
+    "detail": "Cities can also offer better access to education and give people ways to cut commuting costs.",
+    "source": "https://en.wikipedia.org/wiki/Urbanization",
+    "cards": [
+     {
+      "front": "What draws most people from the countryside to cities?",
+      "back": "Jobs"
+     },
+     {
+      "front": "Besides jobs, what do cities often offer that rural areas lack?",
+      "back": "Better access to education"
+     }
+    ]
+   },
+   {
+    "id": "urbanization/industrial-revolution",
+    "title": "Industrial-era shift",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Urban populations grew rapidly in the 1800s after Britain’s agricultural and industrial revolutions disrupted a long-standing balance between country and town.",
+    "detail": "Migration out of the countryside contributed to growth alongside a large increase in the overall population.",
+    "source": "https://en.wikipedia.org/wiki/Urbanization",
+    "cards": [
+     {
+      "front": "What set off the rapid growth of cities in Britain in the 1800s?",
+      "back": "The Industrial Revolution"
+     },
+     {
+      "front": "In which country did the modern boom in city living begin?",
+      "back": "Britain"
+     }
+    ]
+   },
+   {
+    "id": "urbanization/loss-of-cropland",
+    "title": "Loss of cropland",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The global expansion of urban areas from 1992 to 2015 consumed fertile cropland as well as forest and shrubland.",
+    "detail": "Worldwide, the total land area in urban use more than doubled between 1992 and 2015.",
+    "source": "https://en.wikipedia.org/wiki/Urbanization",
+    "cards": [
+     {
+      "front": "What do growing cities often pave over that the world needs for food?",
+      "back": "Fertile farmland"
+     },
+     {
+      "front": "Between 1992 and 2015, the land covered by cities worldwide grew by about how much?",
+      "back": "It more than doubled"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Village",
+  "facts": [
+   {
+    "id": "village/hamlet-and-village",
+    "title": "Hamlet and village",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A village is usually a small rural settlement, generally larger than a hamlet.",
+    "detail": "An urban neighborhood can also be called an urban village.",
+    "source": "https://en.wikipedia.org/wiki/Village",
+    "cards": [
+     {
+      "front": "What is a settlement even smaller than a village called?",
+      "back": "A hamlet"
+     }
+    ]
+   },
+   {
+    "id": "village/farming-communities",
+    "title": "Subsistence farming",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Villages were a common way for people who farmed to feed themselves to live together.",
+    "detail": "A village's dwellings tend to be grouped close together.",
+    "source": "https://en.wikipedia.org/wiki/Village",
+    "cards": [
+     {
+      "front": "Farmers who grow just enough to feed their own families practice what kind of farming?",
+      "back": "Subsistence farming"
+     },
+     {
+      "front": "What work did most people in traditional villages do?",
+      "back": "Farming"
+     }
+    ]
+   },
+   {
+    "id": "village/water-and-settlement",
+    "title": "Water and settlement",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Access to water helped shape where villages formed in England.",
+    "detail": "In the Lincolnshire Wolds, villages often sit partway down hillsides where springs emerge.",
+    "source": "https://en.wikipedia.org/wiki/Village",
+    "cards": [
+     {
+      "front": "What did people need nearby when choosing where to start a village?",
+      "back": "Fresh water"
+     }
+    ]
+   },
+   {
+    "id": "village/maori-pa",
+    "title": "Fortified Māori village",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "The traditional Māori pā was a fortified hilltop village.",
+    "detail": "Tree-fern logs and flax were common building materials.",
+    "source": "https://en.wikipedia.org/wiki/Village",
+    "cards": [
+     {
+      "front": "A Māori pā was a village built for defense. Where was it usually placed?",
+      "back": "On a hilltop"
+     },
+     {
+      "front": "Which people built fortified hilltop villages called pā?",
+      "back": "The Māori of New Zealand"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Amazon River",
+  "facts": [
+   {
+    "id": "amazon-river/andes-to-atlantic",
+    "title": "Andes to Atlantic",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Amazon's most remote headwaters are in the Andes, and the river empties into the Atlantic Ocean in Brazil.",
+    "detail": "Those headwaters are surprisingly close to the Pacific.",
+    "source": "https://en.wikipedia.org/wiki/Amazon_River",
+    "cards": [
+     {
+      "front": "In which mountain range are the Amazon's farthest headwaters?",
+      "back": "The Andes"
+     },
+     {
+      "front": "Which ocean receives the Amazon at its mouth in Brazil?",
+      "back": "Atlantic Ocean"
+     }
+    ]
+   },
+   {
+    "id": "amazon-river/pink-dolphins",
+    "title": "Pink river dolphins",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Amazon is home to the boto, a freshwater dolphin that can turn pink as it matures.",
+    "detail": "It uses echolocation to hunt and find its way through the river.",
+    "source": "https://en.wikipedia.org/wiki/Amazon_River",
+    "cards": [
+     {
+      "front": "What color can the Amazon’s river dolphins turn as they age?",
+      "back": "Pink"
+     }
+    ]
+   },
+   {
+    "id": "amazon-river/meeting-of-waters",
+    "title": "Meeting of Waters",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "At Manaus, Brazil, the Rio Negro joins the stretch of river Brazilians call the Solimões to form what they call the Amazon.",
+    "detail": "The confluence is known as the Meeting of Waters.",
+    "source": "https://en.wikipedia.org/wiki/Amazon_River",
+    "cards": [
+     {
+      "front": "Which Brazilian city in the rainforest sits where the Rio Negro meets the Amazon?",
+      "back": "Manaus"
+     },
+     {
+      "front": "What is the dark river that joins the Amazon at Manaus called?",
+      "back": "The Rio Negro"
+     }
+    ]
+   },
+   {
+    "id": "amazon-river/ancient-reversal",
+    "title": "Ancient flow reversal",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Geological studies suggest the Amazon once flowed west and changed course when the Andes rose.",
+    "detail": "The river flowed west for millions of years before the change.",
+    "source": "https://en.wikipedia.org/wiki/Amazon_River",
+    "cards": [
+     {
+      "front": "What geological event is thought to have reversed the Amazon's flow?",
+      "back": "The rise of the Andes"
+     },
+     {
+      "front": "Millions of years ago, the Amazon flowed the opposite way, toward which ocean’s side?",
+      "back": "The Pacific (west)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Arctic Ocean",
+  "facts": [
+   {
+    "id": "arctic-ocean/shallowest",
+    "title": "Shallowest ocean",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Arctic Ocean is the shallowest and coldest of the five oceans.",
+    "detail": "Its surface area is roughly the same as Antarctica's.",
+    "source": "https://en.wikipedia.org/wiki/Arctic_Ocean",
+    "cards": [
+     {
+      "front": "Which ocean is the shallowest?",
+      "back": "Arctic Ocean"
+     },
+     {
+      "front": "Which is the coldest of the five oceans?",
+      "back": "The Arctic"
+     }
+    ]
+   },
+   {
+    "id": "arctic-ocean/shrinking-sea-ice",
+    "title": "Shrinking sea ice",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Arctic sea ice is thinning, and loss of ice cover lowers Earth's reflectivity and can amplify warming.",
+    "detail": "Sea ice still covers almost the entire ocean in winter.",
+    "source": "https://en.wikipedia.org/wiki/Arctic_Ocean",
+    "cards": [
+     {
+      "front": "Why does melting sea ice make the Arctic warm even faster?",
+      "back": "Dark water reflects less sunlight than ice"
+     }
+    ]
+   },
+   {
+    "id": "arctic-ocean/pacific-gateway",
+    "title": "Pacific gateway",
+    "kind": "place",
+    "importance": 2,
+    "statement": "The Bering Strait lies at the Arctic Ocean's gateway to the Pacific.",
+    "detail": "On the Atlantic side, the ocean's boundary follows the Greenland–Scotland Ridge.",
+    "source": "https://en.wikipedia.org/wiki/Arctic_Ocean",
+    "cards": [
+     {
+      "front": "Which strait separates Alaska from Russia?",
+      "back": "The Bering Strait"
+     },
+     {
+      "front": "Which strait is marked?",
+      "back": "Bering Strait",
+      "map": {
+       "latitude": 65.8,
+       "longitude": -168.9,
+       "radiusKm": 85.0
+      }
+     }
+    ]
+   },
+   {
+    "id": "arctic-ocean/fresh-surface-layer",
+    "title": "Fresher surface water",
+    "kind": "process",
+    "importance": 3,
+    "statement": "In much of the Arctic Ocean, fresh water from large rivers helps keep a less salty layer above the saltier ocean water.",
+    "detail": "The rivers that feed this layer include the Lena in Siberia and the Mackenzie in Canada.",
+    "source": "https://en.wikipedia.org/wiki/Arctic_Ocean",
+    "cards": [
+     {
+      "front": "Why is the surface of the Arctic Ocean less salty than the water below?",
+      "back": "Large rivers pour fresh water into it"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Atlantic Ocean",
+  "facts": [
+   {
+    "id": "atlantic-ocean/gulf-stream",
+    "title": "Gulf Stream",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Gulf Stream is a major Atlantic current that heads northeast from the North American coast at Cape Hatteras.",
+    "detail": "Its branch, the North Atlantic Current, heads north from the Grand Banks.",
+    "source": "https://en.wikipedia.org/wiki/Atlantic_Ocean",
+    "cards": [
+     {
+      "front": "What warm current flows up the U.S. East Coast and out across the Atlantic?",
+      "back": "The Gulf Stream"
+     }
+    ]
+   },
+   {
+    "id": "atlantic-ocean/ridge-and-iceland",
+    "title": "Undersea mountain range",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Iceland’s volcanoes, including Eyjafjallajökull, are part of the Mid-Atlantic Ridge, a mostly submerged mountain range.",
+    "detail": "It runs south as far as subantarctic Bouvet Island.",
+    "source": "https://en.wikipedia.org/wiki/Atlantic_Ocean",
+    "cards": [
+     {
+      "front": "Which mostly underwater mountain range runs down the middle of the Atlantic?",
+      "back": "The Mid-Atlantic Ridge"
+     },
+     {
+      "front": "Which island country is a part of the Mid-Atlantic Ridge that rises above the sea?",
+      "back": "Iceland"
+     }
+    ]
+   },
+   {
+    "id": "atlantic-ocean/slave-trade",
+    "title": "Atlantic slave trade",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Atlantic slave trade forcibly transported millions of Africans to the Americas, mostly for agricultural labor.",
+    "detail": "The United States officially abolished the trade in 1808.",
+    "source": "https://en.wikipedia.org/wiki/Atlantic_Ocean",
+    "cards": [
+     {
+      "front": "Where were enslaved Africans taken in the Atlantic slave trade?",
+      "back": "The Americas"
+     },
+     {
+      "front": "In what year did the United States ban bringing in enslaved people from abroad?",
+      "back": "1808"
+     }
+    ]
+   },
+   {
+    "id": "atlantic-ocean/sargasso-sea",
+    "title": "Sargasso Sea",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "The Sargasso Sea is a region of the western North Atlantic known for its floating Sargassum seaweed.",
+    "detail": "The Gulf Stream and other currents form its boundaries.",
+    "source": "https://en.wikipedia.org/wiki/Atlantic_Ocean",
+    "cards": [
+     {
+      "front": "Which sea has no shores, just ocean currents and floating seaweed?",
+      "back": "The Sargasso Sea"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Caspian Sea",
+  "facts": [
+   {
+    "id": "caspian-sea/salt-level",
+    "title": "Brackish water",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "The Caspian Sea is salty, with roughly a third of the salinity of typical seawater.",
+    "detail": "The water is nearly fresh toward the north and gets saltier toward the south.",
+    "source": "https://en.wikipedia.org/wiki/Caspian_Sea",
+    "cards": [
+     {
+      "front": "Is the Caspian Sea fresh, slightly salty or as salty as the ocean?",
+      "back": "Slightly salty, about a third as salty as the ocean"
+     }
+    ]
+   },
+   {
+    "id": "caspian-sea/bordering-countries",
+    "title": "Five bordering countries",
+    "kind": "set",
+    "importance": 2,
+    "statement": "The Caspian Sea is bordered by Russia, Azerbaijan, Iran, Turkmenistan and Kazakhstan.",
+    "detail": "Azerbaijan's city of Baku is on its shore.",
+    "source": "https://en.wikipedia.org/wiki/Caspian_Sea",
+    "cards": [
+     {
+      "front": "Which two Central Asian countries border the Caspian Sea?",
+      "back": "Kazakhstan and Turkmenistan"
+     },
+     {
+      "front": "Which Middle Eastern country lies on the Caspian’s southern shore?",
+      "back": "Iran"
+     }
+    ]
+   },
+   {
+    "id": "caspian-sea/oil-industry",
+    "title": "Oil and gas",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Oil and gas are central to the economies of Caspian countries including Azerbaijan, Kazakhstan and Turkmenistan.",
+    "detail": "Pollution from the oil industry has damaged the sea's ecosystem.",
+    "source": "https://en.wikipedia.org/wiki/Caspian_Sea",
+    "cards": [
+     {
+      "front": "What resource made Baku and other Caspian ports rich?",
+      "back": "Oil (and gas)"
+     }
+    ]
+   },
+   {
+    "id": "caspian-sea/sturgeon-caviar",
+    "title": "Sturgeon caviar",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Caspian caviar is made from the eggs of fish called sturgeons.",
+    "detail": "The beluga is one of the sturgeons native to the Caspian.",
+    "source": "https://en.wikipedia.org/wiki/Caspian_Sea",
+    "cards": [
+     {
+      "front": "Caviar is the eggs of which fish?",
+      "back": "The sturgeon"
+     },
+     {
+      "front": "Which sea is famous as a source of caviar?",
+      "back": "The Caspian Sea"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ganges",
+  "facts": [
+   {
+    "id": "ganges/mountains-to-bay",
+    "title": "Himalayas to Bengal",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Ganges rises in the western Himalayas and drains into the Bay of Bengal.",
+    "detail": "The river flows through India and Bangladesh, where it is known as the Padma.",
+    "source": "https://en.wikipedia.org/wiki/Ganges",
+    "cards": [
+     {
+      "front": "Which mountain range feeds the headwaters of the Ganges?",
+      "back": "The Himalayas"
+     },
+     {
+      "front": "The Ganges flows through India and which other country before reaching the sea?",
+      "back": "Bangladesh"
+     }
+    ]
+   },
+   {
+    "id": "ganges/sacred-river",
+    "title": "Sacred river",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Ganges is sacred to Hindus and is worshipped as the goddess Ganga.",
+    "detail": "Some worshippers bathe in the river and set small oil lamps afloat on it.",
+    "source": "https://en.wikipedia.org/wiki/Ganges",
+    "cards": [
+     {
+      "front": "Which river is worshipped as the goddess Ganga?",
+      "back": "The Ganges"
+     },
+     {
+      "front": "In which religion is the Ganges the most sacred river?",
+      "back": "Hinduism"
+     }
+    ]
+   },
+   {
+    "id": "ganges/varanasi-pilgrimage",
+    "title": "Varanasi pilgrimage",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Varanasi developed as a pilgrimage center on the Ganges.",
+    "detail": "Haridwar also grew in connection with worship of the river.",
+    "source": "https://en.wikipedia.org/wiki/Ganges",
+    "cards": [
+     {
+      "front": "Which holy city on the Ganges draws huge numbers of Hindu pilgrims?",
+      "back": "Varanasi"
+     }
+    ]
+   },
+   {
+    "id": "ganges/river-pollution",
+    "title": "Sources of pollution",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Urban sewage and industrial waste are major sources of pollution in the Ganges.",
+    "detail": "Plastic wrapping on religious offerings adds to the problem.",
+    "source": "https://en.wikipedia.org/wiki/Ganges",
+    "cards": [
+     {
+      "front": "What are the two main sources of pollution in the Ganges?",
+      "back": "Sewage and factory waste"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Indian Ocean",
+  "facts": [
+   {
+    "id": "indian-ocean/monsoon-trade",
+    "title": "Monsoon and trade",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sailors in the ancient Indian Ocean trade used the seasonal monsoon winds.",
+    "detail": "A first-century sailing account shows that Greek and Roman sailors already knew about these winds.",
+    "source": "https://en.wikipedia.org/wiki/Indian_Ocean",
+    "cards": [
+     {
+      "front": "What did ancient sailors rely on to cross the Indian Ocean and get home again?",
+      "back": "The seasonal monsoon winds"
+     },
+     {
+      "front": "Why could ancient ships sail one way across the Indian Ocean in summer and back in winter?",
+      "back": "The monsoon winds reverse direction"
+     }
+    ]
+   },
+   {
+    "id": "indian-ocean/boxing-day-tsunami",
+    "title": "2004 tsunami",
+    "kind": "date",
+    "importance": 1,
+    "statement": "A major Indian Ocean earthquake on December 26, 2004, sent tsunamis into fourteen countries around the ocean.",
+    "detail": "The waves crossed the ocean at speeds exceeding 310 miles per hour.",
+    "source": "https://en.wikipedia.org/wiki/Indian_Ocean",
+    "cards": [
+     {
+      "front": "In what year did the Boxing Day tsunami strike the Indian Ocean?",
+      "back": "2004"
+     },
+     {
+      "front": "What triggered the Boxing Day tsunamis of 2004?",
+      "back": "An earthquake"
+     }
+    ]
+   },
+   {
+    "id": "indian-ocean/ocean-bounds",
+    "title": "Africa to Australia",
+    "kind": "place",
+    "importance": 2,
+    "statement": "Asia, Africa and Australia frame the northern, western and eastern sides of the Indian Ocean respectively.",
+    "detail": "Definitions of its southern edge differ, placing it at either the Southern Ocean or Antarctica.",
+    "source": "https://en.wikipedia.org/wiki/Indian_Ocean",
+    "cards": [
+     {
+      "front": "What ocean lies between Africa and Australia, south of Asia?",
+      "back": "Indian Ocean"
+     },
+     {
+      "front": "Which ocean is marked?",
+      "back": "Indian Ocean",
+      "map": {
+       "latitude": 20.0,
+       "longitude": 80.0,
+       "radiusKm": 3400.0
+      }
+     }
+    ]
+   },
+   {
+    "id": "indian-ocean/monsoon-upwelling",
+    "title": "Monsoon upwelling",
+    "kind": "process",
+    "importance": 3,
+    "statement": "Strong summer monsoon winds in the western Indian Ocean bring nutrient-rich water toward the surface and feed blooms of phytoplankton.",
+    "detail": "The rising water brings nutrients up into the sunlit layers where plankton can photosynthesize.",
+    "source": "https://en.wikipedia.org/wiki/Indian_Ocean",
+    "cards": [
+     {
+      "front": "Why is the western Indian Ocean full of plankton each summer?",
+      "back": "Monsoon winds pull up nutrient-rich water"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mediterranean Sea",
+  "facts": [
+   {
+    "id": "mediterranean-sea/name",
+    "title": "In the middle of land",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The name Mediterranean comes from a Latin word meaning “in the middle of land.”",
+    "detail": "The Latin term was modeled on a Greek word for “inland.”",
+    "source": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+    "cards": [
+     {
+      "front": "Which sea’s name means “in the middle of land”?",
+      "back": "The Mediterranean"
+     }
+    ]
+   },
+   {
+    "id": "mediterranean-sea/western-gateway",
+    "title": "Strait of Gibraltar",
+    "kind": "place",
+    "importance": 1,
+    "statement": "The Strait of Gibraltar links the Mediterranean Sea to the Atlantic Ocean.",
+    "detail": "Only nine miles separate Morocco and the Iberian Peninsula across the strait.",
+    "source": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+    "cards": [
+     {
+      "front": "What strait links the Mediterranean to the Atlantic?",
+      "back": "Strait of Gibraltar"
+     },
+     {
+      "front": "Which strait is marked?",
+      "back": "Strait of Gibraltar",
+      "map": {
+       "latitude": 35.97,
+       "longitude": -5.6,
+       "radiusKm": 50
+      }
+     }
+    ]
+   },
+   {
+    "id": "mediterranean-sea/red-sea-link",
+    "title": "Red Sea link",
+    "kind": "place",
+    "importance": 1,
+    "statement": "The Suez Canal links the Mediterranean with the Red Sea.",
+    "detail": "When the canal opened in 1869, it gave trade between Europe and Asia a faster route through the Mediterranean.",
+    "source": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+    "cards": [
+     {
+      "front": "Which passage links the Mediterranean and Red Seas?",
+      "back": "Suez Canal"
+     },
+     {
+      "front": "Which canal is marked?",
+      "back": "Suez Canal",
+      "map": {
+       "latitude": 30.46,
+       "longitude": 32.35,
+       "radiusKm": 85.0
+      }
+     }
+    ]
+   },
+   {
+    "id": "mediterranean-sea/island-countries",
+    "title": "Cyprus and Malta",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Cyprus and Malta are island countries in the Mediterranean Sea.",
+    "detail": "The sea is almost enclosed by land, with Southern Europe and Anatolia to the north, North Africa to the south, and the Levant to the east.",
+    "source": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+    "cards": [
+     {
+      "front": "Which two island countries lie in the Mediterranean?",
+      "back": "Cyprus and Malta"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mississippi River",
+  "facts": [
+   {
+    "id": "mississippi-river/lake-to-gulf",
+    "title": "Lake Itasca to the Gulf",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Mississippi flows south from its traditional source at Minnesota's Lake Itasca to the Gulf of Mexico.",
+    "detail": "The river is only about three feet deep at Lake Itasca.",
+    "source": "https://en.wikipedia.org/wiki/Mississippi_River",
+    "cards": [
+     {
+      "front": "In which state does the Mississippi River begin?",
+      "back": "Minnesota"
+     },
+     {
+      "front": "What body of water does the Mississippi empty into?",
+      "back": "Gulf of Mexico"
+     }
+    ]
+   },
+   {
+    "id": "mississippi-river/missouri-tributary",
+    "title": "Missouri River tributary",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Missouri River is a tributary of the Mississippi, even though it is longer than the Mississippi’s main stem.",
+    "detail": "The Middle Mississippi runs from the Missouri’s mouth to the junction with the Ohio River.",
+    "source": "https://en.wikipedia.org/wiki/Mississippi_River",
+    "cards": [
+     {
+      "front": "Which river that feeds the Mississippi is actually longer than it?",
+      "back": "The Missouri"
+     }
+    ]
+   },
+   {
+    "id": "mississippi-river/vicksburg",
+    "title": "Vicksburg and Port Hudson",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Taking Vicksburg and Port Hudson gave the Union control of the lower Mississippi during the Civil War.",
+    "detail": "The siege of Vicksburg ended on July 4, 1863.",
+    "source": "https://en.wikipedia.org/wiki/Mississippi_River",
+    "cards": [
+     {
+      "front": "The fall of which Mississippi River city on July 4, 1863, helped split the Confederacy?",
+      "back": "Vicksburg"
+     }
+    ]
+   },
+   {
+    "id": "mississippi-river/life-on-the-mississippi",
+    "title": "Life on the Mississippi",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mark Twain wrote Life on the Mississippi about the river's steamboat trade.",
+    "detail": "It covers the steamboat era from about 1830 to 1870.",
+    "source": "https://en.wikipedia.org/wiki/Mississippi_River",
+    "cards": [
+     {
+      "front": "Who wrote Life on the Mississippi?",
+      "back": "Mark Twain"
+     },
+     {
+      "front": "What kind of boat did Mark Twain write about in Life on the Mississippi?",
+      "back": "The steamboat"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Nile",
+  "facts": [
+   {
+    "id": "nile/north-to-sea",
+    "title": "North to the Mediterranean",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Nile flows north through northeastern Africa and empties into the Mediterranean Sea.",
+    "detail": "Its delta opens onto the Mediterranean near Alexandria.",
+    "source": "https://en.wikipedia.org/wiki/Nile",
+    "cards": [
+     {
+      "front": "In which direction does the Nile flow through Egypt?",
+      "back": "North"
+     },
+     {
+      "front": "Which sea receives the Nile?",
+      "back": "Mediterranean Sea"
+     }
+    ]
+   },
+   {
+    "id": "nile/white-and-blue",
+    "title": "White and Blue Nile",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The White Nile from near Lake Victoria and the Blue Nile from Ethiopia’s Lake Tana join at Khartoum, Sudan.",
+    "detail": "The White Nile is longer, but the Blue Nile contributes more water.",
+    "source": "https://en.wikipedia.org/wiki/Nile",
+    "cards": [
+     {
+      "front": "The Nile has two main branches. What colors are they named for?",
+      "back": "White and blue"
+     },
+     {
+      "front": "In which country do the White Nile and Blue Nile meet?",
+      "back": "Sudan"
+     }
+    ]
+   },
+   {
+    "id": "nile/flood-silt",
+    "title": "Floods and farming",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The Nile's annual floods left fertile silt on its banks, supporting farming in ancient Egypt.",
+    "detail": "The resulting cropland helped a complex society thrive in a desert.",
+    "source": "https://en.wikipedia.org/wiki/Nile",
+    "cards": [
+     {
+      "front": "How could ancient Egyptians farm in a desert?",
+      "back": "Yearly Nile floods left rich soil"
+     }
+    ]
+   },
+   {
+    "id": "nile/aswan-reservoir",
+    "title": "Aswan High Dam",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Aswan High Dam in Egypt created Lake Nasser on the Nile.",
+    "detail": "The reservoir inundated more than 300 miles of the river.",
+    "source": "https://en.wikipedia.org/wiki/Nile",
+    "cards": [
+     {
+      "front": "Which huge dam in southern Egypt holds back the Nile?",
+      "back": "The Aswan High Dam"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pacific Ocean",
+  "facts": [
+   {
+    "id": "pacific-ocean/larger-than-land",
+    "title": "Bigger than Earth's land",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The Pacific Ocean is bigger than all of the world’s land combined, occupying roughly a third of the globe.",
+    "detail": "It also accounts for nearly half of Earth’s water surface.",
+    "source": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "cards": [
+     {
+      "front": "Which ocean covers more area than all the world's land combined?",
+      "back": "Pacific Ocean"
+     },
+     {
+      "front": "About how much of the globe is covered by the Pacific Ocean?",
+      "back": "About one-third"
+     }
+    ]
+   },
+   {
+    "id": "pacific-ocean/average-depth",
+    "title": "Deepest on average",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "The Pacific is the world's deepest ocean and averages about 13,000 feet deep.",
+    "detail": "The Southern Hemisphere’s deepest point lies within it, in the Tonga Trench.",
+    "source": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "cards": [
+     {
+      "front": "Which ocean is the deepest?",
+      "back": "The Pacific"
+     }
+    ]
+   },
+   {
+    "id": "pacific-ocean/magellan-name",
+    "title": "Magellan's calm sea",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Pacific got its name from Ferdinand Magellan's description of it as a calm sea.",
+    "detail": "Mapmaker Abraham Ortelius adopted the name, using the Latin form Maris Pacifici.",
+    "source": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "cards": [
+     {
+      "front": "Which explorer's description gave the Pacific its name?",
+      "back": "Ferdinand Magellan"
+     },
+     {
+      "front": "The name Pacific means what?",
+      "back": "Peaceful, or calm"
+     }
+    ]
+   },
+   {
+    "id": "pacific-ocean/plastic-accumulation",
+    "title": "Garbage patch location",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Pacific’s great patch of floating debris lies between the coasts of California and Japan.",
+    "detail": "Researchers estimate that it contains over a trillion pieces of plastic.",
+    "source": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "cards": [
+     {
+      "front": "What is the huge area of floating trash between California and Japan called?",
+      "back": "The Great Pacific Garbage Patch"
+     }
+    ]
+   },
+   {
+    "id": "pacific-ocean/ring-of-fire-gaps",
+    "title": "Gaps in subduction",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Pacific is the only ocean bordered mostly by subduction zones, but the central part of its North American coast has a gap in subduction.",
+    "detail": "The hundreds of active volcanoes over those subduction zones give the Ring of Fire its name.",
+    "source": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "cards": [
+     {
+      "front": "Why are there so many volcanoes around the edge of the Pacific?",
+      "back": "Plates sink beneath other plates there"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Yangtze",
+  "facts": [
+   {
+    "id": "yangtze/plateau-to-sea",
+    "title": "Tibetan Plateau to Shanghai",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Yangtze runs from the Tibetan Plateau to the East China Sea near Shanghai.",
+    "detail": "The Dam Qu, the longest headwater stream, begins at Jari Hill.",
+    "source": "https://en.wikipedia.org/wiki/Yangtze",
+    "cards": [
+     {
+      "front": "On which plateau does the Yangtze rise?",
+      "back": "Tibetan Plateau"
+     },
+     {
+      "front": "Which huge Chinese city stands near the mouth of the Yangtze?",
+      "back": "Shanghai"
+     }
+    ]
+   },
+   {
+    "id": "yangtze/north-south-barrier",
+    "title": "Barrier across China",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Yangtze historically formed a barrier between northern and southern China, and travelers relied on ferries to cross it.",
+    "detail": "Train passengers from Beijing to Guangzhou once had to change to a steam ferry and board another train across the river.",
+    "source": "https://en.wikipedia.org/wiki/Yangtze",
+    "cards": [
+     {
+      "front": "Which river is the traditional dividing line between northern and southern China?",
+      "back": "The Yangtze"
+     }
+    ]
+   },
+   {
+    "id": "yangtze/first-bridge",
+    "title": "First bridge at Wuhan",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The first bridge across the Yangtze was completed at Wuhan in 1957 and carried both road and rail traffic.",
+    "detail": "Soviet engineers helped design and build it.",
+    "source": "https://en.wikipedia.org/wiki/Yangtze",
+    "cards": [
+     {
+      "front": "Before 1957, how did people cross China’s longest river?",
+      "back": "By ferry. There were no bridges"
+     }
+    ]
+   },
+   {
+    "id": "yangtze/longest",
+    "title": "Asia’s longest river",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Yangtze is the longest river in Asia and the longest in the world to flow entirely within one country.",
+    "detail": "It runs for about 3,900 miles.",
+    "source": "https://en.wikipedia.org/wiki/Yangtze",
+    "cards": [
+     {
+      "front": "Which is the world’s longest river that stays inside one country?",
+      "back": "The Yangtze"
+     },
+     {
+      "front": "About how long is the Yangtze, in miles?",
+      "back": "About 3,900"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Map",
+  "facts": [
+   {
+    "id": "map/legend",
+    "title": "Reading a legend",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A map legend explains its symbols, including conventions such as using different colors for different classes of roads.",
+    "detail": "The legend can sit in the map’s margin or come on a separate sheet.",
+    "source": "https://en.wikipedia.org/wiki/Map",
+    "cards": [
+     {
+      "front": "What is the box on a map that explains its symbols called?",
+      "back": "The legend, or key"
+     }
+    ]
+   },
+   {
+    "id": "map/projection",
+    "title": "Projecting the globe",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A map projection turns Earth's curved surface into a flat picture and inevitably introduces distortion.",
+    "detail": "Cartographers choose among projections according to what the map is for.",
+    "source": "https://en.wikipedia.org/wiki/Map",
+    "cards": [
+     {
+      "front": "What is a method for showing the round Earth on a flat map called?",
+      "back": "A projection"
+     },
+     {
+      "front": "Why can no flat map of the world be perfectly accurate?",
+      "back": "A curved surface can’t be flattened without distortion"
+     }
+    ]
+   },
+   {
+    "id": "map/mercator",
+    "title": "Mercator world maps",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Mercator projection was a standard choice for flat world maps until the late twentieth century, when more accurate projections became more common.",
+    "detail": "It stretches areas near the poles, so Greenland looks far too big. Its creator, Gerardus Mercator, also popularized the word atlas for a book of maps.",
+    "source": "https://en.wikipedia.org/wiki/Map",
+    "cards": [
+     {
+      "front": "The Mercator map was named for a mapmaker who also popularized what kind of book?",
+      "back": "The atlas"
+     },
+     {
+      "front": "Which kind of world map makes Greenland look nearly as big as Africa?",
+      "back": "The Mercator projection"
+     }
+    ]
+   },
+   {
+    "id": "map/early-materials",
+    "title": "Early map materials",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Some of the earliest surviving maps were cave paintings or designs etched into tusk and stone.",
+    "detail": "Mapmaking predates other written communication in several societies.",
+    "source": "https://en.wikipedia.org/wiki/Map",
+    "cards": [
+     {
+      "front": "Some of the oldest known maps were carved into what?",
+      "back": "Stone or tusk"
+     }
+    ]
+   },
+   {
+    "id": "map/transit-map-scale",
+    "title": "Subway map scale",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The London Underground map stretches out the spacing between stations near the center compared with the spacing at the edges.",
+    "detail": "The map also smooths out the route lines and the Thames to make station connections easier to see.",
+    "source": "https://en.wikipedia.org/wiki/Map",
+    "cards": [
+     {
+      "front": "What does the London subway map give up to make routes easier to read?",
+      "back": "True distances between stations"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Amazon rainforest",
+  "facts": [
+   {
+    "id": "amazon-rainforest/largest-rainforest",
+    "title": "Largest tropical rainforest",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Amazon is the world's largest tropical rainforest and covers most of the Amazon Basin in South America.",
+    "detail": "That rainforest spans several national borders and includes thousands of Indigenous territories.",
+    "source": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+    "cards": [
+     {
+      "front": "Which is the world's largest tropical rainforest?",
+      "back": "Amazon rainforest"
+     }
+    ]
+   },
+   {
+    "id": "amazon-rainforest/brazil-majority",
+    "title": "Most lies in Brazil",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Brazil contains about three-fifths of the Amazon rainforest, and Peru has the next-largest share.",
+    "detail": "Colombia has the third-largest share.",
+    "source": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+    "cards": [
+     {
+      "front": "Which country contains most of the Amazon rainforest?",
+      "back": "Brazil"
+     },
+     {
+      "front": "Which country has the second-largest share of the Amazon rainforest after Brazil?",
+      "back": "Peru"
+     }
+    ]
+   },
+   {
+    "id": "amazon-rainforest/species-richness",
+    "title": "One in ten species",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "About one in ten of the world's known species live in the Amazon rainforest.",
+    "detail": "The forest is estimated to have about 16,000 tree species.",
+    "source": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+    "cards": [
+     {
+      "front": "About what share of the world’s known species live in the Amazon rainforest?",
+      "back": "About one in ten"
+     }
+    ]
+   },
+   {
+    "id": "amazon-rainforest/cattle-pasture",
+    "title": "Forest to pasture",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Much of the land cleared in the Amazon rainforest has been turned into cattle pasture.",
+    "detail": "Farmers can exhaust the soil in a short time, creating pressure to clear more land.",
+    "source": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+    "cards": [
+     {
+      "front": "What is most cleared land in the Amazon used for?",
+      "back": "Grazing cattle"
+     },
+     {
+      "front": "Why do ranchers in the Amazon keep clearing more forest?",
+      "back": "The soil wears out quickly"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Andes",
+  "facts": [
+   {
+    "id": "andes/aconcagua",
+    "title": "Highest peak",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Aconcagua in Argentina is the highest peak in the Andes, and the highest mountain outside Asia.",
+    "detail": "The summit rises to nearly twenty-three thousand feet above sea level.",
+    "source": "https://en.wikipedia.org/wiki/Andes",
+    "cards": [
+     {
+      "front": "What is the highest mountain in the Americas?",
+      "back": "Aconcagua"
+     },
+     {
+      "front": "Which mountain is marked?",
+      "back": "Aconcagua",
+      "map": {
+       "latitude": 32.65306,
+       "longitude": -70.01167,
+       "radiusKm": 50
+      }
+     }
+    ]
+   },
+   {
+    "id": "andes/seven-countries",
+    "title": "Seven Andean countries",
+    "kind": "set",
+    "importance": 2,
+    "statement": "The Andes span seven countries: Argentina, Chile, Bolivia, Peru, Ecuador, Colombia and Venezuela.",
+    "detail": "The range includes high plateaus that are home to cities such as La Paz and El Alto.",
+    "source": "https://en.wikipedia.org/wiki/Andes",
+    "cards": [
+     {
+      "front": "Which long, thin country lies between the Andes and the Pacific?",
+      "back": "Chile"
+     },
+     {
+      "front": "The Andes run the length of which continent?",
+      "back": "South America"
+     }
+    ]
+   },
+   {
+    "id": "andes/nazca-subduction",
+    "title": "Plate collision",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The Andes formed as oceanic crust from the Nazca Plate moved beneath the South American Plate.",
+    "detail": "The rise of the Andes helped create a rain shadow in western Chile.",
+    "source": "https://en.wikipedia.org/wiki/Andes",
+    "cards": [
+     {
+      "front": "What pushed up the Andes?",
+      "back": "An ocean plate sliding under South America"
+     }
+    ]
+   },
+   {
+    "id": "andes/inca-infrastructure",
+    "title": "Inca roads and waterworks",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Inca government built roads and aqueducts in the Andes, adding to older infrastructure.",
+    "detail": "Some of those structures survive.",
+    "source": "https://en.wikipedia.org/wiki/Andes",
+    "cards": [
+     {
+      "front": "Which empire built a network of roads through the Andes?",
+      "back": "The Inca"
+     }
+    ]
+   }
+  ]
+ }
+]
