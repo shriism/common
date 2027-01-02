@@ -1,0 +1,1705 @@
+[
+ {
+  "topic": "Renaissance",
+  "facts": [
+   {
+    "id": "renaissance/classical-revival",
+    "title": "Classical revival",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Renaissance revived European interest in ancient Greek and Roman literature, philosophy, and art.",
+    "detail": "Petrarch was credited in his own time with helping bring back the study of classical writing.",
+    "source": "https://en.wikipedia.org/wiki/Renaissance",
+    "cards": [
+     {
+      "front": "Which period of European history is known as a “rebirth” of classical learning?",
+      "back": "The Renaissance"
+     },
+     {
+      "front": "Renaissance thinkers looked back to which two ancient civilizations?",
+      "back": "Greece and Rome"
+     }
+    ]
+   },
+   {
+    "id": "renaissance/medici-patronage",
+    "title": "Medici patronage",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Medici banking family supported the arts in Florence, the early center of the Renaissance.",
+    "detail": "The family eventually ruled as dukes.",
+    "source": "https://en.wikipedia.org/wiki/Renaissance",
+    "cards": [
+     {
+      "front": "Which banking family paid for much of the art of Renaissance Florence?",
+      "back": "The Medici"
+     },
+     {
+      "front": "In which Italian city did the Renaissance begin?",
+      "back": "Florence"
+     }
+    ]
+   },
+   {
+    "id": "renaissance/humanist-study",
+    "title": "Humanist study",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Renaissance humanists studied ancient texts in their original languages and evaluated them using reason and evidence.",
+    "detail": "Their curriculum included poetry, grammar, history, moral philosophy, and rhetoric.",
+    "source": "https://en.wikipedia.org/wiki/Renaissance",
+    "cards": [
+     {
+      "front": "What were Renaissance scholars who studied ancient texts called?",
+      "back": "Humanists"
+     }
+    ]
+   },
+   {
+    "id": "renaissance/renaissance-polymaths",
+    "title": "Renaissance polymaths",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Leonardo da Vinci and Michelangelo helped inspire the term “Renaissance man” through their wide-ranging talents.",
+    "detail": "Both were born in Tuscany, as was the painter Botticelli.",
+    "source": "https://en.wikipedia.org/wiki/Renaissance",
+    "cards": [
+     {
+      "front": "What do we call someone with many talents, like Leonardo da Vinci?",
+      "back": "A Renaissance man"
+     }
+    ]
+   },
+   {
+    "id": "renaissance/vernacular-printing",
+    "title": "Books in everyday languages",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Renaissance printing made books in everyday languages more accessible, including the Bible.",
+    "detail": "Printing also widened the audience for medical writing beyond the elite and the clergy.",
+    "source": "https://en.wikipedia.org/wiki/Renaissance",
+    "cards": [
+     {
+      "front": "What invention let ordinary people read the Bible in their own language?",
+      "back": "The printing press"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Scientific Revolution",
+  "facts": [
+   {
+    "id": "scientific-revolution/experimental-research",
+    "title": "Experiments as evidence",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "During the Scientific Revolution, researchers increasingly tested ideas through systematic experiments instead of relying on inherited authorities.",
+    "detail": "Galileo and Francis Bacon championed an approach that used observation to question assumptions.",
+    "source": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+    "cards": [
+     {
+      "front": "During the Scientific Revolution, people began testing ideas instead of trusting ancient authorities. How?",
+      "back": "By experiments"
+     }
+    ]
+   },
+   {
+    "id": "scientific-revolution/copernicus-and-vesalius",
+    "title": "Two books in 1543",
+    "kind": "date",
+    "importance": 2,
+    "statement": "A common starting point for the Scientific Revolution is 1543, when Copernicus published his Sun-centered astronomy and Vesalius published on human anatomy.",
+    "detail": "Some historians instead point to the appearance of a supernova in 1572.",
+    "source": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+    "cards": [
+     {
+      "front": "Copernicus’s 1543 book put what at the center of the planets?",
+      "back": "The Sun"
+     },
+     {
+      "front": "The Scientific Revolution is often dated from the 1543 book of which astronomer?",
+      "back": "Copernicus"
+     },
+     {
+      "front": "In 1543, Vesalius transformed the study of what?",
+      "back": "The human body"
+     }
+    ]
+   },
+   {
+    "id": "scientific-revolution/halley-patronage",
+    "title": "Halley backs Newton",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Edmond Halley helped finance the publication of Newton’s Principia, which capped the Scientific Revolution in 1687.",
+    "detail": "Newton had already shared earlier results with Halley and the Royal Society.",
+    "source": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+    "cards": [
+     {
+      "front": "Which astronomer, famous for a comet, helped pay to publish Newton’s Principia?",
+      "back": "Edmond Halley"
+     },
+     {
+      "front": "Which 1687 book by Isaac Newton capped the Scientific Revolution?",
+      "back": "The Principia"
+     }
+    ]
+   },
+   {
+    "id": "scientific-revolution/royal-society",
+    "title": "Royal Society",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Royal Society of London received its charter in 1662 and gave scientists a place to discuss and publish discoveries.",
+    "detail": "An earlier circle at Gresham College helped lay the groundwork for it.",
+    "source": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+    "cards": [
+     {
+      "front": "Which famous London science club got its charter in 1662?",
+      "back": "The Royal Society"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Scramble for Africa",
+  "facts": [
+   {
+    "id": "scramble-for-africa/effective-occupation",
+    "title": "Berlin Conference",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The Berlin Conference of 1884–1885 set rules for European claims in Africa. Powers claiming new coastal territory had to occupy it and notify their rivals.",
+    "detail": "The conference sped up the race to claim land inland as well.",
+    "source": "https://en.wikipedia.org/wiki/Scramble_for_Africa",
+    "cards": [
+     {
+      "front": "At which 1884–85 conference did European powers set rules for claiming Africa?",
+      "back": "The Berlin Conference"
+     }
+    ]
+   },
+   {
+    "id": "scramble-for-africa/independent-states",
+    "title": "Ethiopia and Liberia",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Ethiopia and Liberia were the two African countries outside European control by 1914.",
+    "detail": "Italy later occupied Ethiopia, in 1936.",
+    "source": "https://en.wikipedia.org/wiki/Scramble_for_Africa",
+    "cards": [
+     {
+      "front": "By 1914, only two African countries were free of European control. Which ones?",
+      "back": "Ethiopia and Liberia"
+     }
+    ]
+   },
+   {
+    "id": "scramble-for-africa/leopold-congo",
+    "title": "Leopold’s Congo",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Belgium’s King Leopold II controlled the Congo Free State as his personal possession.",
+    "detail": "Henry Morton Stanley made treaties with African chiefs along the Congo River that helped lay the groundwork for the state.",
+    "source": "https://en.wikipedia.org/wiki/Scramble_for_Africa",
+    "cards": [
+     {
+      "front": "Which king ran the Congo as his own private property?",
+      "back": "Leopold II of Belgium"
+     }
+    ]
+   },
+   {
+    "id": "scramble-for-africa/quinine",
+    "title": "Quinine and expansion",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Quinine made it easier for Europeans to move into tropical Africa during colonization by giving them a way to treat malaria.",
+    "detail": "Earlier traders often stayed near the coast, and tropical diseases had made much of the interior dangerous for Europeans.",
+    "source": "https://en.wikipedia.org/wiki/Scramble_for_Africa",
+    "cards": [
+     {
+      "front": "What medicine helped Europeans survive malaria as they moved into Africa?",
+      "back": "Quinine"
+     }
+    ]
+   },
+   {
+    "id": "scramble-for-africa/colonial-borders",
+    "title": "Borders after independence",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Most newly independent African countries kept the borders drawn under European colonial rule.",
+    "detail": "The decision at a 1964 meeting of the Organisation of African Unity reflected fears of civil wars and regional instability.",
+    "source": "https://en.wikipedia.org/wiki/Scramble_for_Africa",
+    "cards": [
+     {
+      "front": "Who drew most of Africa’s modern borders?",
+      "back": "European colonial powers"
+     }
+    ]
+   },
+   {
+    "id": "scramble-for-africa/speed",
+    "title": "A rapid takeover",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Europeans controlled about a tenth of Africa in the 1870s. By 1914 they controlled nearly all of it.",
+    "detail": "Their earlier territories were mostly along the coasts.",
+    "source": "https://en.wikipedia.org/wiki/Scramble_for_Africa",
+    "cards": [
+     {
+      "front": "What was the Scramble for Africa?",
+      "back": "Europe’s rush to colonize the continent"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Soviet Union",
+  "facts": [
+   {
+    "id": "soviet-union/union-dates",
+    "title": "Years of the union",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The Soviet Union lasted from 1922 to 1991.",
+    "detail": "It broke up into fifteen independent countries.",
+    "source": "https://en.wikipedia.org/wiki/Soviet_Union",
+    "cards": [
+     {
+      "front": "In which year did the Soviet Union break up?",
+      "back": "1991"
+     },
+     {
+      "front": "The Soviet Union split into how many countries?",
+      "back": "15"
+     }
+    ]
+   },
+   {
+    "id": "soviet-union/lenin-reforms",
+    "title": "Lenin’s economic reforms",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Vladimir Lenin, the first Soviet leader, introduced the New Economic Policy, which allowed some market-oriented reforms.",
+    "detail": "The Bolsheviks had previously tried war communism, which centralized production and distribution and sought to eliminate private trade.",
+    "source": "https://en.wikipedia.org/wiki/Soviet_Union",
+    "cards": [
+     {
+      "front": "Who was the first leader of the Soviet Union?",
+      "back": "Vladimir Lenin"
+     }
+    ]
+   },
+   {
+    "id": "soviet-union/gulag-expansion",
+    "title": "Gulag expansion",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Under Joseph Stalin, the Soviet Union expanded its Gulag system of forced labor camps and imposed agricultural collectivization.",
+    "detail": "Collectivization and rapid industrialization contributed to a famine that killed millions.",
+    "source": "https://en.wikipedia.org/wiki/Soviet_Union",
+    "cards": [
+     {
+      "front": "What was the Gulag?",
+      "back": "The Soviet system of forced labor camps"
+     },
+     {
+      "front": "Stalin forced peasants to give up their land for collective farms. What disaster followed?",
+      "back": "A famine that killed millions"
+     }
+    ]
+   },
+   {
+    "id": "soviet-union/final-leader",
+    "title": "Last Soviet leader",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mikhail Gorbachev was the last leader of the Soviet Union and recognized its dissolution in December 1991.",
+    "detail": "Russia, Ukraine, and Belarus had already seceded.",
+    "source": "https://en.wikipedia.org/wiki/Soviet_Union",
+    "cards": [
+     {
+      "front": "Who was the last leader of the Soviet Union?",
+      "back": "Mikhail Gorbachev"
+     }
+    ]
+   },
+   {
+    "id": "soviet-union/wartime-losses",
+    "title": "Losses in World War II",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The Soviet Union lost about 27 million people in World War II, more than any other country.",
+    "detail": "Germany invaded in 1941 despite a pact the two had signed in 1939.",
+    "source": "https://en.wikipedia.org/wiki/Soviet_Union",
+    "cards": [
+     {
+      "front": "Which country lost the most people in World War II?",
+      "back": "The Soviet Union"
+     },
+     {
+      "front": "Germany broke a pact with which country by invading it in 1941?",
+      "back": "The Soviet Union"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Spanish Empire",
+  "facts": [
+   {
+    "id": "spanish-empire/columbus-arrival",
+    "title": "Columbus’s arrival",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Christopher Columbus’s arrival in the Americas in 1492 began centuries of Spanish imperial expansion there.",
+    "detail": "Spain began colonizing the Americas the next year, and its empire eventually covered much of the Caribbean and the American mainland.",
+    "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+    "cards": [
+     {
+      "front": "Whose 1492 voyage opened the way for Spain’s empire in the Americas?",
+      "back": "Christopher Columbus"
+     }
+    ]
+   },
+   {
+    "id": "spanish-empire/american-conquests",
+    "title": "Two American empires",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Spain began its conquests of the Aztec and Inca empires in the first half of the 1500s.",
+    "detail": "Its campaigns against the Maya lasted much longer, ending in 1697.",
+    "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+    "cards": [
+     {
+      "front": "Spain conquered two great empires in the Americas in the 1500s. Which ones?",
+      "back": "The Aztec and the Inca"
+     }
+    ]
+   },
+   {
+    "id": "spanish-empire/potosi-mines",
+    "title": "Potosí’s silver",
+    "kind": "place",
+    "importance": 2,
+    "statement": "Potosí, in present-day Bolivia, was a source of silver that helped finance the Spanish Empire.",
+    "detail": "The crown also drew mining revenue from Zacatecas and Guanajuato in Mexico.",
+    "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+    "cards": [
+     {
+      "front": "The mines of Potosí, in Bolivia, made Spain rich with what metal?",
+      "back": "Silver"
+     }
+    ]
+   },
+   {
+    "id": "spanish-empire/war-of-1898",
+    "title": "Losses after 1898",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Spain lost Cuba, Puerto Rico, the Philippines, and Guam following the Spanish–American War of 1898.",
+    "detail": "It had already lost its territories in mainland Spanish America by the mid-1820s.",
+    "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+    "cards": [
+     {
+      "front": "Spain lost Cuba, Puerto Rico and the Philippines after an 1898 war with which country?",
+      "back": "The United States"
+     }
+    ]
+   },
+   {
+    "id": "spanish-empire/pacific-expansion",
+    "title": "Pacific expansion",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Magellan–Elcano expedition laid the groundwork for Spanish expansion across the Pacific.",
+    "detail": "It was the first expedition to sail all the way around Earth.",
+    "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+    "cards": [
+     {
+      "front": "A Spanish expedition was the first to sail around the world. Who led it at the start?",
+      "back": "Ferdinand Magellan"
+     }
+    ]
+   },
+   {
+    "id": "spanish-empire/sun-never-sets",
+    "title": "The sun never sets",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Spain’s territories were so spread out that it became known as the empire on which the sun never sets.",
+    "detail": "It included lands in the Americas, Europe, Asia and the Pacific.",
+    "source": "https://en.wikipedia.org/wiki/Spanish_Empire",
+    "cards": [
+     {
+      "front": "Why was Spain’s called “the empire on which the sun never sets”?",
+      "back": "It had land all around the world"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "World War I",
+  "facts": [
+   {
+    "id": "world-war-i/armistice",
+    "title": "War and armistice",
+    "kind": "date",
+    "importance": 1,
+    "statement": "World War I ran from 1914 to the armistice of November 11, 1918.",
+    "detail": "Germany’s Kaiser Wilhelm II abdicated two days before the fighting ended.",
+    "source": "https://en.wikipedia.org/wiki/World_War_I",
+    "cards": [
+     {
+      "front": "On what date did the fighting in World War I end?",
+      "back": "November 11, 1918"
+     },
+     {
+      "front": "In what year did World War I begin?",
+      "back": "1914"
+     }
+    ]
+   },
+   {
+    "id": "world-war-i/sarajevo-assassination",
+    "title": "Assassination in Sarajevo",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The assassination of Archduke Franz Ferdinand in Sarajevo helped trigger World War I.",
+    "detail": "Austria-Hungary blamed Serbia and declared war on it a month later.",
+    "source": "https://en.wikipedia.org/wiki/World_War_I",
+    "cards": [
+     {
+      "front": "Whose assassination set off World War I?",
+      "back": "Archduke Franz Ferdinand’s"
+     },
+     {
+      "front": "In which city was Archduke Franz Ferdinand shot?",
+      "back": "Sarajevo"
+     }
+    ]
+   },
+   {
+    "id": "world-war-i/western-front",
+    "title": "Western Front trenches",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "By the end of 1914, trenches on the Western Front ran almost continuously from the English Channel to the Swiss border.",
+    "detail": "Even major battles at Verdun and the Somme failed to break the stalemate.",
+    "source": "https://en.wikipedia.org/wiki/World_War_I",
+    "cards": [
+     {
+      "front": "Why did the Western Front barely move for years?",
+      "back": "Both sides were dug into trenches"
+     },
+     {
+      "front": "World War I trenches ran from the English Channel to the border of which neutral country?",
+      "back": "Switzerland"
+     }
+    ]
+   },
+   {
+    "id": "world-war-i/american-entry",
+    "title": "American entry",
+    "kind": "date",
+    "importance": 2,
+    "statement": "The United States entered World War I on the Allied side in 1917 after Germany resumed unrestricted submarine warfare.",
+    "detail": "Russia agreed to a separate peace with the Central Powers the following year.",
+    "source": "https://en.wikipedia.org/wiki/World_War_I",
+    "cards": [
+     {
+      "front": "In which year did the United States enter World War I?",
+      "back": "1917"
+     },
+     {
+      "front": "Attacks by what German weapon helped bring the U.S. into World War I?",
+      "back": "Submarines (U-boats)"
+     }
+    ]
+   },
+   {
+    "id": "world-war-i/versailles",
+    "title": "Treaty of Versailles",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Under the Treaty of Versailles, Germany had to pay reparations to the Allies after World War I.",
+    "detail": "Germany also lost territory and faced disarmament under the treaty.",
+    "source": "https://en.wikipedia.org/wiki/World_War_I",
+    "cards": [
+     {
+      "front": "Which treaty made Germany pay for World War I?",
+      "back": "The Treaty of Versailles"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Aztecs",
+  "facts": [
+   {
+    "id": "aztecs/triple-alliance",
+    "title": "Triple Alliance",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Tenochtitlan became the dominant city in the Aztec Triple Alliance, outranking its partners Texcoco and Tlacopan.",
+    "detail": "The Spanish destroyed it in 1521 and built Mexico City on its ruins.",
+    "source": "https://en.wikipedia.org/wiki/Aztecs",
+    "cards": [
+     {
+      "front": "What was the capital of the Aztec Empire?",
+      "back": "Tenochtitlan"
+     },
+     {
+      "front": "Which modern city stands on the ruins of the Aztec capital?",
+      "back": "Mexico City"
+     }
+    ]
+   },
+   {
+    "id": "aztecs/moctezuma-and-cortes",
+    "title": "Moctezuma meets Cortés",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Moctezuma II received Hernán Cortés and his forces near Tenochtitlan in 1519 and invited the Spaniards to stay as guests.",
+    "detail": "Cortés arrived with allies from Tlaxcala, long-standing enemies of the Aztecs.",
+    "source": "https://en.wikipedia.org/wiki/Aztecs",
+    "cards": [
+     {
+      "front": "Which Aztec ruler welcomed Hernán Cortés in 1519?",
+      "back": "Moctezuma II"
+     },
+     {
+      "front": "Which Spaniard led the conquest of the Aztecs?",
+      "back": "Hernán Cortés"
+     }
+    ]
+   },
+   {
+    "id": "aztecs/chinampa-farming",
+    "title": "Gardens in shallow lakes",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "The Aztecs built chinampas, raised beds made of lake mud and plant material, to grow crops in shallow waters.",
+    "detail": "Narrow canals separated the beds, and farmers traveled between them by canoe.",
+    "source": "https://en.wikipedia.org/wiki/Aztecs",
+    "cards": [
+     {
+      "front": "How did the Aztecs grow crops on a lake?",
+      "back": "On raised beds of mud and plants (chinampas)"
+     }
+    ]
+   },
+   {
+    "id": "aztecs/temple-sacrifices",
+    "title": "Sacrifice at Templo Mayor",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Many Aztec human sacrifices took place during festivals at the Templo Mayor, Tenochtitlan’s main temple.",
+    "detail": "The stepped pyramid had two shrines at its summit, for Tlaloc and Huitzilopochtli.",
+    "source": "https://en.wikipedia.org/wiki/Aztecs",
+    "cards": [
+     {
+      "front": "What ritual took place at festivals on top of the Aztecs’ main temple?",
+      "back": "Human sacrifice"
+     }
+    ]
+   },
+   {
+    "id": "aztecs/nahuatl-words",
+    "title": "Words from the Aztecs",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Chocolate, tomato, avocado and chili are words from Nahuatl, the language of the Aztecs.",
+    "detail": "They reached English through Spanish.",
+    "source": "https://en.wikipedia.org/wiki/Aztecs",
+    "cards": [
+     {
+      "front": "Chocolate, tomato and avocado come from the language of which people?",
+      "back": "The Aztecs"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Black Death",
+  "facts": [
+   {
+    "id": "black-death/european-outbreak",
+    "title": "European outbreak",
+    "kind": "date",
+    "importance": 2,
+    "statement": "The first wave of the Black Death in Europe lasted from 1346 to 1353.",
+    "detail": "It began a much longer plague pandemic, with further outbreaks throughout the Late Middle Ages.",
+    "source": "https://en.wikipedia.org/wiki/Black_Death",
+    "cards": [
+     {
+      "front": "In which century did the Black Death strike Europe?",
+      "back": "The 14th"
+     }
+    ]
+   },
+   {
+    "id": "black-death/plague-cause",
+    "title": "Plague bacterium and fleas",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Black Death was caused by the plague bacterium Yersinia pestis, which can spread by fleas.",
+    "detail": "Researchers found traces of the bacterium in teeth from medieval graves in present-day Kyrgyzstan.",
+    "source": "https://en.wikipedia.org/wiki/Black_Death",
+    "cards": [
+     {
+      "front": "What disease was the Black Death?",
+      "back": "Plague"
+     },
+     {
+      "front": "What insects helped spread the Black Death?",
+      "back": "Fleas"
+     },
+     {
+      "front": "What kind of germ caused the Black Death?",
+      "back": "A bacterium (Yersinia pestis)"
+     }
+    ]
+   },
+   {
+    "id": "black-death/death-toll",
+    "title": "Share of Europe killed",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Estimates put the share of Europe’s population killed by the Black Death at roughly 30 to 60 percent.",
+    "detail": "Plague kept returning for centuries after the first wave.",
+    "source": "https://en.wikipedia.org/wiki/Black_Death",
+    "cards": [
+     {
+      "front": "About what share of Europe’s people did the Black Death kill?",
+      "back": "A third to a half, or even more"
+     }
+    ]
+   },
+   {
+    "id": "black-death/labor-shortage",
+    "title": "Labor shortage",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The Black Death left Europe with fewer workers, pushing wages up.",
+    "detail": "Some landowners began accepting rent in money instead of labor to keep their tenants.",
+    "source": "https://en.wikipedia.org/wiki/Black_Death",
+    "cards": [
+     {
+      "front": "Why did wages rise in Europe after the Black Death?",
+      "back": "So many workers had died"
+     }
+    ]
+   },
+   {
+    "id": "black-death/recovery",
+    "title": "Slow recovery",
+    "kind": "quantity",
+    "importance": 3,
+    "statement": "Europe did not regain its pre-plague population until the 1500s.",
+    "detail": "Repeated outbreaks and other crises held back its recovery.",
+    "source": "https://en.wikipedia.org/wiki/Black_Death",
+    "cards": [
+     {
+      "front": "How long did Europe’s population take to recover from the Black Death?",
+      "back": "Until the 1500s, well over a century"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Byzantine Empire",
+  "facts": [
+   {
+    "id": "byzantine-empire/eastern-rome",
+    "title": "Eastern Rome",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Byzantine Empire was the continuation of the Roman Empire in the east, governed from Constantinople.",
+    "detail": "Its inhabitants called themselves Romans.",
+    "source": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+    "cards": [
+     {
+      "front": "The Byzantine Empire was the eastern half of which older empire?",
+      "back": "The Roman Empire"
+     },
+     {
+      "front": "What was the capital of the Byzantine Empire?",
+      "back": "Constantinople"
+     }
+    ]
+   },
+   {
+    "id": "byzantine-empire/greek-replaces-latin",
+    "title": "Greek in government",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Greek gradually replaced Latin as the language of government in the Byzantine Empire.",
+    "detail": "The eastern provinces had held on to their Greek culture even as the western provinces became Latinized.",
+    "source": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+    "cards": [
+     {
+      "front": "The eastern Roman Empire gradually swapped Latin for what language of government?",
+      "back": "Greek"
+     }
+    ]
+   },
+   {
+    "id": "byzantine-empire/justinian-law",
+    "title": "Justinian’s law code",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Justinian I ordered a major codification of Roman law known as the Corpus Juris Civilis.",
+    "detail": "His project standardized earlier emperors’ decrees and reconciled conflicting legal opinions.",
+    "source": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+    "cards": [
+     {
+      "front": "Which Byzantine emperor had all of Roman law collected and organized?",
+      "back": "Justinian I"
+     }
+    ]
+   },
+   {
+    "id": "byzantine-empire/hagia-sophia-dome",
+    "title": "Hagia Sophia’s dome",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The vast dome of Justinian’s Hagia Sophia became a model for later Byzantine churches.",
+    "detail": "Churches in Kyiv and Novgorod also took inspiration from Hagia Sophia’s richly decorated interior.",
+    "source": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+    "cards": [
+     {
+      "front": "Which great domed church did Justinian build in Constantinople?",
+      "back": "Hagia Sophia"
+     }
+    ]
+   },
+   {
+    "id": "byzantine-empire/justinian-expansion",
+    "title": "Recovery of western territory",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Byzantine Empire reached its greatest extent under Justinian I, who briefly retook much of Italy and the western Mediterranean coast.",
+    "detail": "A plague that began around 541 and a long war with Persia strained the empire.",
+    "source": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+    "cards": [
+     {
+      "front": "Justinian tried to win back the lost western Roman lands. Which country did he largely retake?",
+      "back": "Italy"
+     }
+    ]
+   },
+   {
+    "id": "byzantine-empire/fall",
+    "title": "Fall in 1453",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The Byzantine Empire ended when the Ottomans captured Constantinople in 1453.",
+    "detail": "It had outlived the Western Roman Empire by almost a thousand years.",
+    "source": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+    "cards": [
+     {
+      "front": "Who ended the Byzantine Empire by taking Constantinople in 1453?",
+      "back": "The Ottoman Turks"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Crusades",
+  "facts": [
+   {
+    "id": "crusades/urban-call",
+    "title": "Urban II’s call",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Pope Urban II called for the First Crusade in 1095, appealing to Christians to retake Jerusalem.",
+    "detail": "Earlier that year, the Byzantine emperor Alexios I had sent envoys to ask him for military help.",
+    "source": "https://en.wikipedia.org/wiki/Crusades",
+    "cards": [
+     {
+      "front": "Who called on Christians to launch the First Crusade?",
+      "back": "Pope Urban II"
+     },
+     {
+      "front": "Which city were the Crusaders trying to take from Muslim rule?",
+      "back": "Jerusalem"
+     }
+    ]
+   },
+   {
+    "id": "crusades/jerusalem-1099",
+    "title": "Capture of Jerusalem",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The First Crusade captured Jerusalem in 1099.",
+    "detail": "The city was under a Fatimid governor when the Crusaders arrived, and siege towers helped them take it in July.",
+    "source": "https://en.wikipedia.org/wiki/Crusades",
+    "cards": [
+     {
+      "front": "Which crusade succeeded in capturing Jerusalem in 1099?",
+      "back": "The First"
+     }
+    ]
+   },
+   {
+    "id": "crusades/hattin",
+    "title": "Saladin at Hattin",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Saladin defeated the combined armies of the Crusader states at Hattin in 1187.",
+    "detail": "He went on to take Jerusalem, which led to the Third Crusade, with England’s Richard I among its leaders.",
+    "source": "https://en.wikipedia.org/wiki/Crusades",
+    "cards": [
+     {
+      "front": "Which Muslim leader crushed the Crusaders in 1187?",
+      "back": "Saladin"
+     },
+     {
+      "front": "Which English king fought Saladin in the Third Crusade?",
+      "back": "Richard I, “the Lionheart”"
+     }
+    ]
+   },
+   {
+    "id": "crusades/fourth-crusade",
+    "title": "Sack of Constantinople",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Fourth Crusade turned against the Byzantine Empire and sacked Constantinople in 1204.",
+    "detail": "The expedition had originally targeted Egypt and ended by establishing the Latin Empire.",
+    "source": "https://en.wikipedia.org/wiki/Crusades",
+    "cards": [
+     {
+      "front": "Which Christian city did the Fourth Crusade sack in 1204?",
+      "back": "Constantinople"
+     }
+    ]
+   },
+   {
+    "id": "crusades/sixth-crusade",
+    "title": "Jerusalem by negotiation",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "The Sixth Crusade regained Jerusalem in 1229 through negotiation.",
+    "detail": "The victory proved temporary, as a subsequent sack ended Crusader rule in the city.",
+    "source": "https://en.wikipedia.org/wiki/Crusades",
+    "cards": [
+     {
+      "front": "The Sixth Crusade won back Jerusalem without a battle. How?",
+      "back": "By negotiating"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Holy Roman Empire",
+  "facts": [
+   {
+    "id": "holy-roman-empire/otto-coronation",
+    "title": "Otto’s coronation",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Otto I revived the title of Roman emperor in the West in 962, one of the conventional starting dates for the Holy Roman Empire.",
+    "detail": "Others date the empire from Charlemagne’s coronation in 800.",
+    "source": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+    "cards": [
+     {
+      "front": "Which German king was crowned emperor in 962, often seen as the start of the Holy Roman Empire?",
+      "back": "Otto I"
+     }
+    ]
+   },
+   {
+    "id": "holy-roman-empire/prince-electors",
+    "title": "Imperial electors",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "A small group of princes and archbishops elected the Holy Roman Emperor.",
+    "detail": "The Golden Bull set out a system in which a majority of the seven electors could decide the result.",
+    "source": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+    "cards": [
+     {
+      "front": "How did someone become Holy Roman Emperor?",
+      "back": "A few princes and archbishops elected him"
+     }
+    ]
+   },
+   {
+    "id": "holy-roman-empire/napoleonic-dissolution",
+    "title": "Dissolution in 1806",
+    "kind": "date",
+    "importance": 2,
+    "statement": "The Holy Roman Empire ended in 1806 when Francis II abdicated after Napoleon organized German client states into the Confederation of the Rhine.",
+    "detail": "The empire had lasted roughly a millennium.",
+    "source": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+    "cards": [
+     {
+      "front": "The Holy Roman Empire ended in 1806 under pressure from which conqueror?",
+      "back": "Napoleon"
+     },
+     {
+      "front": "About how long did the Holy Roman Empire last?",
+      "back": "Around a thousand years"
+     }
+    ]
+   },
+   {
+    "id": "holy-roman-empire/voltaire-quip",
+    "title": "Voltaire’s quip",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Voltaire joked that the Holy Roman Empire was neither holy, nor Roman, nor an empire.",
+    "detail": "By the 1400s, imperial authority had shifted toward German lands as control over Italy and Burgundy faded.",
+    "source": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+    "cards": [
+     {
+      "front": "Which French writer joked that the Holy Roman Empire was neither holy, nor Roman, nor an empire?",
+      "back": "Voltaire"
+     }
+    ]
+   },
+   {
+    "id": "holy-roman-empire/territorial-patchwork",
+    "title": "Territorial patchwork",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Holy Roman Empire consisted of hundreds of territories that were often small or split into separate pieces.",
+    "detail": "Around 300 territories had representation in the Imperial Diet at the time of the Peace of Westphalia.",
+    "source": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+    "cards": [
+     {
+      "front": "The Holy Roman Empire wasn’t one unified country. What was it made of?",
+      "back": "Hundreds of small territories"
+     },
+     {
+      "front": "Most of the Holy Roman Empire lay in what is now which country?",
+      "back": "Germany"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Inca Empire",
+  "facts": [
+   {
+    "id": "inca-empire/cusco",
+    "title": "Capital at Cusco",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Cusco was the political, military, and administrative center of the Inca Empire.",
+    "detail": "The name Tawantinsuyu referred to an empire divided into four regions.",
+    "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+    "cards": [
+     {
+      "front": "What was the capital of the Inca Empire?",
+      "back": "Cusco"
+     }
+    ]
+   },
+   {
+    "id": "inca-empire/royal-roads",
+    "title": "Roads across the Andes",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Inca road system, known as the Qhapaq Ñan, linked settlements across the Andes.",
+    "detail": "The empire centered on the Andes and extended into parts of what are now Ecuador, Bolivia, and Chile.",
+    "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+    "cards": [
+     {
+      "front": "How did the Inca link an empire stretched along the Andes?",
+      "back": "With a huge road network"
+     },
+     {
+      "front": "The Inca Empire ran along which mountain range?",
+      "back": "The Andes"
+     }
+    ]
+   },
+   {
+    "id": "inca-empire/quipu-numbers",
+    "title": "Numbers in quipu knots",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Inca record keepers used the knots in quipus to store numbers in base ten.",
+    "detail": "Censuses were among the records kept on these cords.",
+    "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+    "cards": [
+     {
+      "front": "The Inca kept records without writing. What did they use?",
+      "back": "Knotted cords (quipus)"
+     }
+    ]
+   },
+   {
+    "id": "inca-empire/machu-picchu",
+    "title": "Machu Picchu",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Machu Picchu is a surviving example of monumental architecture built by Inca engineers.",
+    "detail": "Pachacuti may have had it built as a private home or retreat, though its purpose is uncertain.",
+    "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+    "cards": [
+     {
+      "front": "Which civilization built Machu Picchu?",
+      "back": "The Inca"
+     }
+    ]
+   },
+   {
+    "id": "inca-empire/atahualpa-ransom",
+    "title": "Atahualpa’s ransom",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The captured Inca ruler Atahualpa offered Pizarro’s expedition a roomful of gold and twice that volume in silver for his freedom.",
+    "detail": "The Inca delivered the ransom, but Pizarro kept Atahualpa captive.",
+    "source": "https://en.wikipedia.org/wiki/Inca_Empire",
+    "cards": [
+     {
+      "front": "Which captured Inca ruler offered a roomful of gold for his freedom?",
+      "back": "Atahualpa"
+     },
+     {
+      "front": "Which Spaniard captured the Inca ruler Atahualpa?",
+      "back": "Francisco Pizarro"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Islamic Golden Age",
+  "facts": [
+   {
+    "id": "islamic-golden-age/house-of-wisdom",
+    "title": "House of Wisdom",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Abbasid-era House of Wisdom in Baghdad brought together scholars to translate works from older civilizations.",
+    "detail": "Its establishment is traditionally associated with Caliph Harun al-Rashid.",
+    "source": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
+    "cards": [
+     {
+      "front": "What was the famous center of learning in Abbasid Baghdad?",
+      "back": "The House of Wisdom"
+     },
+     {
+      "front": "Which city was the heart of the Islamic Golden Age?",
+      "back": "Baghdad"
+     }
+    ]
+   },
+   {
+    "id": "islamic-golden-age/greek-translation",
+    "title": "Greek works in Arabic",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Translators of the Islamic Golden Age helped preserve Greek works by authors such as Aristotle and Euclid by making them available in Arabic.",
+    "detail": "Some texts traveled through Syriac before reaching Arabic, and some went on to be translated into Latin and Hebrew.",
+    "source": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
+    "cards": [
+     {
+      "front": "How did Islamic scholars help save the works of Aristotle and Euclid?",
+      "back": "By translating them into Arabic"
+     }
+    ]
+   },
+   {
+    "id": "islamic-golden-age/algebra",
+    "title": "Al-Khwarizmi’s algebra",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Persian mathematician Al-Khwarizmi helped develop algebra during the Islamic Golden Age.",
+    "detail": "His contributions also extended to arithmetic and the Hindu–Arabic numeral system.",
+    "source": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
+    "cards": [
+     {
+      "front": "Al-Khwarizmi, of the Islamic Golden Age, is called the father of which branch of math?",
+      "back": "Algebra"
+     }
+    ]
+   },
+   {
+    "id": "islamic-golden-age/sack-of-baghdad",
+    "title": "Mongol siege of Baghdad",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The Mongol siege of Baghdad in 1258 marks the traditional end of the Islamic Golden Age.",
+    "detail": "Some historians extend the period to include later centers of scholarship such as Nasrid Granada.",
+    "source": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
+    "cards": [
+     {
+      "front": "Whose attack on Baghdad in 1258 ended the Islamic Golden Age, by tradition?",
+      "back": "The Mongols’"
+     }
+    ]
+   },
+   {
+    "id": "islamic-golden-age/avicenna-and-alhazen",
+    "title": "Great scholars",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Scholars of the Islamic Golden Age included the physician Avicenna and Ibn al-Haytham, a pioneer of experimental science.",
+    "detail": "Avicenna also set out rules for testing whether drugs work.",
+    "source": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
+    "cards": [
+     {
+      "front": "Name a great scholar of the Islamic Golden Age.",
+      "back": "Al-Khwarizmi, Avicenna or Ibn al-Haytham, among others"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mali Empire",
+  "facts": [
+   {
+    "id": "mali-empire/sundiata",
+    "title": "Sundiata’s founding",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sundiata Keita founded the Mali Empire in West Africa.",
+    "detail": "The defeat of the rival Sosso state around 1235 marked Mali’s emergence as a major power.",
+    "source": "https://en.wikipedia.org/wiki/Mali_Empire",
+    "cards": [
+     {
+      "front": "Who founded the Mali Empire?",
+      "back": "Sundiata Keita"
+     }
+    ]
+   },
+   {
+    "id": "mali-empire/taghazza-salt",
+    "title": "Taghazza salt mine",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mansa Musa took control of the valuable salt mine of Taghazza for the Mali Empire.",
+    "detail": "Ibn Battuta described a desert landscape without trees. The buildings were made of salt slabs and roofed with camel skins.",
+    "source": "https://en.wikipedia.org/wiki/Mali_Empire",
+    "cards": [
+     {
+      "front": "Gold made Mali rich. So did what everyday mineral, mined in the Sahara?",
+      "back": "Salt"
+     }
+    ]
+   },
+   {
+    "id": "mali-empire/sankore",
+    "title": "Timbuktu",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Under Mansa Musa, Timbuktu became a great center of Islamic learning, home to the Sankore school.",
+    "detail": "He had brought the city into his empire peacefully in 1324.",
+    "source": "https://en.wikipedia.org/wiki/Mali_Empire",
+    "cards": [
+     {
+      "front": "Which city became the Mali Empire’s great center of Islamic learning?",
+      "back": "Timbuktu"
+     }
+    ]
+   },
+   {
+    "id": "mali-empire/gold-dust",
+    "title": "Gold dust as currency",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Mali Empire used gold dust as currency and reserved gold nuggets for the ruler.",
+    "detail": "The treasury exchanged nuggets for an equal value of gold dust.",
+    "source": "https://en.wikipedia.org/wiki/Mali_Empire",
+    "cards": [
+     {
+      "front": "What precious material did people in the Mali Empire use as money?",
+      "back": "Gold dust"
+     }
+    ]
+   },
+   {
+    "id": "mali-empire/mansa-musa-pilgrimage",
+    "title": "Mansa Musa’s pilgrimage",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mansa Musa gave away so much gold on his pilgrimage to Mecca in the 1320s that he caused inflation in Egypt.",
+    "detail": "His reign is considered the golden age of Mali.",
+    "source": "https://en.wikipedia.org/wiki/Mali_Empire",
+    "cards": [
+     {
+      "front": "Which ruler of Mali is famous for his enormous wealth?",
+      "back": "Mansa Musa"
+     },
+     {
+      "front": "What did Mansa Musa give away so much of that prices rose in Egypt?",
+      "back": "Gold"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Middle Ages",
+  "facts": [
+   {
+    "id": "middle-ages/medieval-dates",
+    "title": "Dates of medieval Europe",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Europe’s Middle Ages are often dated from the fall of the Western Roman Empire in 476 to around 1500.",
+    "detail": "The Renaissance and the Age of Discovery were part of the transition into the modern era.",
+    "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+    "cards": [
+     {
+      "front": "The fall of which empire marks the start of the Middle Ages?",
+      "back": "The Western Roman Empire"
+     },
+     {
+      "front": "The Middle Ages ran from about 500 to about what year?",
+      "back": "1500"
+     }
+    ]
+   },
+   {
+    "id": "middle-ages/feudal-obligations",
+    "title": "Feudal obligations",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In medieval feudalism, knights and lesser nobles owed military service to their overlords in return for the right to collect income from land.",
+    "detail": "Peasants on a manor typically owed rents and labor services to their lord.",
+    "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+    "cards": [
+     {
+      "front": "In the feudal system, what did knights owe their lord?",
+      "back": "Military service"
+     },
+     {
+      "front": "In the feudal system, what did knights get in return for fighting?",
+      "back": "Income from land"
+     }
+    ]
+   },
+   {
+    "id": "middle-ages/gothic-cathedrals",
+    "title": "Gothic cathedrals",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Gothic cathedrals such as Chartres used pointed arches, flying buttresses, and large stained-glass windows.",
+    "detail": "The style emerged in France in the early 1100s and lasted in much of Europe into the 1500s.",
+    "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+    "cards": [
+     {
+      "front": "Pointed arches and big stained-glass windows are signs of what medieval style?",
+      "back": "Gothic"
+     },
+     {
+      "front": "What outside supports let Gothic cathedrals have tall, thin walls?",
+      "back": "Flying buttresses"
+     }
+    ]
+   },
+   {
+    "id": "middle-ages/church-monasteries",
+    "title": "Monasteries and conversion",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In early medieval Europe, Christian monasteries were centers of learning as well as bases for missionary work.",
+    "detail": "Monks copied many of the Latin classics that have survived.",
+    "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+    "cards": [
+     {
+      "front": "Who copied many of the ancient Latin books that survive today?",
+      "back": "Monks"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mongol Empire",
+  "facts": [
+   {
+    "id": "mongol-empire/connected-empire",
+    "title": "Largest connected empire",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Mongol Empire, founded by Genghis Khan in 1206, became the largest connected land empire in history.",
+    "detail": "At its height it stretched from the Sea of Japan to Eastern Europe.",
+    "source": "https://en.wikipedia.org/wiki/Mongol_Empire",
+    "cards": [
+     {
+      "front": "What was the largest connected land empire in history?",
+      "back": "The Mongol Empire"
+     },
+     {
+      "front": "Who united the Mongol tribes and founded their empire in 1206?",
+      "back": "Genghis Khan"
+     }
+    ]
+   },
+   {
+    "id": "mongol-empire/religious-tolerance",
+    "title": "Religious freedom",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Genghis Khan protected religious freedom and exempted religious leaders from taxation and public service.",
+    "detail": "Buddhism, Christianity, and Islam all gained converts among the Mongols in his time.",
+    "source": "https://en.wikipedia.org/wiki/Mongol_Empire",
+    "cards": [
+     {
+      "front": "How did Genghis Khan treat the religions of the people he conquered?",
+      "back": "He let them worship freely"
+     }
+    ]
+   },
+   {
+    "id": "mongol-empire/silk-road-merchants",
+    "title": "Privileges for merchants",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Mongol khans encouraged trade on the Silk Road, giving merchants tax breaks and the use of government relay stations.",
+    "detail": "Merchants also brought information about neighboring peoples and served as diplomats.",
+    "source": "https://en.wikipedia.org/wiki/Mongol_Empire",
+    "cards": [
+     {
+      "front": "Which famous trade route flourished under Mongol protection?",
+      "back": "The Silk Road"
+     }
+    ]
+   },
+   {
+    "id": "mongol-empire/kublai-yuan",
+    "title": "Kublai’s Yuan dynasty",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Kublai Khan conquered China and established the Yuan dynasty.",
+    "detail": "By his death, the Yuan was one of four separate realms that had emerged from the Mongol Empire.",
+    "source": "https://en.wikipedia.org/wiki/Mongol_Empire",
+    "cards": [
+     {
+      "front": "Which grandson of Genghis Khan ruled China?",
+      "back": "Kublai Khan"
+     },
+     {
+      "front": "Which Chinese dynasty did the Mongols found?",
+      "back": "The Yuan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Ottoman Empire",
+  "facts": [
+   {
+    "id": "ottoman-empire/mehmed-conquest",
+    "title": "Mehmed takes Constantinople",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Mehmed II captured Constantinople in 1453, and it became the Ottoman capital after Bursa and Edirne.",
+    "detail": "The Ottoman government developed its successive capitals as centers of commerce and manufacturing.",
+    "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+    "cards": [
+     {
+      "front": "Which city did the Ottomans capture in 1453 and make their capital?",
+      "back": "Constantinople, now Istanbul"
+     },
+     {
+      "front": "The Ottoman Empire is the forerunner of which modern country?",
+      "back": "Turkey"
+     }
+    ]
+   },
+   {
+    "id": "ottoman-empire/suleiman-belgrade",
+    "title": "Suleiman takes Belgrade",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Suleiman the Magnificent captured Belgrade in 1521 as the Ottoman Empire expanded into Central Europe.",
+    "detail": "Five years later his victory at Mohács helped extend Ottoman rule into Hungary.",
+    "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+    "cards": [
+     {
+      "front": "Which sultan led the Ottoman Empire deep into Central Europe in the 1500s?",
+      "back": "Suleiman the Magnificent"
+     }
+    ]
+   },
+   {
+    "id": "ottoman-empire/janissary-corps",
+    "title": "Janissary corps",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Janissaries were a major Ottoman army corps that resisted Sultan Selim III’s military reforms.",
+    "detail": "Selim’s successor Mahmud II eliminated the corps in 1826.",
+    "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+    "cards": [
+     {
+      "front": "What were the Janissaries?",
+      "back": "Elite Ottoman soldiers"
+     }
+    ]
+   },
+   {
+    "id": "ottoman-empire/end-of-sultanate",
+    "title": "End of the sultanate",
+    "kind": "date",
+    "importance": 1,
+    "statement": "The Ottoman sultanate ended in 1922 after the Turkish War of Independence.",
+    "detail": "Mustafa Kemal Atatürk led that war against the Allied powers that occupied the empire after World War I.",
+    "source": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+    "cards": [
+     {
+      "front": "The Ottoman Empire collapsed after losing which war?",
+      "back": "World War I"
+     },
+     {
+      "front": "Who led the war that replaced the Ottoman sultans with modern Turkey?",
+      "back": "Mustafa Kemal Atatürk"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Tang dynasty",
+  "facts": [
+   {
+    "id": "tang-dynasty/changan-capital",
+    "title": "Capital at Chang’an",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Chang’an, now Xi’an, was the Tang capital and the world’s most populous city for much of the dynasty’s rule.",
+    "detail": "Foreign dignitaries visited the Tang court, and some were depicted in the Portraits of Periodical Offering.",
+    "source": "https://en.wikipedia.org/wiki/Tang_dynasty",
+    "cards": [
+     {
+      "front": "The Tang dynasty’s capital, Chang’an, held what record in its day?",
+      "back": "The world’s most populous city"
+     },
+     {
+      "front": "Chang’an, the Tang capital, is now which city, home of the Terracotta Army?",
+      "back": "Xi’an"
+     }
+    ]
+   },
+   {
+    "id": "tang-dynasty/poetry",
+    "title": "A golden age of poetry",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Tang dynasty was a golden age of Chinese poetry, and the anthology Three Hundred Tang Poems includes work by Li Bai, Du Fu, and Wang Wei.",
+    "detail": "Culture flourished at court as well, where the pipa was a popular instrument.",
+    "source": "https://en.wikipedia.org/wiki/Tang_dynasty",
+    "cards": [
+     {
+      "front": "Li Bai and Du Fu are two of China’s greatest what?",
+      "back": "Poets"
+     },
+     {
+      "front": "Which anthology collects poems by Li Bai, Du Fu, and Wang Wei?",
+      "back": "Three Hundred Tang Poems"
+     }
+    ]
+   },
+   {
+    "id": "tang-dynasty/wu-zetian",
+    "title": "Wu Zetian’s reign",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Wu Zetian interrupted Tang rule when she proclaimed her own dynasty and became China’s only woman to reign as emperor in her own right.",
+    "detail": "Her Wu Zhou dynasty lasted from 690 to 705.",
+    "source": "https://en.wikipedia.org/wiki/Tang_dynasty",
+    "cards": [
+     {
+      "front": "Who was China’s only woman emperor?",
+      "back": "Wu Zetian"
+     }
+    ]
+   },
+   {
+    "id": "tang-dynasty/woodblock-books",
+    "title": "Woodblock books",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Woodblock printing spread widely in Tang China and remained the dominant method there long after movable type appeared.",
+    "detail": "Among the earliest surviving Tang prints is a small Buddhist text, dated to roughly 650–670, that was found at Xi’an.",
+    "source": "https://en.wikipedia.org/wiki/Tang_dynasty",
+    "cards": [
+     {
+      "front": "How were books printed in Tang China, before movable type?",
+      "back": "With carved wooden blocks"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Viking Age",
+  "facts": [
+   {
+    "id": "viking-age/english-bookends",
+    "title": "English bookends",
+    "kind": "date",
+    "importance": 1,
+    "statement": "In England, the 793 raid on Lindisfarne and the 1066 Battle of Stamford Bridge traditionally mark the beginning and end of the Viking Age.",
+    "detail": "At Stamford Bridge, Harold Godwinson defeated the Norwegian king Harald Hardrada.",
+    "source": "https://en.wikipedia.org/wiki/Viking_Age",
+    "cards": [
+     {
+      "front": "The Viking Age is said to begin with a raid on what kind of place, at Lindisfarne in 793?",
+      "back": "A monastery"
+     },
+     {
+      "front": "The Viking Age is often said to end in which year, also that of the Norman Conquest?",
+      "back": "1066"
+     }
+    ]
+   },
+   {
+    "id": "viking-age/longships",
+    "title": "Longships at sea and inland",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Viking longships could travel in deep seawater and shallow inland waterways.",
+    "detail": "This let Norse traders, raiders, and settlers reach communities along the major rivers as well as the coasts.",
+    "source": "https://en.wikipedia.org/wiki/Viking_Age",
+    "cards": [
+     {
+      "front": "What ships did the Vikings raid and trade with?",
+      "back": "Longships"
+     },
+     {
+      "front": "Why could Viking ships raid towns far inland?",
+      "back": "They could sail up shallow rivers"
+     }
+    ]
+   },
+   {
+    "id": "viking-age/newfoundland",
+    "title": "Settlement in Newfoundland",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Norse voyagers established a short-lived settlement at L’Anse aux Meadows in what is now Newfoundland.",
+    "detail": "The site’s archaeological remains are recognized by UNESCO.",
+    "source": "https://en.wikipedia.org/wiki/Viking_Age",
+    "cards": [
+     {
+      "front": "Who were the first Europeans known to settle in North America, in Newfoundland?",
+      "back": "The Norse, or Vikings"
+     }
+    ]
+   },
+   {
+    "id": "viking-age/varangians",
+    "title": "Varangians in eastern Europe",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Varangians were Scandinavians, many of them from Sweden, who moved through eastern Europe in the Viking Age.",
+    "detail": "They traded, raided, and worked as mercenaries, reaching as far as Constantinople and the Caspian Sea.",
+    "source": "https://en.wikipedia.org/wiki/Viking_Age",
+    "cards": [
+     {
+      "front": "Vikings in eastern Europe traveled as far as which great Byzantine city?",
+      "back": "Constantinople"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Neolithic Revolution",
+  "facts": [
+   {
+    "id": "neolithic-revolution/foraging-to-farming",
+    "title": "Shift to farming",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The Neolithic Revolution was the shift from hunting and gathering toward farming and settled life.",
+    "detail": "People began to domesticate different plants and animals depending on what was available locally.",
+    "source": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+    "cards": [
+     {
+      "front": "What changed in the Neolithic Revolution?",
+      "back": "People went from hunting and gathering to farming"
+     }
+    ]
+   },
+   {
+    "id": "neolithic-revolution/fertile-crescent",
+    "title": "Early farming region",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The transition to farming in the Fertile Crescent began roughly 10,000 to 8,000 BCE.",
+    "detail": "Domestication also happened independently elsewhere. One early site was Kuk in Papua New Guinea.",
+    "source": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+    "cards": [
+     {
+      "front": "Farming began more than 10,000 years ago in which part of the Middle East?",
+      "back": "The Fertile Crescent"
+     },
+     {
+      "front": "How many times was farming invented?",
+      "back": "Several, in different parts of the world"
+     }
+    ]
+   },
+   {
+    "id": "neolithic-revolution/settled-villages",
+    "title": "Permanent villages",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Some Neolithic farming communities settled permanently near their fields, and over time some villages grew into city-states.",
+    "detail": "Shuruppak, one such city-state, appears in some of the earliest written records.",
+    "source": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+    "cards": [
+     {
+      "front": "Farming let people stop moving around and live in what?",
+      "back": "Permanent villages"
+     }
+    ]
+   },
+   {
+    "id": "neolithic-revolution/health-costs",
+    "title": "Health costs of farming",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Many early farming populations had poorer nutrition and shorter lives than hunter-gatherers.",
+    "detail": "Studies link the shift toward grain-heavy diets with shorter stature and higher infant mortality.",
+    "source": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+    "cards": [
+     {
+      "front": "What happened to people’s health when they first took up farming?",
+      "back": "It got worse"
+     }
+    ]
+   },
+   {
+    "id": "neolithic-revolution/seed-retention",
+    "title": "Seeds that stayed on the stalk",
+    "kind": "process",
+    "importance": 3,
+    "statement": "Early harvesting favored cereal plants that held on to their ripe seeds long enough to be gathered.",
+    "detail": "Plants that dropped their seeds quickly were less likely to contribute seed for the next crop.",
+    "source": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+    "cards": [
+     {
+      "front": "Wild wheat drops its seeds. How does farmed wheat differ?",
+      "back": "It holds on to them until harvest"
+     }
+    ]
+   }
+  ]
+ }
+]
