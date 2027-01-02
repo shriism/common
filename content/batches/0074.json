@@ -600,13 +600,8 @@
       "back": "The Bering Strait"
      },
      {
-      "front": "Which strait is marked?",
-      "back": "Bering Strait",
-      "map": {
-       "latitude": 65.8,
-       "longitude": -168.9,
-       "radiusKm": 85.0
-      }
+      "front": "Which two oceans does the Bering Strait connect?",
+      "back": "The Arctic and the Pacific"
      }
     ]
    },
@@ -904,7 +899,7 @@
       "front": "Which ocean is marked?",
       "back": "Indian Ocean",
       "map": {
-       "latitude": 20.0,
+       "latitude": -20.0,
        "longitude": 80.0,
        "radiusKm": 3400.0
       }
@@ -984,13 +979,8 @@
       "back": "Suez Canal"
      },
      {
-      "front": "Which canal is marked?",
-      "back": "Suez Canal",
-      "map": {
-       "latitude": 30.46,
-       "longitude": 32.35,
-       "radiusKm": 85.0
-      }
+      "front": "Before the Suez Canal opened in 1869, how did ships get from Europe to Asia?",
+      "back": "Around the southern tip of Africa"
      }
     ]
    },
@@ -1499,7 +1489,7 @@
       "front": "Which mountain is marked?",
       "back": "Aconcagua",
       "map": {
-       "latitude": 32.65306,
+       "latitude": -32.65306,
        "longitude": -70.01167,
        "radiusKm": 50
       }

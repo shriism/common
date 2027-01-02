@@ -35,6 +35,14 @@ def agrees(answer, back):
     if not a or not b: return plain(answer) == plain(back)
     return len(a & b) / min(len(a), len(b)) >= .5
 
+def mirrored(pin, page):
+    """Whether a map pin matches the article's coordinates except for a lost minus sign."""
+    for lat, ns, lon, ew in re.findall(r"([\d.]+)°\s*([NS])[\s,]+([\d.]+)°\s*([EW])", page):
+        lat, lon = float(lat) * (-1 if ns == "S" else 1), float(lon) * (-1 if ew == "W" else 1)
+        near = abs(abs(lat) - abs(pin["latitude"])) < 1 and abs(abs(lon) - abs(pin["longitude"])) < 1
+        if near and (abs(lat - pin["latitude"]) > 2 or abs(lon - pin["longitude"]) > 2): return True
+    return False
+
 errors, notes = [], {}
 def note(key, text): notes.setdefault(key, []).append(text)
 
@@ -48,6 +56,7 @@ for e in entries:
         for c in f["cards"] if deepens and not fresh(f) else []:
             if "new" in c and not words(c["back"]) <= words(f["statement"] + " " + f["detail"]): note(c["front"], "answer isn't worded in the fact")
         for c in f["cards"]:
+            if "map" in c and mirrored(c["map"], page["infobox"] + " " + page["body"]): errors.append(f"{f['id']}: the map pin lost a minus sign. South and west are negative")
             if re.match(r"(yes|no)([,.]|$)", c["back"], re.I): errors.append(f"{f['id']}: a yes-or-no card: {c['front']}")
         if not fresh(f): continue
         quotes = f.get("quotes") or []
