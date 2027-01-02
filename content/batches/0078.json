@@ -1,0 +1,1361 @@
+[
+ {
+  "topic": "Eukaryote",
+  "facts": [
+   {
+    "id": "eukaryote/kingdoms",
+    "title": "Animals, plants and fungi",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Animals, plants and fungi all belong to the eukaryotes, the domain whose cells have a nucleus surrounded by a membrane.",
+    "detail": "Seaweeds belong to this domain too.",
+    "source": "https://en.wikipedia.org/wiki/Eukaryote",
+    "cards": [
+     {
+      "front": "What do a eukaryote’s cells have that bacteria don’t?",
+      "back": "A nucleus"
+     },
+     {
+      "front": "Animals, plants and fungi all have cells with a nucleus. What are such living things called?",
+      "back": "Eukaryotes"
+     }
+    ]
+   },
+   {
+    "id": "eukaryote/bacterial-mitochondria",
+    "title": "Bacterial ancestry",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Mitochondria are thought to descend from bacteria that took up residence inside another cell.",
+    "detail": "Mitochondria still have DNA of their own that closely resembles bacterial DNA.",
+    "source": "https://en.wikipedia.org/wiki/Eukaryote",
+    "cards": [
+     {
+      "front": "The mitochondria that power our cells began as what, long ago?",
+      "back": "Free-living bacteria"
+     },
+     {
+      "front": "Which parts of our cells have their own DNA, left over from their days as bacteria?",
+      "back": "Mitochondria"
+     }
+    ]
+   },
+   {
+    "id": "eukaryote/chloroplast-origin",
+    "title": "Origins of chloroplasts",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Chloroplasts trace their ancestry to cyanobacteria that began living inside other cells.",
+    "detail": "Like cyanobacteria, chloroplasts contain chlorophyll and use light to make sugars.",
+    "source": "https://en.wikipedia.org/wiki/Eukaryote",
+    "cards": [
+     {
+      "front": "Which part of a plant cell descends from bacteria that could photosynthesize?",
+      "back": "The chloroplast"
+     }
+    ]
+   },
+   {
+    "id": "eukaryote/single-celled",
+    "title": "Single-celled members",
+    "kind": "concept",
+    "importance": 3,
+    "statement": "Some eukaryotes consist of a single cell, and many of them are informally grouped as protists.",
+    "detail": "The same informal grouping also includes some multicellular organisms, such as giant kelp.",
+    "source": "https://en.wikipedia.org/wiki/Eukaryote",
+    "cards": [
+     {
+      "front": "An amoeba is one cell with a nucleus. What are simple eukaryotes like it called?",
+      "back": "Protists"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Fish",
+  "facts": [
+   {
+    "id": "fish/gills",
+    "title": "Breathing underwater",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Fish get oxygen by drawing water through their mouths and passing it over their gills.",
+    "detail": "Blood in the gills moves in the opposite direction to the water, which makes the exchange efficient.",
+    "source": "https://en.wikipedia.org/wiki/Fish",
+    "cards": [
+     {
+      "front": "How do fish breathe underwater?",
+      "back": "Gills take oxygen from the water"
+     }
+    ]
+   },
+   {
+    "id": "fish/cartilage-and-bone",
+    "title": "Gill openings",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Cartilaginous fish such as sharks have multiple gill openings on each side, while bony fish have one on each side under a hard cover.",
+    "detail": "Many sharks have to keep moving to get oxygen to their gills.",
+    "source": "https://en.wikipedia.org/wiki/Fish",
+    "cards": [
+     {
+      "front": "A shark’s skeleton isn’t made of bone. What is it made of?",
+      "back": "Cartilage"
+     },
+     {
+      "front": "Besides sharks, which flat, winged fish have skeletons of cartilage?",
+      "back": "Rays"
+     }
+    ]
+   },
+   {
+    "id": "fish/buoyancy",
+    "title": "Swim bladder",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Many bony fish adjust their buoyancy by changing the amount of gas in a swim bladder.",
+    "detail": "Without a way to offset the weight of tissue denser than water, a fish would sink.",
+    "source": "https://en.wikipedia.org/wiki/Fish",
+    "cards": [
+     {
+      "front": "How do many fish hover without sinking or floating up?",
+      "back": "A gas-filled swim bladder"
+     },
+     {
+      "front": "What fills a fish’s swim bladder?",
+      "back": "Gas"
+     }
+    ]
+   },
+   {
+    "id": "fish/species-diversity",
+    "title": "Share of vertebrates",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "There are more species of fish than of mammals, birds, reptiles and amphibians combined.",
+    "detail": "Ray-finned fish alone make up about half of living vertebrate species.",
+    "source": "https://en.wikipedia.org/wiki/Fish",
+    "cards": [
+     {
+      "front": "Which group of backboned animals has the most species?",
+      "back": "Fish"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Fungus",
+  "facts": [
+   {
+    "id": "fungus/animal-relatives",
+    "title": "Closer to animals",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Fungi are genetically closer to animals than they are to plants.",
+    "detail": "Like animals, they can’t make their own food. They absorb nutrients from what they grow on.",
+    "source": "https://en.wikipedia.org/wiki/Fungus",
+    "cards": [
+     {
+      "front": "Mushrooms look like plants, but fungi are more closely related to what?",
+      "back": "Animals"
+     },
+     {
+      "front": "Unlike plants, fungi can’t make their own food. How do they eat?",
+      "back": "They absorb nutrients from their surroundings"
+     }
+    ]
+   },
+   {
+    "id": "fungus/familiar-fungi",
+    "title": "Yeasts, molds and mushrooms",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Yeasts, molds and mushrooms are all fungi.",
+    "detail": "Truffles are another example, and people have long eaten them as food.",
+    "source": "https://en.wikipedia.org/wiki/Fungus",
+    "cards": [
+     {
+      "front": "What kind of living thing makes bread rise?",
+      "back": "Yeast, a fungus"
+     },
+     {
+      "front": "Mushrooms, molds and yeasts belong to which kingdom of life?",
+      "back": "Fungi"
+     }
+    ]
+   },
+   {
+    "id": "fungus/penicillin-g",
+    "title": "Source of penicillin",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Penicillin G is a naturally occurring antibiotic made by a Penicillium mold.",
+    "detail": "Chemists can modify naturally occurring penicillins to make a range of related drugs.",
+    "source": "https://en.wikipedia.org/wiki/Fungus",
+    "cards": [
+     {
+      "front": "What kind of living thing makes penicillin?",
+      "back": "A mold, which is a fungus"
+     }
+    ]
+   },
+   {
+    "id": "fungus/giant-colony",
+    "title": "A sprawling colony",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "One colony of the fungus Armillaria solidipes covers roughly three and a half square miles.",
+    "detail": "Its age has been estimated at nearly nine thousand years.",
+    "source": "https://en.wikipedia.org/wiki/Fungus",
+    "cards": [
+     {
+      "front": "One of the largest living things on Earth spreads for miles underground. What is it?",
+      "back": "A fungus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Horse",
+  "facts": [
+   {
+    "id": "horse/early-domestication",
+    "title": "Early steppe domestication",
+    "kind": "place",
+    "importance": 2,
+    "statement": "The earliest archaeological evidence of attempts to domesticate horses comes from the western Eurasian steppe, especially around the lower Volga and Don rivers.",
+    "detail": "Later graves from the Sintashta and Petrovka cultures contained horses buried with chariots.",
+    "source": "https://en.wikipedia.org/wiki/Horse",
+    "cards": [
+     {
+      "front": "Where were horses first tamed?",
+      "back": "On the grasslands of Eurasia (the steppe)"
+     }
+    ]
+   },
+   {
+    "id": "horse/gaits",
+    "title": "Four basic gaits",
+    "kind": "set",
+    "importance": 1,
+    "statement": "As a horse speeds up from a trot, its next basic gait is the canter, followed by the gallop.",
+    "detail": "The faster canter has three beats to the trot’s two.",
+    "source": "https://en.wikipedia.org/wiki/Horse",
+    "cards": [
+     {
+      "front": "Put a horse’s gaits in order of speed: gallop, trot, canter, walk.",
+      "back": "Walk, trot, canter, gallop"
+     }
+    ]
+   },
+   {
+    "id": "horse/hands",
+    "title": "Height in hands",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Horse height is traditionally measured in hands, each equal to four inches.",
+    "detail": "The measurement goes up to the withers, the point where the neck meets the back.",
+    "source": "https://en.wikipedia.org/wiki/Horse",
+    "cards": [
+     {
+      "front": "A horse’s height is measured in what unit?",
+      "back": "Hands"
+     },
+     {
+      "front": "A horse’s height is measured in hands. How long is one hand?",
+      "back": "Four inches"
+     }
+    ]
+   },
+   {
+    "id": "horse/feral-herds",
+    "title": "Feral herds",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "A feral horse descends from domesticated horses even though it was born and lives in the wild.",
+    "detail": "Privately owned horses on Dartmoor spend substantial time on undeveloped land and are described as semi-feral.",
+    "source": "https://en.wikipedia.org/wiki/Horse",
+    "cards": [
+     {
+      "front": "What do we call animals like mustangs, which live wild but descend from tame ones?",
+      "back": "Feral"
+     }
+    ]
+   },
+   {
+    "id": "horse/sleep-standing",
+    "title": "Standing sleep",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Horses can sleep standing up as well as lying down.",
+    "detail": "Young horses tend to sleep longer than adults.",
+    "source": "https://en.wikipedia.org/wiki/Horse",
+    "cards": [
+     {
+      "front": "What unusual position can horses sleep in?",
+      "back": "Standing up"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Human evolution",
+  "facts": [
+   {
+    "id": "human-evolution/out-of-africa",
+    "title": "Out of Africa",
+    "kind": "date",
+    "importance": 1,
+    "statement": "Modern humans appeared in Africa about 300,000 years ago. A major migration out of Africa followed roughly 50,000 to 100,000 years ago.",
+    "detail": "Some populations they encountered outside Africa descended from humans who had left the continent earlier.",
+    "source": "https://en.wikipedia.org/wiki/Human_evolution",
+    "cards": [
+     {
+      "front": "On which continent did modern humans first appear?",
+      "back": "Africa"
+     },
+     {
+      "front": "About how long ago did modern humans first appear?",
+      "back": "300,000 years ago"
+     }
+    ]
+   },
+   {
+    "id": "human-evolution/lucy",
+    "title": "Lucy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Lucy, a fossil skeleton found near Hadar in Ethiopia, belongs to the species Australopithecus afarensis.",
+    "detail": "Her nickname came from “Lucy in the Sky with Diamonds,” a Beatles song played repeatedly at the dig camp.",
+    "source": "https://en.wikipedia.org/wiki/Human_evolution",
+    "cards": [
+     {
+      "front": "Lucy, the famous 3-million-year-old skeleton, was found in which African country?",
+      "back": "Ethiopia"
+     },
+     {
+      "front": "The fossil Lucy got her name from a song by which band?",
+      "back": "The Beatles"
+     }
+    ]
+   },
+   {
+    "id": "human-evolution/upright-first",
+    "title": "Walking before larger brains",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Early human relatives walked upright before the human lineage evolved substantially larger brains.",
+    "detail": "Lucy's pelvis and leg bones worked much like ours even though her brain was small.",
+    "source": "https://en.wikipedia.org/wiki/Human_evolution",
+    "cards": [
+     {
+      "front": "Which came first in human evolution, big brains or walking upright?",
+      "back": "Walking upright"
+     }
+    ]
+   },
+   {
+    "id": "human-evolution/neanderthal-dna",
+    "title": "Neanderthal DNA",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "DNA from Neanderthals survives in modern human populations outside Africa, providing evidence of interbreeding.",
+    "detail": "Genetic evidence points to interbreeding with Denisovans as well.",
+    "source": "https://en.wikipedia.org/wiki/Human_evolution",
+    "cards": [
+     {
+      "front": "Why do many people today carry some Neanderthal DNA?",
+      "back": "Their ancestors interbred with Neanderthals"
+     }
+    ]
+   },
+   {
+    "id": "human-evolution/chimpanzee-split",
+    "title": "Our closest relatives",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Chimpanzees and bonobos are our closest living relatives. Our lineages split several million years ago.",
+    "detail": "Humans did not evolve from chimpanzees. Both descend from a shared ancestor.",
+    "source": "https://en.wikipedia.org/wiki/Human_evolution",
+    "cards": [
+     {
+      "front": "Which living animals are our closest relatives?",
+      "back": "Chimpanzees and bonobos"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Insect",
+  "facts": [
+   {
+    "id": "insect/body-plan",
+    "title": "Six legs, three sections",
+    "kind": "set",
+    "importance": 1,
+    "statement": "An adult insect has six legs and a body divided into a head, thorax and abdomen.",
+    "detail": "All six legs are attached to the thorax, which also carries the wings in winged species.",
+    "source": "https://en.wikipedia.org/wiki/Insect",
+    "cards": [
+     {
+      "front": "How many legs does an insect have?",
+      "back": "Six"
+     },
+     {
+      "front": "What are the three parts of an insect’s body?",
+      "back": "Head, thorax and abdomen"
+     }
+    ]
+   },
+   {
+    "id": "insect/species-share",
+    "title": "Share of animal species",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Insects account for over half of described animal species.",
+    "detail": "Scientists have described more than a million insect species.",
+    "source": "https://en.wikipedia.org/wiki/Insect",
+    "cards": [
+     {
+      "front": "More than half of all known animal species belong to which group?",
+      "back": "Insects"
+     }
+    ]
+   },
+   {
+    "id": "insect/metamorphosis",
+    "title": "Metamorphosis",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In complete metamorphosis, an insect passes from egg to larva to pupa to adult.",
+    "detail": "Insects with three-stage metamorphosis skip the pupa and go through progressively more adult-like nymph stages.",
+    "source": "https://en.wikipedia.org/wiki/Insect",
+    "cards": [
+     {
+      "front": "What stage comes between a caterpillar and a butterfly?",
+      "back": "Pupa"
+     },
+     {
+      "front": "What is the process that turns a caterpillar into a butterfly?",
+      "back": "Metamorphosis"
+     }
+    ]
+   },
+   {
+    "id": "insect/pollinating-flowers",
+    "title": "Pollinators beyond bees",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Insects do most pollination, and butterflies, flies and beetles are among the flower pollinators alongside bees.",
+    "detail": "Nectar often supplies the insect with energy in return.",
+    "source": "https://en.wikipedia.org/wiki/Insect",
+    "cards": [
+     {
+      "front": "What do bees, butterflies and beetles do for flowers while feeding?",
+      "back": "Pollinate them"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mammal",
+  "facts": [
+   {
+    "id": "mammal/milk-and-hair",
+    "title": "Milk and hair",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Mammals have hair or fur and produce milk to feed their young.",
+    "detail": "They also share a set of three tiny bones in the middle ear.",
+    "source": "https://en.wikipedia.org/wiki/Mammal",
+    "cards": [
+     {
+      "front": "Besides milk, what do all mammals have that other animals don’t?",
+      "back": "Hair or fur"
+     },
+     {
+      "front": "What do all mammals feed their young?",
+      "back": "Milk"
+     }
+    ]
+   },
+   {
+    "id": "mammal/flight",
+    "title": "Powered flight",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bats are the only mammals capable of powered flight.",
+    "detail": "Their wing membranes can regrow tissue and quickly heal small tears.",
+    "source": "https://en.wikipedia.org/wiki/Mammal",
+    "cards": [
+     {
+      "front": "What are the only mammals that can truly fly?",
+      "back": "Bats"
+     }
+    ]
+   },
+   {
+    "id": "mammal/whale-length",
+    "title": "Blue whale",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "The blue whale is the largest animal known to have lived, reaching roughly a hundred feet in length.",
+    "detail": "At the other end of the mammal scale, a bumblebee bat is only around an inch and a half long.",
+    "source": "https://en.wikipedia.org/wiki/Mammal",
+    "cards": [
+     {
+      "front": "What is the largest animal that has ever lived?",
+      "back": "The blue whale"
+     },
+     {
+      "front": "About how long can a blue whale grow?",
+      "back": "100 feet"
+     }
+    ]
+   },
+   {
+    "id": "mammal/placenta",
+    "title": "Before birth",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In placental mammals, developing offspring get nourishment through a temporary organ called the placenta.",
+    "detail": "Placental mammals are the most species-rich mammal group.",
+    "source": "https://en.wikipedia.org/wiki/Mammal",
+    "cards": [
+     {
+      "front": "What organ feeds a baby mammal inside its mother?",
+      "back": "The placenta"
+     }
+    ]
+   },
+   {
+    "id": "mammal/monotremes",
+    "title": "Mammals that lay eggs",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Only five living species of mammals lay eggs: the platypus and four kinds of echidna.",
+    "detail": "They are called monotremes. Their young still drink milk.",
+    "source": "https://en.wikipedia.org/wiki/Mammal",
+    "cards": [
+     {
+      "front": "Which duck-billed mammal lays eggs?",
+      "back": "The platypus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Mollusca",
+  "facts": [
+   {
+    "id": "mollusca/familiar-members",
+    "title": "Snails, clams and octopuses",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Snails, clams and octopuses all belong to the mollusks despite their very different body shapes.",
+    "detail": "Snails belong to the gastropods, which account for about four out of five classified mollusk species.",
+    "source": "https://en.wikipedia.org/wiki/Mollusca",
+    "cards": [
+     {
+      "front": "Snails, clams and octopuses belong to the same animal group. Which one?",
+      "back": "Mollusks"
+     },
+     {
+      "front": "Slugs look like worms, but they are close relatives of what shelled animals?",
+      "back": "Snails"
+     }
+    ]
+   },
+   {
+    "id": "mollusca/shells",
+    "title": "Shells and the mantle",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In mollusks with shells, a layer of tissue called the mantle makes the shell.",
+    "detail": "Nudibranchs are one group of mollusks that have lost the shell altogether.",
+    "source": "https://en.wikipedia.org/wiki/Mollusca",
+    "cards": [
+     {
+      "front": "Where does a snail’s or clam’s shell come from?",
+      "back": "The animal’s own body makes it"
+     }
+    ]
+   },
+   {
+    "id": "mollusca/giant-squid",
+    "title": "Giant squid",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The giant squid is one of the largest animals without a backbone, along with the heavier colossal squid.",
+    "detail": "For a long time, nobody had observed a live adult.",
+    "source": "https://en.wikipedia.org/wiki/Mollusca",
+    "cards": [
+     {
+      "front": "What huge deep-sea mollusk was known from carcasses long before anyone saw a live adult?",
+      "back": "The giant squid"
+     }
+    ]
+   },
+   {
+    "id": "mollusca/octopus-nervous-system",
+    "title": "Advanced nervous systems",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Octopuses belong to an unusually neurologically advanced group of invertebrates called cephalopods.",
+    "detail": "Squid and cuttlefish are cephalopods too.",
+    "source": "https://en.wikipedia.org/wiki/Mollusca",
+    "cards": [
+     {
+      "front": "Which mollusk is considered one of the smartest animals without a backbone?",
+      "back": "The octopus"
+     },
+     {
+      "front": "Octopus, squid and cuttlefish are all what kind of mollusk?",
+      "back": "Cephalopods"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pig",
+  "facts": [
+   {
+    "id": "pig/learning",
+    "title": "Learning and memory",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Pigs can learn to solve mazes, remember where objects are and work with simple symbols.",
+    "detail": "Researchers have even taught pigs to move a joystick with their snouts to pick a target on a screen.",
+    "source": "https://en.wikipedia.org/wiki/Pig",
+    "cards": [
+     {
+      "front": "Which farm animal can solve mazes and even learn to use a joystick?",
+      "back": "The pig"
+     }
+    ]
+   },
+   {
+    "id": "pig/religious-diets",
+    "title": "Religious dietary rules",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Both Judaism and Islam prohibit eating pork.",
+    "detail": "Attitudes toward the animal vary across religions, and some consider pigs sacred.",
+    "source": "https://en.wikipedia.org/wiki/Pig",
+    "cards": [
+     {
+      "front": "What meat do both Judaism and Islam forbid?",
+      "back": "Pork"
+     }
+    ]
+   },
+   {
+    "id": "pig/truffles",
+    "title": "Finding truffles",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In Europe, people have used trained pigs to find truffles underground by smell.",
+    "detail": "The pig's snout has a disk of cartilage at its tip.",
+    "source": "https://en.wikipedia.org/wiki/Pig",
+    "cards": [
+     {
+      "front": "Pigs have been trained to sniff out what expensive food underground?",
+      "back": "Truffles"
+     }
+    ]
+   },
+   {
+    "id": "pig/mud-cooling",
+    "title": "Cooling in mud",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Pigs cool off by wallowing in mud or water, which draws heat away as the moisture evaporates.",
+    "detail": "Panting is less effective at cooling pigs than it is for many other mammals.",
+    "source": "https://en.wikipedia.org/wiki/Pig",
+    "cards": [
+     {
+      "front": "Why do pigs roll in mud?",
+      "back": "To cool off"
+     }
+    ]
+   },
+   {
+    "id": "pig/wild-boar",
+    "title": "From wild boar",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Domestic pigs descend from wild boar. People tamed them separately in the Near East and in China.",
+    "detail": "Domestication took place during the Neolithic, when farming was beginning.",
+    "source": "https://en.wikipedia.org/wiki/Pig",
+    "cards": [
+     {
+      "front": "What wild animal is the ancestor of the farm pig?",
+      "back": "The wild boar"
+     },
+     {
+      "front": "Pigs were first tamed in two places. One was the Near East. What was the other?",
+      "back": "China"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Primate",
+  "facts": [
+   {
+    "id": "primate/apes-and-monkeys",
+    "title": "Apes and monkeys",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Gorillas and gibbons belong to the ape branch of primates, while spider monkeys belong to the New World monkeys.",
+    "detail": "Humans are also part of the ape branch in biological classification.",
+    "source": "https://en.wikipedia.org/wiki/Primate",
+    "cards": [
+     {
+      "front": "Gorillas, chimpanzees and humans all belong to which branch of primates?",
+      "back": "The apes"
+     },
+     {
+      "front": "What is the easiest way to tell most monkeys from apes?",
+      "back": "Monkeys have tails"
+     }
+    ]
+   },
+   {
+    "id": "primate/grasping",
+    "title": "Opposable thumbs",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Most primates have opposable thumbs that help them grasp and handle things with precision.",
+    "detail": "Their shoulders also allow a wide range of arm movement, another adaptation for life in trees.",
+    "source": "https://en.wikipedia.org/wiki/Primate",
+    "cards": [
+     {
+      "front": "What feature of primates’ hands lets them grip things?",
+      "back": "Opposable thumbs"
+     }
+    ]
+   },
+   {
+    "id": "primate/madagascar",
+    "title": "Lemurs in Madagascar",
+    "kind": "place",
+    "importance": 2,
+    "statement": "Madagascar is home to lemurs, a distinct branch of primates.",
+    "detail": "One hypothesis is that their ancestors reached the island by rafting from Africa.",
+    "source": "https://en.wikipedia.org/wiki/Primate",
+    "cards": [
+     {
+      "front": "Lemurs live in the wild on only one large island. Which one?",
+      "back": "Madagascar"
+     },
+     {
+      "front": "What primates are native to Madagascar?",
+      "back": "Lemurs"
+     }
+    ]
+   },
+   {
+    "id": "primate/depth-perception",
+    "title": "Depth perception",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Primates' forward-facing eyes give them binocular vision that helps them judge distances.",
+    "detail": "That ability was useful to the branch-swinging ancestors of apes.",
+    "source": "https://en.wikipedia.org/wiki/Primate",
+    "cards": [
+     {
+      "front": "Why is it useful for primates to have eyes that face forward?",
+      "back": "To judge distances"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Reptile",
+  "facts": [
+   {
+    "id": "reptile/cold-blooded",
+    "title": "External heat",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Reptiles such as lizards depend largely on heat from their surroundings to regulate body temperature.",
+    "detail": "A large leatherback turtle can still retain enough heat from its muscles to stay warmer than the surroundings.",
+    "source": "https://en.wikipedia.org/wiki/Reptile",
+    "cards": [
+     {
+      "front": "Why do lizards bask in the sun?",
+      "back": "To warm up, since they’re cold-blooded"
+     }
+    ]
+   },
+   {
+    "id": "reptile/scales-and-scutes",
+    "title": "Scales and scutes",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Lizards and snakes have overlapping skin scales, while turtles and crocodiles have protective structures called scutes.",
+    "detail": "A turtle's hard shell includes scutes fused together.",
+    "source": "https://en.wikipedia.org/wiki/Reptile",
+    "cards": [
+     {
+      "front": "What covers a reptile’s skin?",
+      "back": "Scales"
+     }
+    ]
+   },
+   {
+    "id": "reptile/living-groups",
+    "title": "Traditional living groups",
+    "kind": "set",
+    "importance": 2,
+    "statement": "The four traditional living reptile groups are turtles, crocodilians, lizards and snakes together, and tuatara.",
+    "detail": "A fourth group, the tuatara of New Zealand, looks like a lizard but isn’t one.",
+    "source": "https://en.wikipedia.org/wiki/Reptile",
+    "cards": [
+     {
+      "front": "Name the main groups of living reptiles.",
+      "back": "Turtles, crocodilians, lizards and snakes"
+     }
+    ]
+   },
+   {
+    "id": "reptile/bird-relatives",
+    "title": "Birds and crocodilians",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Among living non-bird reptiles, crocodilians are the closest relatives of birds.",
+    "detail": "This relationship places birds and crocodilians together in the branch called archosaurs.",
+    "source": "https://en.wikipedia.org/wiki/Reptile",
+    "cards": [
+     {
+      "front": "Which reptiles are the closest living relatives of birds?",
+      "back": "Crocodiles and alligators"
+     }
+    ]
+   },
+   {
+    "id": "reptile/komodo",
+    "title": "Komodo dragon reproduction",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Komodo dragons have produced offspring from unfertilized eggs in captivity.",
+    "detail": "This form of reproduction has also been documented in some geckos.",
+    "source": "https://en.wikipedia.org/wiki/Reptile",
+    "cards": [
+     {
+      "front": "What can a female Komodo dragon do without a male?",
+      "back": "Have babies"
+     }
+    ]
+   },
+   {
+    "id": "reptile/dinosaurs",
+    "title": "Birds are dinosaurs",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Birds are the only surviving dinosaurs, which means they sit inside the reptile family tree.",
+    "detail": "The other dinosaurs died out in a mass extinction 66 million years ago.",
+    "source": "https://en.wikipedia.org/wiki/Reptile",
+    "cards": [
+     {
+      "front": "Which dinosaurs are still alive today?",
+      "back": "Birds"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Rodent",
+  "facts": [
+   {
+    "id": "rodent/incisors",
+    "title": "Ever-growing front teeth",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A rodent has one pair of front teeth in each jaw that grow throughout its life.",
+    "detail": "The softer back of each tooth wears down faster than the enamel at the front, leaving a chisel-like edge.",
+    "source": "https://en.wikipedia.org/wiki/Rodent",
+    "cards": [
+     {
+      "front": "Why do rodents gnaw so much?",
+      "back": "Their front teeth never stop growing"
+     }
+    ]
+   },
+   {
+    "id": "rodent/mammal-share",
+    "title": "Share of mammal species",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "About two out of every five mammal species are rodents.",
+    "detail": "Rodents are native to every continent except Antarctica.",
+    "source": "https://en.wikipedia.org/wiki/Rodent",
+    "cards": [
+     {
+      "front": "About 40 percent of all mammal species belong to which group?",
+      "back": "Rodents"
+     }
+    ]
+   },
+   {
+    "id": "rodent/capybara",
+    "title": "Capybara",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The capybara is the largest rodent and can weigh around a hundred and fifty pounds.",
+    "detail": "Most rodent species weigh less than four ounces.",
+    "source": "https://en.wikipedia.org/wiki/Rodent",
+    "cards": [
+     {
+      "front": "What is the world’s largest rodent?",
+      "back": "The capybara"
+     },
+     {
+      "front": "About how heavy can a capybara, the largest rodent, get?",
+      "back": "150 pounds"
+     }
+    ]
+   },
+   {
+    "id": "rodent/beaver-wetlands",
+    "title": "Beaver-built wetlands",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Beavers reshape streams by building dams and lodges, helping create wetlands.",
+    "detail": "Their pelts were also important to the development of the North American fur trade.",
+    "source": "https://en.wikipedia.org/wiki/Rodent",
+    "cards": [
+     {
+      "front": "Which rodent changes whole landscapes by building dams?",
+      "back": "The beaver"
+     }
+    ]
+   },
+   {
+    "id": "rodent/familiar-rodents",
+    "title": "Familiar rodents",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Mice, rats, squirrels, beavers, porcupines, guinea pigs and hamsters are all rodents.",
+    "detail": "Rabbits look similar but belong to a separate group.",
+    "source": "https://en.wikipedia.org/wiki/Rodent",
+    "cards": [
+     {
+      "front": "What group of mammals includes mice, squirrels and porcupines?",
+      "back": "Rodents"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sheep",
+  "facts": [
+   {
+    "id": "sheep/wool",
+    "title": "Wool and shearing",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sheep wool is a crimped hair that is usually collected by shearing.",
+    "detail": "Raising sheep for their fleece was central to textiles across Eurasia for thousands of years.",
+    "source": "https://en.wikipedia.org/wiki/Sheep",
+    "cards": [
+     {
+      "front": "What is cutting the wool off a sheep called?",
+      "back": "Shearing"
+     }
+    ]
+   },
+   {
+    "id": "sheep/early-livestock",
+    "title": "Early livestock",
+    "kind": "place",
+    "importance": 2,
+    "statement": "Sheep were among the first domesticated animals, with domestication in Mesopotamia dated to roughly eleven thousand to nine thousand BCE.",
+    "detail": "Early keepers raised sheep for meat, milk and skins.",
+    "source": "https://en.wikipedia.org/wiki/Sheep",
+    "cards": [
+     {
+      "front": "Sheep were first tamed more than 10,000 years ago in which region?",
+      "back": "Mesopotamia"
+     }
+    ]
+   },
+   {
+    "id": "sheep/dolly",
+    "title": "Dolly the clone",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Dolly the sheep was the first mammal cloned from an adult body cell.",
+    "detail": "The previous year, two sheep named Megan and Morag had been cloned from specialized cells.",
+    "source": "https://en.wikipedia.org/wiki/Sheep",
+    "cards": [
+     {
+      "front": "What was special about Dolly the sheep?",
+      "back": "She was the first mammal cloned from an adult cell"
+     },
+     {
+      "front": "What kind of animal was Dolly, the famous clone?",
+      "back": "A sheep"
+     }
+    ]
+   },
+   {
+    "id": "sheep/ram-ewe-lamb",
+    "title": "Ram, ewe and lamb",
+    "kind": "set",
+    "importance": 2,
+    "statement": "An uncastrated adult male sheep is a ram, an adult female is a ewe, and a young sheep is a lamb.",
+    "detail": "A castrated male has its own name, wether.",
+    "source": "https://en.wikipedia.org/wiki/Sheep",
+    "cards": [
+     {
+      "front": "What is a male sheep called?",
+      "back": "A ram"
+     },
+     {
+      "front": "What is a young sheep called?",
+      "back": "Lamb"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Tree",
+  "facts": [
+   {
+    "id": "tree/rings",
+    "title": "Annual rings",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Counting annual growth rings in a tree's wood can reveal its age.",
+    "detail": "You can see these alternating bands of lighter and darker wood in a core sample from the trunk.",
+    "source": "https://en.wikipedia.org/wiki/Tree",
+    "cards": [
+     {
+      "front": "How can you tell a tree’s age from its stump?",
+      "back": "Count the rings"
+     }
+    ]
+   },
+   {
+    "id": "tree/hyperion",
+    "title": "Hyperion",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The tallest known tree is Hyperion, a coast redwood in California about 380 feet tall.",
+    "detail": "It grows in Redwood National Park.",
+    "source": "https://en.wikipedia.org/wiki/Tree",
+    "cards": [
+     {
+      "front": "What are the tallest trees on Earth?",
+      "back": "Coast redwoods"
+     }
+    ]
+   },
+   {
+    "id": "tree/ancient-pines",
+    "title": "Ancient bristlecone pines",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "A Great Basin bristlecone pine in California has been dated to roughly five thousand years old.",
+    "detail": "It grows in the White Mountains.",
+    "source": "https://en.wikipedia.org/wiki/Tree",
+    "cards": [
+     {
+      "front": "Some bristlecone pines in California are about how old?",
+      "back": "5,000 years"
+     }
+    ]
+   },
+   {
+    "id": "tree/leaf-habits",
+    "title": "Deciduous and evergreen",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Deciduous trees shed their leaves at the end of the growing season, while evergreens keep green foliage year-round.",
+    "detail": "Larches drop their needles in autumn, unusual among conifers.",
+    "source": "https://en.wikipedia.org/wiki/Tree",
+    "cards": [
+     {
+      "front": "What do we call trees that lose their leaves every year?",
+      "back": "Deciduous"
+     },
+     {
+      "front": "What do we call trees that stay green all year?",
+      "back": "Evergreen"
+     }
+    ]
+   },
+   {
+    "id": "tree/stored-carbon",
+    "title": "Carbon storage",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Trees draw carbon dioxide from the air and store large amounts of carbon in their tissues.",
+    "detail": "Leaves use sunlight to make sugars that fuel growth.",
+    "source": "https://en.wikipedia.org/wiki/Tree",
+    "cards": [
+     {
+      "front": "How do trees help slow climate change?",
+      "back": "They take in carbon dioxide and store the carbon"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Vertebrate",
+  "facts": [
+   {
+    "id": "vertebrate/backbone",
+    "title": "The backbone",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A vertebrate's defining skeletal structure is the backbone, which surrounds and protects the spinal cord.",
+    "detail": "The skull provides a similar protective enclosure for the brain.",
+    "source": "https://en.wikipedia.org/wiki/Vertebrate",
+    "cards": [
+     {
+      "front": "What makes an animal a vertebrate?",
+      "back": "A backbone"
+     },
+     {
+      "front": "What does the backbone protect?",
+      "back": "The spinal cord"
+     }
+    ]
+   },
+   {
+    "id": "vertebrate/familiar-groups",
+    "title": "Five familiar groups",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The five familiar groups of vertebrates are fish, amphibians, reptiles, birds and mammals.",
+    "detail": "The fish on that list include both jawless and jawed species.",
+    "source": "https://en.wikipedia.org/wiki/Vertebrate",
+    "cards": [
+     {
+      "front": "Name the five familiar groups of vertebrates.",
+      "back": "Fish, amphibians, reptiles, birds and mammals"
+     }
+    ]
+   },
+   {
+    "id": "vertebrate/animal-species-share",
+    "title": "Share of animal species",
+    "kind": "quantity",
+    "importance": 2,
+    "statement": "Vertebrates make up less than five percent of described animal species.",
+    "detail": "Roughly sixty-five thousand species belong to the group.",
+    "source": "https://en.wikipedia.org/wiki/Vertebrate",
+    "cards": [
+     {
+      "front": "Less than 5 percent of animal species have a backbone. What are all the others called?",
+      "back": "Invertebrates"
+     }
+    ]
+   },
+   {
+    "id": "vertebrate/fins-to-legs",
+    "title": "Fins to legs",
+    "kind": "process",
+    "importance": 2,
+    "statement": "The first four-limbed vertebrates evolved walking legs from the paired fins of ancient bony fish.",
+    "detail": "Those fish had muscular fins with bones and joints that could propel them on land.",
+    "source": "https://en.wikipedia.org/wiki/Vertebrate",
+    "cards": [
+     {
+      "front": "The legs of land animals evolved from what?",
+      "back": "Fins"
+     },
+     {
+      "front": "Amphibians, reptiles, birds and mammals all descend from what kind of animal?",
+      "back": "Fish"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Virus",
+  "facts": [
+   {
+    "id": "virus/particle-size",
+    "title": "Smaller than bacteria",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Most virus particles are much smaller than bacteria, around one hundredth the size of a typical bacterium.",
+    "detail": "Most are too small to see with a light microscope.",
+    "source": "https://en.wikipedia.org/wiki/Virus",
+    "cards": [
+     {
+      "front": "About how big is a typical virus compared with a bacterium?",
+      "back": "100 times smaller"
+     }
+    ]
+   },
+   {
+    "id": "virus/capsid",
+    "title": "Protein coat",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A virus particle carries DNA or RNA inside a protective protein coat called a capsid.",
+    "detail": "Some particles also have an outer layer made of lipids.",
+    "source": "https://en.wikipedia.org/wiki/Virus",
+    "cards": [
+     {
+      "front": "What is a virus made of?",
+      "back": "Genes inside a coat of protein"
+     }
+    ]
+   },
+   {
+    "id": "virus/phages",
+    "title": "Viruses that infect bacteria",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Bacteriophages are viruses that infect bacteria.",
+    "detail": "They help recycle carbon and other nutrients in marine ecosystems.",
+    "source": "https://en.wikipedia.org/wiki/Virus",
+    "cards": [
+     {
+      "front": "Even bacteria get infected. What infects them?",
+      "back": "Viruses called bacteriophages"
+     }
+    ]
+   },
+   {
+    "id": "virus/tobacco-mosaic",
+    "title": "Early virus discovery",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Early evidence for viruses came from the finding that sap from a sick tobacco plant remained infectious after filtration.",
+    "detail": "The filter had pores small enough to trap bacteria.",
+    "source": "https://en.wikipedia.org/wiki/Virus",
+    "cards": [
+     {
+      "front": "Viruses were discovered in the 1890s by studying a disease of what plant?",
+      "back": "Tobacco"
+     }
+    ]
+   },
+   {
+    "id": "virus/host-cell",
+    "title": "Needs a host",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A virus can multiply only inside the cells of a living thing. It makes an infected cell produce copies of the virus.",
+    "detail": "Outside a cell, it exists as an inactive particle.",
+    "source": "https://en.wikipedia.org/wiki/Virus",
+    "cards": [
+     {
+      "front": "What does a virus need in order to multiply?",
+      "back": "A living cell to infect"
+     }
+    ]
+   },
+   {
+    "id": "virus/vaccines-not-antibiotics",
+    "title": "Vaccines and antibiotics",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Antibiotics kill bacteria but don’t work on viruses. Vaccines can protect against many viral diseases.",
+    "detail": "Colds and flu are caused by viruses, so antibiotics don’t cure them.",
+    "source": "https://en.wikipedia.org/wiki/Virus",
+    "cards": [
+     {
+      "front": "Why won’t antibiotics cure a cold?",
+      "back": "Colds are caused by viruses, not bacteria"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Zoology",
+  "facts": [
+   {
+    "id": "zoology/scope",
+    "title": "Study of animals",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Zoology is the branch of biology devoted to studying animals, both living and extinct.",
+    "detail": "It covers how animals develop before birth as well as how they interact with their surroundings.",
+    "source": "https://en.wikipedia.org/wiki/Zoology",
+    "cards": [
+     {
+      "front": "What does a zoologist study?",
+      "back": "Animals"
+     }
+    ]
+   },
+   {
+    "id": "zoology/aristotle",
+    "title": "Aristotle's animal studies",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Aristotle helped lay the foundations of zoology by observing animals and studying how their bodies develop and work.",
+    "detail": "He spent two years observing and describing life on the island of Lesbos.",
+    "source": "https://en.wikipedia.org/wiki/Zoology",
+    "cards": [
+     {
+      "front": "Which Greek philosopher was an early pioneer of studying animals?",
+      "back": "Aristotle"
+     }
+    ]
+   },
+   {
+    "id": "zoology/linnaeus",
+    "title": "Classification by shared traits",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Carl Linnaeus helped lay the groundwork for modern classification by grouping species according to shared physical traits.",
+    "detail": "Classifications were later revised to better reflect common ancestry.",
+    "source": "https://en.wikipedia.org/wiki/Zoology",
+    "cards": [
+     {
+      "front": "Which Swedish scientist created the modern system for naming and classifying species?",
+      "back": "Carl Linnaeus"
+     },
+     {
+      "front": "Linnaeus grouped animals by looks. What do scientists use to group them today?",
+      "back": "Shared ancestry"
+     }
+    ]
+   },
+   {
+    "id": "zoology/ethology",
+    "title": "Animal behavior in the wild",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Ethology studies animal behavior under natural conditions.",
+    "detail": "Darwin's book on how humans and animals express emotions influenced later ethologists.",
+    "source": "https://en.wikipedia.org/wiki/Zoology",
+    "cards": [
+     {
+      "front": "What is ethology the study of?",
+      "back": "Animal behavior"
+     },
+     {
+      "front": "Darwin wrote a book comparing how humans and animals express what?",
+      "back": "Emotions"
+     }
+    ]
+   }
+  ]
+ }
+]
