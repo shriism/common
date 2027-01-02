@@ -460,6 +460,10 @@
      {
       "front": "What two problems can sealing a wound help prevent in both plants and animals?",
       "back": "Fluid loss and entry of pathogens"
+     },
+     {
+      "front": "How does a tree protect itself after its bark is cut?",
+      "back": "It seals the wound and grows over it"
      }
     ]
    },
@@ -475,6 +479,10 @@
      {
       "front": "What kind of mechanical trauma causes a bruise when someone bumps into the edge of a table?",
       "back": "Blunt trauma"
+     },
+     {
+      "front": "A cut and a bruise are both injuries. What kind of object usually causes each?",
+      "back": "A sharp one cuts, a blunt one bruises"
      }
     ]
    },
@@ -801,6 +809,10 @@
      {
       "front": "What is pneumonia called when it comes from food, saliva or other material getting into the lungs?",
       "back": "Aspiration pneumonia"
+     },
+     {
+      "front": "Why does a stroke raise the risk of pneumonia?",
+      "back": "It can weaken coughing, so material gets into the lungs"
      }
     ]
    }

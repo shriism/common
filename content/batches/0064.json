@@ -574,6 +574,10 @@
      {
       "front": "What is the inability to picture things in your mind called?",
       "back": "Aphantasia"
+     },
+     {
+      "front": "A friend can’t picture a beach with their eyes closed. What condition might they have?",
+      "back": "Aphantasia"
      }
     ]
    }
@@ -1004,6 +1008,10 @@
      {
       "front": "How does a person’s voice tend to change when they are sad?",
       "back": "It gets lower, slower and quieter"
+     },
+     {
+      "front": "Does sadness usually make people speak faster or slower?",
+      "back": "Slower"
      }
     ]
    },
