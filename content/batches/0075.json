@@ -1,0 +1,1559 @@
+[
+ {
+  "topic": "Social science",
+  "facts": [
+   {
+    "id": "social-science/societies",
+    "title": "Scope",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Social science studies human societies and relationships and includes fields such as economics and political science.",
+    "detail": "Psychology is also part of this broad group of fields.",
+    "source": "https://en.wikipedia.org/wiki/Social_science",
+    "cards": [
+     {
+      "front": "Economics, psychology and political science all belong to what branch of science?",
+      "back": "Social science"
+     },
+     {
+      "front": "What does social science study?",
+      "back": "Human societies and relationships"
+     }
+    ]
+   },
+   {
+    "id": "social-science/surveys",
+    "title": "Surveys",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Social scientists use surveys to gather data from large populations.",
+    "detail": "At the other end of the scale, social researchers can study a single person's experiences in depth.",
+    "source": "https://en.wikipedia.org/wiki/Social_science",
+    "cards": [
+     {
+      "front": "How do social scientists find out what millions of people think without studying each one closely?",
+      "back": "With surveys"
+     }
+    ]
+   },
+   {
+    "id": "social-science/experiments",
+    "title": "Experiments",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Social scientists can test ideas by comparing groups or cases that receive different treatments in an experiment.",
+    "detail": "Political scientists use experiments alongside tools such as case studies and statistical analysis.",
+    "source": "https://en.wikipedia.org/wiki/Social_science",
+    "cards": [
+     {
+      "front": "How can a social scientist test whether one change makes a difference?",
+      "back": "Run an experiment that compares groups"
+     }
+    ]
+   },
+   {
+    "id": "social-science/enlightenment",
+    "title": "Enlightenment roots",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The social sciences grew out of the moral philosophy of the Enlightenment.",
+    "detail": "The Industrial Revolution and French Revolution also helped shape them.",
+    "source": "https://en.wikipedia.org/wiki/Social_science",
+    "cards": [
+     {
+      "front": "The social sciences grew out of which 18th-century age of reason?",
+      "back": "The Enlightenment"
+     }
+    ]
+   },
+   {
+    "id": "social-science/anthropology",
+    "title": "Anthropology",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Anthropology is the social science that studies humanity as a whole.",
+    "detail": "It brings together ideas from the social sciences, the humanities and biology.",
+    "source": "https://en.wikipedia.org/wiki/Social_science",
+    "cards": [
+     {
+      "front": "Which social science studies humanity as a whole?",
+      "back": "Anthropology"
+     },
+     {
+      "front": "What does anthropology study?",
+      "back": "Humans, in every aspect of their lives"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sociology",
+  "facts": [
+   {
+    "id": "sociology/interactions",
+    "title": "Social relationships",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Sociology studies human society, from everyday interactions to the structure of entire social systems.",
+    "detail": "Applied sociologists may use research to inform social policy or welfare.",
+    "source": "https://en.wikipedia.org/wiki/Sociology",
+    "cards": [
+     {
+      "front": "Which science studies society, from everyday encounters to whole social systems?",
+      "back": "Sociology"
+     }
+    ]
+   },
+   {
+    "id": "sociology/norms",
+    "title": "Social norms",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Social norms are a society’s shared rules and expectations, many of them unwritten. Sociologists study how they arise and how they are enforced.",
+    "detail": "The sociology of deviance examines what happens when people break these rules or expectations.",
+    "source": "https://en.wikipedia.org/wiki/Sociology",
+    "cards": [
+     {
+      "front": "What do sociologists call the unwritten rules of a society?",
+      "back": "Social norms"
+     }
+    ]
+   },
+   {
+    "id": "sociology/comte",
+    "title": "Comte",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Auguste Comte helped establish sociology as a scientific field and called his approach positivism.",
+    "detail": "He believed scientific study could help remedy social problems in the wake of the French Revolution.",
+    "source": "https://en.wikipedia.org/wiki/Sociology",
+    "cards": [
+     {
+      "front": "Which French thinker helped found sociology after the French Revolution?",
+      "back": "Auguste Comte"
+     }
+    ]
+   },
+   {
+    "id": "sociology/durkheim",
+    "title": "Durkheim's suicide study",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Émile Durkheim used suicide rates to study how social groups shape individual outcomes.",
+    "detail": "His comparison included Catholic and Protestant populations and became a landmark in sociological statistics.",
+    "source": "https://en.wikipedia.org/wiki/Sociology",
+    "cards": [
+     {
+      "front": "Which French sociologist wrote a landmark study of suicide?",
+      "back": "Émile Durkheim"
+     },
+     {
+      "front": "Durkheim showed that even what deeply personal act is shaped by society?",
+      "back": "Suicide"
+     }
+    ]
+   },
+   {
+    "id": "sociology/industrial-society",
+    "title": "Marx and Weber",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "To explain changes in industrial society, Karl Marx emphasized capitalism while Max Weber linked rational calculation to the Protestant ethic.",
+    "detail": "Durkheim offered a third emphasis, the growing division of labor brought about by industrialization.",
+    "source": "https://en.wikipedia.org/wiki/Sociology",
+    "cards": [
+     {
+      "front": "Which sociologist linked the rise of capitalism to the Protestant work ethic?",
+      "back": "Max Weber"
+     },
+     {
+      "front": "Émile Durkheim, Max Weber and which critic of capitalism are seen as the main founders of sociology?",
+      "back": "Karl Marx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Tradition",
+  "facts": [
+   {
+    "id": "tradition/handed-down",
+    "title": "Passed down",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A tradition is a meaningful practice or belief handed down within a group.",
+    "detail": "Traditions can evolve over time and include everyday greetings as well as holidays.",
+    "source": "https://en.wikipedia.org/wiki/Tradition",
+    "cards": [
+     {
+      "front": "What do we call a custom or belief passed down through generations?",
+      "back": "A tradition"
+     }
+    ]
+   },
+   {
+    "id": "tradition/invented",
+    "title": "Invented traditions",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A practice presented as a link to the past can be a deliberate recent invention.",
+    "detail": "Many traditions of the British monarchy that seem much older date to the 19th century.",
+    "source": "https://en.wikipedia.org/wiki/Tradition",
+    "cards": [
+     {
+      "front": "Many “ancient” traditions of the British monarchy actually date from which century?",
+      "back": "The 19th"
+     },
+     {
+      "front": "What is an “invented tradition”?",
+      "back": "A newer custom made to look old"
+     }
+    ]
+   },
+   {
+    "id": "tradition/white-gown",
+    "title": "White wedding gowns",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Queen Victoria helped make white wedding gowns popular by wearing one at her wedding.",
+    "detail": "Her wedding to Prince Albert shows how a public event can spread a custom quickly.",
+    "source": "https://en.wikipedia.org/wiki/Tradition",
+    "cards": [
+     {
+      "front": "Which queen made white wedding dresses popular?",
+      "back": "Queen Victoria"
+     }
+    ]
+   },
+   {
+    "id": "tradition/symbolic-value",
+    "title": "Why customs last",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A practice can survive as a tradition after its practical purpose fades.",
+    "detail": "Military spurs, once useful, are an example of something that can outlast its original function.",
+    "source": "https://en.wikipedia.org/wiki/Tradition",
+    "cards": [
+     {
+      "front": "Why might a military officer wear spurs without riding a horse?",
+      "back": "They survive as a tradition"
+     }
+    ]
+   },
+   {
+    "id": "tradition/word-origin",
+    "title": "Handing over",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "The word tradition comes from a Latin verb meaning to hand over.",
+    "detail": "In Roman law, the related noun described legal transfers and inheritance.",
+    "source": "https://en.wikipedia.org/wiki/Tradition",
+    "cards": [
+     {
+      "front": "The word “tradition” comes from a Latin verb meaning what?",
+      "back": "To hand over"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Arabic",
+  "facts": [
+   {
+    "id": "arabic/quran",
+    "title": "Language of the Quran",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Quran was written in an early form of Arabic.",
+    "detail": "Linguists distinguish the Arabic of the Quran from the later codified form called Classical Arabic.",
+    "source": "https://en.wikipedia.org/wiki/Arabic",
+    "cards": [
+     {
+      "front": "In what language was the Quran written?",
+      "back": "Arabic"
+     }
+    ]
+   },
+   {
+    "id": "arabic/reading-direction",
+    "title": "Reading direction",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Arabic script runs from right to left.",
+    "detail": "The naskh style is used both in print and on computers.",
+    "source": "https://en.wikipedia.org/wiki/Arabic",
+    "cards": [
+     {
+      "front": "In which direction is Arabic read?",
+      "back": "Right to left"
+     }
+    ]
+   },
+   {
+    "id": "arabic/english-loans",
+    "title": "English loanwords",
+    "kind": "set",
+    "importance": 2,
+    "statement": "English words borrowed from Arabic include algebra, algorithm and alchemy.",
+    "detail": "Most Arabic borrowings came into English through other Mediterranean languages.",
+    "source": "https://en.wikipedia.org/wiki/Arabic",
+    "cards": [
+     {
+      "front": "Algebra, algorithm and alchemy came into English from what language?",
+      "back": "Arabic"
+     }
+    ]
+   },
+   {
+    "id": "arabic/standard-arabic",
+    "title": "Shared standard",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Modern Standard Arabic is used in print and in broadcasts across North Africa and the Middle East.",
+    "detail": "Spoken regional varieties can differ enough that speakers may struggle to understand one another.",
+    "source": "https://en.wikipedia.org/wiki/Arabic",
+    "cards": [
+     {
+      "front": "Spoken Arabic varies widely. What shared form is used in books and on the news?",
+      "back": "Modern Standard Arabic"
+     },
+     {
+      "front": "Arabic is the main language of which two neighboring regions?",
+      "back": "The Middle East and North Africa"
+     },
+     {
+      "front": "Why might an Arabic speaker from Morocco struggle to chat with one from Iraq?",
+      "back": "Spoken Arabic differs greatly by region"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Bengali language",
+  "facts": [
+   {
+    "id": "bengali/bengal",
+    "title": "Across Bengal",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Bengali is the main language of the Bengal region, including Bangladesh and the Indian state of West Bengal.",
+    "detail": "It also has official status in nearby Tripura.",
+    "source": "https://en.wikipedia.org/wiki/Bengali_language",
+    "cards": [
+     {
+      "front": "Bengali is the main language of which South Asian country?",
+      "back": "Bangladesh"
+     },
+     {
+      "front": "Kolkata is in the Indian state where Bengali is the main language. Which state?",
+      "back": "West Bengal"
+     }
+    ]
+   },
+   {
+    "id": "bengali/language-movement",
+    "title": "Language movement victory",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In 1952, protesters in Dhaka were killed while demanding that Pakistan recognize Bengali as a state language. It did so in 1956.",
+    "detail": "International Mother Language Day, February 21, honors the movement.",
+    "source": "https://en.wikipedia.org/wiki/Bengali_language",
+    "cards": [
+     {
+      "front": "In 1952, students in Dhaka were killed while protesting for what?",
+      "back": "Official status for their language, Bengali"
+     },
+     {
+      "front": "International Mother Language Day honors a protest movement for which language?",
+      "back": "Bengali"
+     }
+    ]
+   },
+   {
+    "id": "bengali/tagore-anthems",
+    "title": "Tagore's anthems",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Rabindranath Tagore wrote the national anthems of both India and Bangladesh in Bengali.",
+    "detail": "Tagore was a Nobel laureate, and India's anthem is titled Jana Gana Mana.",
+    "source": "https://en.wikipedia.org/wiki/Bengali_language",
+    "cards": [
+     {
+      "front": "Which poet wrote the national anthems of both India and Bangladesh?",
+      "back": "Rabindranath Tagore"
+     },
+     {
+      "front": "In which language did Tagore write India’s national anthem?",
+      "back": "Bengali"
+     }
+    ]
+   },
+   {
+    "id": "bengali/script",
+    "title": "Distinctive script",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Bengali script has a distinctive horizontal line across the tops of its characters.",
+    "detail": "The script has no separate capital letters.",
+    "source": "https://en.wikipedia.org/wiki/Bengali_language",
+    "cards": [
+     {
+      "front": "In Bengali writing, what runs along the tops of the letters?",
+      "back": "A horizontal line"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Chinese language",
+  "facts": [
+   {
+    "id": "chinese/tones",
+    "title": "Tones",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In spoken Chinese, pitch patterns called tones can distinguish words with the same consonants and vowels.",
+    "detail": "The syllable ma illustrates four main tones in Standard Mandarin, plus a neutral tone.",
+    "source": "https://en.wikipedia.org/wiki/Chinese_language",
+    "cards": [
+     {
+      "front": "In Mandarin, “ma” can mean different things. What changes the meaning?",
+      "back": "The tone, or pitch"
+     },
+     {
+      "front": "How many main tones does Mandarin have?",
+      "back": "Four"
+     }
+    ]
+   },
+   {
+    "id": "chinese/characters",
+    "title": "Characters and meaning",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "In Chinese, a character stands for a unit of meaning that can have different pronunciations in different varieties.",
+    "detail": "The character 一 means “one.” In Mandarin it is pronounced yī, while in Hokkien it is pronounced it.",
+    "source": "https://en.wikipedia.org/wiki/Chinese_language",
+    "cards": [
+     {
+      "front": "A letter stands for a sound. What does a Chinese character usually stand for?",
+      "back": "A unit of meaning"
+     },
+     {
+      "front": "What number is the Chinese character 一?",
+      "back": "One"
+     }
+    ]
+   },
+   {
+    "id": "chinese/speech-varieties",
+    "title": "Mandarin and Cantonese",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Mandarin is the most spoken variety of Chinese, and Mandarin and Cantonese are generally mutually unintelligible in speech.",
+    "detail": "Educated readers can share a written standard even when they speak varieties that are mutually unintelligible.",
+    "source": "https://en.wikipedia.org/wiki/Chinese_language",
+    "cards": [
+     {
+      "front": "Which variety of Chinese has the most speakers?",
+      "back": "Mandarin"
+     },
+     {
+      "front": "Mandarin and Cantonese speakers usually can’t understand each other’s speech. What can they share?",
+      "back": "Written Chinese"
+     }
+    ]
+   },
+   {
+    "id": "chinese/pinyin",
+    "title": "Pinyin",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hanyu Pinyin represents Standard Mandarin in the Latin alphabet.",
+    "detail": "It can show tone marks, as in Běijīng, which is usually written Beijing in English.",
+    "source": "https://en.wikipedia.org/wiki/Chinese_language",
+    "cards": [
+     {
+      "front": "What is the system for writing Mandarin in the Latin alphabet, as in “Běijīng”?",
+      "back": "Pinyin"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "English language",
+  "facts": [
+   {
+    "id": "english/germanic",
+    "title": "Germanic roots",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "English began as West Germanic dialects spoken by Anglo-Saxons who settled in Britain.",
+    "detail": "The language takes its name from the Angles, one of the migrating Germanic peoples.",
+    "source": "https://en.wikipedia.org/wiki/English_language",
+    "cards": [
+     {
+      "front": "English belongs to the same language family branch as German and Dutch. Which branch?",
+      "back": "Germanic"
+     },
+     {
+      "front": "Which Germanic people gave England and English their name?",
+      "back": "The Angles"
+     }
+    ]
+   },
+   {
+    "id": "english/norman-french",
+    "title": "Norman French influence",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "After the Norman Conquest in 1066, English took many words from the French spoken by England's new rulers.",
+    "detail": "The conquest is often taken as the start of the Middle English period.",
+    "source": "https://en.wikipedia.org/wiki/English_language",
+    "cards": [
+     {
+      "front": "Which event of 1066 flooded English with French words?",
+      "back": "The Norman Conquest"
+     },
+     {
+      "front": "After 1066, England’s new rulers brought thousands of words into English from what language?",
+      "back": "French"
+     }
+    ]
+   },
+   {
+    "id": "english/shakespeare-era",
+    "title": "Early Modern English",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "William Shakespeare wrote in Early Modern English.",
+    "detail": "The 1611 King James Bible is another major work from that stage of English.",
+    "source": "https://en.wikipedia.org/wiki/English_language",
+    "cards": [
+     {
+      "front": "Shakespeare didn’t write in Old English. What is his English called?",
+      "back": "Early Modern English"
+     }
+    ]
+   },
+   {
+    "id": "english/world-language",
+    "title": "Global common language",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "English became a global common language through the influence of the British Empire and the United States.",
+    "detail": "It is widely used across language barriers in diplomacy and science.",
+    "source": "https://en.wikipedia.org/wiki/English_language",
+    "cards": [
+     {
+      "front": "Which two powers made English a global language?",
+      "back": "The British Empire and the United States"
+     }
+    ]
+   },
+   {
+    "id": "english/great-vowel-shift",
+    "title": "Great Vowel Shift",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Great Vowel Shift changed how English speakers pronounced long vowels between about 1350 and 1700.",
+    "detail": "English kept many of its older spellings, which helps explain why words often aren’t spelled as they sound.",
+    "source": "https://en.wikipedia.org/wiki/English_language",
+    "cards": [
+     {
+      "front": "What changed in the Great Vowel Shift?",
+      "back": "How English long vowels were pronounced"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "French language",
+  "facts": [
+   {
+    "id": "french/gaul",
+    "title": "Latin in Gaul",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "French developed from the spoken Latin of northern Gaul.",
+    "detail": "The local language was also influenced by Celtic languages and by the Germanic language of the Franks.",
+    "source": "https://en.wikipedia.org/wiki/French_language",
+    "cards": [
+     {
+      "front": "French grew out of what ancient language?",
+      "back": "Latin"
+     },
+     {
+      "front": "French takes its name from which Germanic people who ruled Gaul?",
+      "back": "The Franks"
+     }
+    ]
+   },
+   {
+    "id": "french/africa",
+    "title": "French in Africa",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Africa is home to most of the world's French speakers, many of whom use it as a second language.",
+    "detail": "French and Belgian colonial expansion helped bring the language to the continent.",
+    "source": "https://en.wikipedia.org/wiki/French_language",
+    "cards": [
+     {
+      "front": "Most of the world’s French speakers live on which continent?",
+      "back": "Africa"
+     },
+     {
+      "front": "Why is French spoken across much of Africa?",
+      "back": "French and Belgian colonial rule"
+     }
+    ]
+   },
+   {
+    "id": "french/academy",
+    "title": "Académie française",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cardinal Richelieu established the Académie française to safeguard the French language.",
+    "detail": "It was founded in the seventeenth century, when France's influence in Europe was growing.",
+    "source": "https://en.wikipedia.org/wiki/French_language",
+    "cards": [
+     {
+      "front": "What does the Académie française do?",
+      "back": "It guards the French language"
+     }
+    ]
+   },
+   {
+    "id": "french/canadian-french",
+    "title": "Canadian heartland",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Most of Canada's French-speaking population is concentrated in Quebec.",
+    "detail": "New Brunswick's Acadian region also has a significant French-speaking population.",
+    "source": "https://en.wikipedia.org/wiki/French_language",
+    "cards": [
+     {
+      "front": "In which province do most of Canada’s French speakers live?",
+      "back": "Quebec"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "German language",
+  "facts": [
+   {
+    "id": "german/central-europe",
+    "title": "German beyond Germany",
+    "kind": "set",
+    "importance": 1,
+    "statement": "German has official status in Austria, Switzerland and Liechtenstein as well as Germany.",
+    "detail": "Switzerland shares it with French, Italian and Romansh.",
+    "source": "https://en.wikipedia.org/wiki/German_language",
+    "cards": [
+     {
+      "front": "What is the main language of Austria?",
+      "back": "German"
+     },
+     {
+      "front": "German, French, Italian and Romansh are the national languages of which country?",
+      "back": "Switzerland"
+     }
+    ]
+   },
+   {
+    "id": "german/noun-compounds",
+    "title": "Compound words",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "German commonly joins nouns into one written word, as in Hundehütte, meaning doghouse.",
+    "detail": "Compounds with more than three or four nouns tend to be used for humor.",
+    "source": "https://en.wikipedia.org/wiki/German_language",
+    "cards": [
+     {
+      "front": "Why are some German words so long?",
+      "back": "Nouns are joined into a single word"
+     },
+     {
+      "front": "The German word Hundehütte joins “dog” and “hut.” What does it mean?",
+      "back": "Doghouse"
+     }
+    ]
+   },
+   {
+    "id": "german/capital-nouns",
+    "title": "Capitalized nouns",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "German capitalizes all nouns, including common nouns.",
+    "detail": "Umlauts are another feature that can help readers recognize written German.",
+    "source": "https://en.wikipedia.org/wiki/German_language",
+    "cards": [
+     {
+      "front": "Which words are always capitalized in German, but not in English?",
+      "back": "All nouns"
+     }
+    ]
+   },
+   {
+    "id": "german/luther-bible",
+    "title": "Luther's Bible",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Martin Luther's Bible translation helped establish a standard form of written German.",
+    "detail": "He based his translation chiefly on the German of Saxony.",
+    "source": "https://en.wikipedia.org/wiki/German_language",
+    "cards": [
+     {
+      "front": "Whose Bible translation helped create standard written German?",
+      "back": "Martin Luther’s"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Greek language",
+  "facts": [
+   {
+    "id": "greek/written-record",
+    "title": "Earliest written record",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Greek has the oldest surviving written record of any living European language.",
+    "detail": "Its earliest known written evidence is a clay tablet in Linear B from the second millennium BCE.",
+    "source": "https://en.wikipedia.org/wiki/Greek_language",
+    "cards": [
+     {
+      "front": "Which living European language has the oldest written record?",
+      "back": "Greek"
+     },
+     {
+      "front": "The oldest Greek writing isn’t in the Greek alphabet. What script is it in?",
+      "back": "Linear B"
+     }
+    ]
+   },
+   {
+    "id": "greek/letter-forms",
+    "title": "Vowels and lowercase",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Greek alphabet had letters for vowels from early on, and medieval scribes developed its lowercase letters much later.",
+    "detail": "The smaller forms helped scribes write cursively with ink and quill.",
+    "source": "https://en.wikipedia.org/wiki/Greek_language",
+    "cards": [
+     {
+      "front": "The Greek alphabet had letters for what sounds, which earlier Phoenician writing left out?",
+      "back": "Vowels"
+     }
+    ]
+   },
+   {
+    "id": "greek/english-roots",
+    "title": "Roots in English",
+    "kind": "set",
+    "importance": 2,
+    "statement": "English words such as democracy, philosophy and rhetoric come from Greek.",
+    "detail": "Greek word parts also helped form newer technical terms such as cinematography.",
+    "source": "https://en.wikipedia.org/wiki/Greek_language",
+    "cards": [
+     {
+      "front": "Democracy, philosophy and rhetoric come from what language?",
+      "back": "Greek"
+     }
+    ]
+   },
+   {
+    "id": "greek/byzantium",
+    "title": "Byzantine language",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Greek became the official language of the Byzantine Empire.",
+    "detail": "An earlier form of Greek had already served as a common language across the ancient Mediterranean.",
+    "source": "https://en.wikipedia.org/wiki/Greek_language",
+    "cards": [
+     {
+      "front": "The Byzantines called themselves Romans. What language did they mainly use?",
+      "back": "Greek"
+     }
+    ]
+   },
+   {
+    "id": "greek/new-testament",
+    "title": "New Testament",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The New Testament was originally written in Greek.",
+    "detail": "It was written in Koine, the everyday Greek shared across the eastern Mediterranean.",
+    "source": "https://en.wikipedia.org/wiki/Greek_language",
+    "cards": [
+     {
+      "front": "In what language was the New Testament originally written?",
+      "back": "Greek"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Hindustani language",
+  "facts": [
+   {
+    "id": "hindustani/hindi-urdu",
+    "title": "Two spoken standards",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Hindi and Urdu are two standard forms of Hindustani that share their basic grammar and everyday vocabulary.",
+    "detail": "In more formal language, Hindi draws heavily on Sanskrit, while Urdu draws on Persian and Arabic.",
+    "source": "https://en.wikipedia.org/wiki/Hindustani_language",
+    "cards": [
+     {
+      "front": "Hindustani has two standard forms. What are they?",
+      "back": "Hindi and Urdu"
+     },
+     {
+      "front": "Why can Hindi and Urdu speakers usually chat with each other?",
+      "back": "They share grammar and everyday words"
+     }
+    ]
+   },
+   {
+    "id": "hindustani/scripts",
+    "title": "Two writing systems",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Standard Hindi uses Devanagari, while standard Urdu uses the Perso-Arabic script in the Nastaliq style.",
+    "detail": "Hindustani can also be written in Latin letters as a neutral option.",
+    "source": "https://en.wikipedia.org/wiki/Hindustani_language",
+    "cards": [
+     {
+      "front": "Hindi is written in which script?",
+      "back": "Devanagari"
+     },
+     {
+      "front": "Hindi and Urdu sound alike. Which one is written in a Persian-Arabic script?",
+      "back": "Urdu"
+     }
+    ]
+   },
+   {
+    "id": "hindustani/regional-role",
+    "title": "Shared across borders",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hindustani is a common language across northern India and Pakistan.",
+    "detail": "Bollywood films use this everyday language and are popular in both countries.",
+    "source": "https://en.wikipedia.org/wiki/Hindustani_language",
+    "cards": [
+     {
+      "front": "The films of which industry use Hindustani that both Indians and Pakistanis understand?",
+      "back": "Bollywood"
+     }
+    ]
+   },
+   {
+    "id": "hindustani/gandhi",
+    "title": "Gandhi's proposal",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mahatma Gandhi backed Hindustani as a language that could bridge religious divides.",
+    "detail": "He viewed it as less tied to a single religious community than either standard form on its own.",
+    "source": "https://en.wikipedia.org/wiki/Hindustani_language",
+    "cards": [
+     {
+      "front": "Why did Gandhi promote Hindustani as a national language?",
+      "back": "To unite Hindus and Muslims"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Japanese language",
+  "facts": [
+   {
+    "id": "japanese/three-scripts",
+    "title": "Three scripts",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Japanese writing mixes kanji with two syllabaries called hiragana and katakana.",
+    "detail": "Kanji are characters borrowed from Chinese. Hiragana and katakana developed from simplified forms of them.",
+    "source": "https://en.wikipedia.org/wiki/Japanese_language",
+    "cards": [
+     {
+      "front": "Written Japanese mixes three scripts. Name them.",
+      "back": "Kanji, hiragana and katakana"
+     },
+     {
+      "front": "Which Japanese script uses characters that came from Chinese?",
+      "back": "Kanji"
+     }
+    ]
+   },
+   {
+    "id": "japanese/hiragana-endings",
+    "title": "Hiragana endings",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Japanese uses hiragana after kanji to show changing verb and adjective endings.",
+    "detail": "Hiragana can also be written alongside a kanji as a guide to its pronunciation.",
+    "source": "https://en.wikipedia.org/wiki/Japanese_language",
+    "cards": [
+     {
+      "front": "In Japanese, a verb’s root is often in kanji. Which script shows its ending?",
+      "back": "Hiragana"
+     }
+    ]
+   },
+   {
+    "id": "japanese/katakana-loans",
+    "title": "Katakana loanwords",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Japanese typically uses katakana for foreign words.",
+    "detail": "“Supermarket,” for example, was adapted into the shorter sūpā and is written スーパー.",
+    "source": "https://en.wikipedia.org/wiki/Japanese_language",
+    "cards": [
+     {
+      "front": "Which Japanese script is used for foreign words, such as sūpā for “supermarket”?",
+      "back": "Katakana"
+     }
+    ]
+   },
+   {
+    "id": "japanese/politeness",
+    "title": "Politeness levels",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Japanese can express different degrees of politeness and social deference by changing verb endings or using different verbs.",
+    "detail": "For example, the plain verb iku, “go,” becomes ikimasu in polite speech.",
+    "source": "https://en.wikipedia.org/wiki/Japanese_language",
+    "cards": [
+     {
+      "front": "Iku and ikimasu both mean “go” in Japanese. How do they differ?",
+      "back": "Ikimasu is more polite"
+     },
+     {
+      "front": "What can a Japanese speaker show just by changing a verb’s ending?",
+      "back": "Politeness or respect"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Latin",
+  "facts": [
+   {
+    "id": "latin/rome",
+    "title": "Rome and Latium",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Latin began in Latium, the region around Rome, and spread with Roman expansion.",
+    "detail": "It became dominant across the Italian peninsula as the Roman Republic expanded.",
+    "source": "https://en.wikipedia.org/wiki/Latin",
+    "cards": [
+     {
+      "front": "Latin began as the language of the region around which city?",
+      "back": "Rome"
+     }
+    ]
+   },
+   {
+    "id": "latin/romance",
+    "title": "Romance descendants",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Vulgar Latin, the everyday speech of the Roman world, changed in different ways from region to region, eventually giving rise to the Romance languages.",
+    "detail": "The regional varieties developed into separate languages between the sixth and ninth centuries.",
+    "source": "https://en.wikipedia.org/wiki/Latin",
+    "cards": [
+     {
+      "front": "Spanish, French, Italian and Portuguese all grew out of what language?",
+      "back": "Latin"
+     },
+     {
+      "front": "What are the languages that grew out of Latin called?",
+      "back": "Romance languages"
+     }
+    ]
+   },
+   {
+    "id": "latin/no-native-speakers",
+    "title": "End of native use",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Latin ceased to be a native language but survived as a learned language in medieval Western Europe.",
+    "detail": "People continued to use it for writing and work well into the Renaissance.",
+    "source": "https://en.wikipedia.org/wiki/Latin",
+    "cards": [
+     {
+      "front": "After nobody spoke Latin as a first language, who kept it going in the Middle Ages?",
+      "back": "Educated people, who learned it for writing"
+     }
+    ]
+   },
+   {
+    "id": "latin/church",
+    "title": "Church Latin",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ecclesiastical Latin is the form used officially by the Holy See and in the Catholic Church's Roman Rite.",
+    "detail": "Church writers have used forms of Ecclesiastical Latin since late antiquity.",
+    "source": "https://en.wikipedia.org/wiki/Latin",
+    "cards": [
+     {
+      "front": "Which church still uses Latin officially?",
+      "back": "The Catholic Church"
+     }
+    ]
+   },
+   {
+    "id": "latin/science",
+    "title": "Language of scholarship",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Latin remained an international language of European science and scholarship well after the Western Roman Empire fell.",
+    "detail": "Latin roots are still common in medical and scientific terms.",
+    "source": "https://en.wikipedia.org/wiki/Latin",
+    "cards": [
+     {
+      "front": "In which language did scholars across Europe write for centuries after Rome fell?",
+      "back": "Latin"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Malay language",
+  "facts": [
+   {
+    "id": "malay/official-spread",
+    "title": "Regional official use",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Singapore and Brunei give Malay official status, as do Malaysia and Indonesia.",
+    "detail": "Brunei also has a local vernacular distinct from its official standard.",
+    "source": "https://en.wikipedia.org/wiki/Malay_language",
+    "cards": [
+     {
+      "front": "The national languages of Malaysia and Indonesia are forms of what language?",
+      "back": "Malay"
+     },
+     {
+      "front": "Which wealthy city-state has Malay as its national language?",
+      "back": "Singapore"
+     }
+    ]
+   },
+   {
+    "id": "malay/trade",
+    "title": "Language of trade",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Old Malay was a shared language among traders in ports and markets across the Malay Archipelago and peninsula.",
+    "detail": "The Srivijaya empire helped spread it through its expansion and economic power.",
+    "source": "https://en.wikipedia.org/wiki/Malay_language",
+    "cards": [
+     {
+      "front": "How did Malay spread among the islands of Southeast Asia?",
+      "back": "Traders used it as a shared language"
+     }
+    ]
+   },
+   {
+    "id": "malay/jawi",
+    "title": "Two scripts",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Malay can be written in Jawi, an Arabic-based script.",
+    "detail": "The Latin-based script used for Malay in Brunei, Malaysia and Singapore is called Rumi.",
+    "source": "https://en.wikipedia.org/wiki/Malay_language",
+    "cards": [
+     {
+      "front": "Malay is usually written in Latin letters. What older script, called Jawi, is it based on?",
+      "back": "Arabic"
+     }
+    ]
+   },
+   {
+    "id": "malay/austronesian",
+    "title": "Austronesian connection",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Malay and Malagasy, spoken in Madagascar, belong to the same language family, Austronesian.",
+    "detail": "The family includes many languages in Southeast Asia and the Pacific.",
+    "source": "https://en.wikipedia.org/wiki/Malay_language",
+    "cards": [
+     {
+      "front": "Malay belongs to a family stretching from Madagascar to the Pacific. What is it called?",
+      "back": "Austronesian"
+     },
+     {
+      "front": "Malay has a distant cousin, Malagasy, on which island off Africa?",
+      "back": "Madagascar"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Portuguese language",
+  "facts": [
+   {
+    "id": "portuguese/brazilian-speakers",
+    "title": "Largest speaker population",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The largest community of Portuguese speakers is in Brazil, whose variety of Portuguese is one of the language's two main standards.",
+    "detail": "The other major standard is European Portuguese. Both have many regional accents.",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_language",
+    "cards": [
+     {
+      "front": "Which country has the most Portuguese speakers?",
+      "back": "Brazil"
+     },
+     {
+      "front": "What is the main language of Brazil?",
+      "back": "Portuguese"
+     }
+    ]
+   },
+   {
+    "id": "portuguese/african-official",
+    "title": "Angola and Mozambique",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Portuguese is an official language in Angola and Mozambique.",
+    "detail": "The European written standard is generally used in Portuguese-speaking Africa.",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_language",
+    "cards": [
+     {
+      "front": "What official language do Angola and Mozambique share?",
+      "back": "Portuguese"
+     },
+     {
+      "front": "Why is Portuguese spoken in Angola and Mozambique?",
+      "back": "Both were Portuguese colonies"
+     }
+    ]
+   },
+   {
+    "id": "portuguese/galician",
+    "title": "Galician kinship",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The closest relative of Portuguese is Galician, spoken in Spain's Galicia region.",
+    "detail": "The two developed out of dialects that formed a continuum in the Middle Ages.",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_language",
+    "cards": [
+     {
+      "front": "Galician, the closest relative of Portuguese, is spoken in which country?",
+      "back": "Spain"
+     }
+    ]
+   },
+   {
+    "id": "portuguese/lusophone",
+    "title": "Lusophone",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The term Lusophone refers to Portuguese speakers and Portuguese-speaking countries.",
+    "detail": "Portuguese colonial expansion spread the language beyond Europe.",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_language",
+    "cards": [
+     {
+      "front": "A Lusophone country is one that speaks what language?",
+      "back": "Portuguese"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Russian language",
+  "facts": [
+   {
+    "id": "russian/cyrillic",
+    "title": "Cyrillic script",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Russian uses a version of the Cyrillic alphabet with 33 letters.",
+    "detail": "Early Cyrillic was adapted for Russian from Old Church Slavonic.",
+    "source": "https://en.wikipedia.org/wiki/Russian_language",
+    "cards": [
+     {
+      "front": "What alphabet is Russian written in?",
+      "back": "Cyrillic"
+     }
+    ]
+   },
+   {
+    "id": "russian/slavic",
+    "title": "Slavic languages",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Russian is the most widely spoken Slavic language and belongs to the East Slavic branch.",
+    "detail": "Ukrainian and Belarusian are the other main East Slavic languages.",
+    "source": "https://en.wikipedia.org/wiki/Russian_language",
+    "cards": [
+     {
+      "front": "What is the most widely spoken Slavic language?",
+      "back": "Russian"
+     },
+     {
+      "front": "Which two languages are the closest relatives of Russian?",
+      "back": "Ukrainian and Belarusian"
+     }
+    ]
+   },
+   {
+    "id": "russian/station",
+    "title": "Space station language",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Russian is one of the working languages on the International Space Station, and NASA astronauts who serve with cosmonauts typically study it.",
+    "detail": "The training practice goes back to the Apollo–Soyuz mission.",
+    "source": "https://en.wikipedia.org/wiki/Russian_language",
+    "cards": [
+     {
+      "front": "Which language do NASA astronauts learn for the International Space Station?",
+      "back": "Russian"
+     }
+    ]
+   },
+   {
+    "id": "russian/soviet-legacy",
+    "title": "Soviet legacy",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Russian was the official language of the Soviet Union and retains official status in several former Soviet republics, including Belarus and Kazakhstan.",
+    "detail": "It is still used as a common language in places such as the Caucasus and Central Asia.",
+    "source": "https://en.wikipedia.org/wiki/Russian_language",
+    "cards": [
+     {
+      "front": "Why is Russian still widely used in Kazakhstan and Belarus?",
+      "back": "Both were part of the Soviet Union"
+     },
+     {
+      "front": "What was the main shared language of the Soviet Union?",
+      "back": "Russian"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sanskrit",
+  "facts": [
+   {
+    "id": "sanskrit/hindu-worship",
+    "title": "Sacred language",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Sanskrit is a sacred language of Hinduism and is used in Hindu temple worship.",
+    "detail": "It was also used in historic Buddhist and Jain texts.",
+    "source": "https://en.wikipedia.org/wiki/Sanskrit",
+    "cards": [
+     {
+      "front": "What is the sacred language of Hinduism?",
+      "back": "Sanskrit"
+     },
+     {
+      "front": "Where might you still hear Sanskrit used in worship?",
+      "back": "In Hindu temples"
+     }
+    ]
+   },
+   {
+    "id": "sanskrit/vedic-sanskrit",
+    "title": "Vedic and Classical Sanskrit",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Vedic Sanskrit was used for religious works such as the four Vedas, while Classical Sanskrit was used for a wider range of literature, including epics.",
+    "detail": "Other examples of early Vedic texts include the Brahmanas and the Sutras.",
+    "source": "https://en.wikipedia.org/wiki/Sanskrit",
+    "cards": [
+     {
+      "front": "In what language were the Vedas, Hinduism’s oldest scriptures, composed?",
+      "back": "Sanskrit"
+     }
+    ]
+   },
+   {
+    "id": "sanskrit/panini",
+    "title": "Panini's grammar",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Panini codified Classical Sanskrit in a grammar called the Ashtadhyayi.",
+    "detail": "The title means “Eight Chapters.”",
+    "source": "https://en.wikipedia.org/wiki/Sanskrit",
+    "cards": [
+     {
+      "front": "The ancient scholar Panini is famous for writing the rules of what?",
+      "back": "Sanskrit grammar"
+     }
+    ]
+   },
+   {
+    "id": "sanskrit/european-kinship",
+    "title": "Indo-European relatives",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Sanskrit is distantly related to European languages such as Latin and Old Norse because all descend from Proto-Indo-European.",
+    "detail": "Sanskrit itself belongs to the Indo-Aryan branch of that family.",
+    "source": "https://en.wikipedia.org/wiki/Sanskrit",
+    "cards": [
+     {
+      "front": "Why does Sanskrit share features with Latin and English?",
+      "back": "They descend from the same ancient language"
+     },
+     {
+      "front": "Sanskrit, Latin and English all belong to which language family?",
+      "back": "Indo-European"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Spanish language",
+  "facts": [
+   {
+    "id": "spanish/native-speakers",
+    "title": "Native speakers",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "About half a billion people speak Spanish as their first language, mostly in the Americas and Spain.",
+    "detail": "More than a hundred million others speak it as a second or foreign language.",
+    "source": "https://en.wikipedia.org/wiki/Spanish_language",
+    "cards": [
+     {
+      "front": "About how many people speak Spanish as their first language?",
+      "back": "Half a billion"
+     }
+    ]
+   },
+   {
+    "id": "spanish/castile",
+    "title": "Origins in Castile",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Spanish originated in the Kingdom of Castile in north-central Spain.",
+    "detail": "It developed from the spoken Latin of the Iberian Peninsula.",
+    "source": "https://en.wikipedia.org/wiki/Spanish_language",
+    "cards": [
+     {
+      "front": "Spanish is also called Castilian. Which medieval kingdom is that name from?",
+      "back": "Castile"
+     },
+     {
+      "front": "Spanish developed from what ancient language?",
+      "back": "Latin"
+     }
+    ]
+   },
+   {
+    "id": "spanish/americas",
+    "title": "Spanish in the Americas",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Most Spanish speakers live in Latin America, and Spanish is the second most spoken language in the United States.",
+    "detail": "Spanish has been spoken in what is now the United States since the 16th century.",
+    "source": "https://en.wikipedia.org/wiki/Spanish_language",
+    "cards": [
+     {
+      "front": "Where do most of the world’s Spanish speakers live?",
+      "back": "Latin America"
+     },
+     {
+      "front": "What is the second most spoken language in the United States?",
+      "back": "Spanish"
+     }
+    ]
+   },
+   {
+    "id": "spanish/arabic-influence",
+    "title": "Arabic influence",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Spanish picked up many Arabic roots during the era of Al-Andalus in Iberia.",
+    "detail": "One estimate puts the share of Spanish vocabulary with Arabic roots at about eight percent.",
+    "source": "https://en.wikipedia.org/wiki/Spanish_language",
+    "cards": [
+     {
+      "front": "Centuries of Muslim rule in Spain left many words in Spanish from what language?",
+      "back": "Arabic"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Swahili",
+  "facts": [
+   {
+    "id": "swahili/east-african",
+    "title": "East African common language",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Swahili is a common language across much of East Africa and the African Great Lakes region.",
+    "detail": "Most of its native speakers live in Tanzania and Kenya.",
+    "source": "https://en.wikipedia.org/wiki/Swahili",
+    "cards": [
+     {
+      "front": "What language do people from different parts of East Africa often use to talk to each other?",
+      "back": "Swahili"
+     },
+     {
+      "front": "Most native Swahili speakers live in which two countries?",
+      "back": "Tanzania and Kenya"
+     }
+    ]
+   },
+   {
+    "id": "swahili/bantu-arabic",
+    "title": "Bantu with Arabic loans",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Swahili is a Bantu language with a large number of Arabic loanwords.",
+    "detail": "Its name comes from an Arabic word meaning “of the coasts.”",
+    "source": "https://en.wikipedia.org/wiki/Swahili",
+    "cards": [
+     {
+      "front": "Swahili is a Bantu language that borrowed many words from what language?",
+      "back": "Arabic"
+     },
+     {
+      "front": "The name Swahili comes from an Arabic word meaning “of the” what?",
+      "back": "Coasts"
+     }
+    ]
+   },
+   {
+    "id": "swahili/noun-prefixes",
+    "title": "Plural prefixes",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Swahili can mark the difference between a singular and plural noun by changing its prefix, as in mtoto, “child,” and watoto, “children.”",
+    "detail": "A different prefix, u-, turns the same root into utoto, “childhood.”",
+    "source": "https://en.wikipedia.org/wiki/Swahili",
+    "cards": [
+     {
+      "front": "English usually adds an s to make a plural. In Swahili, which part of the word changes?",
+      "back": "The beginning"
+     }
+    ]
+   },
+   {
+    "id": "swahili/nyerere",
+    "title": "Language of unity",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Julius Nyerere used Swahili to unite Tanganyika’s independence movement, and later led the country, now Tanzania.",
+    "detail": "July 7 is Swahili Language Day in commemoration of that choice.",
+    "source": "https://en.wikipedia.org/wiki/Swahili",
+    "cards": [
+     {
+      "front": "Which leader of Tanzania used Swahili to unite the country?",
+      "back": "Julius Nyerere"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Alphabet",
+  "facts": [
+   {
+    "id": "alphabet/sound-signs",
+    "title": "Letters and sounds",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "An alphabet uses letters to represent the individual sounds that distinguish spoken words.",
+    "detail": "Languages may use a combination of letters to write a single sound.",
+    "source": "https://en.wikipedia.org/wiki/Alphabet",
+    "cards": [
+     {
+      "front": "What do the letters of an alphabet stand for?",
+      "back": "Sounds"
+     }
+    ]
+   },
+   {
+    "id": "alphabet/name",
+    "title": "Alpha and beta",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The word alphabet ultimately comes from alpha and beta, the first two letters of the Greek alphabet.",
+    "detail": "Those Greek letter names trace back to Phoenician aleph, “ox,” and bet, “house.”",
+    "source": "https://en.wikipedia.org/wiki/Alphabet",
+    "cards": [
+     {
+      "front": "The word “alphabet” comes from which two Greek letters?",
+      "back": "Alpha and beta"
+     }
+    ]
+   },
+   {
+    "id": "alphabet/egyptian-precursors",
+    "title": "Egyptian precursors",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Some ancient Egyptian hieroglyphs represented single sounds and served as pronunciation guides for other signs.",
+    "detail": "Scribes also used those sound signs to write foreign names and borrowed words.",
+    "source": "https://en.wikipedia.org/wiki/Alphabet",
+    "cards": [
+     {
+      "front": "The alphabet’s earliest roots lie in what Egyptian writing?",
+      "back": "Hieroglyphs"
+     }
+    ]
+   },
+   {
+    "id": "alphabet/phoenician",
+    "title": "Phoenician ancestor",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Phoenician alphabet is the ancestor of the Greek, Latin, Hebrew, Arabic and Cyrillic alphabets.",
+    "detail": "The Greeks adapted it, and the Latin letters used for English descend from the Greek ones.",
+    "source": "https://en.wikipedia.org/wiki/Alphabet",
+    "cards": [
+     {
+      "front": "Which ancient alphabet is the ancestor of the Greek, Latin, Hebrew and Arabic ones?",
+      "back": "Phoenician"
+     },
+     {
+      "front": "The Latin alphabet we use came from the Greek one. Where did the Greeks get theirs?",
+      "back": "The Phoenicians"
+     }
+    ]
+   },
+   {
+    "id": "alphabet/vowels",
+    "title": "Adding vowels",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "The Phoenician alphabet wrote only consonants. The Greek alphabet was the first to have letters for vowels as well.",
+    "detail": "Scripts that mainly write consonants, such as Arabic and Hebrew, are called abjads.",
+    "source": "https://en.wikipedia.org/wiki/Alphabet",
+    "cards": [
+     {
+      "front": "What kind of letters did the Greeks add to the alphabet?",
+      "back": "Vowels"
+     }
+    ]
+   }
+  ]
+ }
+]
