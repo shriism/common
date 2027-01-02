@@ -115,6 +115,16 @@ final class RoundTests: XCTestCase {
             XCTAssertTrue(app.descendants(matching: .any)["Wikipedia"].firstMatch.exists, name)
             sleep(1)
             snap("back-\(name)")
+            // Tapping turns the card back and forth, and it can still be rated.
+            back.tap()
+            XCTAssertTrue(app.staticTexts["front"].waitForExistence(timeout: 5), name)
+            XCTAssertFalse(back.exists, name)
+            XCTAssertTrue(app.buttons["knew"].exists, name)
+            sleep(1)
+            snap("front-again-\(name)")
+            app.staticTexts["front"].tap()
+            XCTAssertTrue(back.waitForExistence(timeout: 5), name)
+            sleep(1)
             // Swipe across the card, starting beside the answer.
             let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: 0.5))
             start.press(forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 220, dy: 0)))

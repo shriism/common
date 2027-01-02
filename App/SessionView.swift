@@ -47,7 +47,7 @@ struct SessionView: View {
     }
 }
 
-/// One flashcard. Tap to flip, then rate it with the buttons or swipe: right for Good, left for Again.
+/// One flashcard. Tap to flip it either way, then rate it with the buttons or swipe: right for Good, left for Again.
 private struct CardView: View {
     let study: StudyCard
     let session: Session
@@ -66,7 +66,7 @@ private struct CardView: View {
             .offset(x: drag)
             .rotationEffect(.degrees(reduceMotion ? 0 : drag / 28), anchor: .bottom)
             .onTapGesture { session.flip() }
-            .gesture(swipe, isEnabled: session.isFlipped)
+            .gesture(swipe, isEnabled: session.isRevealed)
             .animation(reduceMotion ? .easeInOut(duration: 0.2) : .spring(duration: 0.45), value: session.isFlipped)
             controls
         }
@@ -120,7 +120,7 @@ private struct CardView: View {
     }
 
     @ViewBuilder private var controls: some View {
-        if !session.isFlipped {
+        if !session.isRevealed {
             Button("Flip") { session.flip() }
                 .buttonStyle(ActionStyle(.filled(SubjectStyle.of(study.fact.subject).fill)))
                 .frame(height: 64)
