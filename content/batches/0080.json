@@ -1,0 +1,605 @@
+[
+ {
+  "topic": "Homer",
+  "facts": [
+   {
+    "id": "homer/iliad-war",
+    "title": "The war in the Iliad",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Iliad takes place in the final year of the Trojan War and centers on a quarrel between Achilles and Agamemnon.",
+    "detail": "Scholars still debate whether the war itself took place.",
+    "cards": [
+     {
+      "front": "Homer’s Iliad is set during which war?",
+      "back": "The Trojan War"
+     },
+     {
+      "front": "Which great Greek warrior is the angry hero of the Iliad?",
+      "back": "Achilles"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Homer"
+   },
+   {
+    "id": "homer/odyssey-homecoming",
+    "title": "Odysseus’s homecoming",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Odyssey follows Odysseus on his ten-year journey home after Troy falls.",
+    "detail": "He is trying to get back to Ithaca, where he is king.",
+    "cards": [
+     {
+      "front": "What is the Odyssey about?",
+      "back": "Odysseus’s long journey home from Troy"
+     },
+     {
+      "front": "How long does it take Odysseus to get home from the Trojan War?",
+      "back": "Ten years"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Homer"
+   },
+   {
+    "id": "homer/oral-poetry",
+    "title": "Poetry passed on aloud",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Scholars believe the Iliad and the Odyssey were passed down orally before they were written.",
+    "detail": "One influential theory holds that performers improvised using stock phrases and descriptions.",
+    "cards": [
+     {
+      "front": "How were Homer’s poems passed on before they were written down?",
+      "back": "By word of mouth"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Homer"
+   },
+   {
+    "id": "homer/identity",
+    "title": "The poet’s identity",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Whether Homer was a real individual is uncertain, and scholars generally treat the Iliad and the Odyssey as the work of different authors.",
+    "detail": "The familiar ancient story that he was a blind bard from Ionia is regarded as legend.",
+    "cards": [
+     {
+      "front": "What is uncertain about Homer himself?",
+      "back": "Whether he ever existed"
+     },
+     {
+      "front": "By legend, what disability did Homer have?",
+      "back": "He was blind"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Homer"
+   }
+  ]
+ },
+ {
+  "topic": "Leo Tolstoy",
+  "facts": [
+   {
+    "id": "leo-tolstoy/war-and-peace",
+    "title": "War and Peace",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Leo Tolstoy’s War and Peace shifts between Russian family life and the battlefields and politics of the Napoleonic era.",
+    "detail": "Tolstoy thought of the book as an epic in prose and resisted calling it a novel.",
+    "cards": [
+     {
+      "front": "Who wrote War and Peace?",
+      "back": "Leo Tolstoy"
+     },
+     {
+      "front": "War and Peace is set during Russia’s wars with which French leader?",
+      "back": "Napoleon"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Leo_Tolstoy"
+   },
+   {
+    "id": "leo-tolstoy/anna-karenina",
+    "title": "Anna Karenina",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In Anna Karenina, Leo Tolstoy tells parallel stories about a woman trapped by social conventions after committing adultery and a landowner who works alongside peasants.",
+    "detail": "The landowner, Levin, is one of several characters Tolstoy partly modeled on himself.",
+    "cards": [
+     {
+      "front": "Which Tolstoy novel follows a married woman’s doomed love affair?",
+      "back": "Anna Karenina"
+     },
+     {
+      "front": "Which novel opens “Happy families are all alike; every unhappy family is unhappy in its own way”?",
+      "back": "Anna Karenina"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Leo_Tolstoy"
+   },
+   {
+    "id": "leo-tolstoy/gandhi",
+    "title": "Influence on Gandhi",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Tolstoy’s writings on nonviolent resistance helped shape Mahatma Gandhi’s thinking.",
+    "detail": "Tolstoy set out those ideas in The Kingdom of God Is Within You.",
+    "cards": [
+     {
+      "front": "Tolstoy’s ideas about nonviolence inspired which Indian leader?",
+      "back": "Mahatma Gandhi"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Leo_Tolstoy"
+   },
+   {
+    "id": "leo-tolstoy/crimean-war",
+    "title": "Soldier in Crimea",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Tolstoy served as an artillery officer in the Crimean War and wrote about the experience in Sevastopol Sketches.",
+    "detail": "What he saw in battle helped turn him toward pacifism.",
+    "cards": [
+     {
+      "front": "How did Tolstoy learn what battle was like?",
+      "back": "He fought in the Crimean War"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Leo_Tolstoy"
+   }
+  ]
+ },
+ {
+  "topic": "Li Bai",
+  "facts": [
+   {
+    "id": "li-bai/tang",
+    "title": "Tang poetry",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Li Bai was a leading Chinese poet of the Tang dynasty, an era often called the golden age of Chinese poetry.",
+    "detail": "About a thousand poems attributed to him survive.",
+    "cards": [
+     {
+      "front": "Li Bai is one of the most admired poets of which country?",
+      "back": "China"
+     },
+     {
+      "front": "Li Bai wrote during which Chinese dynasty, a golden age of poetry?",
+      "back": "The Tang"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Li_Bai"
+   },
+   {
+    "id": "li-bai/wine-and-moon",
+    "title": "Wine by moonlight",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In Li Bai’s “Drinking Alone by Moonlight,” a solitary drinker invites the moon to join him for wine and counts his shadow as a third companion.",
+    "detail": "When the speaker dances, his shadow flails along with him.",
+    "cards": [
+     {
+      "front": "Which Chinese poet is famous for poems about wine and the moon?",
+      "back": "Li Bai"
+     },
+     {
+      "front": "In Li Bai’s most famous drinking poem, he is alone with two companions. What are they?",
+      "back": "The moon and his shadow"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Li_Bai"
+   },
+   {
+    "id": "li-bai/du-fu",
+    "title": "Friendship with Du Fu",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Li Bai and his fellow Tang poet Du Fu became close friends and kept their relationship alive through poetry.",
+    "detail": "They met in person only twice.",
+    "cards": [
+     {
+      "front": "Which other great Tang poet was Li Bai’s friend?",
+      "back": "Du Fu"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Li_Bai"
+   },
+   {
+    "id": "li-bai/death-legend",
+    "title": "The river legend",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Legend has it that Li Bai drowned after reaching from his boat to grasp the moon’s reflection.",
+    "detail": "In one version, he had been drinking on the Yangtze River.",
+    "cards": [
+     {
+      "front": "Legend says Li Bai drowned reaching for what in the water?",
+      "back": "The moon’s reflection"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Li_Bai"
+   }
+  ]
+ },
+ {
+  "topic": "Miguel de Cervantes",
+  "facts": [
+   {
+    "id": "miguel-de-cervantes/modern-novel",
+    "title": "Don Quixote",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Cervantes wrote Don Quixote, often described as the first modern novel.",
+    "detail": "It came out in two parts a decade apart. Another writer published a fake sequel before Cervantes finished his own.",
+    "cards": [
+     {
+      "front": "Who wrote Don Quixote?",
+      "back": "Miguel de Cervantes"
+     },
+     {
+      "front": "Which Spanish book is often called the first modern novel?",
+      "back": "Don Quixote"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
+   },
+   {
+    "id": "miguel-de-cervantes/lepanto",
+    "title": "Wounded at Lepanto",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cervantes lost the use of his left arm after he was wounded at the Battle of Lepanto while serving in the Spanish navy.",
+    "detail": "He suffered two chest wounds in the same battle.",
+    "cards": [
+     {
+      "front": "How did Cervantes lose the use of his left hand?",
+      "back": "He was wounded in a sea battle, at Lepanto"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
+   },
+   {
+    "id": "miguel-de-cervantes/captivity",
+    "title": "Captive in Algiers",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Corsairs captured Miguel de Cervantes and took him to Algiers, where he spent five years in captivity before he was ransomed.",
+    "detail": "His brother Rodrigo was captured with him and ransomed earlier.",
+    "cards": [
+     {
+      "front": "Who captured Cervantes and held him for five years in Algiers?",
+      "back": "Pirates"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
+   },
+   {
+    "id": "miguel-de-cervantes/windmills",
+    "title": "Tilting at windmills",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Don Quixote reads so many tales of knights that he sets out to become one, and attacks windmills he takes for giants.",
+    "detail": "His squire, Sancho Panza, is a practical farmer. “Tilting at windmills” now means fighting imaginary enemies.",
+    "source": "https://en.wikipedia.org/wiki/Don_Quixote",
+    "cards": [
+     {
+      "front": "Don Quixote attacks what, believing they are giants?",
+      "back": "Windmills"
+     },
+     {
+      "front": "Who is Don Quixote’s down-to-earth squire?",
+      "back": "Sancho Panza"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Murasaki Shikibu",
+  "facts": [
+   {
+    "id": "murasaki-shikibu/heian-court",
+    "title": "Lady-in-waiting",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Murasaki Shikibu served Empress Shōshi as a lady-in-waiting at Japan’s Heian court.",
+    "detail": "She drew on the court life she observed for scenes in her writing.",
+    "cards": [
+     {
+      "front": "Murasaki Shikibu wrote about court life from the inside. What was her job there?",
+      "back": "Lady-in-waiting to the empress"
+     },
+     {
+      "front": "Murasaki Shikibu lived in which country about a thousand years ago?",
+      "back": "Japan"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Murasaki_Shikibu"
+   },
+   {
+    "id": "murasaki-shikibu/genji-story",
+    "title": "The shining prince",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Tale of Genji centers on a courtly prince and leaves out the fantasy common in earlier Japanese tales.",
+    "detail": "Murasaki likely shared chapters with friends, who copied them by hand and passed them on.",
+    "cards": [
+     {
+      "front": "What is Murasaki Shikibu’s famous book, often called the first novel?",
+      "back": "The Tale of Genji"
+     },
+     {
+      "front": "The Tale of Genji follows the loves and life of what kind of man?",
+      "back": "A prince"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Murasaki_Shikibu"
+   },
+   {
+    "id": "murasaki-shikibu/chinese-lessons",
+    "title": "Secret language lessons",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Murasaki Shikibu secretly taught classical Chinese to Empress Shōshi in a court where Chinese study was seen as unsuitable for women.",
+    "detail": "As a child, Murasaki had picked up Chinese while her brother was learning it to prepare for a government career.",
+    "cards": [
+     {
+      "front": "Murasaki secretly taught the empress a language thought unsuitable for women. Which one?",
+      "back": "Chinese"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Murasaki_Shikibu"
+   },
+   {
+    "id": "murasaki-shikibu/court-diary",
+    "title": "A court diary",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Murasaki Shikibu recorded life at the Heian court in a diary that describes Empress Shōshi’s family and the work of writing The Tale of Genji.",
+    "detail": "She devoted about half the diary to the birth of Shōshi’s son, the future emperor Go-Ichijō.",
+    "cards": [
+     {
+      "front": "Besides The Tale of Genji, what did Murasaki write that reveals court life?",
+      "back": "A diary"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Murasaki_Shikibu"
+   }
+  ]
+ },
+ {
+  "topic": "Rabindranath Tagore",
+  "facts": [
+   {
+    "id": "rabindranath-tagore/nobel",
+    "title": "First Asian Nobel laureate",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "In 1913, Bengali writer Rabindranath Tagore became the first Asian Nobel laureate when he won the prize in literature.",
+    "detail": "The Swedish Academy took particular notice of his poetry in English translation, especially Gitanjali.",
+    "cards": [
+     {
+      "front": "Who was the first Asian to win a Nobel Prize?",
+      "back": "Rabindranath Tagore"
+     },
+     {
+      "front": "For what did Tagore win the 1913 Nobel Prize?",
+      "back": "Literature"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rabindranath_Tagore"
+   },
+   {
+    "id": "rabindranath-tagore/gitanjali",
+    "title": "Gitanjali in English",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Rabindranath Tagore made his own English translation of his poetry collection Gitanjali, published in English as Song Offerings.",
+    "detail": "W. B. Yeats wrote the preface to the translation.",
+    "cards": [
+     {
+      "front": "Which book of poems, which he translated himself, made Tagore famous in the West?",
+      "back": "Gitanjali (Song Offerings)"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rabindranath_Tagore"
+   },
+   {
+    "id": "rabindranath-tagore/anthems",
+    "title": "Two national anthems",
+    "kind": "set",
+    "importance": 1,
+    "statement": "Two of Tagore’s songs, “Jana Gana Mana” and “Amar Sonar Bangla,” became the national anthems of India and Bangladesh, respectively.",
+    "detail": "Tagore wrote the words and composed the music for both songs.",
+    "cards": [
+     {
+      "front": "Tagore wrote the national anthems of which two countries?",
+      "back": "India and Bangladesh"
+     },
+     {
+      "front": "What is the title of India’s national anthem, by Tagore?",
+      "back": "Jana Gana Mana"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rabindranath_Tagore"
+   },
+   {
+    "id": "rabindranath-tagore/knighthood",
+    "title": "A knighthood renounced",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Rabindranath Tagore gave up his British knighthood in protest after the Jallianwala Bagh massacre.",
+    "detail": "King George V had awarded the honor four years earlier.",
+    "cards": [
+     {
+      "front": "What honor did Tagore give back after British troops massacred a crowd in Amritsar?",
+      "back": "His knighthood"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rabindranath_Tagore"
+   }
+  ]
+ },
+ {
+  "topic": "Rumi",
+  "facts": [
+   {
+    "id": "rumi/sufi-poetry",
+    "title": "Persian Sufi poetry",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Rumi was a Sufi mystic who wrote his poetry primarily in Persian.",
+    "detail": "The Masnavi is a poem in six books.",
+    "cards": [
+     {
+      "front": "Rumi wrote most of his poetry in what language?",
+      "back": "Persian"
+     },
+     {
+      "front": "Rumi belonged to which mystical tradition of Islam?",
+      "back": "Sufism"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rumi"
+   },
+   {
+    "id": "rumi/shams",
+    "title": "Meeting Shams",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Rumi’s close bond with the wandering dervish Shams of Tabriz was a turning point in his spiritual life and poetry.",
+    "detail": "The poetry collection that bears Shams’s name reflects Rumi’s grief after Shams disappeared.",
+    "cards": [
+     {
+      "front": "Rumi’s life changed when he met Shams of Tabriz. Who was Shams?",
+      "back": "A wandering holy man"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rumi"
+   },
+   {
+    "id": "rumi/dervishes",
+    "title": "The Whirling Dervishes",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Mevlevi Sufi order, founded by Rumi’s followers and his son, is known as the Order of the Whirling Dervishes.",
+    "detail": "Their ceremonial dance is called Sama.",
+    "cards": [
+     {
+      "front": "What are the followers of Rumi who spin as a form of worship called?",
+      "back": "Whirling dervishes"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rumi"
+   },
+   {
+    "id": "rumi/konya",
+    "title": "Shrine in Konya",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Rumi died and was buried in Konya, in what is now Turkey.",
+    "detail": "His shrine became a destination for pilgrims.",
+    "cards": [
+     {
+      "front": "Rumi spent most of his life in what is now which country?",
+      "back": "Turkey"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rumi"
+   },
+   {
+    "id": "rumi/american-readers",
+    "title": "Readers in the U.S.",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Rumi became one of the most widely read poets in the United States, where readers encountered his work in English.",
+    "detail": "Coleman Barks’s English versions sold more than half a million copies worldwide.",
+    "cards": [
+     {
+      "front": "Which 13th-century Muslim poet became a bestseller in the United States?",
+      "back": "Rumi"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rumi"
+   }
+  ]
+ },
+ {
+  "topic": "Virgil",
+  "facts": [
+   {
+    "id": "virgil/aeneas",
+    "title": "A refugee from Troy",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Virgil’s Aeneid follows the Trojan refugee Aeneas to Italy, where his descendants will eventually found Rome.",
+    "detail": "Aeneas fights a warrior named Turnus after reaching Italy.",
+    "cards": [
+     {
+      "front": "Who wrote the Aeneid?",
+      "back": "Virgil"
+     },
+     {
+      "front": "In the Aeneid, a refugee from Troy settles in Italy. His descendants found which city?",
+      "back": "Rome"
+     },
+     {
+      "front": "Who is the hero of Virgil’s great epic?",
+      "back": "Aeneas"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Virgil"
+   },
+   {
+    "id": "virgil/augustus",
+    "title": "Augustus saves the poem",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "According to ancient accounts, Augustus commissioned the Aeneid and ordered it published despite Virgil’s wish to have it burned.",
+    "detail": "Augustus asked the literary executors to make as few editorial changes as possible.",
+    "cards": [
+     {
+      "front": "Which emperor saved Virgil’s Aeneid from being burned?",
+      "back": "Augustus"
+     },
+     {
+      "front": "What did the dying Virgil ask to have done with the Aeneid?",
+      "back": "Burn it"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Virgil"
+   },
+   {
+    "id": "virgil/dante-guide",
+    "title": "Guide to the underworld",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Virgil is the guide Dante chooses to lead him through the underworld and most of Purgatory.",
+    "detail": "Dante pays tribute to Virgil as the writer from whom he took his own literary style.",
+    "cards": [
+     {
+      "front": "In Dante’s Divine Comedy, which Roman poet guides him through Hell?",
+      "back": "Virgil"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Virgil"
+   },
+   {
+    "id": "virgil/georgics",
+    "title": "Poetry about farming",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Virgil wrote the Georgics as a poem about how to run a farm.",
+    "detail": "Its final book includes the myth of how Aristaeus discovered beekeeping.",
+    "cards": [
+     {
+      "front": "Virgil’s Georgics is a long poem about what kind of work?",
+      "back": "Farming"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Virgil"
+   }
+  ]
+ }
+]
