@@ -1,0 +1,926 @@
+[
+ {
+  "topic": "Himalayas",
+  "facts": [
+   {
+    "id": "himalayas/everest",
+    "title": "Mount Everest",
+    "kind": "place",
+    "importance": 1,
+    "statement": "Mount Everest, the highest peak on Earth, rises on the Nepal–China border.",
+    "detail": "Edmund Hillary and Tenzing Norgay made the first confirmed climb to the top in 1953.",
+    "source": "https://en.wikipedia.org/wiki/Himalayas",
+    "cards": [
+     {
+      "front": "Who first reached the top of Mount Everest, in 1953?",
+      "back": "Edmund Hillary and Tenzing Norgay"
+     },
+     {
+      "front": "Mount Everest stands on the border of which two countries?",
+      "back": "Nepal and China"
+     },
+     {
+      "front": "Which mountain range has the world’s highest peaks?",
+      "back": "The Himalayas"
+     }
+    ]
+   },
+   {
+    "id": "himalayas/five-countries",
+    "title": "Five countries",
+    "kind": "set",
+    "importance": 2,
+    "statement": "The Himalayas span Nepal, India, China, Bhutan, and Pakistan.",
+    "detail": "India, Pakistan, and China dispute sovereignty in the Kashmir portion of the range.",
+    "source": "https://en.wikipedia.org/wiki/Himalayas",
+    "cards": [
+     {
+      "front": "Which two small countries lie in the Himalayas between India and China?",
+      "back": "Nepal and Bhutan"
+     }
+    ]
+   },
+   {
+    "id": "himalayas/indus-and-brahmaputra",
+    "title": "Great rivers",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Indus, the Ganges and the Brahmaputra all rise in or near the Himalayas.",
+    "detail": "About 600 million people live in the lands these rivers drain.",
+    "source": "https://en.wikipedia.org/wiki/Himalayas",
+    "cards": [
+     {
+      "front": "Name a great river that begins in or near the Himalayas.",
+      "back": "The Ganges, Indus or Brahmaputra"
+     }
+    ]
+   },
+   {
+    "id": "himalayas/monsoon-and-cold-air",
+    "title": "Cold air barrier",
+    "kind": "process",
+    "importance": 3,
+    "statement": "The Himalayas block cold air from Central Asia on its way south.",
+    "detail": "The mountains help the tropical zone extend farther north in South Asia than it does elsewhere.",
+    "source": "https://en.wikipedia.org/wiki/Himalayas",
+    "cards": [
+     {
+      "front": "How do the Himalayas keep India warm in winter?",
+      "back": "They block cold air from the north"
+     }
+    ]
+   },
+   {
+    "id": "himalayas/collision",
+    "title": "How they formed",
+    "kind": "process",
+    "importance": 1,
+    "statement": "The Himalayas were pushed up when the Indian plate collided with the Eurasian plate.",
+    "detail": "The name comes from Sanskrit words meaning “abode of snow.”",
+    "source": "https://en.wikipedia.org/wiki/Himalayas",
+    "cards": [
+     {
+      "front": "The Himalayas were formed when India collided with what?",
+      "back": "Asia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Java",
+  "facts": [
+   {
+    "id": "java/population",
+    "title": "Most populous island",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "Java has more people than any other island in the world.",
+    "detail": "About half of Indonesia’s people live on Java, which accounts for less than a tenth of the country’s land.",
+    "source": "https://en.wikipedia.org/wiki/Java",
+    "cards": [
+     {
+      "front": "Which island has the most people in the world?",
+      "back": "Java"
+     },
+     {
+      "front": "Jakarta, the largest city on Java, is in which country?",
+      "back": "Indonesia"
+     }
+    ]
+   },
+   {
+    "id": "java/volcanic-spine",
+    "title": "Volcanic spine",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Volcanic eruptions built Java and left a chain of volcanoes running east to west.",
+    "detail": "The eruptions resulted from the Australian Plate sliding beneath the Sunda Plate.",
+    "source": "https://en.wikipedia.org/wiki/Java",
+    "cards": [
+     {
+      "front": "What built the island of Java?",
+      "back": "Volcanoes"
+     }
+    ]
+   },
+   {
+    "id": "java/borobudur",
+    "title": "Borobudur",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Borobudur is a Buddhist temple complex built in central Java in the late eighth century.",
+    "detail": "The Sailendra rulers of that era supported Mahayana Buddhism.",
+    "source": "https://en.wikipedia.org/wiki/Java",
+    "cards": [
+     {
+      "front": "What is Borobudur, on the island of Java?",
+      "back": "A huge Buddhist temple"
+     }
+    ]
+   },
+   {
+    "id": "java/java-man",
+    "title": "Java Man",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The fossils nicknamed Java Man belong to Homo erectus.",
+    "detail": "They were found along Java’s Bengawan Solo River.",
+    "source": "https://en.wikipedia.org/wiki/Java",
+    "cards": [
+     {
+      "front": "“Java Man” was an early find of which extinct human species?",
+      "back": "Homo erectus"
+     }
+    ]
+   },
+   {
+    "id": "java/coffee",
+    "title": "Coffee nickname",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Java lent its name to coffee after the island’s coffee became popular around the world.",
+    "detail": "The Dutch introduced coffee as a commercial crop on the island during colonial rule.",
+    "source": "https://en.wikipedia.org/wiki/Java",
+    "cards": [
+     {
+      "front": "Why is coffee sometimes called “java”?",
+      "back": "It was grown on the island of Java"
+     },
+     {
+      "front": "Which European country brought coffee growing to Java?",
+      "back": "The Netherlands"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Rocky Mountains",
+  "facts": [
+   {
+    "id": "rocky-mountains/range",
+    "title": "Canada to New Mexico",
+    "kind": "place",
+    "importance": 1,
+    "statement": "From Canada down to New Mexico, the Rocky Mountains span about 3,000 miles in a straight line.",
+    "detail": "The range ends near Albuquerque and Santa Fe.",
+    "source": "https://en.wikipedia.org/wiki/Rocky_Mountains",
+    "cards": [
+     {
+      "front": "Which mountain range is marked?",
+      "back": "The Rocky Mountains",
+      "map": {
+       "latitude": 44.15,
+       "longitude": -113.8,
+       "radiusKm": 1600
+      }
+     },
+     {
+      "front": "The Rocky Mountains run from Canada to which U.S. state?",
+      "back": "New Mexico"
+     }
+    ]
+   },
+   {
+    "id": "rocky-mountains/continental-divide",
+    "title": "Continental Divide",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "The Continental Divide runs through the Rockies and separates waters that flow toward the Pacific from those that flow toward the Atlantic.",
+    "detail": "At Triple Divide Peak in Glacier National Park, a third route takes water toward Hudson Bay.",
+    "source": "https://en.wikipedia.org/wiki/Rocky_Mountains",
+    "cards": [
+     {
+      "front": "Rain falling west of the Continental Divide flows toward which ocean?",
+      "back": "The Pacific"
+     },
+     {
+      "front": "What line along the Rockies separates rivers flowing to the Atlantic and the Pacific?",
+      "back": "The Continental Divide"
+     }
+    ]
+   },
+   {
+    "id": "rocky-mountains/lewis-and-clark",
+    "title": "Lewis and Clark",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Lewis and Clark Expedition carried out the first scientific survey of the Rocky Mountains in 1804–1806.",
+    "detail": "The expedition collected specimens for botanists, zoologists, and geologists.",
+    "source": "https://en.wikipedia.org/wiki/Rocky_Mountains",
+    "cards": [
+     {
+      "front": "Which famous expedition crossed the Rockies in 1805 on its way to the Pacific?",
+      "back": "Lewis and Clark’s"
+     }
+    ]
+   },
+   {
+    "id": "rocky-mountains/yellowstone",
+    "title": "Yellowstone",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Yellowstone, in the Rocky Mountains, became the world’s first national park in 1872.",
+    "detail": "The transcontinental railroad had been completed three years earlier.",
+    "source": "https://en.wikipedia.org/wiki/Rocky_Mountains",
+    "cards": [
+     {
+      "front": "What was the world’s first national park?",
+      "back": "Yellowstone"
+     }
+    ]
+   },
+   {
+    "id": "rocky-mountains/mount-elbert",
+    "title": "Highest peak",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Mount Elbert in Colorado, at 14,440 feet, is the highest peak in the Rocky Mountains.",
+    "detail": "It is less than half as high as Mount Everest.",
+    "source": "https://en.wikipedia.org/wiki/Rocky_Mountains",
+    "cards": [
+     {
+      "front": "The highest peak in the Rockies, Mount Elbert, is in which state?",
+      "back": "Colorado"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sahara",
+  "facts": [
+   {
+    "id": "sahara/largest-hot-desert",
+    "title": "Largest hot desert",
+    "kind": "place",
+    "importance": 1,
+    "statement": "The Sahara spans North Africa and is the world’s largest hot desert.",
+    "detail": "The deserts of Antarctica and the Arctic both cover a larger area.",
+    "source": "https://en.wikipedia.org/wiki/Sahara",
+    "cards": [
+     {
+      "front": "What is the world’s largest hot desert?",
+      "back": "The Sahara"
+     },
+     {
+      "front": "Two deserts are larger than the Sahara, but they’re cold. Where are they?",
+      "back": "Antarctica and the Arctic"
+     }
+    ]
+   },
+   {
+    "id": "sahara/green-sahara",
+    "title": "Green Sahara",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Sahara has gone through wet periods when grasslands covered parts of today’s desert.",
+    "detail": "Ancient rock carvings from a wetter period depict river animals such as crocodiles.",
+    "source": "https://en.wikipedia.org/wiki/Sahara",
+    "cards": [
+     {
+      "front": "Thousands of years ago, what was much of the Sahara like?",
+      "back": "Green grassland"
+     },
+     {
+      "front": "Ancient rock art in the Sahara shows crocodiles. What does that tell us?",
+      "back": "The desert was once much wetter"
+     }
+    ]
+   },
+   {
+    "id": "sahara/dromedary",
+    "title": "Dromedary camels",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Saharan nomads favored dromedary camels for their speed and endurance.",
+    "detail": "Dromedaries and goats are among the desert’s most common domesticated animals.",
+    "source": "https://en.wikipedia.org/wiki/Sahara",
+    "cards": [
+     {
+      "front": "How many humps does the camel of the Sahara have?",
+      "back": "One"
+     }
+    ]
+   },
+   {
+    "id": "sahara/tuareg",
+    "title": "Tuareg",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Tuareg are an Amazigh people with a history of nomadic clans in the Sahara and Sahel.",
+    "detail": "Tuareg in the central Sahara use a script called Tifinagh.",
+    "source": "https://en.wikipedia.org/wiki/Sahara",
+    "cards": [
+     {
+      "front": "Who are the Tuareg?",
+      "back": "Traditionally nomadic people of the Sahara"
+     }
+    ]
+   },
+   {
+    "id": "sahara/trade-decline",
+    "title": "Overland trade decline",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "By the early twentieth century, overland trade across the Sahara had declined as faster means of transport took over.",
+    "detail": "Airplanes provided one new way to move goods.",
+    "source": "https://en.wikipedia.org/wiki/Sahara",
+    "cards": [
+     {
+      "front": "For centuries, how did traders carry goods across the Sahara?",
+      "back": "In camel caravans"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Stone Age",
+  "facts": [
+   {
+    "id": "stone-age/subdivisions",
+    "title": "Three periods",
+    "kind": "set",
+    "importance": 1,
+    "statement": "The Stone Age is commonly divided into the Paleolithic, Mesolithic, and Neolithic, in that order.",
+    "detail": "The Mesolithic was a transition marked by finer tools.",
+    "source": "https://en.wikipedia.org/wiki/Stone_Age",
+    "cards": [
+     {
+      "front": "What do “Paleolithic” and “Neolithic” mean?",
+      "back": "Old Stone Age and New Stone Age"
+     }
+    ]
+   },
+   {
+    "id": "stone-age/metalworking",
+    "title": "From stone to metal",
+    "kind": "process",
+    "importance": 1,
+    "statement": "In western Asia, copper smelting and the spread of bronze tools marked the end of the Stone Age.",
+    "detail": "People had already worked some copper and gold into ornaments before copper smelting marked the transition.",
+    "source": "https://en.wikipedia.org/wiki/Stone_Age",
+    "cards": [
+     {
+      "front": "What ended the Stone Age?",
+      "back": "People learned to work metal"
+     }
+    ]
+   },
+   {
+    "id": "stone-age/flint-and-chert",
+    "title": "Chipped cutting tools",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Stone Age toolmakers chipped flint and chert to make cutting tools and weapons.",
+    "detail": "They also ground other stones, such as basalt and sandstone, to make tools.",
+    "source": "https://en.wikipedia.org/wiki/Stone_Age",
+    "cards": [
+     {
+      "front": "What stone was prized in the Stone Age for its sharp edges?",
+      "back": "Flint"
+     }
+    ]
+   },
+   {
+    "id": "stone-age/altamira",
+    "title": "Altamira cave art",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Paleolithic cave paintings at Altamira in Spain include depictions of bison.",
+    "detail": "The paintings date to roughly 14,000–12,000 BCE.",
+    "source": "https://en.wikipedia.org/wiki/Stone_Age",
+    "cards": [
+     {
+      "front": "Ice Age paintings of bison cover the ceiling of Altamira cave. Which country is it in?",
+      "back": "Spain"
+     }
+    ]
+   },
+   {
+    "id": "stone-age/length",
+    "title": "Most of human history",
+    "kind": "quantity",
+    "importance": 1,
+    "statement": "The Stone Age lasted more than three million years, covering about 99 percent of human history.",
+    "detail": "It ended between about 4000 and 2000 BCE, at different times in different places.",
+    "source": "https://en.wikipedia.org/wiki/Stone_Age",
+    "cards": [
+     {
+      "front": "About what share of human history was the Stone Age?",
+      "back": "99 percent"
+     }
+    ]
+   },
+   {
+    "id": "stone-age/otzi",
+    "title": "Ötzi the Iceman",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Ötzi the Iceman, a frozen body from about 3300 BCE, carried both a flint knife and a copper axe.",
+    "detail": "He lived as people were moving from stone tools to metal.",
+    "source": "https://en.wikipedia.org/wiki/Stone_Age",
+    "cards": [
+     {
+      "front": "Ötzi the Iceman carried tools of two materials. One was stone. What was the other?",
+      "back": "Copper"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Shamanism",
+  "facts": [
+   {
+    "id": "shamanism/spirit-mediator",
+    "title": "Spirit mediator",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "A shaman is a religious practitioner who seeks to communicate with spirits on behalf of people.",
+    "detail": "In some traditions shamans also guide the souls of the dead to the afterlife.",
+    "source": "https://en.wikipedia.org/wiki/Shamanism",
+    "cards": [
+     {
+      "front": "What does a shaman do?",
+      "back": "Contacts the spirit world on behalf of others"
+     },
+     {
+      "front": "What do we call a healer who enters a trance to speak with spirits?",
+      "back": "A shaman"
+     },
+     {
+      "front": "In some traditions, where does a shaman guide the souls of the dead?",
+      "back": "To the afterlife"
+     }
+    ]
+   },
+   {
+    "id": "shamanism/drumming",
+    "title": "Drumming and trance",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Some Siberian shamans use drums to enter a trance.",
+    "detail": "A traditional shaman’s drum often consists of animal skin stretched over a bent wooden hoop.",
+    "source": "https://en.wikipedia.org/wiki/Shamanism",
+    "cards": [
+     {
+      "front": "How do many shamans enter a trance?",
+      "back": "By drumming"
+     }
+    ]
+   },
+   {
+    "id": "shamanism/healing",
+    "title": "Recovering a lost soul",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In some shamanic traditions, healing can involve bringing back a part of a person’s soul believed to have gone missing.",
+    "detail": "Shamans may describe spirit guides that help them navigate the spirit world.",
+    "source": "https://en.wikipedia.org/wiki/Shamanism",
+    "cards": [
+     {
+      "front": "In some shamanic traditions, illness means the sick person has lost what?",
+      "back": "Part of their soul"
+     }
+    ]
+   },
+   {
+    "id": "shamanism/siberian-word",
+    "title": "Siberian roots",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "English got the word shaman through Russian after Russians adopted it through contact with Indigenous peoples in Siberia.",
+    "detail": "The Russian word traces to a Tungusic term, though its exact source language is uncertain.",
+    "source": "https://en.wikipedia.org/wiki/Shamanism",
+    "cards": [
+     {
+      "front": "The word “shaman” comes from the peoples of which cold region?",
+      "back": "Siberia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Soul",
+  "facts": [
+   {
+    "id": "soul/plato-and-aristotle",
+    "title": "Plato and Aristotle",
+    "kind": "distinction",
+    "importance": 2,
+    "statement": "Plato believed the soul could live and think after death, while Aristotle described it as the form of a living body.",
+    "detail": "Plato regarded the soul as the person’s real self.",
+    "source": "https://en.wikipedia.org/wiki/Soul",
+    "cards": [
+     {
+      "front": "Plato thought the soul could outlive the body. Which of his students tied it to the living body?",
+      "back": "Aristotle"
+     },
+     {
+      "front": "What did Plato think happens to the soul at death?",
+      "back": "It lives on"
+     }
+    ]
+   },
+   {
+    "id": "soul/atman-and-anatta",
+    "title": "Atman and no-self",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "Hindu traditions describe an inner self called atman, while the Buddhist teaching of anatta holds that there is no permanent self.",
+    "detail": "Buddhist accounts also describe the sense of having a self as something that arises and dissolves.",
+    "source": "https://en.wikipedia.org/wiki/Soul",
+    "cards": [
+     {
+      "front": "What is the inner self called in Hinduism?",
+      "back": "Atman"
+     },
+     {
+      "front": "Hinduism teaches that each person has an inner self. What does Buddhism teach?",
+      "back": "That there is no permanent self"
+     }
+    ]
+   },
+   {
+    "id": "soul/christian-afterlife",
+    "title": "Soul after death",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Christianity teaches that the soul can live on after the body dies.",
+    "detail": "In Christian belief, heaven is understood as being in God’s presence.",
+    "source": "https://en.wikipedia.org/wiki/Soul",
+    "cards": [
+     {
+      "front": "In Christian teaching, what part of a person lives on after death?",
+      "back": "The soul"
+     }
+    ]
+   },
+   {
+    "id": "soul/egyptian-souls",
+    "title": "Ka and ba",
+    "kind": "set",
+    "importance": 3,
+    "statement": "Ancient Egyptians thought of the soul as having several parts, including the ka and the ba.",
+    "detail": "Belief in more than one kind of soul also appears in Chinese traditions, where two are called hun and po.",
+    "source": "https://en.wikipedia.org/wiki/Soul",
+    "cards": [
+     {
+      "front": "Which ancient people thought the soul had several parts, including the ka and the ba?",
+      "back": "The Egyptians"
+     }
+    ]
+   },
+   {
+    "id": "soul/twenty-one-grams",
+    "title": "Weighing the soul",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "In the early 1900s, a doctor weighed dying patients to try to prove the soul has weight. His “21 grams” result was never accepted.",
+    "detail": "He tested only six patients.",
+    "source": "https://en.wikipedia.org/wiki/Soul",
+    "cards": [
+     {
+      "front": "What was an American doctor trying to weigh in the “21 grams” experiment?",
+      "back": "The human soul"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Spirituality",
+  "facts": [
+   {
+    "id": "spirituality/outside-organized-religion",
+    "title": "Spiritual but not religious",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "People who call themselves spiritual but not religious often pursue a personal spiritual path outside organized religion.",
+    "detail": "They often see several spiritual paths as possible and emphasize finding their own.",
+    "source": "https://en.wikipedia.org/wiki/Spirituality",
+    "cards": [
+     {
+      "front": "What do people mean by “spiritual but not religious”?",
+      "back": "They seek meaning outside organized religion"
+     },
+     {
+      "front": "Name a practice many people use for spiritual growth, inside or outside religion.",
+      "back": "Meditation, prayer or yoga"
+     }
+    ]
+   },
+   {
+    "id": "spirituality/raja-yoga",
+    "title": "Yoga as a path",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In Hinduism, yoga can mean a spiritual path. The paths include knowledge, devotion, selfless action and meditation.",
+    "detail": "The teacher Vivekananda added meditation to the traditional three in the 1800s.",
+    "source": "https://en.wikipedia.org/wiki/Spirituality",
+    "cards": [
+     {
+      "front": "In Hinduism, yoga is more than exercise. What is it?",
+      "back": "A spiritual path"
+     },
+     {
+      "front": "Hinduism names several spiritual paths, including knowledge and devotion. Name another.",
+      "back": "Selfless action or meditation"
+     }
+    ]
+   },
+   {
+    "id": "spirituality/holy-spirit",
+    "title": "Early Christian meaning",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "In early Christianity, spirituality meant living under the guidance of the Holy Spirit.",
+    "detail": "In the late Middle Ages the term broadened to include aspects of mental life.",
+    "source": "https://en.wikipedia.org/wiki/Spirituality",
+    "cards": [
+     {
+      "front": "To early Christians, living a “spiritual” life meant being guided by what?",
+      "back": "The Holy Spirit"
+     }
+    ]
+   },
+   {
+    "id": "spirituality/musar",
+    "title": "Musar",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "The Jewish Musar movement uses spiritual practice to cultivate character traits such as humility, faith, and love.",
+    "detail": "Its practices include prayer, meditation, and the study of ethical literature.",
+    "source": "https://en.wikipedia.org/wiki/Spirituality",
+    "cards": [
+     {
+      "front": "Musar is a movement for building good character in which religion?",
+      "back": "Judaism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Theology",
+  "facts": [
+   {
+    "id": "theology/divinity",
+    "title": "Study of divinity",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "Theology studies the nature of God or gods and examines religious beliefs from within a religious perspective.",
+    "detail": "The name joins the Greek words for “god” and “word” or “reasoning.”",
+    "source": "https://en.wikipedia.org/wiki/Theology",
+    "cards": [
+     {
+      "front": "What is theology the study of?",
+      "back": "God and religious belief"
+     },
+     {
+      "front": "The Greek word theos gives us “theology.” What does it mean?",
+      "back": "God"
+     }
+    ]
+   },
+   {
+    "id": "theology/aquinas",
+    "title": "Aquinas on theology",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Thomas Aquinas held that theology comes from God, teaches about God, and leads people to God.",
+    "detail": "The three roles span divine revelation, systematic study, and spiritual life.",
+    "source": "https://en.wikipedia.org/wiki/Theology",
+    "cards": [
+     {
+      "front": "Which medieval thinker is among the most important in Catholic theology?",
+      "back": "Thomas Aquinas"
+     }
+    ]
+   },
+   {
+    "id": "theology/revelation",
+    "title": "Revelation",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "In theology, revelation is the idea that God or gods can make themselves known to people.",
+    "detail": "Natural theology, by comparison, reasons from facts about the natural world and can proceed without appealing to Christian revelation.",
+    "source": "https://en.wikipedia.org/wiki/Theology",
+    "cards": [
+     {
+      "front": "In religion, what is revelation?",
+      "back": "God making himself known to people"
+     },
+     {
+      "front": "Natural theology looks for God without scripture. What does it use instead?",
+      "back": "Reason and the natural world"
+     }
+    ]
+   },
+   {
+    "id": "theology/kalam",
+    "title": "Kalam",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Kalam is a tradition of theological discussion in Islam.",
+    "detail": "The study and elaboration of Islamic law also serves some of the functions of Christian theology.",
+    "source": "https://en.wikipedia.org/wiki/Theology",
+    "cards": [
+     {
+      "front": "Kalam is the tradition of theological debate in which religion?",
+      "back": "Islam"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Logogram",
+  "facts": [
+   {
+    "id": "logogram/units-of-meaning",
+    "title": "Signs for meaning",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "A logogram stands for a word or a meaningful part of one, while a letter of an alphabet normally stands for a speech sound.",
+    "detail": "A writing system that relies chiefly on logograms is called a logography.",
+    "source": "https://en.wikipedia.org/wiki/Logogram",
+    "cards": [
+     {
+      "front": "What is a written sign that stands for a whole word called?",
+      "back": "A logogram"
+     },
+     {
+      "front": "A letter stands for a sound. What does a logogram stand for?",
+      "back": "A word or idea"
+     }
+    ]
+   },
+   {
+    "id": "logogram/ampersand-and-numerals",
+    "title": "Symbols across languages",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Symbols such as & and the numeral 1 can keep their meaning across languages even when readers say different words for them.",
+    "detail": "The ampersand formed from the letters in Latin et, meaning “and.”",
+    "source": "https://en.wikipedia.org/wiki/Logogram",
+    "cards": [
+     {
+      "front": "What does the symbol & mean, and what is it called?",
+      "back": "“And.” It’s an ampersand"
+     },
+     {
+      "front": "Why can people who speak different languages all read “5”?",
+      "back": "It stands for a meaning, not a sound"
+     },
+     {
+      "front": "The symbol & began as the letters of what Latin word for “and”?",
+      "back": "Et"
+     }
+    ]
+   },
+   {
+    "id": "logogram/chinese-characters",
+    "title": "Mountain pictogram",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Chinese character 山 is a pictogram for “mountain.”",
+    "detail": "Simple pictograms and ideograms make up only a small share of Chinese logograms.",
+    "source": "https://en.wikipedia.org/wiki/Logogram",
+    "cards": [
+     {
+      "front": "The Chinese character 山 began as a picture of three peaks. What does it mean?",
+      "back": "Mountain"
+     }
+    ]
+   },
+   {
+    "id": "logogram/egyptian-hieroglyphs",
+    "title": "Egyptian mix",
+    "kind": "fact",
+    "importance": 3,
+    "statement": "Egyptian hieroglyphs mixed signs for whole words with signs for sounds.",
+    "detail": "Scribes could also add a sign that made a word’s meaning clearer.",
+    "source": "https://en.wikipedia.org/wiki/Logogram",
+    "cards": [
+     {
+      "front": "Which ancient picture-like writing mixed signs for words with signs for sounds?",
+      "back": "Egyptian hieroglyphs"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Writing system",
+  "facts": [
+   {
+    "id": "writing-system/cuneiform-languages",
+    "title": "Sumerian and Akkadian",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Cuneiform first recorded Sumerian and was later adapted for Akkadian.",
+    "detail": "The adaptation followed the spread of Akkadian speakers through Mesopotamia.",
+    "source": "https://en.wikipedia.org/wiki/Writing_system",
+    "cards": [
+     {
+      "front": "Who developed the first known writing, in Mesopotamia?",
+      "back": "The Sumerians"
+     },
+     {
+      "front": "What is the wedge-shaped writing of ancient Mesopotamia called?",
+      "back": "Cuneiform"
+     }
+    ]
+   },
+   {
+    "id": "writing-system/independent-inventions",
+    "title": "Independent origins",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Chinese and Mesoamerican scribes independently developed writing, as seen in early Chinese characters and the Olmec and Maya scripts.",
+    "detail": "The earliest Chinese characters emerged in the Yellow River valley.",
+    "source": "https://en.wikipedia.org/wiki/Writing_system",
+    "cards": [
+     {
+      "front": "Writing was invented separately in Mesopotamia, in the Americas and in which East Asian country?",
+      "back": "China"
+     },
+     {
+      "front": "Which people of Mesoamerica had a full writing system before Europeans came?",
+      "back": "The Maya"
+     }
+    ]
+   },
+   {
+    "id": "writing-system/script-types",
+    "title": "Three script types",
+    "kind": "set",
+    "importance": 2,
+    "statement": "Three broad types of writing system are alphabets, syllabaries, and logographic scripts.",
+    "detail": "They differ in the units their signs represent, from individual speech sounds to syllables to units of meaning.",
+    "source": "https://en.wikipedia.org/wiki/Writing_system",
+    "cards": [
+     {
+      "front": "In an alphabet, a sign stands for a sound. What does it stand for in a syllabary?",
+      "back": "A syllable"
+     }
+    ]
+   },
+   {
+    "id": "writing-system/rosetta-stone",
+    "title": "Rosetta Stone",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "The Rosetta Stone carries the same text in Greek and two Egyptian scripts, which let scholars decipher hieroglyphs.",
+    "detail": "Nobody had been able to read hieroglyphs for more than a thousand years.",
+    "source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+    "cards": [
+     {
+      "front": "What stone helped scholars finally read Egyptian hieroglyphs?",
+      "back": "The Rosetta Stone"
+     }
+    ]
+   },
+   {
+    "id": "writing-system/hangul",
+    "title": "Hangul",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Hangul, the Korean script, builds letters whose shapes reflect how sounds are made, then groups them into blocks of syllables.",
+    "detail": "It is the best-known script designed this way.",
+    "source": "https://en.wikipedia.org/wiki/Writing_system",
+    "cards": [
+     {
+      "front": "Hangul is the writing system of which language?",
+      "back": "Korean"
+     }
+    ]
+   }
+  ]
+ }
+]
