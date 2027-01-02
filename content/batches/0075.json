@@ -840,8 +840,8 @@
       "back": "Devanagari"
      },
      {
-      "front": "Hindi and Urdu sound alike. Which one is written in a Persian-Arabic script?",
-      "back": "Urdu"
+      "front": "Hindi and Urdu sound alike but look different. What script is Urdu written in?",
+      "back": "A Persian form of the Arabic script"
      }
     ]
    },
