@@ -247,8 +247,12 @@
     "source": "https://en.wikipedia.org/wiki/Solar_energy",
     "cards": [
      {
-      "front": "What job did Frank Shuman's early solar thermal station in Egypt do?",
-      "back": "It pumped Nile water to cotton fields."
+      "front": "More than a century ago, sunlight powered a station on the Nile. What did it do?",
+      "back": "Pumped water to cotton fields"
+     },
+     {
+      "front": "In the early 1910s, an American engineer built a solar-powered pump in which country?",
+      "back": "Egypt"
      }
     ]
    },
@@ -268,6 +272,21 @@
      {
       "front": "Why plant a deciduous tree on the sunny side of a house for passive solar design?",
       "back": "For summer shade and winter sunlight"
+     }
+    ]
+   },
+   {
+    "id": "solar-energy/salt-evaporation-ponds",
+    "title": "Salt from seawater",
+    "kind": "process",
+    "importance": 2,
+    "statement": "One of the oldest uses of solar energy is harvesting salt by letting seawater evaporate in shallow ponds.",
+    "detail": "Evaporation ponds are also used to concentrate brine in mining and remove dissolved solids from wastewater.",
+    "source": "https://en.wikipedia.org/wiki/Solar_energy",
+    "cards": [
+     {
+      "front": "How have people used the Sun to get salt since ancient times?",
+      "back": "By letting seawater evaporate in shallow ponds"
      }
     ]
    }

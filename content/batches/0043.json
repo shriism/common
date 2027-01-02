@@ -781,6 +781,25 @@
       "back": "Arguing with other people"
      }
     ]
+   },
+   {
+    "id": "reason/plato-and-aristotle",
+    "title": "Reason in Greek philosophy",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Plato likened reason to a ruler over the passions, and his student Aristotle treated reason as what defines humans as rational animals.",
+    "detail": "Aristotle set out rules for reasoning in works such as the Prior Analytics and Posterior Analytics.",
+    "source": "https://en.wikipedia.org/wiki/Reason",
+    "cards": [
+     {
+      "front": "Plato thought reason should rule over what?",
+      "back": "The passions"
+     },
+     {
+      "front": "Aristotle said one ability sets humans apart from other animals. Which?",
+      "back": "Reason"
+     }
+    ]
    }
   ]
  },
@@ -837,6 +856,25 @@
      {
       "front": "What does Protagoras’s saying “Man is the measure of all things” make truth relative to?",
       "back": "Human perspectives"
+     }
+    ]
+   },
+   {
+    "id": "truth/correspondence-and-coherence",
+    "title": "Facts and consistent beliefs",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "The correspondence theory ties truth to how well a statement matches reality, while the coherence theory ties truth to how well beliefs fit together and support one another.",
+    "detail": "A challenge for correspondence theorists is explaining exactly how a statement relates to the fact that makes it true.",
+    "source": "https://en.wikipedia.org/wiki/Truth",
+    "cards": [
+     {
+      "front": "“Snow is white” is true because snow really is white. Which theory of truth is this?",
+      "back": "The correspondence theory"
+     },
+     {
+      "front": "What makes a belief true, according to the coherence theory?",
+      "back": "It fits with our other beliefs"
      }
     ]
    }

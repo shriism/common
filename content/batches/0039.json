@@ -112,7 +112,11 @@
     "source": "https://en.wikipedia.org/wiki/Microeconomics",
     "cards": [
      {
-      "front": "What kind of market is the cola business when a few companies like Coke and Pepsi dominate?",
+      "front": "In an oligopoly, what might the few big rivals do instead of competing?",
+      "back": "Coordinate with one another"
+     },
+     {
+      "front": "What is a market run by just a few big companies, like U.S. cell phone service, called?",
       "back": "An oligopoly"
      }
     ]
@@ -133,6 +137,21 @@
      {
       "front": "If many growers can sell their crop to only one processor, what gives the processor monopsony power?",
       "back": "It is the only buyer"
+     }
+    ]
+   },
+   {
+    "id": "microeconomics/market-equilibrium",
+    "title": "Market equilibrium",
+    "kind": "concept",
+    "importance": 1,
+    "statement": "In the basic supply-and-demand model for a competitive market, the equilibrium price is where the quantity buyers demand equals the quantity sellers supply.",
+    "detail": "In this model, no individual buyer or seller is large enough to set the price.",
+    "source": "https://en.wikipedia.org/wiki/Microeconomics",
+    "cards": [
+     {
+      "front": "What is the price called at which buyers want exactly as much as sellers offer?",
+      "back": "The equilibrium price"
      }
     ]
    }
@@ -645,6 +664,25 @@
      {
       "front": "What kind of tax singles out products like beer or tobacco?",
       "back": "An excise tax"
+     },
+     {
+      "front": "Name a product that carries its own excise tax.",
+      "back": "Tobacco, alcohol or gasoline"
+     }
+    ]
+   },
+   {
+    "id": "tax/civil-war-income-tax",
+    "title": "First U.S. income tax",
+    "kind": "date",
+    "importance": 2,
+    "statement": "The United States first introduced an income tax during the Civil War.",
+    "detail": "Britain also introduced an income tax in wartime, in 1798.",
+    "source": "https://en.wikipedia.org/wiki/Tax",
+    "cards": [
+     {
+      "front": "What was the first U.S. income tax meant to help pay for?",
+      "back": "The Civil War"
      }
     ]
    }
@@ -714,6 +752,25 @@
      {
       "front": "Which Polish labor union emerged as an anti-communist movement?",
       "back": "Solidarity"
+     }
+    ]
+   },
+   {
+    "id": "trade-union/philadelphia-printers",
+    "title": "Philadelphia printers’ strike",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Philadelphia printers went on the first recorded strike in the United States in 1786 to oppose a wage cut.",
+    "detail": "The printers demanded six dollars a week.",
+    "source": "https://en.wikipedia.org/wiki/Trade_union",
+    "cards": [
+     {
+      "front": "In which U.S. city did printers hold the country’s first recorded strike, in 1786?",
+      "back": "Philadelphia"
+     },
+     {
+      "front": "Why did Philadelphia’s printers go on strike in 1786?",
+      "back": "Their wages were being cut"
      }
     ]
    }

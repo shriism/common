@@ -370,8 +370,12 @@
     "source": "https://en.wikipedia.org/wiki/Carbohydrate",
     "cards": [
      {
-      "front": "In what carbohydrate form does the human body store chains of glucose for later use?",
+      "front": "Runners “carb-load” to fill up on which stored form of glucose?",
       "back": "Glycogen"
+     },
+     {
+      "front": "Where does the body store much of its glycogen?",
+      "back": "In the muscles"
      }
     ]
    },
@@ -410,6 +414,21 @@
      {
       "front": "What does a high glycemic index tell you about a food’s effect on blood glucose?",
       "back": "It tends to cause a large rise."
+     }
+    ]
+   },
+   {
+    "id": "carbohydrate/starch-in-food",
+    "title": "Starch in food",
+    "kind": "fact",
+    "importance": 1,
+    "statement": "Starch is a complex carbohydrate found in large amounts in potatoes and cereal grains such as wheat, corn, and rice.",
+    "detail": "Foods made with cereal flour can be rich in starch too, including bread, pasta, and pizza.",
+    "source": "https://en.wikipedia.org/wiki/Carbohydrate",
+    "cards": [
+     {
+      "front": "Potatoes, rice and bread are all rich in which complex carbohydrate?",
+      "back": "Starch"
      }
     ]
    }
@@ -594,6 +613,21 @@
       "back": "Triglycerides"
      }
     ]
+   },
+   {
+    "id": "lipid/unsaturated-double-bonds",
+    "title": "Double bonds in fats",
+    "kind": "distinction",
+    "importance": 1,
+    "statement": "An unsaturated fatty acid has at least one carbon–carbon double bond, and double bonds in the cis arrangement bend the chain.",
+    "detail": "The three double bonds in linolenic acid help some plant membranes stay fluid in the cold.",
+    "source": "https://en.wikipedia.org/wiki/Lipid",
+    "cards": [
+     {
+      "front": "What makes an unsaturated fat “unsaturated”?",
+      "back": "At least one double bond between its carbon atoms"
+     }
+    ]
    }
   ]
  },
@@ -650,6 +684,25 @@
      {
       "front": "What are dietary proteins broken into before absorption?",
       "back": "Small peptides and amino acids"
+     }
+    ]
+   },
+   {
+    "id": "protein/sequence-and-folding",
+    "title": "Sequence and shape",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A protein’s amino acid sequence usually determines how it folds into the three-dimensional shape that governs its activity.",
+    "detail": "A chain of amino acids is called a polypeptide.",
+    "source": "https://en.wikipedia.org/wiki/Protein",
+    "cards": [
+     {
+      "front": "A protein starts as a chain of amino acids. What must it do before it can work?",
+      "back": "Fold into a 3D shape"
+     },
+     {
+      "front": "What decides the shape a protein folds into?",
+      "back": "The order of its amino acids"
      }
     ]
    }
@@ -779,8 +832,27 @@
     "source": "https://en.wikipedia.org/wiki/Bean",
     "cards": [
      {
-      "front": "In what part of the world were cowpeas first domesticated?",
-      "back": "Sub-Saharan Africa"
+      "front": "On which continent were black-eyed peas first farmed?",
+      "back": "Africa"
+     },
+     {
+      "front": "Despite the name, are black-eyed peas peas or beans?",
+      "back": "Beans"
+     }
+    ]
+   },
+   {
+    "id": "bean/common-bean-origins",
+    "title": "Common bean origins",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Genetic studies trace the common bean to Mesoamerica, from where it spread south.",
+    "detail": "Peru’s Guitarrero Cave has yielded domesticated beans dating to about the second millennium BCE.",
+    "source": "https://en.wikipedia.org/wiki/Bean",
+    "cards": [
+     {
+      "front": "Kidney, pinto and black beans come from a plant first found in which part of the world?",
+      "back": "Mesoamerica (Mexico and Central America)"
      }
     ]
    }

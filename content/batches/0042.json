@@ -54,6 +54,25 @@
       "back": "Milk"
      }
     ]
+   },
+   {
+    "id": "animal-husbandry/ruminants-cud",
+    "title": "Chewing cud",
+    "kind": "process",
+    "importance": 1,
+    "statement": "Ruminants such as cattle and sheep bring partially digested food back up and chew it again to get more nutrition from it.",
+    "detail": "Grass can keep growing even when grazed heavily because its leaves grow from the base.",
+    "source": "https://en.wikipedia.org/wiki/Animal_husbandry",
+    "cards": [
+     {
+      "front": "What is a cow chewing when it isn’t grazing?",
+      "back": "Cud, food brought back up from its stomach"
+     },
+     {
+      "front": "Why do cows and sheep chew their food twice?",
+      "back": "To get more nutrition out of grass"
+     }
+    ]
    }
   ]
  },
@@ -110,6 +129,25 @@
      {
       "front": "What is it called when living organisms are used to clean up an oil spill?",
       "back": "Bioremediation"
+     }
+    ]
+   },
+   {
+    "id": "biotechnology/industrial-products",
+    "title": "Industrial biotechnology",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Industrial biotechnology puts living cells or their enzymes to work in making products such as paper, detergents, and biofuels.",
+    "detail": "In Europe the field is also known as white biotechnology.",
+    "source": "https://en.wikipedia.org/wiki/Biotechnology",
+    "cards": [
+     {
+      "front": "Many laundry detergents contain which proteins, made by living cells, to break down stains?",
+      "back": "Enzymes"
+     },
+     {
+      "front": "Besides detergents, name a product made with the help of living cells or enzymes.",
+      "back": "Paper or biofuel"
      }
     ]
    }
@@ -186,12 +224,16 @@
     "kind": "set",
     "importance": 1,
     "statement": "N, P, and K stand for nitrogen, phosphorus, and potassium, the three main nutrients supplied by most modern fertilization programs.",
-    "detail": "Nitrogen supports leaf and stem growth. Phosphorus helps plants develop roots, flowers, seeds, and fruit.",
+    "detail": "The three numbers on a bag list them in that order. Nitrogen supports leaf and stem growth.",
     "source": "https://en.wikipedia.org/wiki/Fertilizer",
     "cards": [
      {
       "front": "What three plant nutrients does NPK stand for on fertilizer labels?",
       "back": "Nitrogen, phosphorus, and potassium"
+     },
+     {
+      "front": "A bag of fertilizer says 10-5-5. What does the first number measure?",
+      "back": "Nitrogen"
      }
     ]
    },
@@ -230,6 +272,21 @@
      {
       "front": "What happens to a lake's dissolved oxygen when a large algal bloom decays?",
       "back": "It falls"
+     }
+    ]
+   },
+   {
+    "id": "fertilizer/organic-sources",
+    "title": "Recycled fertilizer sources",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "Organic fertilizers can come from recycled plant or animal matter such as compost, seaweed, or manure.",
+    "detail": "Other animal byproducts used as fertilizer include ground bones and feathers.",
+    "source": "https://en.wikipedia.org/wiki/Fertilizer",
+    "cards": [
+     {
+      "front": "What kind of fertilizer is manure or compost?",
+      "back": "Organic"
      }
     ]
    }
@@ -371,6 +428,25 @@
       "back": "Irrigating crops"
      }
     ]
+   },
+   {
+    "id": "irrigation/paddy-flooding",
+    "title": "Flooding rice paddies",
+    "kind": "process",
+    "importance": 2,
+    "statement": "Farmers can use surface irrigation to flood terraced rice paddies, controlling the water level in each plot with levees.",
+    "detail": "Surface irrigation lets gravity carry water across a field and into the soil.",
+    "source": "https://en.wikipedia.org/wiki/Irrigation",
+    "cards": [
+     {
+      "front": "What low walls hold the water in a rice paddy?",
+      "back": "Levees"
+     },
+     {
+      "front": "Which grain is often grown in flooded fields called paddies?",
+      "back": "Rice"
+     }
+    ]
    }
   ]
  },
@@ -427,6 +503,25 @@
      {
       "front": "Where is flatbread dough placed inside a traditional tandoor?",
       "back": "Against the hot inner wall"
+     }
+    ]
+   },
+   {
+    "id": "oven/earth-ovens",
+    "title": "Cooking in a pit",
+    "kind": "process",
+    "importance": 2,
+    "statement": "In prehistoric Ukraine, people cooked food wrapped in leaves in earth ovens, pits heated by hot coals.",
+    "detail": "They laid the food on ash-covered coals and covered it with earth.",
+    "source": "https://en.wikipedia.org/wiki/Oven",
+    "cards": [
+     {
+      "front": "How did people bake food before they built ovens?",
+      "back": "In pits heated by hot coals"
+     },
+     {
+      "front": "What is a pit lined with hot coals and used for slow cooking called?",
+      "back": "An earth oven"
      }
     ]
    }
@@ -549,6 +644,25 @@
       "back": "The Settlers of Catan"
      }
     ]
+   },
+   {
+    "id": "board-game/backgammon-gaming-acts",
+    "title": "The backgammon exception",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The British Gaming Acts of 1710 and 1845 treated dice games as lotteries but made an exception for backgammon.",
+    "detail": "Luck matters in any one match of backgammon, but skilled players win more often across many games.",
+    "source": "https://en.wikipedia.org/wiki/Board_game",
+    "cards": [
+     {
+      "front": "In the 1700s, Britain restricted dice games but spared which board game?",
+      "back": "Backgammon"
+     },
+     {
+      "front": "Is backgammon a game of luck, skill or both?",
+      "back": "Both. Luck decides single games, but skill wins over time"
+     }
+    ]
    }
   ]
  },
@@ -605,6 +719,25 @@
      {
       "front": "In bridge, what is the group of cards called after each player has contributed one to the table?",
       "back": "A trick"
+     }
+    ]
+   },
+   {
+    "id": "card-game/hidden-hands",
+    "title": "Hidden hands",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Ordinary playing cards have matching backs so players can see that opponents hold cards without knowing which ones, a setup called imperfect information.",
+    "detail": "Players can still know which cards are in the deck as a whole.",
+    "source": "https://en.wikipedia.org/wiki/Card_game",
+    "cards": [
+     {
+      "front": "In chess you see everything. In poker you don’t. What do game theorists call poker’s situation?",
+      "back": "Imperfect information"
+     },
+     {
+      "front": "Why do all the cards in a deck have the same back?",
+      "back": "So no one can tell which card is which"
      }
     ]
    }
@@ -817,6 +950,21 @@
      {
       "front": "What do teachers do while children build and play in an Anji play session?",
       "back": "Observe and document the play"
+     }
+    ]
+   },
+   {
+    "id": "play-activity/magic-circle",
+    "title": "The magic circle",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "Johan Huizinga’s idea of the magic circle treats play as a space apart from ordinary life, with its own boundaries and rules.",
+    "detail": "Huizinga describes play as something people choose freely and can become deeply absorbed in.",
+    "source": "https://en.wikipedia.org/wiki/Play_(activity)",
+    "cards": [
+     {
+      "front": "Johan Huizinga said play happens inside what special space, with its own rules?",
+      "back": "A “magic circle”"
      }
     ]
    }

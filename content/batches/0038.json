@@ -335,8 +335,27 @@
     "source": "https://en.wikipedia.org/wiki/Analytical_chemistry",
     "cards": [
      {
-      "front": "How did Bunsen and Kirchhoff detect rubidium and cesium?",
-      "back": "By analyzing light emitted in a flame."
+      "front": "In a flame, each element glows with its own colors. What did Bunsen and Kirchhoff find this way?",
+      "back": "New elements (cesium and rubidium)"
+     },
+     {
+      "front": "How can a flame reveal which elements are in a sample?",
+      "back": "By the colors of light it gives off"
+     }
+    ]
+   },
+   {
+    "id": "analytical-chemistry/mass-to-charge",
+    "title": "Mass spectrometry",
+    "kind": "process",
+    "importance": 2,
+    "statement": "A mass spectrometer sorts ions by the ratio of their mass to their electric charge.",
+    "detail": "The instrument first turns part of the sample into a gas of charged particles.",
+    "source": "https://en.wikipedia.org/wiki/Analytical_chemistry",
+    "cards": [
+     {
+      "front": "What lab instrument sorts electrically charged particles by their mass and charge?",
+      "back": "A mass spectrometer"
      }
     ]
    }
@@ -749,6 +768,21 @@
      {
       "front": "Why can a melted ionic compound conduct electricity when its solid crystal usually can't?",
       "back": "Its ions can move in the melt."
+     }
+    ]
+   },
+   {
+    "id": "chemical-compound/changing-bonds",
+    "title": "Bonds in reactions",
+    "kind": "process",
+    "importance": 1,
+    "statement": "A chemical reaction can turn one compound into another by breaking or forming bonds between atoms.",
+    "detail": "Two compounds can react with each other, with atoms from different starting compounds bonding in the products.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_compound",
+    "cards": [
+     {
+      "front": "In a chemical reaction, atoms themselves don’t change. What does?",
+      "back": "The bonds between them"
      }
     ]
    }

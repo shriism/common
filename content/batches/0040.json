@@ -14,6 +14,10 @@
      {
       "front": "Who coined the term genocide?",
       "back": "Raphael Lemkin"
+     },
+     {
+      "front": "During which war was the word “genocide” coined?",
+      "back": "World War II"
      }
     ]
    },
@@ -63,6 +67,21 @@
      {
       "front": "UN tribunals set up in the 1990s tried people for genocide in which two countries?",
       "back": "Rwanda and Bosnia"
+     }
+    ]
+   },
+   {
+    "id": "genocide/lemkin-armenian-genocide",
+    "title": "Lemkin’s early inspiration",
+    "kind": "fact",
+    "importance": 2,
+    "statement": "The Armenian genocide drew Raphael Lemkin’s attention to the destruction of entire groups while he was still a law student.",
+    "detail": "Many Armenian victims died as a result of being forcibly displaced.",
+    "source": "https://en.wikipedia.org/wiki/Genocide",
+    "cards": [
+     {
+      "front": "The mass killing of which people first led Raphael Lemkin to study genocide?",
+      "back": "Armenians"
      }
     ]
    }
@@ -592,6 +611,25 @@
      {
       "front": "Who started Welsh-language circulating schools in 1731?",
       "back": "Griffith Jones"
+     }
+    ]
+   },
+   {
+    "id": "literacy/everyday-literacy",
+    "title": "Reading in everyday life",
+    "kind": "concept",
+    "importance": 2,
+    "statement": "A U.S. adult assessment distinguishes prose literacy for texts such as news articles, document literacy for materials such as bus schedules, and quantitative literacy for using numbers in print.",
+    "detail": "An advertisement that asks a shopper to do arithmetic is an example of the third skill, called quantitative literacy.",
+    "source": "https://en.wikipedia.org/wiki/Literacy",
+    "cards": [
+     {
+      "front": "Besides reading prose, name an everyday skill that adult literacy tests check.",
+      "back": "Using a form or schedule, or working with printed numbers"
+     },
+     {
+      "front": "Working out a sale price from a newspaper ad tests what kind of literacy?",
+      "back": "Quantitative literacy"
      }
     ]
    }
